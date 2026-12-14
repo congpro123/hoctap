@@ -1,12 +1,16 @@
 const subjects = [
-  ['Toán', '∑', '#e9e7ff', '#6155e8'],
-  ['Vật lý', '⚛️', '#e7f4ff', '#4b9ad8'],
-  ['Tin học', '⌘', '#e7f8f0', '#26a979'],
-  ['Công nghệ nông nghiệp', '♣', '#eef7e7', '#72ae4b'],
-  ['Tiếng Anh', 'Aa', '#fff0e8', '#ec8e63'],
-  ['Hoá học', '🧪', '#fceaf4', '#d76fab'],
-  ['Lịch sử', '☸', '#fff4df', '#dba546']
+  ['Toán', 'TO', 'var(--subject-math-tint)', 'var(--subject-math-ink)', 'math'],
+  ['Vật lý', 'VL', 'var(--subject-physics-tint)', 'var(--subject-physics-ink)', 'physics'],
+  ['Tin học', 'TH', 'var(--subject-informatics-tint)', 'var(--subject-informatics-ink)', 'informatics'],
+  ['Công nghệ nông nghiệp', 'CN', 'var(--subject-agriculture-tint)', 'var(--subject-agriculture-ink)', 'agriculture'],
+  ['Tiếng Anh', 'TA', 'var(--subject-english-tint)', 'var(--subject-english-ink)', 'english'],
+  ['Hóa học', 'HH', 'var(--subject-chemistry-tint)', 'var(--subject-chemistry-ink)', 'chemistry'],
+  ['Lịch sử', 'LS', 'var(--subject-history-tint)', 'var(--subject-history-ink)', 'history']
 ];
+
+function examUiIcon(name, size = 16) {
+  return `<span class="ui-icon-mask" style="display:inline-block;width:${size}px;height:${size}px;flex:none;background-color:currentColor;mask:url('vendor/tabler/icons/${name}.svg') center/contain no-repeat;-webkit-mask:url('vendor/tabler/icons/${name}.svg') center/contain no-repeat;vertical-align:middle;" aria-hidden="true"></span>`;
+}
 
 // Hàm lọc bỏ tiền tố trùng lặp 'A.', 'B.', 'C.', 'D.' hoặc 'a)', 'b)', 'c)', 'd)'
 function cleanOptionText(text) {
@@ -39,7 +43,7 @@ function normalizeExam(e) {
   if (!e.minutes && e.duration) e.minutes = e.duration;
   if (!e.minutes) e.minutes = e.subject === 'math' ? 90 : 45;
   if (!e.description) {
-    e.description = `Bộ đề kiểm tra giữa học kì I môn ${e.subject === 'math' ? 'Toán 10' : e.subject === 'chemistry' ? 'Hóa học 10' : e.subject === 'english' ? 'Tiếng Anh 10' : e.subject === 'history' ? 'Lịch sử 10' : 'Vật lí 10'}.`;
+    e.description = `Bộ đề kiểm tra giữa Học kì I môn ${e.subject === 'math' ? 'Toán 10' : e.subject === 'chemistry' ? 'Hóa học 10' : e.subject === 'english' ? 'Tiếng Anh 10' : e.subject === 'history' ? 'Lịch sử 10' : e.subject === 'agriculture' ? 'Công nghệ nông nghiệp 10' : 'Vật lý 10'}.`;
   }
   
   const letterMap = { 'A': 0, 'B': 1, 'C': 2, 'D': 3 };
@@ -151,6 +155,8 @@ const app = document.getElementById('app');
 let currentView = 'home', activeExam = null, answers = {}, deadline = 0, ticker = null;
 let selectedBankWord = null;
 let isSubmittingExam = false;
+let flaggedQuestions = new Set();
+let pendingLeaveAction = null;
 
 function wordBankFor(e, index) {
   const bank = e && e.wordBank;
@@ -197,7 +203,7 @@ function classifyExamMedia(root) {
       img.classList.toggle('exam-formula-media', !isFigure);
     };
     if (img.complete) applyClass();
-    else if (!img.dataset.mediaClassifyBound) {
+    else if (!img.dataset.mediaClassifyBound && typeof img.addEventListener === 'function') {
       img.dataset.mediaClassifyBound = '1';
       img.addEventListener('load', applyClass, { once: true });
     }
@@ -237,26 +243,63 @@ if (todayEl) {
   todayEl.textContent = new Intl.DateTimeFormat('vi-VN', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date());
 }
 
-const subjectNavEl = document.getElementById('subject-nav');
-if (subjectNavEl) {
+function renderSubjectNav() {
+  const subjectNavEl = document.getElementById('subject-nav');
+  if (!subjectNavEl) return;
   subjectNavEl.innerHTML = subjects.map((s, i) =>
-    `<a href="#subject-${i}" class="subject-link" data-subjectto="${i}"><span class="subject-icon" aria-hidden="true">${s[1]}</span>${s[0]}</a>`
+    `<a href="#subject-${i}" class="subject-link" data-subjectto="${i}" data-subject="${s[4]}"><span class="subject-icon" aria-hidden="true">${s[1]}</span><span>${s[0]}</span></a>`
   ).join('');
 }
+renderSubjectNav();
+
+function setMobileSidebarOpen(open) {
+  const isOpen = Boolean(open);
+  if (typeof document !== 'undefined' && document.body && document.body.classList) {
+    document.body.classList.toggle('sidebar-open', isOpen);
+  }
+  const sidebar = document.getElementById('sidebar');
+  if (sidebar && sidebar.classList) sidebar.classList.toggle('mobile-open', isOpen);
+  const backdrop = document.getElementById('sidebar-backdrop');
+  if (backdrop) backdrop.hidden = !isOpen;
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  if (menuBtn && typeof menuBtn.setAttribute === 'function') {
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+  }
+}
+
+function syncThemeToggleButton() {
+  const btn = document.getElementById('theme-toggle-btn');
+  if (!btn || typeof btn.setAttribute !== 'function') return;
+  const isDark = typeof window !== 'undefined' && window.themeManager && typeof window.themeManager.get === 'function' && window.themeManager.get() === 'dark';
+  btn.setAttribute('aria-pressed', String(isDark));
+  const label = isDark ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối';
+  btn.setAttribute('aria-label', label);
+  btn.setAttribute('title', label);
+}
+syncThemeToggleButton();
 
 function getSubjectMeta(subj) {
-  if (subj === 'math') return { icon: '∑', name: 'TOÁN 10', color: '#6155e8', bg: '#e9e7ff', id: 0 };
-  if (subj === 'chemistry') return { icon: '🧪', name: 'HÓA HỌC 10', color: '#d76fab', bg: '#fceaf4', id: 5 };
-  if (subj === 'english') return { icon: 'Aa', name: 'TIẾNG ANH 10', color: '#ec8e63', bg: '#fff0e8', id: 4 };
-  if (subj === 'agriculture') return { icon: '♣', name: 'CÔNG NGHỆ NÔNG NGHIỆP 10', color: '#4f8a2f', bg: '#eef7e7', id: 3 };
-  if (subj === 'history') return { icon: '☸', name: 'LỊCH SỬ 10', color: '#a66a0a', bg: '#fff4df', id: 6 };
-  return { icon: '⚛️', name: 'VẬT LÝ 10', color: '#4b9ad8', bg: '#e7f4ff', id: 1 };
+  if (subj === 'math') return { key: 'math', icon: 'TO', name: 'TOÁN 10', color: 'var(--subject-math-ink)', bg: 'var(--subject-math-tint)', id: 0 };
+  if (subj === 'physics') return { key: 'physics', icon: 'VL', name: 'VẬT LÝ 10', color: 'var(--subject-physics-ink)', bg: 'var(--subject-physics-tint)', id: 1 };
+  if (subj === 'informatics') return { key: 'informatics', icon: 'TH', name: 'TIN HỌC 10', color: 'var(--subject-informatics-ink)', bg: 'var(--subject-informatics-tint)', id: 2 };
+  if (subj === 'agriculture') return { key: 'agriculture', icon: 'CN', name: 'CÔNG NGHỆ NÔNG NGHIỆP 10', color: 'var(--subject-agriculture-ink)', bg: 'var(--subject-agriculture-tint)', id: 3 };
+  if (subj === 'english') return { key: 'english', icon: 'TA', name: 'TIẾNG ANH 10', color: 'var(--subject-english-ink)', bg: 'var(--subject-english-tint)', id: 4 };
+  if (subj === 'chemistry') return { key: 'chemistry', icon: 'HH', name: 'HÓA HỌC 10', color: 'var(--subject-chemistry-ink)', bg: 'var(--subject-chemistry-tint)', id: 5 };
+  if (subj === 'history') return { key: 'history', icon: 'LS', name: 'LỊCH SỬ 10', color: 'var(--subject-history-ink)', bg: 'var(--subject-history-tint)', id: 6 };
+  return { key: 'physics', icon: 'VL', name: 'VẬT LÝ 10', color: 'var(--subject-physics-ink)', bg: 'var(--subject-physics-tint)', id: 1 };
 }
 
 function setNav(view) {
+  currentView = view;
+  if (typeof document !== 'undefined' && document.body && document.body.classList) {
+    document.body.classList.toggle('exam-focus-mode', view === 'exam');
+  }
+  setMobileSidebarOpen(false);
   if (view !== 'exam') {
     hidePauseModal();
     hideStopModal();
+    hideSubmitModal();
+    hideLeaveModal();
   }
   document.querySelectorAll('.nav-link').forEach(x => x.classList.toggle('active', x.dataset.view == view));
   document.querySelectorAll('.subject-link').forEach(x => x.classList.toggle('active', view == 'subject-' + x.dataset.subjectto));
@@ -301,16 +344,16 @@ function card(e) {
     <h3>${esc(e.title)}</h3>
     <p>${esc(e.description || 'Đề kiểm tra giữa học kì I theo cấu trúc mới Bộ GD&ĐT.')}</p>
     <div class="meta">
-      <span>⏱&nbsp; ${minutes} phút</span>
-      <span>📋&nbsp; ${qCount} trắc nghiệm</span>
-      <span>☑&nbsp; ${tfCount} đúng/sai</span>
-      ${shortCount ? `<span>✍&nbsp; ${shortCount} trả lời ngắn</span>` : ''}
-      ${(e.essay && e.essay.length > 0) ? `<span>📝&nbsp; ${e.essay.length} tự luận</span>` : ''}
+      <span>${examUiIcon('clock', 14)} ${minutes} phút</span>
+      ${qCount ? `<span>${qCount} trắc nghiệm</span>` : ''}
+      ${tfCount ? `<span>${tfCount} đúng/sai</span>` : ''}
+      ${shortCount ? `<span>${shortCount} trả lời ngắn</span>` : ''}
+      ${(e.essay && e.essay.length > 0) ? `<span>${e.essay.length} tự luận</span>` : ''}
     </div>
     ${sourceLine(e)}
     <div class="card-bottom">
-      <span>Giữa học kì I</span>
-      ${e.originalPdf ? `<a class="primary" href="${esc(e.source.url)}" target="_blank" rel="noopener noreferrer">Xem đề gốc PDF ↗</a>` : `<button class="primary" data-start="${esc(e.id)}">Bắt đầu làm bài ➔</button>`}
+      <span>Giữa Học kì I</span>
+      ${e.originalPdf ? `<a class="primary" href="${esc(e.source.url)}" target="_blank" rel="noopener noreferrer">Xem đề gốc PDF ↗</a>` : `<button type="button" class="primary" data-start="${esc(e.id)}">Bắt đầu làm bài</button>`}
     </div>
   </article>`;
 }
@@ -436,7 +479,7 @@ function history() {
     ${items.length ? `<div class="history-list">${items.map(x => `<div class="history-item">
       <div>
         <strong>${esc(x.title)}</strong>
-        <small>${formatDate(x.date)}${x.timeSpentText ? ` · ⏱ Làm trong: ${esc(x.timeSpentText)}` : (x.timeSpent ? ` · ⏱ Làm trong: ${Math.ceil(x.timeSpent / 60)} phút` : '')} · ${x.reason === 'time' ? 'Hết giờ' : 'Đã nộp bài'}</small>
+        <small>${formatDate(x.date)}${x.timeSpentText ? ` · Làm trong: ${esc(x.timeSpentText)}` : (x.timeSpent ? ` · Làm trong: ${Math.ceil(x.timeSpent / 60)} phút` : '')} · ${x.reason === 'time' ? 'Hết giờ' : 'Đã nộp bài'}</small>
       </div>
       <div class="history-score">${x.correct}/${x.total} (${(x.correct / x.total * 10).toFixed(1).replace('.', ',')} đ)</div>
     </div>`).join('')}</div>` : `<div class="notice">
@@ -478,22 +521,23 @@ function resumeExam() {
 
 function showPauseModal() {
   let modal = document.getElementById('exam-pause-modal');
-  if (!modal) {
+  if (!modal && typeof document !== 'undefined' && document.body) {
     modal = document.createElement('div');
     modal.id = 'exam-pause-modal';
     modal.className = 'exam-modal-overlay';
     document.body.appendChild(modal);
   }
+  if (!modal) return;
   const timeStr = formatTimeRemaining(remainingMs);
   modal.innerHTML = `
-    <div class="exam-modal-card pause-card">
-      <div class="exam-modal-icon">⏸️</div>
-      <h2>Bài thi đang tạm dừng</h2>
-      <div class="pause-time-badge">⏱ Thời gian còn lại: <b>${timeStr}</b></div>
-      <p class="pause-desc">Đồng hồ đếm ngược đã dừng. Tất cả các câu bạn đã chọn và ghi chú đều được lưu an toàn. Bạn có thể nghỉ ngơi và bấm Tiếp tục làm bài bất cứ khi nào sẵn sàng.</p>
+    <div class="exam-modal-card pause-card" role="dialog" aria-modal="true" aria-labelledby="exam-pause-title">
+      <div class="exam-modal-icon">${examUiIcon('player-pause', 24)}</div>
+      <h2 id="exam-pause-title">Bài thi đang tạm dừng</h2>
+      <div class="pause-time-badge">${examUiIcon('clock', 16)} Thời gian còn lại: <b>${timeStr}</b></div>
+      <p class="pause-desc">Đồng hồ đếm ngược đã dừng. Tất cả các câu bạn đã chọn đều được lưu an toàn. Bấm Tiếp tục làm bài bất cứ khi nào sẵn sàng.</p>
       <div class="exam-modal-actions">
-        <button class="primary" data-exam-resume="1">▶ Tiếp tục làm bài</button>
-        <button class="aux-btn stop" data-exam-stop="1" style="padding:10px 16px;">⏹ Dừng thi</button>
+        <button type="button" class="primary" data-exam-resume="1">Tiếp tục làm bài</button>
+        <button type="button" class="aux-btn stop" data-exam-stop="1">${examUiIcon('player-stop', 16)} Dừng thi</button>
       </div>
     </div>
   `;
@@ -517,25 +561,26 @@ function confirmStopExam() {
   }
   hidePauseModal();
   let modal = document.getElementById('exam-stop-modal');
-  if (!modal) {
+  if (!modal && typeof document !== 'undefined' && document.body) {
     modal = document.createElement('div');
     modal.id = 'exam-stop-modal';
     modal.className = 'exam-modal-overlay';
     document.body.appendChild(modal);
   }
+  if (!modal) return;
   modal.innerHTML = `
-    <div class="exam-modal-card stop-card">
-      <div class="exam-modal-icon stop-icon">⏹️</div>
-      <h2>Xác nhận dừng thi?</h2>
+    <div class="exam-modal-card stop-card" role="dialog" aria-modal="true" aria-labelledby="exam-stop-title">
+      <div class="exam-modal-icon stop-icon">${examUiIcon('player-stop', 24)}</div>
+      <h2 id="exam-stop-title">Xác nhận dừng thi?</h2>
       <p class="stop-warning">Bạn đang làm bài: <b>${esc(activeExam.title)}</b></p>
       <div class="stop-info-box">
-        <p>• <b>Dừng thi & Thoát:</b> Hủy phiên làm bài này, xóa bản nháp và quay lại kho đề thi (không ghi nhận điểm).</p>
+        <p>• <b>Dừng thi &amp; Thoát:</b> Hủy phiên làm bài này, xóa bản nháp và quay lại kho đề thi (không ghi nhận điểm).</p>
         <p>• <b>Nộp bài ngay:</b> Chấm điểm và lưu kết quả các câu bạn đã hoàn thành.</p>
       </div>
       <div class="exam-modal-actions vertical">
-        <button class="danger-btn" data-exam-stop-confirm="1">⏹ Dừng thi (Hủy phiên làm bài)</button>
-        <button class="primary" data-exam-stop-submit="1">📥 Nộp bài & Chấm điểm ngay</button>
-        <button class="secondary" data-exam-stop-cancel="1">↩ Tiếp tục làm bài</button>
+        <button type="button" class="danger-btn" data-exam-stop-confirm="1">${examUiIcon('player-stop', 16)} Dừng thi (Hủy phiên làm bài)</button>
+        <button type="button" class="primary" data-exam-stop-submit="1">${examUiIcon('check', 16)} Nộp bài &amp; Chấm điểm ngay</button>
+        <button type="button" class="secondary" data-exam-stop-cancel="1">Tiếp tục làm bài</button>
       </div>
     </div>
   `;
@@ -547,16 +592,145 @@ function hideStopModal() {
   if (modal) modal.style.display = 'none';
 }
 
+function collectUnansweredItems(e) {
+  const unans = [];
+  if (!e) return unans;
+  const qLen = e.questions ? e.questions.length : 0;
+  for (let i = 0; i < qLen; i++) {
+    if (answers['m' + i] === undefined) unans.push(`Câu ${i + 1} (Phần I)`);
+  }
+  (e.tf || []).forEach((q, i) => {
+    (q.items || []).forEach((_, j) => {
+      if (answers['t' + i + '-' + j] === undefined) unans.push(`Câu ${i + 1}${['a', 'b', 'c', 'd'][j]} (Phần II)`);
+    });
+  });
+  (e.short || []).forEach((q, i) => {
+    if (answers['s' + i] === undefined || String(answers['s' + i]).trim() === '') {
+      unans.push(`Câu ${i + 1} (Phần III)`);
+    }
+  });
+  (e.essay || []).forEach((q, i) => {
+    if (essayMode(i) === 'ai' && (answers['tl' + i] === undefined || String(answers['tl' + i]).trim() === '')) {
+      unans.push(`Câu ${i + 1} (Tự luận · AI chấm)`);
+    }
+  });
+  return unans;
+}
+
+function showSubmitModal() {
+  if (!activeExam) return;
+  let modal = document.getElementById('exam-submit-modal');
+  if (!modal && typeof document !== 'undefined' && document.body) {
+    modal = document.createElement('div');
+    modal.id = 'exam-submit-modal';
+    modal.className = 'exam-modal-overlay';
+    document.body.appendChild(modal);
+  }
+  if (!modal) {
+    submitExam('manual');
+    return;
+  }
+  const unans = collectUnansweredItems(activeExam);
+  const flaggedCount = flaggedQuestions.size;
+  const previewList = unans.length > 0
+    ? `<div class="stop-info-box">
+        <p><b>Còn ${unans.length} câu/ý chưa hoàn thành:</b></p>
+        <p>${unans.slice(0, 5).map(esc).join(' · ')}${unans.length > 5 ? ` · và ${unans.length - 5} câu/ý khác` : ''}</p>
+        ${flaggedCount > 0 ? `<p>Bạn đang đánh dấu xem lại <b>${flaggedCount}</b> câu.</p>` : ''}
+      </div>`
+    : `<div class="stop-info-box">
+        <p>Bạn đã hoàn thành tất cả các câu hỏi trong bài thi.</p>
+        ${flaggedCount > 0 ? `<p>Bạn vẫn đang đánh dấu xem lại <b>${flaggedCount}</b> câu.</p>` : ''}
+      </div>`;
+  modal.innerHTML = `
+    <div class="exam-modal-card" role="dialog" aria-modal="true" aria-labelledby="exam-submit-title">
+      <div class="exam-modal-icon">${examUiIcon(unans.length > 0 ? 'alert-circle' : 'check', 24)}</div>
+      <h2 id="exam-submit-title">Xác nhận nộp bài?</h2>
+      <p class="pause-desc">Sau khi nộp bài, hệ thống sẽ chấm điểm và hiển thị lời giải chi tiết.</p>
+      ${previewList}
+      <div class="exam-modal-actions">
+        <button type="button" class="secondary" data-exam-submit-cancel="1">Quay lại kiểm tra</button>
+        <button type="button" class="primary" data-exam-submit-confirm="1">${examUiIcon('check', 16)} Nộp bài ngay</button>
+      </div>
+    </div>
+  `;
+  modal.style.display = 'flex';
+}
+
+function hideSubmitModal() {
+  const modal = document.getElementById('exam-submit-modal');
+  if (modal) modal.style.display = 'none';
+}
+
+function showLeaveModal(action) {
+  pendingLeaveAction = action;
+  let modal = document.getElementById('exam-leave-modal');
+  if (!modal && typeof document !== 'undefined' && document.body) {
+    modal = document.createElement('div');
+    modal.id = 'exam-leave-modal';
+    modal.className = 'exam-modal-overlay';
+    document.body.appendChild(modal);
+  }
+  if (!modal) {
+    leaveExamAndNavigate();
+    return;
+  }
+  modal.innerHTML = `
+    <div class="exam-modal-card" role="dialog" aria-modal="true" aria-labelledby="exam-leave-title">
+      <div class="exam-modal-icon">${examUiIcon('alert-circle', 24)}</div>
+      <h2 id="exam-leave-title">Bạn đang trong phòng thi</h2>
+      <p class="pause-desc">Bài làm và thời gian còn lại sẽ được lưu tạm để bạn quay lại làm tiếp sau. Bạn có muốn tạm dừng và rời khỏi phòng thi?</p>
+      <div class="exam-modal-actions">
+        <button type="button" class="secondary" data-exam-leave-cancel="1">Ở lại làm bài</button>
+        <button type="button" class="primary" data-exam-leave-confirm="1">Tạm dừng &amp; rời đi</button>
+      </div>
+    </div>
+  `;
+  modal.style.display = 'flex';
+}
+
+function hideLeaveModal() {
+  const modal = document.getElementById('exam-leave-modal');
+  if (modal) modal.style.display = 'none';
+  pendingLeaveAction = null;
+}
+
+function leaveExamAndNavigate(actionOverride) {
+  const nextAction = typeof actionOverride === 'function' ? actionOverride : pendingLeaveAction;
+  if (activeExam && !activeExam.originalPdf) {
+    isExamPaused = true;
+    remainingMs = Math.max(0, deadline - Date.now());
+    clearInterval(ticker);
+    persistDraft();
+    window.examPresence?.stop('paused');
+    activeExam = null;
+  }
+  hideLeaveModal();
+  hidePauseModal();
+  hideStopModal();
+  hideSubmitModal();
+  if (typeof document !== 'undefined' && document.body && document.body.classList) {
+    document.body.classList.remove('exam-focus-mode');
+  }
+  if (typeof nextAction === 'function') nextAction();
+}
+
 function stopExamFinal() {
   hideStopModal();
   hidePauseModal();
+  hideSubmitModal();
+  hideLeaveModal();
   clearInterval(ticker);
   window.examPresence?.stop('cancelled');
   activeExam = null;
   answers = {};
+  flaggedQuestions = new Set();
   isExamPaused = false;
   remainingMs = 0;
   localStorage.removeItem('hoctap-draft');
+  if (typeof document !== 'undefined' && document.body && document.body.classList) {
+    document.body.classList.remove('exam-focus-mode');
+  }
   catalog();
 }
 
@@ -573,14 +747,18 @@ function startExam(id) {
   }
   hidePauseModal();
   hideStopModal();
+  hideSubmitModal();
+  hideLeaveModal();
   isExamPaused = false;
   remainingMs = 0;
+  flaggedQuestions = new Set();
   const draft = localStorage.getItem('hoctap-draft');
   if (draft) {
     try {
       const d = JSON.parse(draft);
       if (d.id === id) {
         answers = d.answers || {};
+        if (Array.isArray(d.flagged)) flaggedQuestions = new Set(d.flagged);
         if (d.isPaused && typeof d.remainingMs === 'number' && d.remainingMs > 0) {
           isExamPaused = true;
           remainingMs = d.remainingMs;
@@ -589,6 +767,7 @@ function startExam(id) {
           deadline = d.deadline;
         } else {
           answers = {};
+          flaggedQuestions = new Set();
           deadline = Date.now() + (e.minutes || e.duration || 45) * 60000;
         }
       } else {
@@ -622,6 +801,7 @@ function persistDraft() {
     localStorage.setItem('hoctap-draft', JSON.stringify({
       id: activeExam.id,
       answers,
+      flagged: [...flaggedQuestions],
       deadline,
       isPaused: isExamPaused,
       remainingMs: isExamPaused ? remainingMs : Math.max(0, deadline - Date.now())
@@ -798,6 +978,11 @@ async function gradeEssays(indices) {
   }
 }
 
+function renderFlagButton(key) {
+  const flagged = flaggedQuestions.has(key);
+  return `<button type="button" class="q-flag-btn${flagged ? ' flagged' : ''}" data-flag="${key}" aria-pressed="${flagged}" title="${flagged ? 'Bỏ đánh dấu xem lại' : 'Đánh dấu xem lại'}">${examUiIcon('flag', 14)}<span>${flagged ? 'Đã đánh dấu' : 'Đánh dấu xem lại'}</span></button>`;
+}
+
 function renderExam() {
   const e = activeExam;
   if (e.originalPdf) {
@@ -808,21 +993,32 @@ function renderExam() {
   const qLen = e.questions ? e.questions.length : 0;
   const tfLen = e.tf ? e.tf.length : 0;
   const shortLen = e.short ? e.short.length : 0;
-  
+  const essayLen = e.essay ? e.essay.length : 0;
+  const mcUnit = typeof e.mcUnit === 'number' ? e.mcUnit : 0.25;
+  const shortUnit = typeof e.shortUnit === 'number' ? e.shortUnit : (e.subject === 'chemistry' ? 0.25 : 0.5);
+  const essayPoints = typeof e.essayPoints === 'number' ? e.essayPoints : (e.subject === 'english' ? 0 : 3);
+  const fmtPt = n => typeof pointText === 'function' ? pointText(n) : Number(n).toLocaleString('vi-VN', { maximumFractionDigits: 2 });
+  const summaryParts = [
+    qLen ? `Phần I: ${qLen} ${e.wordBank ? 'câu/ô (gồm bài kéo thả từ)' : 'câu trắc nghiệm'} (${fmtPt(mcUnit)}đ/câu)` : null,
+    tfLen ? `Phần II: ${tfLen} câu đúng/sai` : null,
+    shortLen ? `Phần III: ${shortLen} câu trả lời ngắn (${fmtPt(shortUnit)}đ/câu)` : null,
+    essayLen ? `Phần ${shortLen ? 'IV' : 'III'}: ${essayLen} câu tự luận${essayPoints > 0 ? ` (${fmtPt(essayPoints)} điểm)` : ''}` : null
+  ].filter(Boolean);
+
   app.innerHTML = `<div class="content">
     <div class="exam-layout">
       <div class="exam-main">
         <div class="exam-heading">
           <div>
-            <span class="subject-pill" style="background:${sm.bg};color:${sm.color}">${sm.icon}&nbsp; PHÒNG THI ${sm.name}</span>
+            <span class="subject-pill" data-subject="${sm.key}" style="background:${sm.bg};color:${sm.color}">${sm.icon} · PHÒNG THI ${sm.name}</span>
             <h1>${esc(e.title)}</h1>
-            <p>Phần I: ${qLen} ${e.wordBank ? 'câu/ô (gồm bài kéo thả từ)' : 'câu trắc nghiệm'} · Phần II: ${tfLen} câu đúng/sai${shortLen ? ` · Phần III: ${shortLen} câu trả lời ngắn (0,5đ/câu)` : ''}${(e.essay && e.essay.length > 0) ? ` · Phần ${shortLen ? 'IV' : 'III'}: ${e.essay.length} câu tự luận` : ''}</p>
+            <p>${summaryParts.join(' · ')}</p>
           </div>
           <div class="exam-header-controls">
             <div class="timer" id="timer">--:--</div>
             <div class="exam-quick-actions">
-              <button class="btn-timer-ctrl pause" data-exam-pause="1" title="Tạm dừng làm bài">⏸ Tạm dừng</button>
-              <button class="btn-timer-ctrl stop" data-exam-stop="1" title="Dừng thi / Hủy bài">⏹ Dừng thi</button>
+              <button type="button" class="btn-timer-ctrl pause" data-exam-pause="1" title="Tạm dừng làm bài">${examUiIcon('player-pause', 15)} Tạm dừng</button>
+              <button type="button" class="btn-timer-ctrl stop" data-exam-stop="1" title="Dừng thi / Hủy bài">${examUiIcon('player-stop', 15)} Dừng thi</button>
             </div>
           </div>
         </div>
@@ -837,12 +1033,15 @@ function renderExam() {
             ${Array.from({length:Number(e.pageCount)||1},(_,i)=>i+1).map(n=>`<figure class="original-pdf-page" id="paper-page-${n}"><img src="${esc(e.paperBase)}-page-${n}.png" alt="Trang ${n} trên ${Number(e.pageCount)||1} của ${esc(e.title)}" loading="${n===1?'eager':'lazy'}"><figcaption>Trang ${n}/${Number(e.pageCount)||1}</figcaption></figure>`).join('')}
           </div>
         </section><h2 class="paper-answer-heading">Phiếu trả lời trực tuyến</h2>` : ''}
-        ${(e.questions || []).length ? `<h2 class="part-heading">Phần I · ${e.wordBank ? 'Trắc nghiệm và kéo thả từ' : 'Nhiều lựa chọn'} (${e.questions.length} ${e.wordBank ? 'câu/ô' : 'câu'})</h2>` : ''}
+        ${qLen ? `<h2 class="part-heading">Phần I · ${e.wordBank ? 'Trắc nghiệm và kéo thả từ' : 'Nhiều lựa chọn'} (${qLen} ${e.wordBank ? 'câu/ô' : 'câu'})</h2>` : ''}
         ${(e.questions || []).map((q, i) => wordBankFor(e, i)
           ? (i === e.wordBank.start ? renderWordBankQuestion(e) : '')
           : `<div class="question" id="q-${i}">
-          <div class="q-title">
+          <div class="q-head">
             <span class="q-number">Câu ${i + 1}.</span>
+            ${renderFlagButton('m' + i)}
+          </div>
+          <div class="q-title">
             <span>${questionText(q[0])}</span>
           </div>
           <div class="options">
@@ -853,10 +1052,13 @@ function renderExam() {
           </div>
         </div>`).join('')}
 
-        ${(e.tf || []).length ? `<h2 class="part-heading">Phần II · Đúng / Sai (${e.tf.length} câu)</h2>` : ''}
+        ${tfLen ? `<h2 class="part-heading">Phần II · Đúng / Sai (${tfLen} câu)</h2>` : ''}
         ${(e.tf || []).map((q, i) => `<div class="question" id="tf-${i}">
-          <div class="q-title">
+          <div class="q-head">
             <span class="q-number">Câu ${i + 1}.</span>
+            ${renderFlagButton('t' + i)}
+          </div>
+          <div class="q-title">
             <span>${questionText(q.stem)}</span>
           </div>
           ${(q.items || []).map((item, j) => `<div class="tf-row">
@@ -868,11 +1070,14 @@ function renderExam() {
           </div>`).join('')}
         </div>`).join('')}
 
-        ${(e.short || []).length ? `<h2 class="part-heading">Phần III · Trả lời ngắn (${e.short.length} câu)</h2>
+        ${shortLen ? `<h2 class="part-heading">Phần III · Trả lời ngắn (${shortLen} câu · ${fmtPt(shortUnit)}đ/câu)</h2>
         <p class="short-hint">${e.subject === 'english' ? 'Điền từ hoặc cụm từ thích hợp.' : 'Điền số đáp án chính xác (chấp nhận cả dấu phẩy và dấu chấm thập phân).'}</p>` : ''}
         ${(e.short || []).map((q, i) => `<div class="question" id="short-${i}">
-          <div class="q-title">
+          <div class="q-head">
             <span class="q-number">Câu ${i + 1}.</span>
+            ${renderFlagButton('s' + i)}
+          </div>
+          <div class="q-title">
             <span>${questionText(q.text || q.question)}</span>
           </div>
           <div class="short-field">
@@ -881,67 +1086,94 @@ function renderExam() {
           </div>
         </div>`).join('')}
 
-        ${(e.essay && e.essay.length > 0) ? `
-        <h2 class="part-heading">Phần ${shortLen ? 'IV' : 'III'} · Tự luận (${e.essay.length} câu${e.subject === 'english' ? '' : ' · 3,0 điểm'})</h2>
+        ${essayLen ? `
+        <h2 class="part-heading">Phần ${shortLen ? 'IV' : 'III'} · Tự luận (${essayLen} câu${essayPoints > 0 ? ` · ${fmtPt(essayPoints)} điểm` : ''})</h2>
         <div class="essay-guide-banner">
-          <b>Chọn cách làm cho từng câu:</b>
+          <b>Chọn cách làm cho từng câu tự luận:</b>
           <span class="essay-guide-legend">
-            <span><strong>C1</strong> AI chấm</span>
-            <span><strong>C2</strong> Làm trên nháp, không chấm AI</span>
+            <span><strong>Nhập bài để AI chấm</strong> · Gemini đối chiếu barem khi nộp bài</span>
+            <span><strong>Làm ra giấy (tự đối chiếu)</strong> · Không chấm AI, xem lời giải sau khi nộp</span>
           </span>
         </div>
         ${e.essay.map((q, i) => `<div class="question" id="essay-${i}">
-          <div class="q-title essay-question-title">
-            <div>
-              <span class="q-number">${e.subject === 'english' ? `Câu ${i + 1}.` : esc(q.title || `Câu ${i + 1}.`)}</span>
-              <span>${questionText(q.question)}</span>
+          <div class="q-head">
+            <span class="q-number">${e.subject === 'english' ? `Câu ${i + 1}.` : esc(q.title || `Câu ${i + 1}.`)}</span>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="essay-point-pill">${fmtPt(essayPointValue(q, e))} điểm</span>
+              ${renderFlagButton('tl' + i)}
             </div>
-            <span class="essay-point-pill">${typeof pointText === 'function' ? pointText(essayPointValue(q, e)) : essayPointValue(q, e)} điểm</span>
+          </div>
+          <div class="q-title essay-question-title">
+            <span>${questionText(q.question)}</span>
           </div>
           <div class="essay-mode-picker" role="radiogroup" aria-label="Cách làm câu tự luận ${i + 1}">
-            <label class="essay-mode-option ${essayMode(i) === 'ai' ? 'selected' : ''}" data-mode="ai" title="C1: Nhập đáp án và để AI chấm">
-              <input type="radio" name="tlmode${i}" value="ai" data-kind="tlmode" data-index="${i}" aria-label="C1: Nhập đáp án và để AI chấm" ${essayMode(i) === 'ai' ? 'checked' : ''}>
-              <span>C1</span>
+            <label class="essay-mode-option ${essayMode(i) === 'ai' ? 'selected' : ''}" data-mode="ai" title="Nhập bài để AI chấm">
+              <input type="radio" name="tlmode${i}" value="ai" data-kind="tlmode" data-index="${i}" aria-label="Nhập bài để AI chấm" ${essayMode(i) === 'ai' ? 'checked' : ''}>
+              <span>Nhập bài để AI chấm</span>
             </label>
-            <label class="essay-mode-option ${essayMode(i) === 'draft' ? 'selected' : ''}" data-mode="draft" title="C2: Làm trên nháp, không chấm AI">
-              <input type="radio" name="tlmode${i}" value="draft" data-kind="tlmode" data-index="${i}" aria-label="C2: Làm trên nháp, không chấm AI" ${essayMode(i) === 'draft' ? 'checked' : ''}>
-              <span>C2</span>
+            <label class="essay-mode-option ${essayMode(i) === 'draft' ? 'selected' : ''}" data-mode="draft" title="Làm ra giấy (tự đối chiếu)">
+              <input type="radio" name="tlmode${i}" value="draft" data-kind="tlmode" data-index="${i}" aria-label="Làm ra giấy (tự đối chiếu)" ${essayMode(i) === 'draft' ? 'checked' : ''}>
+              <span>Làm ra giấy (tự đối chiếu)</span>
             </label>
           </div>
           <div class="essay-field" data-essay-ai-area ${essayMode(i) === 'ai' ? '' : 'hidden'}>
             <textarea class="essay-input" data-kind="tl" data-index="${i}" rows="6" placeholder="Trình bày lời giải của bạn tại đây…">${esc(answers['tl' + i] ?? '')}</textarea>
-            <div class="essay-submit-hint">Gemini sẽ chấm câu này cùng các câu C1 khác khi bạn bấm <b>Nộp bài</b>.</div>
+            <div class="essay-submit-hint">Gemini sẽ chấm câu này cùng các câu tự luận đã nhập khi bạn bấm <b>Nộp bài</b>.</div>
           </div>
           <div class="essay-draft-note" data-essay-draft-area ${essayMode(i) === 'draft' ? '' : 'hidden'}>
-            <b>Đã chọn làm trên nháp.</b> Câu này sẽ không được gửi tới Gemini. Sau khi nộp bài, bạn vẫn xem được lời giải chuẩn để tự đối chiếu.
+            <b>Đã chọn làm ra giấy (tự đối chiếu).</b> Câu này sẽ không được gửi tới Gemini. Sau khi nộp bài, bạn vẫn xem được lời giải chuẩn để tự đối chiếu.
           </div>
         </div>`).join('')}
         ` : ''}
       </div>
 
-      <aside class="exam-aside">
+      <aside class="exam-aside" aria-label="Bảng điều hướng câu hỏi">
         <div class="aside-label">TIẾN ĐỘ BÀI LÀM</div>
         <div class="progress-text" id="progress-text"></div>
         <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
-        <div class="aside-label" style="margin-top:16px;">BẢNG NHẢY CÂU HỎI</div>
+        ${qLen ? `
+        <div class="aside-label" style="margin-top:16px;">PHẦN I · TRẮC NGHIỆM</div>
         <div class="q-grid">
-          ${(e.questions || []).map((_, i) => `<button class="q-jump" data-jump="${i}">${i + 1}</button>`).join('')}
+          ${(e.questions || []).map((_, i) => `<button type="button" class="q-jump" data-jump="q-${i}" data-qkey="m${i}" aria-label="Phần I Câu ${i + 1}, chưa làm">${i + 1}</button>`).join('')}
         </div>
-        ${(e.essay && e.essay.length > 0) ? `
-        <div class="aside-label" style="margin-top:12px;font-size:11px;color:#64748b;">TỰ LUẬN</div>
+        ` : ''}
+        ${tfLen ? `
+        <div class="aside-label" style="margin-top:12px;">PHẦN II · ĐÚNG / SAI</div>
         <div class="q-grid">
-          ${e.essay.map((_, i) => `<button class="q-jump essay-jump" data-jump-essay="${i}">TL${i + 1}</button>`).join('')}
+          ${(e.tf || []).map((_, i) => `<button type="button" class="q-jump" data-jump="tf-${i}" data-qkey="t${i}" aria-label="Phần II Câu ${i + 1}, chưa làm">ĐS${i + 1}</button>`).join('')}
+        </div>
+        ` : ''}
+        ${shortLen ? `
+        <div class="aside-label" style="margin-top:12px;">PHẦN III · TRẢ LỜI NGẮN</div>
+        <div class="q-grid">
+          ${(e.short || []).map((_, i) => `<button type="button" class="q-jump" data-jump="short-${i}" data-qkey="s${i}" aria-label="Phần III Câu ${i + 1}, chưa làm">N${i + 1}</button>`).join('')}
+        </div>
+        ` : ''}
+        ${essayLen ? `
+        <div class="aside-label" style="margin-top:12px;">PHẦN ${shortLen ? 'IV' : 'III'} · TỰ LUẬN</div>
+        <div class="q-grid">
+          ${e.essay.map((_, i) => `<button type="button" class="q-jump essay-jump" data-jump="essay-${i}" data-jump-essay="${i}" data-qkey="tl${i}" aria-label="Tự luận Câu ${i + 1}, chưa làm">TL${i + 1}</button>`).join('')}
         </div>
         ` : ''}
         <div class="aside-note">Tiến độ bài làm được lưu tự động trên máy. Khi hết thời gian đếm ngược, bài thi sẽ tự động được thu và chấm điểm.</div>
         <div class="exam-control-group">
-          <button class="primary submit" data-submit="1">📥 Nộp bài thi</button>
+          <button type="button" class="primary submit" data-submit="1">${examUiIcon('check', 16)} Nộp bài thi</button>
           <div class="exam-aux-buttons">
-            <button class="aux-btn pause" data-exam-pause="1" title="Tạm dừng làm bài">⏸ Tạm dừng</button>
-            <button class="aux-btn stop" data-exam-stop="1" title="Dừng thi / Thoát">⏹ Dừng thi</button>
+            <button type="button" class="aux-btn pause" data-exam-pause="1" title="Tạm dừng làm bài">${examUiIcon('player-pause', 15)} Tạm dừng</button>
+            <button type="button" class="aux-btn stop" data-exam-stop="1" title="Dừng thi / Thoát">${examUiIcon('player-stop', 15)} Dừng thi</button>
           </div>
         </div>
       </aside>
+    </div>
+    <div id="mobile-exam-bar" role="region" aria-label="Thanh điều khiển phòng thi">
+      <div class="mobile-exam-meta">
+        <span class="mobile-exam-timer" id="mobile-timer">--:--</span>
+        <span class="mobile-exam-progress" id="mobile-prog">0/0</span>
+      </div>
+      <div class="mobile-exam-actions">
+        <button type="button" class="secondary small" data-toggle-exam-aside="1" aria-expanded="false">${examUiIcon('list-check', 16)} Bảng câu</button>
+        <button type="button" class="primary small" data-submit="1">${examUiIcon('check', 16)} Nộp bài</button>
+      </div>
     </div>
   </div>`;
   
@@ -967,15 +1199,49 @@ function updateProgress() {
   const overallTotal = total + (activeExam.essay || []).length;
   const progText = document.getElementById('progress-text');
   const progFill = document.getElementById('progress-fill');
+  const mobileProg = document.getElementById('mobile-prog');
   if (progText) {
-    progText.textContent = `${total ? `${n}/${total} ý khách quan` : ''}${(activeExam.essay || []).length ? `${total ? ' · ' : ''}${essayCount}/${(activeExam.essay || []).length} câu tự luận đã chọn` : ''}`;
+    progText.textContent = `${total ? `${n}/${total} ý khách quan` : ''}${(activeExam.essay || []).length ? `${total ? ' · ' : ''}${essayCount}/${(activeExam.essay || []).length} câu tự luận` : ''}`;
+  }
+  if (mobileProg) {
+    mobileProg.textContent = `${overallDone}/${overallTotal} ý`;
   }
   if (progFill) progFill.style.width = `${overallTotal > 0 ? (100 * overallDone / overallTotal) : 0}%`;
-  document.querySelectorAll('.q-jump[data-jump]').forEach((x, i) => {
-    x.classList.toggle('done', answers['m' + i] !== undefined);
-  });
-  document.querySelectorAll('.essay-jump').forEach((x, i) => {
-    x.classList.toggle('done', essayMode(i) === 'draft' || (answers['tl' + i] !== undefined && String(answers['tl' + i]).trim() !== ''));
+
+  document.querySelectorAll('.q-jump[data-qkey]').forEach(btn => {
+    const key = btn.dataset.qkey;
+    let done = false;
+    let partial = false;
+    let labelPrefix = '';
+    if (key.startsWith('m')) {
+      const i = Number(key.slice(1));
+      done = answers['m' + i] !== undefined;
+      labelPrefix = `Câu ${i + 1}`;
+    } else if (key.startsWith('t') && !key.startsWith('tl')) {
+      const i = Number(key.slice(1));
+      const items = (activeExam.tf && activeExam.tf[i] && activeExam.tf[i].items) || [];
+      const answered = items.reduce((cnt, _, j) => cnt + (answers['t' + i + '-' + j] !== undefined ? 1 : 0), 0);
+      done = items.length > 0 && answered === items.length;
+      partial = answered > 0 && answered < items.length;
+      labelPrefix = `Phần II Câu ${i + 1}`;
+    } else if (key.startsWith('s')) {
+      const i = Number(key.slice(1));
+      done = answers['s' + i] !== undefined && String(answers['s' + i]).trim() !== '';
+      labelPrefix = `Phần III Câu ${i + 1}`;
+    } else if (key.startsWith('tl')) {
+      const i = Number(key.slice(2));
+      done = essayMode(i) === 'draft' || (answers['tl' + i] !== undefined && String(answers['tl' + i]).trim() !== '');
+      labelPrefix = `Tự luận Câu ${i + 1}`;
+    }
+    const flagged = flaggedQuestions.has(key);
+    btn.classList.toggle('done', done);
+    btn.classList.toggle('partial', partial);
+    btn.classList.toggle('flagged', flagged);
+    const stateParts = [done ? 'đã làm' : (partial ? 'làm một phần' : 'chưa làm')];
+    if (flagged) stateParts.push('đã đánh dấu xem lại');
+    if (typeof btn.setAttribute === 'function') {
+      btn.setAttribute('aria-label', `${labelPrefix}, ${stateParts.join(', ')}`);
+    }
   });
 }
 
@@ -984,10 +1250,17 @@ function tick() {
   const left = Math.max(0, deadline - Date.now());
   const m = Math.floor(left / 60000);
   const s = Math.floor((left % 60000) / 1000);
+  const formatted = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  const isUrgent = left <= 60000;
   const el = document.getElementById('timer');
   if (el) {
-    el.textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
-    el.classList.toggle('urgent', left <= 60000);
+    el.textContent = formatted;
+    el.classList.toggle('urgent', isUrgent);
+  }
+  const mobileTimer = document.getElementById('mobile-timer');
+  if (mobileTimer) {
+    mobileTimer.textContent = formatted;
+    mobileTimer.classList.toggle('urgent', isUrgent);
   }
   if (left <= 0) submitExam('time');
 }
@@ -1121,151 +1394,182 @@ function submitExam(reason) {
 function renderResult(r) {
   hidePauseModal();
   hideStopModal();
+  hideSubmitModal();
+  hideLeaveModal();
   const currentExam = exams.find(x => x.id === r.id);
   const legacyHistory = typeof window !== 'undefined' && Array.isArray(window.historyMidtermLegacyExams) ? window.historyMidtermLegacyExams : [];
   const legacyIndex = legacyHistory.findIndex(x => x.id === r.id);
   const e = currentExam || legacyHistory[legacyIndex] || { title: r.title, questions: [], tf: [], short: [] };
   const redoExam = currentExam || (legacyIndex >= 0 ? window.historyMidtermExams?.[legacyIndex] : null);
-  const scoreNum = r.score !== undefined ? r.score : (r.correct / r.total * 10);
-  
+  const scoreNum = r.score !== undefined ? r.score : (r.total > 0 ? (r.correct / r.total * 10) : 0);
+
+  const allCards = [];
+  const wrongCards = [];
+
+  (e.questions || []).forEach((q, i) => {
+    const bank = wordBankFor(e, i);
+    if (bank && i !== bank.start) return;
+    if (bank) {
+      let anyWrong = false;
+      const rows = bank.answers.map((key, j) => {
+        const index = bank.start + j;
+        const chosen = wordBankValue(e, index, r.answers['m' + index]);
+        const ok = chosen.toLowerCase() === key.toLowerCase();
+        if (!ok) anyWrong = true;
+        return `<div class="review-status-row"><b>Ô (${26 + j})</b> ${chosen ? `<span class="badge-user-ans ${ok ? 'correct' : 'wrong'}">${ok ? '✓' : '✗'} ${esc(chosen)}</span>` : '<span class="badge-user-ans unanswered">Chưa điền</span>'}<span class="badge-correct-ans">Đáp án: ${esc(key)}</span></div>`;
+      }).join('');
+      const cardHtml = `<div class="review-item"><div class="review-item-header"><span class="review-part-tag">Điền từ vào đoạn văn</span><span class="review-item-number">Câu ${bank.start + 1}–${bank.start + bank.answers.length}</span></div>
+        <div class="review-q-text">${q[0]}</div>
+        ${rows}
+      </div>`;
+      allCards.push(cardHtml);
+      if (anyWrong) wrongCards.push(cardHtml);
+      return;
+    }
+    const user = r.answers['m' + i];
+    const ok = user === q[2];
+    const cardHtml = `<div class="review-item">
+      <div class="review-item-header">
+        <span class="review-part-tag">Phần I · Trắc nghiệm</span>
+        <span class="review-item-number">Câu ${i + 1}</span>
+      </div>
+      <div class="review-q-text"><b>Câu ${i + 1}.</b> ${questionText(q[0])}</div>
+      ${Array.isArray(q[1]) && q[1].length ? `
+      <div class="review-options-list">
+        ${q[1].map((opt, optIdx) => {
+          const isKey = optIdx === q[2];
+          const isChosen = optIdx === user;
+          const cls = isKey ? 'review-option-row key-correct' : (isChosen && !ok ? 'review-option-row user-wrong' : 'review-option-row');
+          const icon = isKey ? '✓' : (isChosen && !ok ? '✗' : '○');
+          return `<div class="${cls}"><b>${'ABCD'[optIdx]}.</b> <span>${cleanOptionText(opt)}</span> <span style="margin-left:auto;font-weight:700;">${icon}</span></div>`;
+        }).join('')}
+      </div>` : ''}
+      <div class="review-status-row">
+        ${ok ? `<span class="badge-user-ans correct">✓ Bạn đã chọn: ${'ABCD'[user]} (Đúng)</span>` : user === undefined ? `<span class="badge-user-ans unanswered">Chưa trả lời câu này</span>` : `<span class="badge-user-ans wrong">✗ Bạn chọn: ${'ABCD'[user]}. ${cleanOptionText(q[1][user])}</span>`}
+        <span class="badge-correct-ans">✓ Đáp án chuẩn: ${'ABCD'[q[2]]}. ${cleanOptionText(q[1][q[2]])}</span>
+      </div>
+      <div class="solution-box theme-study">
+        <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT (KIẾN THỨC LỚP 10):</div>
+        <div class="solution-body">${q[3] || 'Áp dụng định nghĩa và kiến thức SGK Lớp 10 để chọn đáp án đúng.'}</div>
+      </div>
+    </div>`;
+    allCards.push(cardHtml);
+    if (!ok) wrongCards.push(cardHtml);
+  });
+
+  (e.tf || []).forEach((q, i) => {
+    let anyWrong = false;
+    const subRows = (q.items || []).map((item, j) => {
+      const user = r.answers['t' + i + '-' + j];
+      const ok = isTfMatch(user, item[1]);
+      if (!ok) anyWrong = true;
+      const expTrue = isTfTrue(item[1]);
+      return `<div class="sub-review">
+        <div style="font-size: 14.5px; line-height: 1.5; font-weight:600;"><b>Ý ${'abcd'[j]}):</b> ${cleanItemText(item[0])}</div>
+        <div class="review-status-row">
+          ${ok ? `<span class="badge-user-ans correct">✓ Bạn chọn: ${user ? 'ĐÚNG' : 'SAI'} (Chính xác)</span>` : user === undefined ? `<span class="badge-user-ans unanswered">Chưa chọn ý này</span>` : `<span class="badge-user-ans wrong">✗ Bạn chọn: ${user ? 'ĐÚNG' : 'SAI'}</span>`}
+          <span class="badge-correct-ans">✓ Khẳng định này là: <b>${expTrue ? 'ĐÚNG' : 'SAI'}</b></span>
+        </div>
+        <div class="solution-box theme-study" style="margin-top:8px;">
+          <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT (KIẾN THỨC LỚP 10):</div>
+          <div class="solution-body">${item[2] || (expTrue ? 'Khẳng định này là ĐÚNG theo kiến thức Lớp 10.' : 'Khẳng định này là SAI theo kiến thức Lớp 10.')}</div>
+        </div>
+      </div>`;
+    }).join('');
+    const cardHtml = `<div class="review-item">
+      <div class="review-item-header">
+        <span class="review-part-tag">Phần II · Đúng / Sai</span>
+        <span class="review-item-number">Câu ${i + 1}</span>
+      </div>
+      <div class="review-stem-box">
+        <div class="review-stem-title">Đề bài chung (Câu ${i + 1}):</div>
+        <div class="review-stem-content">${questionText(q.stem)}</div>
+      </div>
+      ${subRows}
+    </div>`;
+    allCards.push(cardHtml);
+    if (anyWrong) wrongCards.push(cardHtml);
+  });
+
+  (e.short || []).forEach((q, i) => {
+    const user = r.answers['s' + i];
+    const ok = shortCorrect(user, q.answer, q);
+    const cardHtml = `<div class="review-item">
+      <div class="review-item-header">
+        <span class="review-part-tag">Phần III · Trả lời ngắn</span>
+        <span class="review-item-number">Câu ${i + 1}</span>
+      </div>
+      <div class="review-q-text"><b>Câu ${i + 1}.</b> ${questionText(q.text || q.question)}</div>
+      <div class="review-status-row">
+        ${ok ? `<span class="badge-user-ans correct">✓ Bạn điền: ${esc(user)} (Chính xác)</span>` : user === undefined || String(user).trim() === '' ? `<span class="badge-user-ans unanswered">Chưa điền kết quả</span>` : `<span class="badge-user-ans wrong">✗ Bạn đã điền: ${esc(user)}</span>`}
+        <span class="badge-correct-ans">✓ Đáp án chuẩn: <b>${esc(q.answer)}${q.unit ? ' ' + esc(q.unit) : ''}</b></span>
+      </div>
+      <div class="solution-box theme-study">
+        <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT (KIẾN THỨC LỚP 10):</div>
+        <div class="solution-body">${q.explain || q.explanation || 'Áp dụng các định luật và công thức tính toán theo chuẩn kiến thức Lớp 10.'}</div>
+      </div>
+    </div>`;
+    allCards.push(cardHtml);
+    if (!ok) wrongCards.push(cardHtml);
+  });
+
+  const essaySectionHtml = (e.essay && e.essay.length > 0) ? `
+    <div class="review-essay-section">
+      <h3>Phần ${e.short?.length ? 'IV' : 'III'} · Tự luận (${e.essay.length} câu)</h3>
+      ${e.essay.map((q, i) => {
+        const userWork = r.answers['tl' + i];
+        const mode = r.answers['tlMode' + i] === 'draft' ? 'draft' : 'ai';
+        return `<div class="review-item">
+          <div class="review-item-header">
+            <span class="review-part-tag">Phần ${e.short?.length ? 'IV' : 'III'} · Tự luận</span>
+            <span class="review-item-number">${esc(q.title || `Câu ${i + 1}`)}</span>
+          </div>
+          <div class="review-q-text"><b>${esc(q.title || `Câu ${i + 1}.`)}</b> ${questionText(q.question)}</div>
+          <div class="student-essay-box">
+            <div class="student-essay-label">${mode === 'draft' ? 'Làm ra giấy (tự đối chiếu) — không chấm AI' : 'Bài làm đã nhập để AI chấm:'}</div>
+            <div class="student-essay-body">${mode === 'draft' ? '<em>Không gửi bài làm tới Gemini; tự đối chiếu lời giải bên dưới.</em>' : (userWork ? esc(userWork) : '<em>Chưa nhập bài làm.</em>')}</div>
+          </div>
+          ${mode === 'ai' ? essayGradeResultHtml(i, r.answers) : ''}
+          <div class="solution-box theme-study">
+            <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT &amp; BAREM ĐIỂM CHẤM:</div>
+            <div class="solution-body">${q.solution || 'Áp dụng định lý và kiến thức SGK để trình bày lời giải.'}</div>
+          </div>
+        </div>`;
+      }).join('')}
+    </div>` : '';
+
+  const filterBarHtml = allCards.length > 0 ? `
+    <div class="review-toggle-bar" role="tablist" aria-label="Lọc câu hỏi kết quả">
+      <button type="button" class="tab-btn active" data-review-filter="all">Tất cả câu (${allCards.length})</button>
+      <button type="button" class="tab-btn" data-review-filter="wrong">Chỉ câu sai (${wrongCards.length})</button>
+    </div>` : '';
+
   app.innerHTML = `<div class="content">
     <div class="result-panel">
-      <div class="result-icon">${scoreNum >= 7 ? '🎉' : scoreNum >= 5 ? '📘' : '💪'}</div>
+      <div class="result-icon">${examUiIcon(scoreNum >= 7 ? 'trophy' : 'book-2', 28)}</div>
       <h1>${r.reason === 'time' ? 'Đã hết giờ làm bài!' : 'Bạn đã hoàn thành bài thi!'}</h1>
-      <p><b>${esc(r.title)}</b> · Hoàn thành: ${formatDate(r.date)}${r.timeSpentText ? ` · ⏱ Thời gian làm bài: <b>${esc(r.timeSpentText)}</b>` : (r.timeSpent ? ` · ⏱ Thời gian làm bài: <b>${Math.ceil(r.timeSpent / 60)} phút</b>` : '')}</p>
+      <p><b>${esc(r.title)}</b> · Hoàn thành: ${formatDate(r.date)}${r.timeSpentText ? ` · ${examUiIcon('clock', 14)} Thời gian làm bài: <b>${esc(r.timeSpentText)}</b>` : (r.timeSpent ? ` · ${examUiIcon('clock', 14)} Thời gian làm bài: <b>${Math.ceil(r.timeSpent / 60)} phút</b>` : '')}</p>
       
       <div class="score">${scoreNum.toFixed(2).replace('.', ',')} / 10 Điểm</div>
-      <p style="color:#64748b;font-size:15px;margin-bottom:24px;">Trả lời đúng: <b>${r.correct}</b> / ${r.total} ý hỏi · Điểm chuẩn cấu trúc Bộ GD&ĐT 2026–2027.</p>
+      <p>Trả lời đúng: <b>${r.correct}</b> / ${r.total} ý hỏi · Điểm chuẩn cấu trúc Bộ GD&amp;ĐT 2026–2027.</p>
       
       ${sourceLine(e)}
       ${e.paperExam ? `<details class="paper-review-source"><summary>Xem lại đề nguyên bản (${Number(e.pageCount)||1} trang)</summary><div class="original-pdf-pages paper-exam-pages">${Array.from({length:Number(e.pageCount)||1},(_,i)=>i+1).map(n=>`<figure class="original-pdf-page"><img src="${esc(e.paperBase)}-page-${n}.png" alt="Trang ${n} trên ${Number(e.pageCount)||1} của ${esc(e.title)}" loading="lazy"><figcaption>Trang ${n}/${Number(e.pageCount)||1}</figcaption></figure>`).join('')}</div></details>` : ''}
       
-      <div style="display:flex;gap:12px;justify-content:center;margin:24px 0;">
-        ${redoExam ? `<button class="primary" data-start="${esc(redoExam.id)}">${currentExam ? 'Làm lại đề này ↺' : 'Làm đề phiên bản mới ↺'}</button>` : ''}
-        <button class="secondary" data-viewto="subjects">Về kho đề thi ➔</button>
+      <div class="review-actions">
+        ${redoExam ? `<button type="button" class="primary" data-start="${esc(redoExam.id)}">${currentExam ? 'Làm lại đề này' : 'Làm đề phiên bản mới'}</button>` : ''}
+        <button type="button" class="secondary" data-viewto="subjects">Về kho đề thi</button>
       </div>
+
+      ${filterBarHtml}
 
       <div class="review">
         <div class="section-head">
-          <h2>Chi tiết lời giải & hướng dẫn chấm (Kiến thức Lớp 10)</h2>
+          <h2>Chi tiết lời giải &amp; hướng dẫn chấm (Kiến thức Lớp 10)</h2>
         </div>
-
-        <h3>Phần I · ${e.wordBank ? 'Trắc nghiệm và điền từ' : 'Trắc nghiệm 4 lựa chọn'} (${(e.questions || []).length} câu/ô)</h3>
-        ${(e.questions || []).map((q, i) => {
-          const bank = wordBankFor(e, i);
-          if (bank && i !== bank.start) return '';
-          if (bank) {
-            return `<div class="review-item"><div class="review-item-header"><span class="review-part-tag">Điền từ vào đoạn văn</span><span class="review-item-number">Câu ${bank.start + 1}–${bank.start + bank.answers.length}</span></div>
-              <div class="review-q-text">${q[0]}</div>
-              ${bank.answers.map((key, j) => {
-                const index = bank.start + j;
-                const chosen = wordBankValue(e, index, r.answers['m' + index]);
-                const ok = chosen.toLowerCase() === key.toLowerCase();
-                return `<div class="review-status-row"><b>Ô (${26 + j})</b> ${chosen ? `<span class="badge-user-ans ${ok ? 'correct' : 'wrong'}">${ok ? '✓' : '✗'} ${esc(chosen)}</span>` : '<span class="badge-user-ans unanswered">Chưa điền</span>'}<span class="badge-correct-ans">Đáp án: ${esc(key)}</span></div>`;
-              }).join('')}
-            </div>`;
-          }
-          const user = r.answers['m' + i];
-          const ok = user === q[2];
-          return `<div class="review-item">
-            <div class="review-item-header">
-              <span class="review-part-tag">Phần I · Trắc nghiệm</span>
-              <span class="review-item-number">Câu ${i + 1}</span>
-            </div>
-            <div class="review-q-text"><b>Câu ${i + 1}.</b> ${questionText(q[0])}</div>
-            ${Array.isArray(q[1]) && q[1].length ? `
-            <div class="review-options-list">
-              ${q[1].map((opt, optIdx) => {
-                const isKey = optIdx === q[2];
-                const isChosen = optIdx === user;
-                const cls = isKey ? 'review-option-row key-correct' : (isChosen && !ok ? 'review-option-row user-wrong' : 'review-option-row');
-                const icon = isKey ? '✓' : (isChosen && !ok ? '✗' : '○');
-                return `<div class="${cls}"><b>${'ABCD'[optIdx]}.</b> <span>${cleanOptionText(opt)}</span> <span style="margin-left:auto;font-weight:700;">${icon}</span></div>`;
-              }).join('')}
-            </div>` : ''}
-            <div class="review-status-row">
-              ${ok ? `<span class="badge-user-ans correct">✓ Bạn đã chọn: ${'ABCD'[user]} (Đúng)</span>` : user === undefined ? `<span class="badge-user-ans unanswered">⚪ Chưa trả lời câu này</span>` : `<span class="badge-user-ans wrong">✗ Bạn chọn: ${'ABCD'[user]}. ${cleanOptionText(q[1][user])}</span>`}
-              <span class="badge-correct-ans">✓ Đáp án chuẩn: ${'ABCD'[q[2]]}. ${cleanOptionText(q[1][q[2]])}</span>
-            </div>
-            <div class="solution-box theme-study">
-              <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT (KIẾN THỨC LỚP 10):</div>
-              <div class="solution-body">${q[3] || 'Áp dụng định nghĩa và kiến thức SGK Lớp 10 để chọn đáp án đúng.'}</div>
-            </div>
-          </div>`;
-        }).join('')}
-
-        <h3>Phần II · Trắc nghiệm Đúng / Sai (${(e.tf || []).length} câu)</h3>
-        ${(e.tf || []).map((q, i) => `<div class="review-item">
-          <div class="review-item-header">
-            <span class="review-part-tag">Phần II · Đúng / Sai</span>
-            <span class="review-item-number">Câu ${i + 1}</span>
-          </div>
-          <div class="review-stem-box">
-            <div class="review-stem-title">📖 Đề bài chung (Câu ${i + 1}):</div>
-            <div class="review-stem-content">${questionText(q.stem)}</div>
-          </div>
-          ${(q.items || []).map((item, j) => {
-            const user = r.answers['t' + i + '-' + j];
-            const ok = isTfMatch(user, item[1]);
-            const expTrue = isTfTrue(item[1]);
-            return `<div class="sub-review">
-              <div style="font-size: 14.5px; color: #1e293b; line-height: 1.5; font-weight:600;"><b>Ý ${'abcd'[j]}):</b> ${cleanItemText(item[0])}</div>
-              <div class="review-status-row">
-                ${ok ? `<span class="badge-user-ans correct">✓ Bạn chọn: ${user ? 'ĐÚNG' : 'SAI'} (Chính xác)</span>` : user === undefined ? `<span class="badge-user-ans unanswered">⚪ Chưa chọn ý này</span>` : `<span class="badge-user-ans wrong">✗ Bạn chọn: ${user ? 'ĐÚNG' : 'SAI'}</span>`}
-                <span class="badge-correct-ans">✓ Khẳng định này là: <b>${expTrue ? 'ĐÚNG' : 'SAI'}</b></span>
-              </div>
-              <div class="solution-box theme-study" style="margin-top:8px;">
-                <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT (KIẾN THỨC LỚP 10):</div>
-                <div class="solution-body">${item[2] || (expTrue ? 'Khẳng định này là ĐÚNG theo kiến thức Lớp 10.' : 'Khẳng định này là SAI theo kiến thức Lớp 10.')}</div>
-              </div>
-            </div>`;
-          }).join('')}
-        </div>`).join('')}
-
-        ${(e.short || []).length ? `<h3>Phần III · Trả lời ngắn (${e.short.length} câu)</h3>` : ''}
-        ${(e.short || []).map((q, i) => {
-          const user = r.answers['s' + i];
-          const ok = shortCorrect(user, q.answer, q);
-          return `<div class="review-item">
-            <div class="review-item-header">
-              <span class="review-part-tag">Phần III · Trả lời ngắn</span>
-              <span class="review-item-number">Câu ${i + 1}</span>
-            </div>
-            <div class="review-q-text"><b>Câu ${i + 1}.</b> ${questionText(q.text || q.question)}</div>
-            <div class="review-status-row">
-              ${ok ? `<span class="badge-user-ans correct">✓ Bạn điền: ${esc(user)} (Chính xác)</span>` : user === undefined || String(user).trim() === '' ? `<span class="badge-user-ans unanswered">⚪ Chưa điền kết quả</span>` : `<span class="badge-user-ans wrong">✗ Bạn đã điền: ${esc(user)}</span>`}
-              <span class="badge-correct-ans">✓ Đáp án chuẩn: <b>${esc(q.answer)}${q.unit ? ' ' + esc(q.unit) : ''}</b></span>
-            </div>
-            <div class="solution-box theme-study">
-              <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT (KIẾN THỨC LỚP 10):</div>
-              <div class="solution-body">${q.explain || q.explanation || 'Áp dụng các định luật và công thức tính toán theo chuẩn kiến thức Lớp 10.'}</div>
-            </div>
-          </div>`;
-        }).join('')}
-
-        ${(e.essay && e.essay.length > 0) ? `
-        <h3>Phần ${e.short?.length ? 'IV' : 'III'} · Tự luận (${e.essay.length} câu)</h3>
-        ${e.essay.map((q, i) => {
-          const userWork = r.answers['tl' + i];
-          const mode = r.answers['tlMode' + i] === 'draft' ? 'draft' : 'ai';
-          return `<div class="review-item">
-            <div class="review-item-header">
-              <span class="review-part-tag" style="background:#fef3c7;color:#92400e;">Phần ${e.short?.length ? 'IV' : 'III'} · Tự luận</span>
-              <span class="review-item-number">${esc(q.title || `Câu ${i + 1}`)}</span>
-            </div>
-            <div class="review-q-text"><b>${esc(q.title || `Câu ${i + 1}.`)}</b> ${questionText(q.question)}</div>
-            <div class="student-essay-box" style="margin:12px 0;padding:12px 14px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;">
-              <div style="font-size:13px;font-weight:600;color:#475569;margin-bottom:6px;">${mode === 'draft' ? '✎ Làm trên nháp — không chấm AI' : '📝 Bài làm đã nhập trên web:'}</div>
-              <div style="font-size:14px;color:#1e293b;white-space:pre-wrap;font-family:inherit;">${mode === 'draft' ? '<span style="color:#64748b;font-style:italic;">Không gửi bài làm tới Gemini; tự đối chiếu lời giải bên dưới.</span>' : (userWork ? esc(userWork) : '<span style="color:#64748b;font-style:italic;">Chưa nhập bài làm.</span>')}</div>
-            </div>
-            ${mode === 'ai' ? essayGradeResultHtml(i, r.answers) : ''}
-            <div class="solution-box theme-study">
-              <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT & BAREM ĐIỂM CHẤM:</div>
-              <div class="solution-body">${q.solution || 'Áp dụng định lý và kiến thức SGK để trình bày lời giải.'}</div>
-            </div>
-          </div>`;
-        }).join('')}
-        ` : ''}
+        <div id="review-list-all">${allCards.join('')}</div>
+        <div id="review-list-wrong" style="display:none;">${wrongCards.length ? wrongCards.join('') : '<div class="notice"><b>Bạn không có câu sai nào!</b><br>Tất cả các câu hỏi trắc nghiệm và trả lời ngắn đều chính xác.</div>'}</div>
+        ${essaySectionHtml}
       </div>
     </div>
   </div>`;
@@ -1323,92 +1627,226 @@ document.addEventListener('drop', e => {
   placeBankWord(Number(blank.dataset.bankBlank), e.dataTransfer.getData('text/plain'));
 });
 
+function isExamNavGuarded() {
+  return Boolean(activeExam && !activeExam.originalPdf);
+}
+
+function runOrGuardExamNav(e, action) {
+  if (isExamNavGuarded()) {
+    if (e && typeof e.preventDefault === 'function') e.preventDefault();
+    showLeaveModal(action);
+    return true;
+  }
+  action();
+  return false;
+}
+
+function cancelStopModalAndResume() {
+  hideStopModal();
+  if (isExamPaused) {
+    showPauseModal();
+  } else {
+    deadline = Date.now() + remainingMs;
+    clearInterval(ticker);
+    ticker = setInterval(tick, 1000);
+    tick();
+    persistDraft();
+  }
+}
+
 document.addEventListener('click', e => {
+  // Mobile sidebar drawer & theme toggle
+  const menuBtn = e.target.closest('#mobile-menu-btn');
+  if (menuBtn) {
+    const isOpen = Boolean(document.body && document.body.classList && document.body.classList.contains('sidebar-open'));
+    setMobileSidebarOpen(!isOpen);
+    return;
+  }
+  if (e.target.closest('#sidebar-backdrop')) {
+    setMobileSidebarOpen(false);
+    return;
+  }
+  const themeBtn = e.target.closest('#theme-toggle-btn');
+  if (themeBtn) {
+    if (typeof window !== 'undefined' && window.themeManager && typeof window.themeManager.toggle === 'function') {
+      window.themeManager.toggle();
+    }
+    syncThemeToggleButton();
+    return;
+  }
+
+  // Flag toggle on question cards
+  const flagBtn = e.target.closest('[data-flag]');
+  if (flagBtn) {
+    const key = flagBtn.dataset.flag;
+    if (flaggedQuestions.has(key)) flaggedQuestions.delete(key);
+    else flaggedQuestions.add(key);
+    const isFlagged = flaggedQuestions.has(key);
+    flagBtn.classList.toggle('flagged', isFlagged);
+    if (typeof flagBtn.setAttribute === 'function') {
+      flagBtn.setAttribute('aria-pressed', String(isFlagged));
+      flagBtn.setAttribute('title', isFlagged ? 'Bỏ đánh dấu xem lại' : 'Đánh dấu xem lại');
+    }
+    const labelSpan = flagBtn.querySelector('span:last-child');
+    if (labelSpan) labelSpan.textContent = isFlagged ? 'Đã đánh dấu' : 'Đánh dấu xem lại';
+    persistDraft();
+    updateProgress();
+    return;
+  }
+
+  // Toggle mobile exam aside drawer ("Bảng câu")
+  const asideToggle = e.target.closest('[data-toggle-exam-aside]');
+  if (asideToggle) {
+    const aside = document.querySelector('.exam-aside');
+    if (aside && aside.classList) {
+      const nextOpen = !aside.classList.contains('mobile-open');
+      aside.classList.toggle('mobile-open', nextOpen);
+      if (typeof asideToggle.setAttribute === 'function') {
+        asideToggle.setAttribute('aria-expanded', String(nextOpen));
+      }
+    }
+    return;
+  }
+
+  // Result / Review filter tabs
+  const filterBtn = e.target.closest('[data-review-filter]');
+  if (filterBtn) {
+    const filter = filterBtn.dataset.reviewFilter;
+    document.querySelectorAll('[data-review-filter]').forEach(btn => {
+      btn.classList.toggle('active', btn === filterBtn);
+    });
+    const wList = document.getElementById('review-list-wrong');
+    const aList = document.getElementById('review-list-all');
+    if (wList && aList) {
+      if (filter === 'all') {
+        wList.style.display = 'none';
+        aList.style.display = 'block';
+      } else {
+        wList.style.display = 'block';
+        aList.style.display = 'none';
+      }
+    }
+    return;
+  }
+
+  // Brand link guard during active exam
+  const brandLink = e.target.closest('a.brand');
+  if (brandLink) {
+    if (isExamNavGuarded()) {
+      e.preventDefault();
+      showLeaveModal(() => {
+        try { if (typeof window !== 'undefined' && window.location) window.location.hash = '#home'; } catch (_) {}
+        home();
+      });
+      return;
+    }
+  }
+
   // Bắt tất cả các liên kết / nút mở Sổ tay kiến thức
   const hbLink = e.target.closest('a[href="#handbook"], a[href^="#handbook-"], [data-view="handbook"], [data-viewto="handbook"]');
   if (hbLink) {
     const href = hbLink.getAttribute('href') || '#handbook';
     const part = href.replace('#handbook', '').replace(/^-/, '');
-    try { if (typeof window !== 'undefined' && window.location) window.location.hash = href; } catch (_) {}
-    if (typeof renderHandbook === 'function') {
-      renderHandbook(part || 'all');
-      return;
-    }
+    runOrGuardExamNav(e, () => {
+      try { if (typeof window !== 'undefined' && window.location) window.location.hash = href; } catch (_) {}
+      if (typeof renderHandbook === 'function') renderHandbook(part || 'all');
+    });
+    return;
   }
 
   // Bắt các nút điều hướng sidebar .nav-link
   const navLink = e.target.closest('.nav-link[data-view]');
   if (navLink) {
     const v = navLink.dataset.view;
-    if (v === 'handbook') {
-      if (typeof renderHandbook === 'function') { renderHandbook('all'); return; }
-    } else if (v === 'home') {
-      home(); return;
-    } else if (v === 'subjects') {
-      catalog(); return;
-    } else if (v === 'history') {
-      history(); return;
-    } else if (v === 'ranking') {
-      if (typeof window.renderLeaderboardView === 'function') { window.renderLeaderboardView(); return; }
-    } else if (v === 'stats') {
-      if (typeof window !== 'undefined' && window.auth && typeof window.auth.renderStatsView === 'function') {
-        window.auth.renderStatsView(); return;
+    runOrGuardExamNav(e, () => {
+      if (v === 'handbook') {
+        if (typeof renderHandbook === 'function') renderHandbook('all');
+      } else if (v === 'home') {
+        home();
+      } else if (v === 'subjects') {
+        catalog();
+      } else if (v === 'history') {
+        history();
+      } else if (v === 'ranking') {
+        if (typeof window.renderLeaderboardView === 'function') window.renderLeaderboardView();
+      } else if (v === 'stats') {
+        if (typeof window !== 'undefined' && window.auth && typeof window.auth.renderStatsView === 'function') {
+          window.auth.renderStatsView();
+        }
       }
-    }
-  }
-
-  // Đóng modal dừng thi nếu bấm vào vùng ngoài hộp thoại (backdrop)
-  const stopModalOverlay = e.target.closest('#exam-stop-modal');
-  if (stopModalOverlay && e.target === stopModalOverlay) {
-    hideStopModal();
-    if (isExamPaused) {
-      showPauseModal();
-    } else {
-      deadline = Date.now() + remainingMs;
-      clearInterval(ticker);
-      ticker = setInterval(tick, 1000);
-      tick();
-      persistDraft();
-    }
+    });
     return;
   }
 
-  const b = e.target.closest('[data-start],[data-viewto],[data-subjectto],[data-submit],[data-jump],[data-jump-essay],[data-exam-pause],[data-exam-resume],[data-exam-stop],[data-exam-stop-confirm],[data-exam-stop-submit],[data-exam-stop-cancel]');
+  // Đóng các modal thi khi bấm vào vùng ngoài hộp thoại (backdrop)
+  const stopModalOverlay = e.target.closest('#exam-stop-modal');
+  if (stopModalOverlay && e.target === stopModalOverlay) {
+    cancelStopModalAndResume();
+    return;
+  }
+  const submitModalOverlay = e.target.closest('#exam-submit-modal');
+  if (submitModalOverlay && e.target === submitModalOverlay) {
+    hideSubmitModal();
+    return;
+  }
+  const leaveModalOverlay = e.target.closest('#exam-leave-modal');
+  if (leaveModalOverlay && e.target === leaveModalOverlay) {
+    hideLeaveModal();
+    return;
+  }
+
+  const b = e.target.closest('[data-start],[data-viewto],[data-subjectto],[data-submit],[data-jump],[data-jump-essay],[data-exam-pause],[data-exam-resume],[data-exam-stop],[data-exam-stop-confirm],[data-exam-stop-submit],[data-exam-stop-cancel],[data-exam-submit-confirm],[data-exam-submit-cancel],[data-exam-leave-confirm],[data-exam-leave-cancel]');
   if (!b) return;
   if (b.dataset.start) startExam(b.dataset.start);
-  else if (b.dataset.viewto) ({ home, subjects: () => catalog(), handbook: () => (typeof renderHandbook === 'function' ? renderHandbook('all') : null), history, ranking: () => window.renderLeaderboardView?.() })[b.dataset.viewto]();
-  else if (b.dataset.subjectto !== undefined) catalog(Number(b.dataset.subjectto));
+  else if (b.dataset.viewto) {
+    const dest = b.dataset.viewto;
+    runOrGuardExamNav(e, () => {
+      const routes = {
+        home,
+        subjects: () => catalog(),
+        handbook: () => (typeof renderHandbook === 'function' ? renderHandbook('all') : null),
+        history,
+        ranking: () => window.renderLeaderboardView?.(),
+        stats: () => window.auth?.renderStatsView?.()
+      };
+      if (typeof routes[dest] === 'function') routes[dest]();
+    });
+  }
+  else if (b.dataset.subjectto !== undefined) {
+    const subjIdx = Number(b.dataset.subjectto);
+    runOrGuardExamNav(e, () => catalog(subjIdx));
+  }
   else if (b.dataset.submit) {
-    if (activeExam) {
-      const unans = [];
-      const qLen = activeExam.questions ? activeExam.questions.length : 0;
-      for (let i = 0; i < qLen; i++) {
-        if (answers['m' + i] === undefined) unans.push(`Câu ${i + 1} (Phần I)`);
-      }
-      (activeExam.tf || []).forEach((q, i) => {
-        (q.items || []).forEach((_, j) => {
-          if (answers['t' + i + '-' + j] === undefined) unans.push(`Câu ${i + 1}${['a','b','c','d'][j]} (Phần II)`);
-        });
-      });
-      (activeExam.short || []).forEach((q, i) => {
-        if (answers['s' + i] === undefined || String(answers['s' + i]).trim() === '') {
-          unans.push(`Câu ${i + 1} (Phần III)`);
-        }
-      });
-      if (unans.length > 0) {
-        const confirmMsg = `Bạn còn ${unans.length} câu/ý chưa hoàn thành:\n• ${unans.slice(0, 5).join('\n• ')}${unans.length > 5 ? `\n• ...và ${unans.length - 5} câu khác` : ''}\n\nBạn có chắc chắn muốn nộp bài ngay không?`;
-        if (typeof confirm === 'function' && !confirm(confirmMsg)) return;
-      }
-    }
+    if (activeExam) showSubmitModal();
+    else submitExam('manual');
+  }
+  else if (b.dataset.examSubmitConfirm) {
+    hideSubmitModal();
     submitExam('manual');
   }
+  else if (b.dataset.examSubmitCancel) {
+    hideSubmitModal();
+  }
+  else if (b.dataset.examLeaveConfirm) {
+    leaveExamAndNavigate();
+  }
+  else if (b.dataset.examLeaveCancel) {
+    hideLeaveModal();
+  }
   else if (b.dataset.jump) {
-    const el = document.getElementById('q-' + b.dataset.jump);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
+    const targetId = b.dataset.jump;
+    const el = document.getElementById(targetId) || document.getElementById('q-' + targetId);
+    if (el && typeof el.scrollIntoView === 'function') el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const aside = document.querySelector('.exam-aside');
+    if (aside && aside.classList) aside.classList.remove('mobile-open');
+    const toggleBtn = document.querySelector('[data-toggle-exam-aside]');
+    if (toggleBtn && typeof toggleBtn.setAttribute === 'function') toggleBtn.setAttribute('aria-expanded', 'false');
   }
   else if (b.dataset.jumpEssay !== undefined) {
     const el = document.getElementById('essay-' + b.dataset.jumpEssay);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
+    if (el && typeof el.scrollIntoView === 'function') el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const aside = document.querySelector('.exam-aside');
+    if (aside && aside.classList) aside.classList.remove('mobile-open');
   }
   else if (b.dataset.examPause) pauseExam();
   else if (b.dataset.examResume) resumeExam();
@@ -1420,23 +1858,52 @@ document.addEventListener('click', e => {
     submitExam('manual');
   }
   else if (b.dataset.examStopCancel) {
-    hideStopModal();
-    if (isExamPaused) {
-      showPauseModal();
-    } else {
-      deadline = Date.now() + remainingMs;
-      clearInterval(ticker);
-      ticker = setInterval(tick, 1000);
-      tick();
-      persistDraft();
-    }
+    cancelStopModalAndResume();
+  }
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  const submitModal = document.getElementById('exam-submit-modal');
+  if (submitModal && submitModal.style.display === 'flex') {
+    hideSubmitModal();
+    return;
+  }
+  const leaveModal = document.getElementById('exam-leave-modal');
+  if (leaveModal && leaveModal.style.display === 'flex') {
+    hideLeaveModal();
+    return;
+  }
+  const stopModal = document.getElementById('exam-stop-modal');
+  if (stopModal && stopModal.style.display === 'flex') {
+    cancelStopModalAndResume();
+    return;
+  }
+  const aside = document.querySelector('.exam-aside.mobile-open');
+  if (aside && aside.classList) {
+    aside.classList.remove('mobile-open');
+    const toggleBtn = document.querySelector('[data-toggle-exam-aside]');
+    if (toggleBtn && typeof toggleBtn.setAttribute === 'function') toggleBtn.setAttribute('aria-expanded', 'false');
+    return;
+  }
+  if (typeof document !== 'undefined' && document.body && document.body.classList && document.body.classList.contains('sidebar-open')) {
+    setMobileSidebarOpen(false);
   }
 });
 
 function handleExamInput(e) {
   const t = e.target;
   if (!t || !t.dataset || !t.dataset.kind) return;
-  if (t.dataset.kind === 'm') answers['m' + t.dataset.index] = Number(t.value);
+  if (t.dataset.kind === 'm') {
+    answers['m' + t.dataset.index] = Number(t.value);
+    const optionsWrap = t.closest?.('.options');
+    if (optionsWrap) {
+      optionsWrap.querySelectorAll('.option').forEach(lbl => {
+        const inp = lbl.querySelector('input[type="radio"]');
+        lbl.classList.toggle('selected', Boolean(inp && inp.checked));
+      });
+    }
+  }
   else if (t.dataset.kind === 't') answers['t' + t.dataset.index] = t.value === 'true';
   else if (t.dataset.kind === 's') answers['s' + t.dataset.index] = t.value;
   else if (t.dataset.kind === 'tl') {
@@ -1462,6 +1929,17 @@ document.addEventListener('change', handleExamInput);
 
 if (typeof window !== 'undefined' && window.addEventListener) {
   window.addEventListener('hashchange', () => {
+    if (isExamNavGuarded()) {
+      isExamPaused = true;
+      remainingMs = Math.max(0, deadline - Date.now());
+      clearInterval(ticker);
+      persistDraft();
+      window.examPresence?.stop('paused');
+      activeExam = null;
+      if (typeof document !== 'undefined' && document.body && document.body.classList) {
+        document.body.classList.remove('exam-focus-mode');
+      }
+    }
     const h = (typeof location !== 'undefined' && location.hash) ? location.hash : '';
     if (h === '#history') history();
     else if (h === '#ranking') { if (typeof window.renderLeaderboardView === 'function') window.renderLeaderboardView(); }

@@ -2,7 +2,7 @@
 const pointText=n=>Number(n).toLocaleString('vi-VN',{maximumFractionDigits:2});
 function scoreExam(e,a={},legacy=false){
   const mcUnit = (e && typeof e.mcUnit === 'number') ? e.mcUnit : 0.25;
-  const mcCorrect=e.questions.reduce((n,q,i)=>n+(mcAnswerMatches(e,i,a['m'+i],q)||a[i]===q[2]?1:0),0);
+  const mcCorrect=e.questions.reduce((n,q,i)=>n+((typeof mcAnswerMatches==='function'?mcAnswerMatches(e,i,a['m'+i],q):a['m'+i]===q[2])||a[i]===q[2]?1:0),0);
   const mc=Math.round(mcCorrect*mcUnit*100)/100;
   let tfCorrect=0,tf=0,shortCorrectCount=0,short=0,essayCorrect=0,essay=0,essayMax=0;
   const shortUnit = (e && typeof e.shortUnit === 'number') ? e.shortUnit : ((e && e.subject === 'chemistry') ? 0.25 : 0.5);
@@ -91,24 +91,54 @@ renderExam=function(){
     line.insertAdjacentHTML('afterend',`<p class="grading-note">${graded.length?`Thang điểm tự chấm: ${graded.join(' · ')}.`:'Bài tự luyện.'}${activeExam.essay?.length && essayPoints>0?` Phần ${activeExam.short?.length ? 'IV' : 'III'} tối đa ${pointText(essayPoints)} điểm; chỉ các câu chọn AI mới được Gemini chấm tự động.`:''}</p>`);
   }
 };
+function resultBadgeHtml(iconName) {
+  if (typeof examUiIcon === 'function') return examUiIcon(iconName, 28);
+  return `<span class="ui-icon-mask" style="display:inline-block;width:28px;height:28px;background-color:currentColor;mask:url('vendor/tabler/icons/${iconName}.svg') center/contain no-repeat;-webkit-mask:url('vendor/tabler/icons/${iconName}.svg') center/contain no-repeat;" aria-hidden="true"></span>`;
+}
+function buildScoreBreakdownHtml(e, score, r) {
+  if (!e || !score) return '';
+  const mcUnit = typeof e.mcUnit === 'number' ? e.mcUnit : 0.25;
+  const sUnit = typeof e.shortUnit === 'number' ? e.shortUnit : (e.subject === 'chemistry' ? 0.25 : 0.5);
+  const isLegacy = Array.isArray(e.questions) && e.questions.length > 0 && r.total === e.questions.length;
+  const pills = [];
+  if (Array.isArray(e.questions) && e.questions.length > 0) {
+    pills.push(`<span>Phần I <b>${pointText(score.mc)} / ${pointText(e.questions.length * mcUnit)}</b></span>`);
+  }
+  if (!isLegacy && Array.isArray(e.tf) && e.tf.length > 0) {
+    pills.push(`<span>Phần II <b>${pointText(score.tf)} / ${pointText(e.tf.length)}</b></span>`);
+  }
+  if (!isLegacy && Array.isArray(e.short) && e.short.length > 0) {
+    pills.push(`<span>Phần III <b>${pointText(score.short)} / ${pointText(e.short.length * sUnit)}</b></span>`);
+  }
+  if (Array.isArray(e.essay) && e.essay.length > 0) {
+    const partLabel = e.short?.length ? 'IV' : 'III';
+    pills.push(score.essayMax > 0
+      ? `<span>Phần ${partLabel} <b>${pointText(score.essay || 0)} / ${pointText(score.essayMax)}</b></span>`
+      : `<span>Phần ${partLabel} <b>${e.essay.length} câu tự luận</b></span>`);
+  }
+  return pills.length ? `<div class="score-breakdown">${pills.join('')}</div>` : '';
+}
 const previousRenderResult=renderResult;
 renderResult=function(r){
   previousRenderResult(r);
   const score=scoreForResult(r);if(!score)return;
-  const examObj=exams.find(x=>x.id===r.id);
-  const mcUnit = examObj && typeof examObj.mcUnit === 'number' ? examObj.mcUnit : 0.25;
-  const sUnit = examObj && typeof examObj.shortUnit === 'number' ? examObj.shortUnit : (examObj && examObj.subject === 'chemistry' ? 0.25 : 0.5);
+  const examObj=typeof historicalExamForResult==='function'?historicalExamForResult(r):exams.find(x=>x.id===r.id);
   const panel=document.querySelector('.result-panel');
-  panel.querySelector('.score').textContent=`${pointText(score.points)} / ${pointText(score.max)} điểm`;
-  panel.querySelector('.result-icon').textContent=score.points/score.max>=.7?'🏅':'📘';
+  if(!panel)return;
+  const scoreEl=panel.querySelector('.score');
+  const iconEl=panel.querySelector('.result-icon');
+  if(scoreEl)scoreEl.textContent=`${pointText(score.points)} / ${pointText(score.max)} điểm`;
+  if(iconEl)iconEl.innerHTML=resultBadgeHtml(score.max > 0 && score.points/score.max>=.7?'trophy':'book-2');
   const detail=panel.querySelectorAll(':scope > p')[1];
   if (score.max === 0) {
-    panel.querySelector('.score').textContent='Bài tự luyện · tự đối chiếu lời giải';
-    panel.querySelector('.result-icon').textContent='📖';
+    if(scoreEl)scoreEl.textContent='Bài tự luyện · tự đối chiếu lời giải';
+    if(iconEl)iconEl.innerHTML=resultBadgeHtml('book-2');
   }
-  detail.textContent=score.max === 0 ? 'Bài này gồm câu tự luận, hệ thống không tự chấm điểm.' : `${score.correct}/${score.total} ý đúng · Điểm theo bố cục bài luyện, không quy đổi về thang 10.`;
-  const essayBadge=(examObj && Array.isArray(examObj.essay) && examObj.essay.length > 0)?`<span>Phần ${examObj.short?.length ? 'IV' : 'III'} <b>${pointText(score.essay||0)} / ${pointText(score.essayMax||0)}</b></span>`:'';
-  detail.insertAdjacentHTML('afterend',`<div class="score-breakdown"><span>Phần I <b>${pointText(score.mc)} / ${pointText(examObj.questions.length*mcUnit)}</b></span>${r.total===examObj.questions.length?'':`<span>Phần II <b>${pointText(score.tf)} / ${pointText(examObj.tf.length)}</b></span>${examObj.short.length?`<span>Phần III <b>${pointText(score.short)} / ${pointText(examObj.short.length*sUnit)}</b></span>`:''}`}${essayBadge}</div>`);
+  if(detail){
+    detail.textContent=score.max === 0 ? 'Bài này gồm câu tự luận, hệ thống không tự chấm điểm.' : `${score.correct}/${score.total} ý đúng · Điểm theo bố cục bài luyện, không quy đổi về thang 10.`;
+    const breakdownHtml=buildScoreBreakdownHtml(examObj, score, r);
+    if(breakdownHtml)detail.insertAdjacentHTML('afterend', breakdownHtml);
+  }
 };
 const previousHistory=history;
 history=function(){previousHistory();document.querySelectorAll('.history-item').forEach(item=>{const index=Number(item.querySelector('[data-review]')?.dataset.review),r=saved()[index],score=r&&scoreForResult(r);if(!score)return;item.querySelector('.history-score').textContent=score.max===0?'Tự luyện':`${pointText(score.points)} / ${pointText(score.max)} điểm`;if(score.max>0)item.querySelector('small').textContent+=` · ${score.correct}/${score.total} ý đúng`})};
@@ -121,15 +151,13 @@ reviewPast=function(index){
   const el=panel.querySelector('.score');
   if(el)el.textContent=score.max===0?'Bài tự luyện · tự đối chiếu lời giải':`${pointText(score.points)} / ${pointText(score.max)} điểm`;
   const icon=panel.querySelector('.result-icon');
-  if(icon)icon.textContent=score.points/score.max>=.7?'🏅':'📘';
+  if(icon)icon.innerHTML=resultBadgeHtml(score.max > 0 && score.points/score.max>=.7?'trophy':'book-2');
   const e=typeof historicalExamForResult==='function'?historicalExamForResult(r):exams.find(x=>x.id===r.id);
   if(e && !panel.querySelector('.score-breakdown')){
-    const mcUnit = typeof e.mcUnit === 'number' ? e.mcUnit : 0.25;
-    const sUnit = typeof e.shortUnit === 'number' ? e.shortUnit : (e.subject === 'chemistry' ? 0.25 : 0.5);
     const detail=panel.querySelectorAll(':scope > p')[1];
     if(detail){
-    const essayBadge = (Array.isArray(e.essay) && e.essay.length > 0) ? `<span>Phần ${e.short?.length ? 'IV' : 'III'} <b>${pointText(score.essay||0)} / ${pointText(score.essayMax||0)}</b></span>` : '';
-      detail.insertAdjacentHTML('afterend',`<div class="score-breakdown"><span>Phần I <b>${pointText(score.mc)} / ${pointText(e.questions.length*mcUnit)}</b></span>${r.total===e.questions.length?'':`<span>Phần II <b>${pointText(score.tf)} / ${pointText(e.tf.length)}</b></span>${e.short.length?`<span>Phần III <b>${pointText(score.short)} / ${pointText(e.short.length*sUnit)}</b></span>`:''}`}${essayBadge}</div>`);
+      const breakdownHtml=buildScoreBreakdownHtml(e, score, r);
+      if(breakdownHtml)detail.insertAdjacentHTML('afterend', breakdownHtml);
     }
   }
   if(typeof tryRenderKatex==='function')tryRenderKatex(panel);
