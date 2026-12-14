@@ -318,191 +318,146 @@ const handbookData = {
   }
 };
 
-function renderHandbook(selectedSubject, filterQuery) {
-  if (typeof window !== 'undefined' && window.auth && !window.auth.requireAuth('handbook')) return;
-  window.currentView = 'handbook';
-  const sidebar = document.querySelector('.sidebar');
-  if (sidebar) {
-    sidebar.querySelectorAll('a').forEach(a => a.classList.remove('active'));
-    const btn = sidebar.querySelector('[data-view="handbook"]');
-    if (btn) btn.classList.add('active');
-  }
+const HANDBOOK_SUBJECT_KEY = 'hoctap-handbook-subject';
+const HANDBOOK_MONOGRAMS = {
+  math: 'TO',
+  physics: 'VL',
+  chemistry: 'HH',
+  english: 'TA',
+  agriculture: 'CN',
+  history: 'LS'
+};
 
-  // Mỗi lần chỉ hiển thị một môn để sổ tay ngắn, dễ đọc và dễ học.
-  const activeSubject = Object.prototype.hasOwnProperty.call(handbookData, selectedSubject) ? selectedSubject : 'agriculture';
+function escapeHandbookHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, c => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  }[c]));
+}
+
+function buildHandbookContentHtml(activeSubject, filterQuery) {
   const query = (filterQuery || '').trim().toLowerCase();
-  const safeQuery = query.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const safeQuery = escapeHandbookHtml((filterQuery || '').trim());
+  const subj = handbookData[activeSubject];
+  if (!subj) return '';
 
-  const subjectsToRender = [activeSubject];
+  const matchingSections = subj.sections.map((sec, sectionIndex) => {
+    const filteredItems = sec.items.filter(item => {
+      if (!query) return true;
+      return item.name.toLowerCase().includes(query) ||
+             item.formula.toLowerCase().includes(query) ||
+             item.desc.toLowerCase().includes(query) ||
+             (item.example && item.example.toLowerCase().includes(query)) ||
+             (item.traps && item.traps.toLowerCase().includes(query)) ||
+             (item.freq && item.freq.toLowerCase().includes(query)) ||
+             (item.forms && item.forms.toLowerCase().includes(query)) ||
+             sec.title.toLowerCase().includes(query);
+    });
 
-  const contentHtml = subjectsToRender.map(subjKey => {
-    const subj = handbookData[subjKey];
-    if (!subj) return '';
+    if (filteredItems.length === 0) return '';
 
-    const matchingSections = subj.sections.map((sec, sectionIndex) => {
-      const filteredItems = sec.items.filter(item => {
-        if (!query) return true;
-        return item.name.toLowerCase().includes(query) ||
-               item.formula.toLowerCase().includes(query) ||
-               item.desc.toLowerCase().includes(query) ||
-               (item.example && item.example.toLowerCase().includes(query)) ||
-               (item.traps && item.traps.toLowerCase().includes(query)) ||
-               (item.freq && item.freq.toLowerCase().includes(query)) ||
-               (item.forms && item.forms.toLowerCase().includes(query)) ||
-               sec.title.toLowerCase().includes(query);
-      });
-
-      if (filteredItems.length === 0) return '';
-
-      const itemsHtml = filteredItems.map((item, itemIndex) => `
-        <details class="handbook-item-card${item.formula.includes('handbook-table') ? ' handbook-item-wide' : ''}${item.lesson ? ' handbook-item-lesson' : ''}" ${query || (sectionIndex === 0 && itemIndex === 0) ? 'open' : ''}>
-          <summary class="handbook-item-summary">
-            <span class="handbook-item-title">${item.name}</span>
-            <span class="handbook-item-summary-meta">
-              ${item.freq ? `<span class="handbook-freq-badge">${item.freq}</span>` : ''}
-              <span class="handbook-item-chevron" aria-hidden="true"></span>
-            </span>
-          </summary>
-          <div class="handbook-item-content">
-            ${item.forms ? `<div class="handbook-forms-line"><b>Dạng đề thi:</b> ${item.forms}</div>` : ''}
-            <div class="handbook-reading-grid">
-              <div class="handbook-core-content">
-                <div class="formula-box">${item.formula}</div>
-                <div class="handbook-item-desc">${item.desc}</div>
-              </div>
-              ${(item.example || item.reference || item.traps) ? `
-                <aside class="handbook-note-stack">
-                  ${item.example ? `
-                    <div class="example-box">
-                      <span class="example-title">${subj.id === 'history' ? 'VÍ DỤ / CÁCH VẬN DỤNG' : 'VÍ DỤ TRONG TÀI LIỆU'}</span>
-                      <p>${item.example}</p>
-                    </div>
-                  ` : ''}
-                  ${item.reference ? `<div class="handbook-reference">Đối chiếu: ${item.reference}</div>` : ''}
-                  ${item.traps ? `
-                    <div class="trap-box">
-                      <span class="trap-title">LƯU Ý KHI LÀM BÀI</span>
-                      <p>${item.traps}</p>
-                    </div>
-                  ` : ''}
-                </aside>
-              ` : ''}
+    const itemsHtml = filteredItems.map((item, itemIndex) => `
+      <details class="handbook-item-card${item.formula.includes('handbook-table') ? ' handbook-item-wide' : ''}${item.lesson ? ' handbook-item-lesson' : ''}" ${query || (sectionIndex === 0 && itemIndex === 0) ? 'open' : ''}>
+        <summary class="handbook-item-summary">
+          <span class="handbook-item-title">${item.name}</span>
+          <span class="handbook-item-summary-meta">
+            ${item.freq ? `<span class="handbook-freq-badge">${item.freq}</span>` : ''}
+            <span class="handbook-item-chevron" aria-hidden="true"></span>
+          </span>
+        </summary>
+        <div class="handbook-item-content">
+          ${item.forms ? `<div class="handbook-forms-line"><b>Dạng đề thi:</b> ${item.forms}</div>` : ''}
+          <div class="handbook-reading-grid">
+            <div class="handbook-core-content">
+              <div class="formula-box">${item.formula}</div>
+              <div class="handbook-item-desc">${item.desc}</div>
             </div>
-          </div>
-        </details>
-      `).join('');
-
-      return `
-        <section class="handbook-chapter-card" id="hb-${subj.id}-section-${sectionIndex}">
-          <div class="handbook-chapter-head">
-            <h3>${sec.title}</h3>
-            <span class="badge" style="background:${subj.bg};color:${subj.color};font-weight:600">${sec.badge}</span>
-          </div>
-          <div class="handbook-grid">
-            ${itemsHtml}
-          </div>
-        </section>
-      `;
-    }).filter(Boolean).join('');
-
-    if (!matchingSections) return '';
-
-    return `
-      <div class="handbook-subject-block" id="hb-${subj.id}">
-        <div class="handbook-subject-header" style="border-left: 5px solid ${subj.color}">
-          <div style="display:flex;align-items:center;gap:12px">
-            <span class="handbook-subject-icon">${({math:'T',physics:'L',chemistry:'H',english:'EN',agriculture:'CN'})[subj.id] || subj.icon || '10'}</span>
-            <div>
-              <h2 style="font-size:20px;font-weight:700;margin:0;color:#1e293b">${subj.name}</h2>
-              <small style="color:#64748b;font-size:12.5px">${subj.id === 'history' ? `${subj.sections.length} chủ đề · ${subj.sections.reduce((total, section) => total + section.items.length, 0)} bài học tổng hợp, có ví dụ và cách làm bài` : 'Công thức, cách dùng và các điểm cần chú ý khi làm bài'}</small>
-              ${subj.source ? `<p class="handbook-source">${subj.source}${subj.sourceHref ? ` <a href="${subj.sourceHref}" target="_blank" rel="noopener noreferrer">${subj.sourceLabel || 'Mở tài liệu nguồn'} ↗</a>` : ''}</p>` : ''}
-            </div>
-          </div>
-          <div class="handbook-subject-actions">
-            <button class="btn btn-outline btn-sm" onclick="toggleHandbookDetails(true)">Mở tất cả</button>
-            <button class="btn btn-outline btn-sm" onclick="toggleHandbookDetails(false)">Thu gọn</button>
+            ${(item.example || item.reference || item.traps) ? `
+              <aside class="handbook-note-stack">
+                ${item.example ? `
+                  <div class="example-box">
+                    <span class="example-title">${subj.id === 'history' ? 'VÍ DỤ / CÁCH VẬN DỤNG' : 'VÍ DỤ TRONG TÀI LIỆU'}</span>
+                    <p>${item.example}</p>
+                  </div>
+                ` : ''}
+                ${item.reference ? `<div class="handbook-reference">Đối chiếu: ${item.reference}</div>` : ''}
+                ${item.traps ? `
+                  <div class="trap-box">
+                    <span class="trap-title">LƯU Ý KHI LÀM BÀI</span>
+                    <p>${item.traps}</p>
+                  </div>
+                ` : ''}
+              </aside>
+            ` : ''}
           </div>
         </div>
-        ${!query ? `
-          <nav class="handbook-section-nav" aria-label="Mục lục nhanh ${subj.name}">
-            <span>Mục lục:</span>
-            ${subj.sections.map((sec, index) => `<button type="button" onclick="document.getElementById('hb-${subj.id}-section-${index}').scrollIntoView({behavior:'smooth',block:'start'})">${sec.title.replace(/^Bài\s+\d+\s*·\s*/i, '')}</button>`).join('')}
-          </nav>
-        ` : ''}
-        ${matchingSections}
-      </div>
+      </details>
+    `).join('');
+
+    return `
+      <section class="handbook-chapter-card" id="hb-${subj.id}-section-${sectionIndex}">
+        <div class="handbook-chapter-head">
+          <h3>${sec.title}</h3>
+          <span class="badge" data-subject="${subj.id}">${sec.badge}</span>
+        </div>
+        <div class="handbook-grid">
+          ${itemsHtml}
+        </div>
+      </section>
     `;
   }).filter(Boolean).join('');
 
-  const app = document.getElementById('app');
-  if (!app) return;
-
-  app.innerHTML = `
-    <div class="content">
-    <div class="handbook-container">
-      <div class="handbook-hero">
-        <div>
-          <span class="eyebrow">LỚP 10 · KIẾN THỨC TRỌNG TÂM</span>
-          <h1 style="font-size:clamp(22px, 2.5vw, 30px);font-weight:700;margin:10px 0 8px">Sổ tay Công thức & Lý thuyết Trọng tâm (Lớp 10)</h1>
-          <p style="font-size:14px;color:#cbd5e1;line-height:1.6;margin:0">Mỗi môn là một trang riêng. Chọn môn cần học, tra cứu nhanh theo từ khóa và ghi nhớ những lỗi dễ gặp trong đề.</p>
-        </div>
-        <div style="text-align:right">
-          <button class="btn btn-secondary" onclick="window.print()" style="white-space:nowrap;background:rgba(255,255,255,0.2);color:#fff;border:1px solid rgba(255,255,255,0.3)">
-            In / Lưu PDF
-          </button>
-        </div>
+  if (!matchingSections) {
+    return `
+      <div class="notice handbook-empty-state">
+        <span class="ui-icon nav-icon-mask" style="--nav-icon:url('vendor/tabler/icons/search.svg');width:32px;height:32px;margin-bottom:8px;" aria-hidden="true"></span>
+        <b>Không tìm thấy công thức phù hợp</b>
+        <p>Không có kết quả nào khớp với từ khóa "<strong>${safeQuery}</strong>". Bạn hãy thử tìm bằng từ khóa khác hoặc xóa ô tìm kiếm.</p>
+        <button type="button" class="btn btn-outline btn-sm" id="btn-handbook-clear-search">
+          Xóa tìm kiếm
+        </button>
       </div>
+    `;
+  }
 
-      <div class="handbook-toolbar">
-        <div class="handbook-tabs">
-          ${Object.values(handbookData).map(s => [s.id, s.id === 'english' ? 'Tiếng Anh 10' : s.name]).map(([id, label]) => `<button class="btn ${activeSubject === id ? 'btn-primary' : 'btn-outline'} btn-sm" onclick="renderHandbook('${id}', '')">${label}</button>`).join('')}
-        </div>
+  const monogram = HANDBOOK_MONOGRAMS[subj.id] || '10';
+  const totalLessons = subj.sections.reduce((total, section) => total + section.items.length, 0);
 
-        <div class="handbook-search-wrap">
-          <input
-            type="text"
-            class="handbook-search-input"
-            id="handbookSearchInput"
-            placeholder="Tìm kiến thức: Heron, sai số, bị động, passive, to-infinitive..."
-            aria-label="Tìm kiến thức trong sổ tay"
-            value="${safeQuery}"
-            oninput="renderHandbook('${activeSubject}', this.value)"
-          />
-        </div>
-      </div>
-
-      <div class="handbook-content-area">
-        ${contentHtml || `
-          <div style="text-align:center;padding:60px 20px;background:#fff;border-radius:14px;border:1px solid var(--line)">
-            <span style="font-size:42px">🔍</span>
-            <h3 style="margin:16px 0 8px;font-size:18px">Không tìm thấy công thức phù hợp</h3>
-            <p style="color:var(--muted);font-size:13px;max-width:400px;margin:auto">
-              Không có kết quả nào khớp với từ khóa "<strong>${safeQuery}</strong>". Bạn hãy thử tìm bằng từ khóa khác hoặc xóa ô tìm kiếm.
-            </p>
-            <button class="btn btn-outline btn-sm" style="margin-top:16px" onclick="renderHandbook('${activeSubject}', '')">
-              Xóa tìm kiếm
-            </button>
+  return `
+    <div class="handbook-subject-block" id="hb-${subj.id}" data-subject="${subj.id}">
+      <div class="handbook-subject-header">
+        <div class="table-user-cell">
+          <span class="handbook-subject-icon" data-subject="${subj.id}">${monogram}</span>
+          <div>
+            <h2>${subj.name}</h2>
+            <small>${subj.id === 'history' ? `${subj.sections.length} chủ đề · ${totalLessons} bài học tổng hợp, có ví dụ và cách làm bài` : 'Công thức, cách dùng và các điểm cần chú ý khi làm bài'}</small>
+            ${subj.source ? `<p class="handbook-source">${subj.source}${subj.sourceHref ? ` <a href="${subj.sourceHref}" target="_blank" rel="noopener noreferrer">${subj.sourceLabel || 'Mở tài liệu nguồn'}</a>` : ''}</p>` : ''}
           </div>
-        `}
-      </div>
-
-      <div class="handbook-footer-cta">
-        <div>
-          <strong style="display:block;font-size:16px;color:#166534">Đã nắm vững lý thuyết và các bẫy đề thi?</strong>
-          <span style="font-size:13px;color:#15803d">Thực hành trong kho đề và xem lại đáp án, lời giải sau khi nộp bài.</span>
         </div>
-        <a href="#subjects" class="btn btn-primary" style="white-space:nowrap;background:#16a34a;border-color:#16a34a">
-          Vào phòng luyện thi ngay &rarr;
-        </a>
+        <div class="handbook-subject-actions">
+          <button type="button" class="btn btn-outline btn-sm" onclick="toggleHandbookDetails(true)">Mở tất cả</button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="toggleHandbookDetails(false)">Thu gọn</button>
+        </div>
       </div>
-    </div>
+      ${!query ? `
+        <nav class="handbook-section-nav" aria-label="Mục lục nhanh ${subj.name}">
+          <span>Mục lục:</span>
+          ${subj.sections.map((sec, index) => `<button type="button" onclick="document.getElementById('hb-${subj.id}-section-${index}')?.scrollIntoView({behavior:'smooth',block:'start'})">${sec.title.replace(/^Bài\s+\d+\s*·\s*/i, '')}</button>`).join('')}
+        </nav>
+      ` : ''}
+      ${matchingSections}
     </div>
   `;
+}
 
-  // Tự động kích hoạt KaTeX nếu có sẵn trong trang
+function renderHandbookMath(container) {
+  if (!container) return;
   try {
     if (typeof renderMathInElement === 'function') {
-      renderMathInElement(app, {
+      renderMathInElement(container, {
         delimiters: [
           { left: '$$', right: '$$', display: true },
           { left: '$', right: '$', display: false }
@@ -513,13 +468,134 @@ function renderHandbook(selectedSubject, filterQuery) {
   } catch (err) {
     console.warn('KaTeX render error:', err);
   }
+}
 
-  if (query) {
-    const input = document.getElementById('handbookSearchInput');
-    if (input) {
-      input.focus();
-      input.setSelectionRange(input.value.length, input.value.length);
+function updateHandbookContent(activeSubject, filterQuery) {
+  const area = document.querySelector('.handbook-content-area');
+  if (!area) return;
+  area.innerHTML = buildHandbookContentHtml(activeSubject, filterQuery);
+  renderHandbookMath(area);
+  const clearBtn = document.getElementById('btn-handbook-clear-search');
+  if (clearBtn) {
+    clearBtn.onclick = () => {
+      const input = document.getElementById('handbookSearchInput');
+      if (input) {
+        input.value = '';
+        input.focus();
+      }
+      updateHandbookContent(activeSubject, '');
+    };
+  }
+}
+
+function renderHandbook(selectedSubject, filterQuery) {
+  if (typeof window !== 'undefined' && window.auth && !window.auth.requireAuth('handbook')) return;
+  window.currentView = 'handbook';
+  if (typeof setNav === 'function') setNav('handbook');
+
+  // Mỗi lần chỉ hiển thị một môn; mặc định Toán 10 hoặc môn vừa xem gần nhất.
+  let fallbackSubject = 'math';
+  try {
+    const savedSubject = sessionStorage.getItem(HANDBOOK_SUBJECT_KEY);
+    if (savedSubject && Object.prototype.hasOwnProperty.call(handbookData, savedSubject)) {
+      fallbackSubject = savedSubject;
     }
+  } catch (_) {}
+
+  const activeSubject = (selectedSubject && selectedSubject !== 'all' && Object.prototype.hasOwnProperty.call(handbookData, selectedSubject))
+    ? selectedSubject
+    : (Object.prototype.hasOwnProperty.call(handbookData, fallbackSubject) ? fallbackSubject : 'math');
+
+  try {
+    sessionStorage.setItem(HANDBOOK_SUBJECT_KEY, activeSubject);
+  } catch (_) {}
+
+  const safeQuery = escapeHandbookHtml((filterQuery || '').trim());
+  const app = document.getElementById('app');
+  if (!app) return;
+
+  app.innerHTML = `
+    <div class="content">
+      <div class="handbook-container">
+        <div class="handbook-hero">
+          <div>
+            <h1>Sổ tay Công thức & Lý thuyết Trọng tâm (Lớp 10)</h1>
+            <p>Mỗi môn là một trang riêng. Chọn môn cần học, tra cứu nhanh theo từ khóa và ghi nhớ những lỗi dễ gặp trong đề.</p>
+          </div>
+          <div>
+            <button type="button" class="btn btn-secondary" onclick="window.print()">
+              In / Lưu PDF
+            </button>
+          </div>
+        </div>
+
+        <div class="handbook-toolbar">
+          <div class="handbook-tabs">
+            ${Object.values(handbookData).map(s => [s.id, s.id === 'english' ? 'Tiếng Anh 10' : s.name]).map(([id, label]) => `<button type="button" class="btn ${activeSubject === id ? 'btn-primary' : 'btn-outline'} btn-sm" data-handbook-subject="${id}">${label}</button>`).join('')}
+          </div>
+
+          <div class="handbook-search-wrap">
+            <input
+              type="text"
+              class="handbook-search-input"
+              id="handbookSearchInput"
+              placeholder="Tìm kiến thức: Heron, sai số, bị động, passive, to-infinitive..."
+              aria-label="Tìm kiến thức trong sổ tay"
+              value="${safeQuery}"
+            />
+          </div>
+        </div>
+
+        <div class="handbook-content-area"></div>
+
+        <div class="handbook-footer-cta">
+          <div>
+            <strong>Đã nắm vững lý thuyết và các lỗi dễ gặp?</strong>
+            <span>Thực hành trong kho đề và xem lại đáp án, lời giải sau khi nộp bài.</span>
+          </div>
+          <a href="#subjects" class="btn btn-primary">
+            Vào phòng luyện thi ngay
+            <span class="ui-icon nav-icon-mask" style="--nav-icon:url('vendor/tabler/icons/arrow-right.svg')" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  `;
+
+  updateHandbookContent(activeSubject, filterQuery || '');
+
+  app.querySelectorAll('[data-handbook-subject]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const nextSubj = btn.dataset.handbookSubject;
+      renderHandbook(nextSubj, '');
+    });
+  });
+
+  const searchInput = document.getElementById('handbookSearchInput');
+  if (searchInput) {
+    let isComposing = false;
+    let debounceTimer = null;
+
+    const scheduleFilter = () => {
+      if (debounceTimer) clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(() => {
+        updateHandbookContent(activeSubject, searchInput.value);
+      }, 180);
+    };
+
+    searchInput.addEventListener('compositionstart', () => {
+      isComposing = true;
+    });
+
+    searchInput.addEventListener('compositionend', () => {
+      isComposing = false;
+      scheduleFilter();
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      if (isComposing || (e && e.isComposing)) return;
+      scheduleFilter();
+    });
   }
 
   const crumb = document.getElementById('crumb');

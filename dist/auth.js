@@ -148,8 +148,10 @@
               merged.push(ru);
             }
           });
-          if (newUser && !merged.some(u => u.username.toLowerCase() === newUser.username.toLowerCase())) {
-            merged.push(newUser);
+          if (newUser) {
+            const idx = merged.findIndex(u => u.username.toLowerCase() === newUser.username.toLowerCase());
+            if (idx >= 0) merged[idx] = { ...merged[idx], ...newUser };
+            else merged.push(newUser);
           }
           const res = await fetch(`${fbUrl}/users.json`, {
             method: 'PUT',
@@ -169,8 +171,10 @@
 
       try {
         const currentUsers = (await this.fetchUsers()) || auth.getLocalUsers();
-        if (!currentUsers.some(u => u.username.toLowerCase() === newUser.username.toLowerCase())) {
-          currentUsers.push(newUser);
+        if (newUser) {
+          const idx = currentUsers.findIndex(u => u.username.toLowerCase() === newUser.username.toLowerCase());
+          if (idx >= 0) currentUsers[idx] = { ...currentUsers[idx], ...newUser };
+          else currentUsers.push(newUser);
           const res = await fetch(CLOUD_CONFIG.USERS_URL, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
@@ -459,10 +463,10 @@
         return { success: false, message: 'Vui lòng điền đầy đủ họ và tên, tên đăng nhập và mật khẩu.' };
       }
       if (u.length < 3) {
-        return { success: false, message: 'Tên đăng nhập phải có ít nhất 3 kí tự (viết liền không dấu).' };
+        return { success: false, message: 'Tên đăng nhập phải có ít nhất 3 ký tự (viết liền không dấu).' };
       }
       if (p.length < 3) {
-        return { success: false, message: 'Mật khẩu phải có ít nhất 3 kí tự để bảo đảm an toàn.' };
+        return { success: false, message: 'Mật khẩu phải có ít nhất 3 ký tự để bảo đảm an toàn.' };
       }
       if (cp && p !== cp) {
         return { success: false, message: 'Mật khẩu xác nhận không trùng khớp.' };
@@ -522,13 +526,13 @@
       appEl.innerHTML = `
         <div class="content auth-gate-screen">
           <div class="auth-gate-card">
-            <span class="auth-gate-badge">🔒 YÊU CẦU ĐĂNG NHẬP</span>
+            <span class="auth-gate-badge">${svgIcon('lock')} Yêu cầu đăng nhập</span>
             <div class="auth-gate-logo">Học tập <small>Tổ hợp Tin · Lớp 10</small></div>
-            <h2>Chào mừng bạn đến với Phòng Luyện thi Trực tuyến</h2>
-            <p>Hệ thống yêu cầu mỗi học sinh và giáo viên phải có tài khoản riêng để làm bài, tự động lưu lịch sử và thống kê điểm số lên Cơ sở dữ liệu.</p>
+            <h2>Phòng Luyện thi Trực tuyến Lớp 10</h2>
+            <p>Mỗi học sinh và giáo viên sử dụng tài khoản riêng để làm bài, tự động lưu lịch sử và đồng bộ điểm số của lớp.</p>
             <div class="auth-gate-btn-group">
-              <button class="primary auth-gate-btn" id="btn-gate-open-login">🔑 Đăng nhập tài khoản của bạn ➔</button>
-              <button class="secondary auth-gate-btn" id="btn-gate-open-reg">✨ Tạo tài khoản mới (Học sinh / Giáo viên)</button>
+              <button type="button" class="primary auth-gate-btn" id="btn-gate-open-login">${svgIcon('user')} Đăng nhập tài khoản ${svgIcon('arrow-right')}</button>
+              <button type="button" class="secondary auth-gate-btn" id="btn-gate-open-reg">${svgIcon('plus')} Tạo tài khoản học sinh mới</button>
             </div>
           </div>
         </div>
@@ -551,18 +555,18 @@
       appEl.innerHTML = `
         <div class="content">
           <div class="access-denied-card">
-            <div class="access-denied-icon">🔒</div>
+            <div class="access-denied-icon">${svgIcon('lock', 'ui-icon')}</div>
             <h2>Khu vực Quản trị viên & Giáo viên</h2>
-            <p>Trang Thống kê lớp học và Theo dõi điểm số toàn bộ học sinh được bảo mật. Bắt buộc phải có tài khoản Quản trị viên để truy cập.</p>
+            <p>Trang Thống kê lớp học và theo dõi điểm số toàn bộ học sinh được bảo mật. Bắt buộc phải có tài khoản Quản trị viên để truy cập.</p>
             <div class="access-current-account-info">
-              <span>👤 Tài khoản hiện tại: <b>${uName}</b> (@${uUsername})</span>
+              <span>${svgIcon('user')} Tài khoản hiện tại: <b>${uName}</b> (@${uUsername})</span>
               <span class="role-badge student">Học sinh</span>
             </div>
 
             <!-- Form đăng nhập Admin trực tiếp yêu cầu mật khẩu -->
             <div class="admin-login-box">
-              <h4 style="margin:0 0 10px 0;font-size:14px;color:#0f172a;text-align:center;">🔑 Đăng nhập tài khoản Quản trị viên (Admin)</h4>
-              <form id="form-admin-auth">
+              <h4>${svgIcon('lock')} Đăng nhập tài khoản Quản trị viên (Admin)</h4>
+              <form id="form-admin-auth" class="auth-form">
                 <div class="form-group">
                   <label for="admin-direct-user">Tên đăng nhập Admin</label>
                   <input type="text" id="admin-direct-user" value="admin" required autocomplete="username">
@@ -571,13 +575,13 @@
                   <label for="admin-direct-pass">Mật khẩu Admin</label>
                   <input type="password" id="admin-direct-pass" placeholder="Nhập mật khẩu quản trị viên" required autocomplete="current-password">
                 </div>
-                <div class="auth-error-msg" id="admin-direct-error" style="margin-bottom:8px;"></div>
-                <button type="submit" class="primary" style="width:100%;padding:10px;font-weight:700;">Xác thực & Vào trang Thống kê ➔</button>
+                <div class="auth-error-msg" id="admin-direct-error" role="alert"></div>
+                <button type="submit" class="primary auth-submit-btn">Xác thực & Vào trang Thống kê ${svgIcon('arrow-right')}</button>
               </form>
             </div>
 
             <div class="access-denied-actions">
-              <button class="secondary" id="btn-denied-home">⬅ Quay lại Trang chủ</button>
+              <button type="button" class="secondary" id="btn-denied-home">Quay lại Trang chủ</button>
             </div>
           </div>
         </div>
@@ -716,6 +720,7 @@
         const hash = window.location.hash || '';
         if (hash === '#history' && typeof history === 'function') history();
         else if (hash === '#stats') this.renderStatsView();
+        else if (hash === '#ranking' && typeof window.renderLeaderboardView === 'function') window.renderLeaderboardView();
         else if (hash === '#subjects' && typeof catalog === 'function') catalog();
         else if (hash.startsWith('#subject-') && typeof catalog === 'function') catalog(Number(hash.split('-')[1]));
         else if (hash === '#handbook' || hash.startsWith('#handbook-')) {
@@ -825,9 +830,9 @@
       const isAdm = this.isAdmin(cur);
 
       if (cur && isAdm) {
-        statsLink.innerHTML = `<span class="nav-icon">📊</span> <span class="nav-text">Thống kê lớp</span> <small class="admin-badge-tag">Admin</small>`;
+        statsLink.innerHTML = `<span class="nav-icon nav-icon-mask" style="--nav-icon:url('vendor/tabler/icons/chart-bar.svg')" aria-hidden="true"></span><span class="nav-text">Thống kê lớp</span><small class="admin-badge-tag">Admin</small>`;
       } else {
-        statsLink.innerHTML = `<span class="nav-icon">🔒</span> <span class="nav-text">Thống kê lớp</span> <small class="admin-lock-tag">Admin</small>`;
+        statsLink.innerHTML = `<span class="nav-icon nav-icon-mask" style="--nav-icon:url('vendor/tabler/icons/lock.svg')" aria-hidden="true"></span><span class="nav-text">Thống kê lớp</span><small class="admin-lock-tag">Admin</small>`;
       }
     },
 
@@ -837,16 +842,18 @@
       const topRight = document.querySelector('.top-right');
       if (!topRight) return;
       const publicCount = topRight.querySelector('#public-exam-count');
+      const themeBtn = topRight.querySelector('#theme-toggle-btn');
 
       const todayStr = new Intl.DateTimeFormat('vi-VN', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date());
 
       if (!user) {
         topRight.innerHTML = `
           <span class="today" id="today">${todayStr}</span>
-          <button class="primary auth-topbar-login-btn" id="btn-topbar-login" style="padding:7px 16px;border-radius:8px;font-size:13px;font-weight:700;">🔑 Đăng nhập / Đăng ký</button>
+          <button type="button" class="primary auth-topbar-login-btn" id="btn-topbar-login">${svgIcon('user')} Đăng nhập / Đăng ký</button>
         `;
-        if (publicCount) topRight.prepend(publicCount);
+        if (publicCount && topRight.prepend) topRight.prepend(publicCount);
         const b = document.getElementById('btn-topbar-login');
+        if (themeBtn && b && topRight.insertBefore) topRight.insertBefore(themeBtn, b);
         if (b) b.onclick = () => this.openModal('login', false);
         return;
       }
@@ -859,25 +866,27 @@
       topRight.innerHTML = `
         <span class="today" id="today">${todayStr}</span>
         <div class="user-dropdown-container" id="user-dropdown-container">
-          <button class="user-profile-btn" id="btn-user-profile" title="Tài khoản: ${escapeHtml(user.name)}">
+          <button type="button" class="user-profile-btn" id="btn-user-profile" aria-haspopup="true" aria-expanded="false" title="Tài khoản: ${escapeHtml(user.name)}">
             <span class="avatar-circle ${isAdm ? 'avatar-teacher' : ''}">${initial}</span>
             <div class="user-info-text">
               <strong class="user-display-name">${escapeHtml(user.name)}</strong>
               <span class="${roleBadgeClass}">${roleText}</span>
             </div>
-            <span class="user-dropdown-arrow">▾</span>
+            <span class="user-dropdown-arrow">${svgIcon('chevron-down')}</span>
           </button>
-          <div class="user-dropdown-menu" id="user-dropdown-menu" style="display:none;">
+          <div class="user-dropdown-menu" id="user-dropdown-menu" role="menu">
             <div class="user-menu-header">
-              <b>${escapeHtml(user.name)}</b>
+              <strong>${escapeHtml(user.name)}</strong>
               <small>@${escapeHtml(user.username)} · ${roleText}</small>
             </div>
-            ${isAdm ? `<button class="user-menu-item" id="menu-item-stats">📊 Quản lý thống kê lớp</button>` : ''}
-            <button class="user-menu-item logout-item" id="menu-item-logout">🚪 Đăng xuất</button>
+            ${isAdm ? `<button type="button" class="user-menu-item" id="menu-item-stats" role="menuitem">${svgIcon('chart-bar')} Quản lý thống kê lớp</button>` : ''}
+            <button type="button" class="user-menu-item logout-item" id="menu-item-logout" role="menuitem">${svgIcon('log-out')} Đăng xuất</button>
           </div>
         </div>
       `;
-      if (publicCount) topRight.prepend(publicCount);
+      if (publicCount && topRight.prepend) topRight.prepend(publicCount);
+      const userWrap = document.getElementById('user-dropdown-container');
+      if (themeBtn && userWrap && topRight.insertBefore) topRight.insertBefore(themeBtn, userWrap);
 
       const btnProfile = document.getElementById('btn-user-profile');
       const menu = document.getElementById('user-dropdown-menu');
@@ -885,23 +894,28 @@
       if (btnProfile && menu) {
         btnProfile.onclick = (e) => {
           e.stopPropagation();
-          const isShown = menu.style.display === 'block';
-          menu.style.display = isShown ? 'none' : 'block';
+          const isOpen = menu.classList.toggle('open');
+          btnProfile.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         };
+      }
 
-        const onDocClick = (e) => {
-          if (!e.target.closest('#user-dropdown-container')) {
-            if (menu) menu.style.display = 'none';
+      if (typeof window !== 'undefined' && !window.__topbarUserClickBound) {
+        window.__topbarUserClickBound = true;
+        document.addEventListener('click', (e) => {
+          if (!e.target || !e.target.closest || !e.target.closest('#user-dropdown-container')) {
+            const openMenu = document.getElementById('user-dropdown-menu');
+            const profileBtn = document.getElementById('btn-user-profile');
+            if (openMenu) openMenu.classList.remove('open');
+            if (profileBtn) profileBtn.setAttribute('aria-expanded', 'false');
           }
-        };
-        document.removeEventListener('click', onDocClick);
-        document.addEventListener('click', onDocClick);
+        });
       }
 
       const itemStats = document.getElementById('menu-item-stats');
       if (itemStats) {
         itemStats.onclick = () => {
-          if (menu) menu.style.display = 'none';
+          if (menu) menu.classList.remove('open');
+          if (btnProfile) btnProfile.setAttribute('aria-expanded', 'false');
           if (typeof window !== 'undefined' && window.location) window.location.hash = '#stats';
           this.renderStatsView();
         };
@@ -910,7 +924,8 @@
       const itemLogout = document.getElementById('menu-item-logout');
       if (itemLogout) {
         itemLogout.onclick = () => {
-          if (menu) menu.style.display = 'none';
+          if (menu) menu.classList.remove('open');
+          if (btnProfile) btnProfile.setAttribute('aria-expanded', 'false');
           this.logout();
         };
       }
@@ -922,6 +937,13 @@
         canClose = false;
       }
 
+      const tab = initialTab === 'register' ? 'register' : 'login';
+
+      if (this._onModalKeydown) {
+        document.removeEventListener('keydown', this._onModalKeydown);
+        this._onModalKeydown = null;
+      }
+
       let modalRoot = document.getElementById('modal-root');
       if (!modalRoot) {
         modalRoot = document.createElement('div');
@@ -931,25 +953,25 @@
 
       modalRoot.innerHTML = `
         <div class="auth-modal-overlay" id="auth-modal-overlay">
-          <div class="auth-modal-card">
+          <div class="auth-modal-card" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
             <div class="auth-modal-header">
               <div class="auth-brand">
-                <span class="auth-brand-mark">✦</span>
+                <span class="auth-brand-mark">${svgIcon('book-2')}</span>
                 <div>
-                  <h3>TÀI KHOẢN HỌC TẬP</h3>
+                  <h3 id="auth-modal-title">TÀI KHOẢN HỌC TẬP</h3>
                   <small>Đăng nhập hoặc đăng ký tài khoản cá nhân</small>
                 </div>
               </div>
-              ${canClose ? `<button class="auth-close-btn" id="btn-close-auth" title="Đóng">&times;</button>` : ''}
+              ${canClose ? `<button type="button" class="auth-close-btn" id="btn-close-auth" aria-label="Đóng" title="Đóng">${svgIcon('x')}</button>` : ''}
             </div>
 
-            <div class="auth-tabs">
-              <button class="auth-tab ${initialTab === 'login' ? 'active' : ''}" data-tab="login">Đăng nhập</button>
-              <button class="auth-tab ${initialTab === 'register' ? 'active' : ''}" data-tab="register">Tạo tài khoản mới</button>
+            <div class="auth-tabs" role="tablist">
+              <button type="button" role="tab" aria-selected="${tab === 'login' ? 'true' : 'false'}" class="auth-tab ${tab === 'login' ? 'active' : ''}" data-tab="login">Đăng nhập</button>
+              <button type="button" role="tab" aria-selected="${tab === 'register' ? 'true' : 'false'}" class="auth-tab ${tab === 'register' ? 'active' : ''}" data-tab="register">Tạo tài khoản mới</button>
             </div>
 
             <!-- Tab Đăng nhập -->
-            <div class="auth-tab-content ${initialTab === 'login' ? 'active' : ''}" id="tab-login">
+            <div class="auth-tab-content ${tab === 'login' ? 'active' : ''}" id="tab-login" role="tabpanel"${tab === 'login' ? '' : ' hidden'}>
               <form id="form-auth-login" class="auth-form">
                 <div class="form-group">
                   <label for="login-username">Tên đăng nhập</label>
@@ -959,13 +981,13 @@
                   <label for="login-password">Mật khẩu</label>
                   <input type="password" id="login-password" placeholder="Nhập mật khẩu" required autocomplete="current-password">
                 </div>
-                <div class="auth-error-msg" id="login-error-msg"></div>
-                <button type="submit" class="primary auth-submit-btn">Đăng nhập vào hệ thống ➔</button>
+                <div class="auth-error-msg" id="login-error-msg" role="alert"></div>
+                <button type="submit" class="primary auth-submit-btn">Đăng nhập vào hệ thống ${svgIcon('arrow-right')}</button>
               </form>
             </div>
 
             <!-- Tab Đăng ký -->
-            <div class="auth-tab-content ${initialTab === 'register' ? 'active' : ''}" id="tab-register">
+            <div class="auth-tab-content ${tab === 'register' ? 'active' : ''}" id="tab-register" role="tabpanel"${tab === 'register' ? '' : ' hidden'}>
               <form id="form-auth-register" class="auth-form">
                 <div class="form-group">
                   <label for="reg-name">Họ và tên của bạn</label>
@@ -984,9 +1006,8 @@
                   <input type="password" id="reg-confirm-password" placeholder="Nhập lại mật khẩu phía trên" required>
                 </div>
 
-
-                <div class="auth-error-msg" id="reg-error-msg"></div>
-                <button type="submit" class="primary auth-submit-btn">Tạo tài khoản và bắt đầu học ➔</button>
+                <div class="auth-error-msg" id="reg-error-msg" role="alert"></div>
+                <button type="submit" class="primary auth-submit-btn">Tạo tài khoản học sinh mới ${svgIcon('arrow-right')}</button>
               </form>
             </div>
           </div>
@@ -1002,17 +1023,26 @@
             if (e.target === overlay) this.closeModal();
           };
         }
+        this._onModalKeydown = (e) => {
+          if (e.key === 'Escape') this.closeModal();
+        };
+        document.addEventListener('keydown', this._onModalKeydown);
       }
-
 
       // Chuyển tab
       const tabBtns = modalRoot.querySelectorAll('.auth-tab');
       tabBtns.forEach(btn => {
         btn.onclick = () => {
           const target = btn.dataset.tab;
-          tabBtns.forEach(b => b.classList.toggle('active', b.dataset.tab === target));
+          tabBtns.forEach(b => {
+            const isActive = b.dataset.tab === target;
+            b.classList.toggle('active', isActive);
+            b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          });
           modalRoot.querySelectorAll('.auth-tab-content').forEach(c => {
-            c.classList.toggle('active', c.id === 'tab-' + target);
+            const isTarget = c.id === 'tab-' + target;
+            c.classList.toggle('active', isTarget);
+            c.hidden = !isTarget;
           });
         };
       });
@@ -1050,7 +1080,201 @@
       }
     },
 
+    openAddStudentModal() {
+      if (this._onModalKeydown) {
+        document.removeEventListener('keydown', this._onModalKeydown);
+        this._onModalKeydown = null;
+      }
+
+      let modalRoot = document.getElementById('modal-root');
+      if (!modalRoot) {
+        modalRoot = document.createElement('div');
+        modalRoot.id = 'modal-root';
+        document.body.appendChild(modalRoot);
+      }
+
+      modalRoot.innerHTML = `
+        <div class="auth-modal-overlay" id="admin-add-student-overlay">
+          <div class="auth-modal-card" role="dialog" aria-modal="true" aria-labelledby="add-student-modal-title">
+            <div class="auth-modal-header">
+              <div class="auth-brand">
+                <span class="auth-brand-mark">${svgIcon('plus')}</span>
+                <div>
+                  <h3 id="add-student-modal-title">Thêm học sinh mới</h3>
+                  <small>Tạo tài khoản học sinh và đồng bộ lên Cloud DB</small>
+                </div>
+              </div>
+              <button type="button" class="auth-close-btn" id="btn-close-add-student" aria-label="Đóng" title="Đóng">${svgIcon('x')}</button>
+            </div>
+            <div class="auth-tab-content">
+              <form id="form-admin-add-student" class="auth-form">
+                <div class="form-group">
+                  <label for="add-student-name">Họ và tên học sinh</label>
+                  <input type="text" id="add-student-name" placeholder="Ví dụ: Nguyễn Minh Anh" required>
+                </div>
+                <div class="form-group">
+                  <label for="add-student-username">Tên đăng nhập (viết liền, không dấu)</label>
+                  <input type="text" id="add-student-username" placeholder="Ví dụ: minhanh10a" required>
+                </div>
+                <div class="form-group">
+                  <label for="add-student-password">Mật khẩu (ít nhất 3 ký tự)</label>
+                  <input type="password" id="add-student-password" placeholder="Nhập mật khẩu khởi tạo" required>
+                </div>
+                <div class="auth-error-msg" id="add-student-error" role="alert"></div>
+                <div class="exam-modal-actions">
+                  <button type="button" class="secondary" id="btn-cancel-add-student">Hủy</button>
+                  <button type="submit" class="primary">${svgIcon('plus')} Tạo tài khoản</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+
+      const overlay = document.getElementById('admin-add-student-overlay');
+      const closeBtn = document.getElementById('btn-close-add-student');
+      const cancelBtn = document.getElementById('btn-cancel-add-student');
+      if (closeBtn) closeBtn.onclick = () => this.closeModal();
+      if (cancelBtn) cancelBtn.onclick = () => this.closeModal();
+      if (overlay) {
+        overlay.onclick = (e) => {
+          if (e.target === overlay) this.closeModal();
+        };
+      }
+      this._onModalKeydown = (e) => {
+        if (e.key === 'Escape') this.closeModal();
+      };
+      document.addEventListener('keydown', this._onModalKeydown);
+
+      const nameInput = document.getElementById('add-student-name');
+      const userInput = document.getElementById('add-student-username');
+      let manualUsername = false;
+      if (userInput) {
+        userInput.oninput = () => { manualUsername = true; };
+      }
+      if (nameInput && userInput) {
+        nameInput.oninput = () => {
+          if (!manualUsername) {
+            userInput.value = nameInput.value.trim().toLowerCase()
+              .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+              .replace(/đ/g, 'd').replace(/[^a-z0-9]/g, '');
+          }
+        };
+        nameInput.focus();
+      }
+
+      const form = document.getElementById('form-admin-add-student');
+      if (form) {
+        form.onsubmit = (e) => {
+          e.preventDefault();
+          const name = (document.getElementById('add-student-name')?.value || '').trim();
+          const username = (document.getElementById('add-student-username')?.value || '').trim();
+          const password = (document.getElementById('add-student-password')?.value || '').trim();
+          const errEl = document.getElementById('add-student-error');
+
+          const adminUser = this.getCurrentUser();
+          const res = this.register(name, username, password, password, false);
+          if (!res.success) {
+            if (errEl) errEl.textContent = res.message;
+            return;
+          }
+          if (adminUser) this.setCurrentUser(adminUser);
+          this.closeModal();
+          this.renderStatsView(res.user.id);
+        };
+      }
+    },
+
+    openResetPasswordModal(studentId, studentName, studentUsername) {
+      if (this._onModalKeydown) {
+        document.removeEventListener('keydown', this._onModalKeydown);
+        this._onModalKeydown = null;
+      }
+
+      let modalRoot = document.getElementById('modal-root');
+      if (!modalRoot) {
+        modalRoot = document.createElement('div');
+        modalRoot.id = 'modal-root';
+        document.body.appendChild(modalRoot);
+      }
+
+      modalRoot.innerHTML = `
+        <div class="auth-modal-overlay" id="admin-reset-pass-overlay">
+          <div class="auth-modal-card" role="dialog" aria-modal="true" aria-labelledby="reset-pass-modal-title">
+            <div class="auth-modal-header">
+              <div class="auth-brand">
+                <span class="auth-brand-mark">${svgIcon('lock')}</span>
+                <div>
+                  <h3 id="reset-pass-modal-title">Đổi mật khẩu học sinh</h3>
+                  <small>${escapeHtml(studentName)} (@${escapeHtml(studentUsername)})</small>
+                </div>
+              </div>
+              <button type="button" class="auth-close-btn" id="btn-close-reset-pass" aria-label="Đóng" title="Đóng">${svgIcon('x')}</button>
+            </div>
+            <div class="auth-tab-content">
+              <form id="form-admin-reset-pass" class="auth-form">
+                <div class="form-group">
+                  <label for="reset-student-password">Mật khẩu mới (ít nhất 3 ký tự)</label>
+                  <input type="password" id="reset-student-password" placeholder="Nhập mật khẩu mới" required>
+                </div>
+                <div class="auth-error-msg" id="reset-pass-error" role="alert"></div>
+                <div class="exam-modal-actions">
+                  <button type="button" class="secondary" id="btn-cancel-reset-pass">Hủy</button>
+                  <button type="submit" class="primary">${svgIcon('check')} Lưu mật khẩu</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+
+      const overlay = document.getElementById('admin-reset-pass-overlay');
+      const closeBtn = document.getElementById('btn-close-reset-pass');
+      const cancelBtn = document.getElementById('btn-cancel-reset-pass');
+      if (closeBtn) closeBtn.onclick = () => this.closeModal();
+      if (cancelBtn) cancelBtn.onclick = () => this.closeModal();
+      if (overlay) {
+        overlay.onclick = (e) => {
+          if (e.target === overlay) this.closeModal();
+        };
+      }
+      this._onModalKeydown = (e) => {
+        if (e.key === 'Escape') this.closeModal();
+      };
+      document.addEventListener('keydown', this._onModalKeydown);
+
+      const passInput = document.getElementById('reset-student-password');
+      if (passInput) passInput.focus();
+
+      const form = document.getElementById('form-admin-reset-pass');
+      if (form) {
+        form.onsubmit = (e) => {
+          e.preventDefault();
+          const newPass = (document.getElementById('reset-student-password')?.value || '').trim();
+          const errEl = document.getElementById('reset-pass-error');
+          if (newPass.length < 3) {
+            if (errEl) errEl.textContent = 'Mật khẩu phải có ít nhất 3 ký tự.';
+            return;
+          }
+          const users = this.getLocalUsers();
+          const target = users.find(x => x.id === studentId);
+          if (!target) {
+            if (errEl) errEl.textContent = 'Không tìm thấy tài khoản học sinh.';
+            return;
+          }
+          target.password = newPass;
+          this.saveLocalUsers(users);
+          CloudDB.pushUser(target);
+          this.closeModal();
+        };
+      }
+    },
+
     closeModal() {
+      if (this._onModalKeydown) {
+        document.removeEventListener('keydown', this._onModalKeydown);
+        this._onModalKeydown = null;
+      }
       const modalRoot = document.getElementById('modal-root');
       if (modalRoot) modalRoot.innerHTML = '';
     },
@@ -1073,15 +1297,12 @@
       appEl.innerHTML = `
         <div class="content stats-page">
           <div class="page-heading">
-            <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
-              <div>
-                <span class="eyebrow" style="background:#fef3c7;color:#b45309;border:none;">KHU VỰC QUẢN TRỊ VIÊN</span>
-                <h1>📊 Thống kê lớp học & Quản lý điểm số</h1>
-                <p>Đang tải và đồng bộ dữ liệu thời gian thực từ Cloud Database...</p>
-              </div>
+            <div>
+              <h1>${svgIcon('chart-bar')} Thống kê lớp học & Quản lý điểm số</h1>
+              <p>Đang tải và đồng bộ dữ liệu thời gian thực từ Cloud Database...</p>
             </div>
           </div>
-          <div style="text-align:center;padding:40px;"><span style="font-size:24px;">⏳ Đang đồng bộ dữ liệu lớp học...</span></div>
+          <div class="leaderboard-loading">${svgIcon('clock')} Đang đồng bộ dữ liệu lớp học…</div>
         </div>
       `;
 
@@ -1140,7 +1361,8 @@
         selectedUser = students[0];
       }
 
-      let studentResults = this.getUserResults(selectedUser ? selectedUser.id : null);
+      const allSelectedUserResults = this.getUserResults(selectedUser ? selectedUser.id : null);
+      let studentResults = allSelectedUserResults;
       if (filterSubject) {
         studentResults = studentResults.filter(r => r.subject === filterSubject);
       }
@@ -1148,55 +1370,106 @@
       // Xác định badge trạng thái Cloud DB trung thực
       let cloudBadgeHtml = '';
       if (CloudDB.engine === 'firebase' && CloudDB.status === 'online') {
-        cloudBadgeHtml = `<span class="cloud-sync-badge firebase" style="background:#fff7ed;color:#ea580c;border:1px solid #fed7aa;" title="Đã kết nối và đồng bộ thời gian thực với Google Firebase Realtime Database">🔥 Firebase: Trực tuyến</span>`;
+        cloudBadgeHtml = `<span class="cloud-sync-badge" title="Đã kết nối và đồng bộ thời gian thực với Google Firebase Realtime Database">${svgIcon('check')} Firebase: Trực tuyến</span>`;
       } else if (CloudDB.status === 'online') {
-        cloudBadgeHtml = `<span class="cloud-sync-badge" title="Đã kết nối và đồng bộ Cloud Database thành công">🟢 Cloud DB: Đã kết nối</span>`;
+        cloudBadgeHtml = `<span class="cloud-sync-badge" title="Đã kết nối và đồng bộ Cloud Database thành công">${svgIcon('check')} Cloud DB: Đã kết nối</span>`;
       } else if (CloudDB.status === 'limited') {
-        cloudBadgeHtml = `<span class="cloud-sync-badge warning" title="API công cộng đạt hạn ngạch 50 lượt/ngày. Dữ liệu đang được lưu trữ an toàn trong trình duyệt.">⚠️ Cloud DB: Lưu trữ Cục bộ (Hết hạn mức API ngày)</span>`;
+        cloudBadgeHtml = `<span class="cloud-sync-badge warning" title="API công cộng đạt hạn ngạch 50 lượt/ngày. Dữ liệu đang được lưu trữ an toàn trong trình duyệt.">${svgIcon('alert-circle')} Cloud DB: Lưu trữ cục bộ</span>`;
       } else {
-        cloudBadgeHtml = `<span class="cloud-sync-badge warning" title="Không thể kết nối máy chủ Cloud. Hệ thống tự động lưu trữ an toàn trong máy.">⚠️ Cloud DB: Chế độ Cục bộ (Offline)</span>`;
+        cloudBadgeHtml = `<span class="cloud-sync-badge warning" title="Không thể kết nối máy chủ Cloud. Hệ thống tự động lưu trữ an toàn trong máy.">${svgIcon('alert-circle')} Cloud DB: Chế độ cục bộ</span>`;
       }
+
+      const initialQuery = String(searchQuery || '').trim().toLowerCase();
+      let initialVisibleCount = 0;
+      const studentRowsHtml = displayAccounts.map(u => {
+        const searchKey = `${u.name || ''} ${u.username || ''}`.toLowerCase();
+        const isMatch = !initialQuery || searchKey.includes(initialQuery);
+        if (isMatch) initialVisibleCount++;
+
+        const uResults = this.getUserResults(u.id);
+        const isSel = selectedUser && selectedUser.id === u.id;
+        const isCur = u.id === currentUser.id;
+        const isAdm = this.isAdmin(u);
+        const roleLabel = isAdm ? 'Quản trị viên' : 'Học sinh';
+
+        let uPts = 0;
+        let uMax = 0;
+        let best = 0;
+        uResults.forEach(r => {
+          const p = r.points || 0;
+          uPts += p;
+          if (p > best) best = p;
+          uMax = Math.max(uMax, r.maxPoints || 7);
+        });
+        const uAvg = uResults.length > 0 ? (uPts / uResults.length).toFixed(2).replace('.', ',') : '—';
+        const lastDate = uResults.length > 0 ? formatDate(uResults[0].date) : 'Chưa thi';
+        const uInit = (u.name || u.username).trim().charAt(0).toUpperCase();
+
+        return `
+          <tr class="${isSel ? 'row-selected' : ''}" data-search="${escapeHtml(searchKey)}"${isMatch ? '' : ' hidden'}>
+            <td>
+              <div class="table-user-cell">
+                <span class="avatar-circle small ${isAdm ? 'avatar-teacher' : ''}">${uInit}</span>
+                <div>
+                  <strong>${escapeHtml(u.name)}</strong>
+                  ${isCur ? `<span class="badge-cur-tag">Bạn</span>` : ''}
+                  <small>@${escapeHtml(u.username)}</small>
+                </div>
+              </div>
+            </td>
+            <td><span class="role-badge ${isAdm ? 'admin' : 'student'}">${roleLabel}</span></td>
+            <td><b>${uResults.length}</b> / ${(typeof exams !== "undefined" && exams.length) ? exams.length : 39} đề</td>
+            <td><strong class="score-text-val">${uAvg}${uResults.length > 0 ? ' đ' : ''}</strong></td>
+            <td>${uResults.length > 0 ? `<span class="best-score-badge">${best.toLocaleString('vi-VN')} đ</span>` : '—'}</td>
+            <td><small>${lastDate}</small></td>
+            <td style="text-align:right;white-space:nowrap;">
+              ${!isAdm ? `
+                <button type="button" class="secondary btn-sm btn-edit-student-pass" data-student-id="${u.id}" data-student-name="${escapeHtml(u.name)}" data-student-user="${escapeHtml(u.username)}" title="Đổi mật khẩu cho học sinh này">
+                  ${svgIcon('lock')} Đổi MK
+                </button>
+              ` : ''}
+              <button type="button" class="primary btn-sm btn-view-student" data-student-id="${u.id}">
+                ${isSel ? `Đang xem ${svgIcon('chevron-down')}` : `Xem chi tiết ${svgIcon('arrow-right')}`}
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
 
       appEl.innerHTML = `
         <div class="content stats-page">
           <div class="page-heading">
-            <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
-              <div>
-                <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
-                  <span class="eyebrow" style="background:#fef3c7;color:#b45309;border:none;">KHU VỰC QUẢN TRỊ VIÊN</span>
-                  ${cloudBadgeHtml}
-                </div>
-                <h1>📊 Thống kê lớp học & Quản lý điểm số</h1>
-                <p>Theo dõi trực tuyến tiến độ, kết quả thi và đáp án chi tiết của tất cả học sinh đã lưu trên hệ thống.</p>
-              </div>
-              <div class="stats-top-actions" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-                <button class="secondary small" id="btn-stats-add-user" style="font-weight:700;">➕ Thêm học sinh</button>
-                <button class="secondary small" id="btn-stats-config-firebase" style="font-weight:700;background:#fff7ed;color:#c2410c;border:1px solid #fed7aa;">🔥 Cấu hình Firebase</button>
-                <button class="secondary small" id="btn-stats-refresh-cloud">🔄 Làm mới từ Cloud DB</button>
-                <button class="secondary small" id="btn-stats-export-json">📥 Xuất file JSON</button>
-                <button class="secondary small" id="btn-stats-import-json">📤 Nạp file JSON</button>
-                <input type="file" id="input-stats-import-file" accept=".json" style="display:none;">
-              </div>
+            <div>
+              <h1>${svgIcon('chart-bar')} Thống kê lớp học & Quản lý điểm số</h1>
+              <p>Theo dõi trực tuyến tiến độ, kết quả thi và đáp án chi tiết của tất cả học sinh. ${cloudBadgeHtml}</p>
+            </div>
+            <div class="stats-top-actions">
+              <button type="button" class="primary btn-sm" id="btn-stats-add-user">${svgIcon('plus')} Thêm học sinh</button>
+              <button type="button" class="secondary btn-sm" id="btn-stats-config-firebase">${svgIcon('settings')} Cấu hình Firebase</button>
+              <button type="button" class="secondary btn-sm" id="btn-stats-refresh-cloud">${svgIcon('refresh')} Làm mới</button>
+              <button type="button" class="secondary btn-sm" id="btn-stats-export-json">${svgIcon('download')} Xuất JSON</button>
+              <button type="button" class="secondary btn-sm" id="btn-stats-import-json">${svgIcon('upload')} Nạp JSON</button>
+              <input type="file" id="input-stats-import-file" accept=".json" style="display:none;">
             </div>
           </div>
 
           <!-- 4 Khối tổng quan -->
           <section class="stats stats-grid-4">
             <div class="stat">
-              <span class="stat-icon purple">👥</span>
-              <div><b>${String(totalStudents).padStart(2, '0')}</b><small>Tài khoản học sinh</small></div>
+              <small>Tài khoản học sinh</small>
+              <b>${String(totalStudents).padStart(2, '0')}</b>
             </div>
             <div class="stat">
-              <span class="stat-icon orange">📝</span>
-              <div><b>${String(totalAttempts).padStart(2, '0')}</b><small>Lượt thi đã hoàn thành</small></div>
+              <small>Lượt thi đã hoàn thành</small>
+              <b>${String(totalAttempts).padStart(2, '0')}</b>
             </div>
             <div class="stat">
-              <span class="stat-icon green">🎯</span>
-              <div><b>${avgScore} đ</b><small>Điểm trung bình toàn lớp</small></div>
+              <small>Điểm trung bình toàn lớp</small>
+              <b>${avgScore} đ</b>
             </div>
             <div class="stat">
-              <span class="stat-icon blue">📋</span>
-              <div><b>${(typeof exams !== "undefined" && exams.length) ? exams.length : 0}</b><small>Bộ đề luyện tập</small></div>
+              <small>Bộ đề luyện tập</small>
+              <b>${(typeof exams !== "undefined" && exams.length) ? exams.length : 0}</b>
             </div>
           </section>
 
@@ -1207,10 +1480,10 @@
             <div class="stats-box-header">
               <div>
                 <h3>Danh sách học sinh & Bảng điểm lớp học</h3>
-                <small>Bấm "Xem chi tiết" của bất kì học sinh nào để xem lịch sử làm bài và từng câu đúng/sai</small>
+                <small id="stats-visible-count">Đang hiển thị ${initialVisibleCount} / ${displayAccounts.length} tài khoản · Chọn "Xem chi tiết" để xem từng bài làm</small>
               </div>
               <div class="stats-search-wrap">
-                <input type="text" id="stats-search-input" placeholder="🔍 Tìm theo tên hoặc username..." value="${escapeHtml(searchQuery)}">
+                <input type="search" id="stats-search-input" placeholder="Tìm theo tên hoặc username..." aria-label="Tìm học sinh theo tên hoặc username" value="${escapeHtml(searchQuery)}">
               </div>
             </div>
 
@@ -1227,63 +1500,8 @@
                     <th style="text-align:right;">Thao tác</th>
                   </tr>
                 </thead>
-                <tbody>
-                  ${displayAccounts
-                    .filter(u => {
-                      if (!searchQuery) return true;
-                      const q = searchQuery.toLowerCase();
-                      return u.name.toLowerCase().includes(q) || u.username.toLowerCase().includes(q);
-                    })
-                    .map(u => {
-                      const uResults = this.getUserResults(u.id);
-                      const isSel = selectedUser && selectedUser.id === u.id;
-                      const isCur = u.id === currentUser.id;
-                      const isAdm = this.isAdmin(u);
-                      const roleLabel = isAdm ? 'Quản trị viên' : 'Học sinh';
-
-                      let uPts = 0;
-                      let uMax = 0;
-                      let best = 0;
-                      uResults.forEach(r => {
-                        const p = r.points || 0;
-                        uPts += p;
-                        if (p > best) best = p;
-                        uMax = Math.max(uMax, r.maxPoints || 7);
-                      });
-                      const uAvg = uResults.length > 0 ? (uPts / uResults.length).toFixed(2).replace('.', ',') : '—';
-                      const lastDate = uResults.length > 0 ? formatDate(uResults[0].date) : 'Chưa thi';
-                      const uInit = (u.name || u.username).trim().charAt(0).toUpperCase();
-
-                      return `
-                        <tr class="${isSel ? 'row-selected' : ''}">
-                          <td>
-                            <div class="table-user-cell">
-                              <span class="avatar-circle small ${isAdm ? 'avatar-teacher' : ''}">${uInit}</span>
-                              <div>
-                                <strong>${escapeHtml(u.name)}</strong>
-                                ${isCur ? `<span class="badge-cur-tag">Bạn</span>` : ''}
-                                <small>@${escapeHtml(u.username)}</small>
-                              </div>
-                            </div>
-                          </td>
-                          <td><span class="role-badge ${isAdm ? 'admin' : 'student'}">${roleLabel}</span></td>
-                          <td><b>${uResults.length}</b> / ${(typeof exams !== "undefined" && exams.length) ? exams.length : 39} đề</td>
-                          <td><strong class="score-text-val">${uAvg}${uResults.length > 0 ? ' đ' : ''}</strong></td>
-                          <td>${uResults.length > 0 ? `<span class="best-score-badge">🏅 ${best.toLocaleString('vi-VN')} đ</span>` : '—'}</td>
-                          <td><small>${lastDate}</small></td>
-                          <td style="text-align:right;white-space:nowrap;">
-                            ${!isAdm ? `
-                              <button class="secondary small btn-edit-student-pass" data-student-id="${u.id}" data-student-name="${escapeHtml(u.name)}" data-student-user="${escapeHtml(u.username)}" style="margin-right:6px;" title="Đổi mật khẩu cho học sinh này">
-                                🔑 Đổi MK
-                              </button>
-                            ` : ''}
-                            <button class="primary small btn-view-student" data-student-id="${u.id}">
-                              ${isSel ? 'Đang xem ▼' : 'Xem chi tiết ➔'}
-                            </button>
-                          </td>
-                        </tr>
-                      `;
-                    }).join('')}
+                <tbody id="stats-student-tbody">
+                  ${studentRowsHtml}
                 </tbody>
               </table>
             </div>
@@ -1294,17 +1512,17 @@
             <section class="student-drilldown-box">
               <div class="drilldown-header">
                 <div>
-                  <span class="eyebrow" style="background:#e0e7ff;color:#3730a3;border:none;">LỊCH SỬ CHI TIẾT CỦA HỌC SINH</span>
                   <h2>${escapeHtml(selectedUser.name)} (@${escapeHtml(selectedUser.username)})</h2>
                   <p>Tổng cộng <b>${studentResults.length}</b> lượt thi đã được đồng bộ lên cơ sở dữ liệu.</p>
                 </div>
                 <div class="drilldown-filter-tabs">
-                  <button class="filter ${!filterSubject ? 'active' : ''}" data-filter-sub="">Tất cả môn (${this.getUserResults(selectedUser.id).length})</button>
-                  <button class="filter ${filterSubject === 'math' ? 'active' : ''}" data-filter-sub="math">Toán (${this.getUserResults(selectedUser.id).filter(r => r.subject === 'math').length})</button>
-                  <button class="filter ${filterSubject === 'physics' ? 'active' : ''}" data-filter-sub="physics">Vật lí (${this.getUserResults(selectedUser.id).filter(r => r.subject === 'physics').length})</button>
-                  <button class="filter ${filterSubject === 'agriculture' ? 'active' : ''}" data-filter-sub="agriculture">Công nghệ NN (${this.getUserResults(selectedUser.id).filter(r => r.subject === 'agriculture').length})</button>
-                  <button class="filter ${filterSubject === 'english' ? 'active' : ''}" data-filter-sub="english">Tiếng Anh (${this.getUserResults(selectedUser.id).filter(r => r.subject === 'english').length})</button>
-                  <button class="filter ${filterSubject === 'chemistry' ? 'active' : ''}" data-filter-sub="chemistry">Hóa học (${this.getUserResults(selectedUser.id).filter(r => r.subject === 'chemistry').length})</button>
+                  <button type="button" class="filter ${!filterSubject ? 'active' : ''}" data-filter-sub="">Tất cả môn (${allSelectedUserResults.length})</button>
+                  <button type="button" class="filter ${filterSubject === 'math' ? 'active' : ''}" data-filter-sub="math">Toán (${allSelectedUserResults.filter(r => r.subject === 'math').length})</button>
+                  <button type="button" class="filter ${filterSubject === 'physics' ? 'active' : ''}" data-filter-sub="physics">Vật lý (${allSelectedUserResults.filter(r => r.subject === 'physics').length})</button>
+                  <button type="button" class="filter ${filterSubject === 'agriculture' ? 'active' : ''}" data-filter-sub="agriculture">Công nghệ NN (${allSelectedUserResults.filter(r => r.subject === 'agriculture').length})</button>
+                  <button type="button" class="filter ${filterSubject === 'english' ? 'active' : ''}" data-filter-sub="english">Tiếng Anh (${allSelectedUserResults.filter(r => r.subject === 'english').length})</button>
+                  <button type="button" class="filter ${filterSubject === 'chemistry' ? 'active' : ''}" data-filter-sub="chemistry">Hóa học (${allSelectedUserResults.filter(r => r.subject === 'chemistry').length})</button>
+                  <button type="button" class="filter ${filterSubject === 'history' ? 'active' : ''}" data-filter-sub="history">Lịch sử (${allSelectedUserResults.filter(r => r.subject === 'history').length})</button>
                 </div>
               </div>
 
@@ -1320,17 +1538,17 @@
                     return `
                       <div class="student-history-card">
                         <div class="shc-top">
-                          <span class="subject-pill" style="background:${sm.bg};color:${sm.color}">${sm.icon} ${sm.name}</span>
+                          <span class="subject-pill" data-subject="${escapeHtml(r.subject || 'physics')}">${escapeHtml(sm.name)}</span>
                           <span class="shc-date">${dateStr}</span>
                         </div>
                         <h4>${escapeHtml(r.title)}</h4>
                         <div class="shc-score-row">
                           <div class="shc-score-box ${isPerfect ? 'perfect' : ''}">
                             <span class="shc-score-num">${pts.toLocaleString('vi-VN', { maximumFractionDigits: 2 })} / ${maxP.toLocaleString('vi-VN', { maximumFractionDigits: 2 })}</span>
-                            <small>${r.correct}/${r.total} ý đúng · ${r.reason === 'time' ? 'Hết giờ' : 'Đã nộp'}${r.timeSpentText ? ` · ⏱ Làm trong: ${escapeHtml(r.timeSpentText)}` : (r.timeSpent ? ` · ⏱ Làm trong: ${Math.ceil(r.timeSpent / 60)} phút` : '')}</small>
+                            <small>${r.correct}/${r.total} ý đúng · ${r.reason === 'time' ? 'Hết giờ' : 'Đã nộp'}${r.timeSpentText ? ` · Làm trong: ${escapeHtml(r.timeSpentText)}` : (r.timeSpent ? ` · Làm trong: ${Math.ceil(r.timeSpent / 60)} phút` : '')}</small>
                           </div>
-                          <button class="primary small btn-review-result" data-result-idx="${rIdx}" data-student-id="${selectedUser.id}">
-                            Xem lại câu đúng/sai ➔
+                          <button type="button" class="primary btn-sm btn-review-result" data-result-idx="${rIdx}" data-student-id="${selectedUser.id}">
+                            Xem lại ${svgIcon('arrow-right')}
                           </button>
                         </div>
                       </div>
@@ -1338,8 +1556,8 @@
                   }).join('')}
                 </div>
               ` : `
-                <div class="notice" style="margin:20px 0;">
-                  <b>Học sinh này chưa làm bài thi nào ${filterSubject ? `cho môn đã chọn` : ''}.</b><br>
+                <div class="notice">
+                  <b>Học sinh này chưa làm bài thi nào ${filterSubject ? `cho môn đã chọn` : ''}.</b>
                   Khi học sinh hoàn thành bất kì đề thi nào, điểm và lời giải chi tiết sẽ tự động hiển thị tại đây.
                 </div>
               `}
@@ -1351,28 +1569,12 @@
       if (typeof setNav === 'function') setNav('stats');
       window.examPresence?.mountAdmin();
 
-      // Nút Thêm học sinh thủ công
+      let currentSearchQuery = searchQuery || '';
+
+      // Nút Thêm học sinh thủ công (Modal accessible)
       const btnAddUser = document.getElementById('btn-stats-add-user');
       if (btnAddUser) {
-        btnAddUser.onclick = () => {
-          const name = prompt('Nhập Họ và tên học sinh:', 'Thái Thành Công');
-          if (!name || !name.trim()) return;
-          const defaultUser = name.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9]/g, '');
-          const username = prompt('Nhập Tên đăng nhập (username):', defaultUser);
-          if (!username || !username.trim()) return;
-          const password = prompt('Nhập mật khẩu đăng nhập cho học sinh (ít nhất 3 ký tự):');
-          if (!password || !password.trim()) return;
-
-          const adminUser = this.getCurrentUser();
-          const res = this.register(name.trim(), username.trim(), password.trim(), password.trim(), false);
-          if (res.success) this.setCurrentUser(adminUser);
-          if (!res.success) {
-            alert(res.message);
-          } else {
-            alert(`✅ Đã tạo thành công tài khoản học sinh: ${res.user.name} (@${res.user.username})`);
-            this.renderStatsView(res.user.id);
-          }
-        };
+        btnAddUser.onclick = () => this.openAddStudentModal();
       }
 
       // Nút cấu hình Google Firebase Realtime Database
@@ -1381,14 +1583,13 @@
         btnCfgFb.onclick = () => {
           const curFb = CloudDB.getFirebaseUrl();
           const inp = prompt(
-            '🔥 CẤU HÌNH GOOGLE FIREBASE REALTIME DATABASE\n\n' +
-            'Nhập URL Firebase Realtime Database của bạn để đồng bộ thời gian thực xuyên suốt mọi trình duyệt và thiết bị (không giới hạn lượt gọi):\n\n' +
+            'CẤU HÌNH GOOGLE FIREBASE REALTIME DATABASE\n\n' +
+            'Nhập URL Firebase Realtime Database của bạn để đồng bộ thời gian thực:\n' +
             'Ví dụ: https://du-an-cua-ban-default-rtdb.asia-southeast1.firebasedatabase.app',
             curFb
           );
           if (inp !== null) {
             CloudDB.setFirebaseUrl(inp.trim());
-            alert('✅ Đã lưu cấu hình Firebase! Đang tiến hành kết nối và đồng bộ...');
             this.renderStatsView();
           }
         };
@@ -1398,7 +1599,7 @@
       const btnRefresh = document.getElementById('btn-stats-refresh-cloud');
       if (btnRefresh) {
         btnRefresh.onclick = () => {
-          this.renderStatsView(selectedUser ? selectedUser.id : null, filterSubject, searchQuery);
+          this.renderStatsView(selectedUser ? selectedUser.id : null, filterSubject, currentSearchQuery);
         };
       }
 
@@ -1459,7 +1660,7 @@
                 });
                 this.saveLocalResults(localR);
               }
-              alert(`✅ Đã nạp thành công: ${addedUsers} tài khoản mới, ${addedResults} bài làm thi!`);
+              alert(`Đã nạp thành công: ${addedUsers} tài khoản mới, ${addedResults} bài làm thi.`);
               this.renderStatsView();
             } catch (err) {
               alert('Lỗi đọc file JSON: ' + err.message);
@@ -1470,32 +1671,37 @@
         };
       }
 
-      // Nút đổi mật khẩu cho học sinh
+      // Nút đổi mật khẩu cho học sinh (Modal accessible + push CloudDB)
       appEl.querySelectorAll('.btn-edit-student-pass').forEach(btn => {
         btn.onclick = () => {
-          const sid = btn.dataset.studentId;
-          const sName = btn.dataset.studentName;
-          const sUser = btn.dataset.studentUser;
-          const newPass = prompt(`Nhập mật khẩu mới cho học sinh ${sName} (@${sUser}):`, '123');
-          if (newPass && newPass.trim().length >= 3) {
-            const users = this.getLocalUsers();
-            const target = users.find(x => x.id === sid);
-            if (target) {
-              target.password = newPass.trim();
-              this.saveLocalUsers(users);
-              alert(`✅ Đã cập nhật mật khẩu cho @${target.username} thành "${newPass.trim()}"!`);
-            }
-          } else if (newPass !== null) {
-            alert('Mật khẩu phải có ít nhất 3 kí tự.');
-          }
+          this.openResetPasswordModal(
+            btn.dataset.studentId,
+            btn.dataset.studentName,
+            btn.dataset.studentUser
+          );
         };
       });
 
-      // Tìm kiếm học sinh
+      // Tìm kiếm học sinh client-side (không gọi lại Firebase, không mất focus)
       const searchInput = document.getElementById('stats-search-input');
       if (searchInput) {
         searchInput.oninput = (e) => {
-          this.renderStatsView(selectedUser ? selectedUser.id : null, filterSubject, e.target.value);
+          currentSearchQuery = e.target.value || '';
+          const q = currentSearchQuery.trim().toLowerCase();
+          const tbody = document.getElementById('stats-student-tbody');
+          const countEl = document.getElementById('stats-visible-count');
+          if (!tbody) return;
+          let visible = 0;
+          const rows = tbody.querySelectorAll('tr');
+          rows.forEach(tr => {
+            const hay = tr.dataset.search || '';
+            const match = !q || hay.includes(q);
+            tr.hidden = !match;
+            if (match) visible++;
+          });
+          if (countEl) {
+            countEl.textContent = `Đang hiển thị ${visible} / ${rows.length} tài khoản · Chọn "Xem chi tiết" để xem từng bài làm`;
+          }
         };
       }
 
@@ -1503,7 +1709,7 @@
       appEl.querySelectorAll('.btn-view-student').forEach(btn => {
         btn.onclick = () => {
           const sid = btn.dataset.studentId;
-          this.renderStatsView(sid, filterSubject, searchQuery);
+          this.renderStatsView(sid, filterSubject, currentSearchQuery);
           const drill = document.querySelector('.student-drilldown-box');
           if (drill) drill.scrollIntoView({ behavior: 'smooth' });
         };
@@ -1513,7 +1719,7 @@
       appEl.querySelectorAll('[data-filter-sub]').forEach(btn => {
         btn.onclick = () => {
           const sub = btn.dataset.filterSub || null;
-          this.renderStatsView(selectedUser ? selectedUser.id : null, sub, searchQuery);
+          this.renderStatsView(selectedUser ? selectedUser.id : null, sub, currentSearchQuery);
         };
       });
 
@@ -1522,8 +1728,7 @@
         btn.onclick = () => {
           const rIdx = Number(btn.dataset.resultIdx);
           const targetUser = users.find(u => u.id === btn.dataset.studentId);
-          const results = this.getUserResults(targetUser ? targetUser.id : null);
-          const targetResult = results[rIdx];
+          const targetResult = studentResults[rIdx];
           if (targetResult) {
             this.renderStudentReview(targetResult, targetUser);
           }
@@ -1565,18 +1770,18 @@
         const correctLetter = ['A', 'B', 'C', 'D'][q[2]];
 
         reviewCards.push(`
-          <div class="review-item">
+          <div class="review-item ${isOk ? 'ok' : 'bad'}">
             <div class="review-item-header">
               <span class="review-part-tag">Phần I · Trắc nghiệm lựa chọn</span>
               <span class="review-item-number">Câu ${i + 1}</span>
             </div>
             <div class="review-q-text"><b>Câu ${i + 1}.</b> ${q[0]}</div>
             <div class="review-status-row">
-              ${isOk ? `<span class="badge-user-ans correct">✓ Học sinh chọn: <b>${userLetter}</b> (Chính xác)</span>` : userChoice === undefined ? `<span class="badge-user-ans unanswered">⚠️ Chưa chọn câu này (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">✗ Học sinh chọn: <b>${userLetter}</b></span>`}
-              <span class="badge-correct-ans">✓ Đáp án đúng: <b>${correctLetter}</b></span>
+              ${isOk ? `<span class="badge-user-ans correct">${svgIcon('check')} Học sinh chọn: <b>${userLetter}</b> (Chính xác)</span>` : userChoice === undefined ? `<span class="badge-user-ans unanswered">${svgIcon('alert-circle')} Chưa chọn câu này (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">${svgIcon('x')} Học sinh chọn: <b>${userLetter}</b></span>`}
+              <span class="badge-correct-ans">${svgIcon('check')} Đáp án đúng: <b>${correctLetter}</b></span>
             </div>
             <div class="solution-box theme-study">
-              <div class="solution-header">💡 HƯỚNG DẪN GIẢI:</div>
+              <div class="solution-header">HƯỚNG DẪN GIẢI</div>
               <div class="solution-body">${q[3] || 'Áp dụng kiến thức chuẩn SGK.'}</div>
             </div>
           </div>
@@ -1612,10 +1817,10 @@
                     const ok = isTfMatch(uAns, expAns);
                     return `
                       <tr>
-                        <td><b>${it[0]}</b><br><small style="color:#64748b;">${it[2] || ''}</small></td>
+                        <td><b>${it[0]}</b><br><small>${it[2] || ''}</small></td>
                         <td><span class="badge-tf-ans ${expAns ? 't' : 'f'}">${expAns ? 'Đúng' : 'Sai'}</span></td>
-                        <td><span class="badge-tf-ans ${uAns === true ? 't' : uAns === false ? 'f' : 'none'}">${uAns === true ? 'Đúng' : uAns === false ? 'Sai' : 'Chưa chọn'}</span></td>
-                        <td><span class="badge-eval ${ok ? 'ok' : 'fail'}">${ok ? '✓ Đúng (+điểm)' : '✗ Sai'}</span></td>
+                        <td><span class="badge-tf-ans ${uAns === true ? 't' : uAns === false ? 'f' : 'unanswered'}">${uAns === true ? 'Đúng' : uAns === false ? 'Sai' : 'Chưa chọn'}</span></td>
+                        <td><span class="badge-eval ${ok ? 'correct' : 'wrong'}">${ok ? 'Đúng (+điểm)' : 'Sai'}</span></td>
                       </tr>
                     `;
                   }).join('')}
@@ -1632,18 +1837,18 @@
         const ok = (typeof shortCorrect === 'function') ? shortCorrect(chosen, s.answer) : String(chosen).trim().replace(',', '.') === String(s.answer).trim().replace(',', '.');
 
         reviewCards.push(`
-          <div class="review-item">
+          <div class="review-item ${ok ? 'ok' : 'bad'}">
             <div class="review-item-header">
               <span class="review-part-tag">Phần III · Trả lời ngắn</span>
               <span class="review-item-number">Câu ${i + 1}</span>
             </div>
             <div class="review-q-text"><b>Câu ${i + 1}.</b> ${s.question || s.text}</div>
             <div class="review-status-row">
-              ${ok ? `<span class="badge-user-ans correct">✓ Học sinh điền: <b>${escapeHtml(chosen)}</b> (Chính xác)</span>` : chosen === undefined || String(chosen).trim() === '' ? `<span class="badge-user-ans unanswered">⚠️ Chưa điền đáp án (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">✗ Học sinh điền: <b>${escapeHtml(chosen)}</b></span>`}
-              <span class="badge-correct-ans">✓ Đáp án chuẩn: <b>${escapeHtml(s.answer)}</b></span>
+              ${ok ? `<span class="badge-user-ans correct">${svgIcon('check')} Học sinh điền: <b>${escapeHtml(chosen)}</b> (Chính xác)</span>` : chosen === undefined || String(chosen).trim() === '' ? `<span class="badge-user-ans unanswered">${svgIcon('alert-circle')} Chưa điền đáp án (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">${svgIcon('x')} Học sinh điền: <b>${escapeHtml(chosen)}</b></span>`}
+              <span class="badge-correct-ans">${svgIcon('check')} Đáp án chuẩn: <b>${escapeHtml(s.answer)}</b></span>
             </div>
             <div class="solution-box theme-study">
-              <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT:</div>
+              <div class="solution-header">HƯỚNG DẪN GIẢI CHI TIẾT</div>
               <div class="solution-body">${s.explanation || s.explain || 'Áp dụng công thức và tính toán theo chuẩn kiến thức.'}</div>
             </div>
           </div>
@@ -1661,17 +1866,17 @@
           reviewCards.push(`
             <div class="review-item">
               <div class="review-item-header">
-                <span class="review-part-tag" style="background:#fef3c7;color:#92400e;">Phần IV · Tự luận</span>
+                <span class="review-part-tag">Phần IV · Tự luận</span>
                 <span class="review-item-number">${escapeHtml(essay.title || `Câu ${i + 1}`)}</span>
               </div>
               <div class="review-q-text"><b>${escapeHtml(essay.title || `Câu ${i + 1}.`)}</b> ${essay.question}</div>
-              <div class="student-essay-box" style="margin:12px 0;padding:12px 14px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;">
-                <div style="font-size:13px;font-weight:600;color:#475569;margin-bottom:6px;">${mode === 'draft' ? '✎ C2 · Làm trên nháp — không chấm AI' : '📝 C1 · Bài làm đã nhập trên web:'}</div>
-                <div style="font-size:14px;color:#1e293b;white-space:pre-wrap;font-family:inherit;">${mode === 'draft' ? '<span style="color:#64748b;font-style:italic;">Học sinh chọn làm trên nháp; câu này không được gửi tới Gemini.</span>' : (userWork ? escapeHtml(userWork) : '<span style="color:#64748b;font-style:italic;">Chưa nhập bài làm.</span>')}</div>
+              <div class="student-essay-box">
+                <div class="solution-header">${mode === 'draft' ? 'Làm ra giấy (tự đối chiếu)' : 'Bài làm đã nhập để AI chấm'}</div>
+                <div style="white-space:pre-wrap;">${mode === 'draft' ? '<em>Học sinh chọn làm ra giấy; câu này không gửi chấm AI.</em>' : (userWork ? escapeHtml(userWork) : '<em>Chưa nhập bài làm.</em>')}</div>
               </div>
               ${aiGradeHtml}
               <div class="solution-box theme-study">
-                <div class="solution-header">💡 HƯỚNG DẪN CHẤM & LỜI GIẢI CHI TIẾT:</div>
+                <div class="solution-header">HƯỚNG DẪN CHẤM & LỜI GIẢI CHI TIẾT</div>
                 <div class="solution-body">${essay.solution || 'Áp dụng kiến thức chuẩn SGK.'}</div>
               </div>
             </div>
@@ -1679,23 +1884,35 @@
         });
       }
 
+      const breakdownPills = [];
+      if (Array.isArray(e.questions) && e.questions.length > 0) {
+        breakdownPills.push(`<span>Phần I <b>${pointText(score.mc)} / ${pointText(e.questions.length * ((e.mcUnit !== undefined) ? e.mcUnit : 0.25))}</b></span>`);
+      }
+      if (Array.isArray(e.tf) && e.tf.length > 0) {
+        breakdownPills.push(`<span>Phần II <b>${pointText(score.tf)} / ${pointText(e.tf.length)}</b></span>`);
+      }
+      if (Array.isArray(e.short) && e.short.length > 0) {
+        breakdownPills.push(`<span>Phần III <b>${pointText(score.short)} / ${pointText(e.short.length * ((e.shortUnit !== undefined) ? e.shortUnit : (e.subject === 'chemistry' ? 0.25 : 0.5)))}</b></span>`);
+      }
+      if (Array.isArray(e.essay) && e.essay.length > 0) {
+        breakdownPills.push(`<span>Phần IV <b>${e.essay.length} câu tự luận</b></span>`);
+      }
+
       appEl.innerHTML = `
         <div class="content">
           <div class="result-panel">
-            <div class="result-icon">📋</div>
-            <h2>Bài làm của: ${escapeHtml(sName)}</h2>
-            <p style="font-size:15px;color:#475569;margin-bottom:8px;">${escapeHtml(e.title)}</p>
+            <div class="result-icon">${svgIcon('list-check')}</div>
+            <h1>Bài làm của: ${escapeHtml(sName)}</h1>
+            <p>${escapeHtml(e.title)}</p>
             <div class="score">${pointText(score.points)} / ${pointText(score.max)} điểm</div>
-            <p>${score.correct}/${score.total} ý đúng · Nộp lúc: ${formatDate(r.date)}${r.timeSpentText ? ` · ⏱ Thời gian làm bài: <b>${escapeHtml(r.timeSpentText)}</b>` : (r.timeSpent ? ` · ⏱ Thời gian làm bài: <b>${Math.ceil(r.timeSpent / 60)} phút</b>` : '')}</p>
+            <p>${score.correct}/${score.total} ý đúng · Nộp lúc: ${formatDate(r.date)}${r.timeSpentText ? ` · Thời gian làm bài: <b>${escapeHtml(r.timeSpentText)}</b>` : (r.timeSpent ? ` · Thời gian làm bài: <b>${Math.ceil(r.timeSpent / 60)} phút</b>` : '')}</p>
             <div class="score-breakdown">
-              <span>Phần I <b>${pointText(score.mc)} / ${pointText(e.questions.length * ((e.mcUnit !== undefined) ? e.mcUnit : 0.25))}</b></span>
-              <span>Phần II <b>${pointText(score.tf)} / ${pointText(e.tf.length)}</b></span>
-              <span>Phần III <b>${pointText(score.short)} / ${pointText(e.short.length * ((e.shortUnit !== undefined) ? e.shortUnit : (e.subject === 'chemistry' ? 0.25 : 0.5)))}</b></span>
+              ${breakdownPills.join('')}
             </div>
-            <div style="margin-top:20px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-              <button class="primary" id="btn-return-stats">⬅ Quay lại Bảng thống kê</button>
-              ${e.id === 'toan-10-le-loi-102' && a.m7 === 2 ? '<button class="primary" id="btn-rescore-corrected-answer">✓ Đồng bộ điểm câu 8 đã sửa</button>' : ''}
-              ${(e.essay || []).some((_, i) => a['tlMode' + i] !== 'draft' && String(a['tl' + i] || '').trim() && a['tlGradeError' + i]) ? '<button class="primary" id="btn-regrade-essays">🔄 Chấm lại tự luận bị lỗi</button>' : ''}
+            <div class="review-actions">
+              <button type="button" class="primary" id="btn-return-stats">Quay lại Bảng thống kê</button>
+              ${e.id === 'toan-10-le-loi-102' && a.m7 === 2 ? `<button type="button" class="primary" id="btn-rescore-corrected-answer">${svgIcon('check')} Đồng bộ điểm câu 8 đã sửa</button>` : ''}
+              ${(e.essay || []).some((_, i) => a['tlMode' + i] !== 'draft' && String(a['tl' + i] || '').trim() && a['tlGradeError' + i]) ? `<button type="button" class="primary" id="btn-regrade-essays">${svgIcon('refresh')} Chấm lại tự luận bị lỗi</button>` : ''}
               <span id="regrade-status" role="status"></span>
             </div>
           </div>
@@ -1770,6 +1987,10 @@
       }
     }
   };
+
+  function svgIcon(name, cls = 'ui-icon') {
+    return `<span class="${cls} nav-icon-mask" style="--nav-icon:url('vendor/tabler/icons/${name}.svg')" aria-hidden="true"></span>`;
+  }
 
   function escapeHtml(str) {
     if (str === undefined || str === null) return '';
