@@ -1,0 +1,236 @@
+/* ==========================================================================
+   DESIGN TOKENS — Góc Học Nhóm Năng Động (Crisp Tactile Study Club)
+   Direction B · Light (Warm Crisp Ivory) & Dark (Deep Pine Charcoal)
+   Zero violet/purple · Minimum text 12px · WCAG AA contrast
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* --- Surfaces & Borders (Light Mode: Warm Crisp Ivory) --- */
+  --bg-canvas: #F6F7F4;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EEF1EC;
+  --bg-sidebar: #F0F3EE;
+  --border-default: #D7DDD5;
+  --border-strong: #B8C3B6;
+  --overlay-backdrop: rgba(22, 32, 27, 0.48);
+
+  /* --- Ink / Typography --- */
+  --ink-primary: #16201B;
+  --ink-secondary: #46544D;
+  --ink-muted: #5A6961;
+
+  /* --- Brand Accents (Forest Emerald + Warm Amber) --- */
+  --accent-primary: #1B7A56;
+  --accent-primary-hover: #156345;
+  --accent-primary-edge: #104D35;
+  --accent-primary-soft: #E6F4EE;
+  --accent-primary-on: #FFFFFF;
+
+  --accent-warm: #C7721A;
+  --accent-warm-hover: #A95D12;
+  --accent-warm-edge: #8C4C0D;
+  --accent-warm-soft: #FEF3E6;
+
+  /* --- Semantic States --- */
+  --state-success: #166534;
+  --state-success-bg: #E8F7EE;
+  --state-success-border: #A7DFBF;
+
+  --state-danger: #B91C1C;
+  --state-danger-hover: #991B1B;
+  --state-danger-edge: #7F1D1D;
+  --state-danger-bg: #FDECEC;
+  --state-danger-border: #F5B5B5;
+  --state-danger-on: #FFFFFF;
+
+  --state-info: #1D5FA7;
+  --state-info-bg: #EAF2FC;
+  --state-info-border: #B6D2F2;
+
+  /* --- Podium / Rank Accents --- */
+  --rank-gold-ink: #9A5B06;
+  --rank-gold-bg: #FEF3E6;
+  --rank-gold-border: #E8C08B;
+  --rank-silver-ink: #475569;
+  --rank-silver-bg: #EEF2F6;
+  --rank-silver-border: #CBD5E1;
+  --rank-bronze-ink: #9A3412;
+  --rank-bronze-bg: #FDF0E8;
+  --rank-bronze-border: #E9BEA5;
+
+  /* --- Subject Palette Tokens (7 Subjects, Zero Violet) --- */
+  --subject-math-ink: #1D5FA7;
+  --subject-math-tint: #EBF3FC;
+  --subject-physics-ink: #0E7490;
+  --subject-physics-tint: #E6F6FA;
+  --subject-chemistry-ink: #BE123C;
+  --subject-chemistry-tint: #FCEBF0;
+  --subject-english-ink: #C2410C;
+  --subject-english-tint: #FDF0E8;
+  --subject-agriculture-ink: #2F7D32;
+  --subject-agriculture-tint: #EAF6EB;
+  --subject-history-ink: #9A6306;
+  --subject-history-tint: #FCF5E3;
+  --subject-informatics-ink: #475569;
+  --subject-informatics-tint: #EEF2F6;
+
+  /* Default subject variables */
+  --subject-ink: var(--accent-primary);
+  --subject-tint: var(--accent-primary-soft);
+
+  /* --- Typography --- */
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --text-2xl: clamp(1.5rem, 2.2vw, 1.875rem);
+  --text-xl: 1.25rem;
+  --text-lg: 1.0625rem;
+  --text-base: 0.9375rem;
+  --text-sm: 0.8125rem;
+  --text-xs: 0.75rem;
+
+  /* --- Spacing Scale (4px base) --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* --- Radius Scale --- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  /* --- Layout Dimensions --- */
+  --sidebar-w: 248px;
+  --topbar-h: 60px;
+  --content-max: 1120px;
+
+  /* --- Z-Index Scale --- */
+  --z-topbar: 30;
+  --z-sidebar: 40;
+  --z-exam-bar: 50;
+  --z-modal: 100;
+  --z-toast: 120;
+
+  /* --- Motion --- */
+  --ease-crisp: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+}
+
+/* ==========================================================================
+   DARK MODE — Deep Pine Charcoal
+   ========================================================================== */
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-canvas: #111614;
+  --bg-surface: #18201D;
+  --bg-subtle: #212C28;
+  --bg-sidebar: #141B18;
+  --border-default: #2B3833;
+  --border-strong: #3D4F48;
+  --overlay-backdrop: rgba(6, 10, 8, 0.72);
+
+  --ink-primary: #EFF4F0;
+  --ink-secondary: #B4C2BA;
+  --ink-muted: #8FA197;
+
+  --accent-primary: #34B383;
+  --accent-primary-hover: #45C796;
+  --accent-primary-edge: #1C7C58;
+  --accent-primary-soft: #19352A;
+  --accent-primary-on: #0A241A;
+
+  --accent-warm: #F0A342;
+  --accent-warm-hover: #F5B562;
+  --accent-warm-edge: #B5701A;
+  --accent-warm-soft: #332514;
+
+  --state-success: #4ADE80;
+  --state-success-bg: #143022;
+  --state-success-border: #245B3E;
+
+  --state-danger: #F87171;
+  --state-danger-hover: #FCA5A5;
+  --state-danger-edge: #991B1B;
+  --state-danger-bg: #36191B;
+  --state-danger-border: #692A2F;
+  --state-danger-on: #22080A;
+
+  --state-info: #60A5FA;
+  --state-info-bg: #17273C;
+  --state-info-border: #2A466B;
+
+  --rank-gold-ink: #F0A342;
+  --rank-gold-bg: #332514;
+  --rank-gold-border: #624620;
+  --rank-silver-ink: #CBD5E1;
+  --rank-silver-bg: #1F2730;
+  --rank-silver-border: #3B4754;
+  --rank-bronze-ink: #FB923C;
+  --rank-bronze-bg: #361F13;
+  --rank-bronze-border: #693920;
+
+  --subject-math-ink: #60A5FA;
+  --subject-math-tint: #17273B;
+  --subject-physics-ink: #22D3EE;
+  --subject-physics-tint: #122D35;
+  --subject-chemistry-ink: #FB7185;
+  --subject-chemistry-tint: #361620;
+  --subject-english-ink: #FB923C;
+  --subject-english-tint: #361F13;
+  --subject-agriculture-ink: #4ADE80;
+  --subject-agriculture-tint: #16301A;
+  --subject-history-ink: #FACC15;
+  --subject-history-tint: #332810;
+  --subject-informatics-ink: #94A3B8;
+  --subject-informatics-tint: #1F2730;
+}
+
+/* ==========================================================================
+   SUBJECT SEMANTIC MAPPINGS ([data-subject="..."])
+   ========================================================================== */
+
+[data-subject="math"] {
+  --subject-ink: var(--subject-math-ink);
+  --subject-tint: var(--subject-math-tint);
+}
+
+[data-subject="physics"] {
+  --subject-ink: var(--subject-physics-ink);
+  --subject-tint: var(--subject-physics-tint);
+}
+
+[data-subject="chemistry"] {
+  --subject-ink: var(--subject-chemistry-ink);
+  --subject-tint: var(--subject-chemistry-tint);
+}
+
+[data-subject="english"] {
+  --subject-ink: var(--subject-english-ink);
+  --subject-tint: var(--subject-english-tint);
+}
+
+[data-subject="agriculture"] {
+  --subject-ink: var(--subject-agriculture-ink);
+  --subject-tint: var(--subject-agriculture-tint);
+}
+
+[data-subject="history"] {
+  --subject-ink: var(--subject-history-ink);
+  --subject-tint: var(--subject-history-tint);
+}
+
+[data-subject="informatics"] {
+  --subject-ink: var(--subject-informatics-ink);
+  --subject-tint: var(--subject-informatics-tint);
+}
