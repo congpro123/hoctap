@@ -332,6 +332,7 @@ svg {
   min-width: 0;
 }
 
+.btn-icon.mobile-menu-btn,
 .mobile-menu-btn {
   display: none;
   width: 44px;
@@ -3295,8 +3296,8 @@ details[open] .handbook-item-chevron {
 
 .auth-modal-card,
 .exam-modal-card {
-  width: 100%;
-  max-width: 440px;
+  width: min(100%, 440px);
+  max-width: calc(100vw - 24px);
   border-radius: var(--radius-lg);
   background: var(--bg-surface);
   border: 1px solid var(--border-strong);
@@ -3731,6 +3732,7 @@ details[open] .handbook-item-chevron {
    -------------------------------------------------------------------------- */
 
 @media (max-width: 1024px) {
+  .btn-icon.mobile-menu-btn,
   .mobile-menu-btn {
     display: inline-grid;
   }
@@ -3853,9 +3855,54 @@ details[open] .handbook-item-chevron {
    -------------------------------------------------------------------------- */
 
 @media (max-width: 640px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
   .topbar {
-    padding: 0 var(--space-3);
-    gap: var(--space-2);
+    padding: 0 10px;
+    gap: 6px;
+    max-width: 100vw;
+  }
+
+  .breadcrumb {
+    font-size: var(--text-xs);
+    gap: 4px;
+    min-width: 0;
+    flex: 1 1 0;
+  }
+
+  .top-right {
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .btn-topbar-login {
+    padding: 0 10px;
+    font-size: var(--text-xs);
+    min-height: 38px;
+    max-width: 148px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .auth-modal-overlay,
+  .modal-overlay {
+    padding: 12px;
+  }
+
+  .auth-modal-card,
+  .exam-modal-card {
+    width: calc(100vw - 24px);
+    max-width: calc(100vw - 24px);
+  }
+
+  .auth-modal-header,
+  .auth-form {
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
   }
 
   .public-exam-count,
