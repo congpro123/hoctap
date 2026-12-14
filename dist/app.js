@@ -1025,7 +1025,7 @@ function renderExam() {
         ${sourceLine(e)}
         ${e.paperExam ? `<section class="paper-exam-source">
           <div class="paper-exam-source-head">
-            <div><span class="paper-exam-kicker">ĐỀ NGUYÊN BẢN</span><h2>Đọc đề trực tiếp trên từng trang</h2><p>Công thức và hình minh họa được giữ theo tài liệu gốc. Điền câu trả lời vào phiếu trực tuyến bên dưới.</p></div>
+            <div><h2>Đề nguyên bản — Đọc đề trực tiếp trên từng trang</h2><p>Công thức và hình minh họa được giữ theo tài liệu gốc. Điền câu trả lời vào phiếu trực tuyến bên dưới.</p></div>
             <a class="secondary" href="${esc(e.source?.url || '#')}" target="_blank" rel="noopener noreferrer">Mở PDF ↗</a>
           </div>
           <div class="paper-page-links">${Array.from({length:Number(e.pageCount)||1},(_,i)=>`<a href="#paper-page-${i+1}">Trang ${i+1}</a>`).join('')}</div>
@@ -1531,7 +1531,7 @@ function renderResult(r) {
           </div>
           ${mode === 'ai' ? essayGradeResultHtml(i, r.answers) : ''}
           <div class="solution-box theme-study">
-            <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT &amp; BAREM ĐIỂM CHẤM:</div>
+            <div class="solution-header">${examUiIcon('sparkles', 15)} HƯỚNG DẪN GIẢI CHI TIẾT &amp; BAREM ĐIỂM CHẤM:</div>
             <div class="solution-body">${q.solution || 'Áp dụng định lý và kiến thức SGK để trình bày lời giải.'}</div>
           </div>
         </div>`;
@@ -1879,6 +1879,11 @@ document.addEventListener('keydown', e => {
     cancelStopModalAndResume();
     return;
   }
+  const pauseModal = document.getElementById('exam-pause-modal');
+  if (pauseModal && pauseModal.style.display === 'flex') {
+    resumeExam();
+    return;
+  }
   const aside = document.querySelector('.exam-aside.mobile-open');
   if (aside && aside.classList) {
     aside.classList.remove('mobile-open');
@@ -1929,6 +1934,8 @@ document.addEventListener('change', handleExamInput);
 
 if (typeof window !== 'undefined' && window.addEventListener) {
   window.addEventListener('hashchange', () => {
+    const h = (typeof location !== 'undefined' && location.hash) ? location.hash : '';
+    if (h === '#app' || h.startsWith('#paper-page-') || h.startsWith('#hb-')) return;
     if (isExamNavGuarded()) {
       isExamPaused = true;
       remainingMs = Math.max(0, deadline - Date.now());
@@ -1940,7 +1947,6 @@ if (typeof window !== 'undefined' && window.addEventListener) {
         document.body.classList.remove('exam-focus-mode');
       }
     }
-    const h = (typeof location !== 'undefined' && location.hash) ? location.hash : '';
     if (h === '#history') history();
     else if (h === '#ranking') { if (typeof window.renderLeaderboardView === 'function') window.renderLeaderboardView(); }
     else if (h === '#stats') { if (typeof window !== 'undefined' && window.auth && typeof window.auth.renderStatsView === 'function') window.auth.renderStatsView(); }

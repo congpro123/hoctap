@@ -3879,6 +3879,8 @@ details[open] .handbook-item-chevron {
     min-width: 0;
   }
 
+  .auth-topbar-login-btn,
+  #btn-topbar-login,
   .btn-topbar-login {
     padding: 0 10px;
     font-size: var(--text-xs);

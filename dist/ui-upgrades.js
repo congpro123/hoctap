@@ -1,6 +1,6 @@
 // Mở rộng kho đề, trang chủ ôn tập, điều hướng môn học và xem lại lịch sử làm bài.
 const uiPointText = n => Number(n || 0).toLocaleString('vi-VN', { maximumFractionDigits: 2 });
-const uiIcon = (name, cls = 'ui-icon') => `<img src="vendor/tabler/icons/${name}.svg" alt="" class="${cls}" aria-hidden="true">`;
+const uiIcon = (name, cls = 'ui-icon') => `<span class="${cls} nav-icon-mask" style="--nav-icon:url('vendor/tabler/icons/${name}.svg')" aria-hidden="true"></span>`;
 
 const SUBJECT_META = {
   0: { key: 'math', code: 'TO', label: 'Toán', full: 'Toán 10', desc: 'Mệnh đề, tập hợp và hệ thức lượng' },
