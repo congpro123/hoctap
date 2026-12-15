@@ -3282,14 +3282,18 @@ details[open] .handbook-item-chevron {
 
 /* Modal Overlays */
 .modal-overlay,
-.auth-modal-overlay {
+.auth-modal-overlay,
+.exam-modal-overlay {
   position: fixed;
   inset: 0;
   z-index: var(--z-modal);
   display: grid;
   place-items: center;
+  align-items: center;
+  justify-content: center;
   padding: var(--space-4);
   background: var(--overlay-backdrop);
+  backdrop-filter: blur(4px);
   overflow-y: auto;
 }
 
