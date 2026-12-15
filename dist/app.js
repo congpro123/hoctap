@@ -1,11 +1,7 @@
 const subjects = [
   ['Toán', 'TO', 'var(--subject-math-tint)', 'var(--subject-math-ink)', 'math'],
   ['Vật lý', 'VL', 'var(--subject-physics-tint)', 'var(--subject-physics-ink)', 'physics'],
-  ['Tin học', 'TH', 'var(--subject-informatics-tint)', 'var(--subject-informatics-ink)', 'informatics'],
-  ['Công nghệ nông nghiệp', 'CN', 'var(--subject-agriculture-tint)', 'var(--subject-agriculture-ink)', 'agriculture'],
-  ['Tiếng Anh', 'TA', 'var(--subject-english-tint)', 'var(--subject-english-ink)', 'english'],
-  ['Hóa học', 'HH', 'var(--subject-chemistry-tint)', 'var(--subject-chemistry-ink)', 'chemistry'],
-  ['Lịch sử', 'LS', 'var(--subject-history-tint)', 'var(--subject-history-ink)', 'history']
+  ['Hóa học', 'HH', 'var(--subject-chemistry-tint)', 'var(--subject-chemistry-ink)', 'chemistry']
 ];
 
 function examUiIcon(name, size = 16) {
@@ -43,7 +39,7 @@ function normalizeExam(e) {
   if (!e.minutes && e.duration) e.minutes = e.duration;
   if (!e.minutes) e.minutes = e.subject === 'math' ? 90 : 45;
   if (!e.description) {
-    e.description = `Bộ đề kiểm tra giữa Học kì I môn ${e.subject === 'math' ? 'Toán 10' : e.subject === 'chemistry' ? 'Hóa học 10' : e.subject === 'english' ? 'Tiếng Anh 10' : e.subject === 'history' ? 'Lịch sử 10' : e.subject === 'agriculture' ? 'Công nghệ nông nghiệp 10' : 'Vật lý 10'}.`;
+    e.description = `Bộ đề kiểm tra giữa Học kì I môn ${e.subject === 'math' ? 'Toán 10' : e.subject === 'chemistry' ? 'Hóa học 10' : 'Vật lý 10'}.`;
   }
   
   const letterMap = { 'A': 0, 'B': 1, 'C': 2, 'D': 3 };
@@ -79,76 +75,46 @@ function normalizeExam(e) {
     e.short.forEach(s => {
       if (!s.text && s.question) s.text = s.question;
       if (!s.question && s.text) s.question = s.text;
-      if (s.explain && !s.explanation) s.explanation = s.explain;
-      if (s.explanation && !s.explain) s.explain = s.explanation;
+      const exp = s.explanation || s.solution || s.explain || '';
+      s.explanation = exp;
+      s.solution = exp;
+      s.explain = exp;
     });
   } else {
     e.short = [];
+  }
+
+  if (!Array.isArray(e.essay)) {
+    e.essay = [];
   }
   return e;
 }
 
 // Khởi tạo danh sách đề thi (dùng let để an toàn không lỗi const)
 let exams = [];
-const rawData = (typeof suppliedExams !== 'undefined' && Array.isArray(suppliedExams) && suppliedExams.length > 0)
-  ? [...(typeof newMathExams !== 'undefined' ? newMathExams : []), ...suppliedExams, ...(typeof window !== 'undefined' && Array.isArray(window.historyMidtermExams) ? window.historyMidtermExams : []), ...(typeof window !== 'undefined' && Array.isArray(window.chemistryIllustrative02) ? window.chemistryIllustrative02 : []), ...(typeof agricultureExams !== 'undefined' ? agricultureExams : []), ...(typeof mathDakLak1001 !== 'undefined' ? mathDakLak1001 : []), ...(typeof mathLeLoi102 !== 'undefined' ? mathLeLoi102 : []), ...(typeof physicsDongHa1004 !== 'undefined' ? physicsDongHa1004 : []), ...(typeof window !== 'undefined' && Array.isArray(window.physicsPaperExams) ? window.physicsPaperExams : []), ...(typeof originalPdfExams !== 'undefined' ? originalPdfExams.filter(e => !String(e.id || '').startsWith('vatli-10-tailieu')) : [])]
-  : (typeof window !== 'undefined' && Array.isArray(window.suppliedExams) && window.suppliedExams.length > 0)
-    ? window.suppliedExams
-    : (typeof mathExams !== 'undefined' && typeof extraExams !== 'undefined')
-      ? [...mathExams, ...extraExams]
-      : [];
+const getExamBank = (winKey, fallback) => {
+  if (typeof window !== 'undefined' && Array.isArray(window[winKey])) return window[winKey];
+  if (Array.isArray(fallback)) return fallback;
+  return [];
+};
+const rawData = [
+  ...getExamBank('examsMath10', typeof examsMath10 !== 'undefined' ? examsMath10 : null),
+  ...getExamBank('examsPhysics10', typeof examsPhysics10 !== 'undefined' ? examsPhysics10 : null),
+  ...getExamBank('examsChemistry10', typeof examsChemistry10 !== 'undefined' ? examsChemistry10 : null)
+];
 
-// Thời điểm đề được đưa vào kho (theo lịch sử Git), không phải năm học ghi trên đề.
-// Các đề cùng một đợt được giữ nguyên thứ tự có sẵn nhờ phép sort ổn định.
 function examAddedAt(exam) {
-  if (exam.addedAt) {
+  if (exam && exam.addedAt) {
     const timestamp = Date.parse(exam.addedAt);
     if (Number.isFinite(timestamp)) return timestamp;
   }
-  const id = exam.id;
-  const added = {
-    'toan-10-le-loi-102': '2026-11-08T17:02:37+07:00',
-    'toan-10-dak-lak-1001': '2026-11-08T15:56:05+07:00',
-    'toan-10-de-04': '2026-11-08T15:56:05+07:00', // Đề Lê Lợi mã 146 được thay vào vị trí đề 04.
-    'vatli-10-dong-ha-1004': '2026-11-06T22:40:12+07:00',
-    'TOAN10-ON-TAP-GKI-MA101': '2026-11-04T17:18:36+07:00',
-    'toan-10-de-13': '2026-11-02T16:39:01+07:00',
-    'hoahoc-10-de-17': '2026-11-02T23:12:50+07:00'
-  };
-  if (added[id]) return Date.parse(added[id]);
-  if (/^toan-10-pho-thong-\d+$/.test(id)) return Date.parse('2026-11-04T17:30:17+07:00');
-  if (/^tienganh-10-de-\d+$/.test(id)) return Date.parse('2026-11-03T23:22:25+07:00');
-  if (/^hoahoc-10-de-1[3-6]$/.test(id)) return Date.parse('2026-11-01T22:05:16+07:00');
-  if (/^hoahoc-10-de-1[12]$/.test(id)) return Date.parse('2026-11-01T21:52:37+07:00');
-  if (/^toan-10-de-1[12]$/.test(id)) return Date.parse('2026-11-01T18:16:18+07:00');
-  return Date.parse('2026-10-31T22:21:26+07:00');
+  return Date.parse('2026-12-16T00:00:00+07:00');
 }
 
 if (rawData.length > 0) {
   exams = rawData.map(normalizeExam);
-  exams.filter(e => e.subject === 'english').forEach(e => {
-    e.source = {
-      school: 'REVIEW 1.docx do người dùng cung cấp',
-      province: '',
-      year: '',
-      url: 'supplied/REVIEW-1.docx',
-      note: 'Nội dung bài tập lấy từ tài liệu Word; đáp án và giải thích do hệ thống biên soạn.'
-    };
-  });
 } else {
-  exams = [
-    {
-      id: 'TOAN10-GKI-01',
-      title: 'Toán 10 · Giữa kì I – Đề 01',
-      description: 'Mệnh đề, tập hợp và bất phương trình bậc nhất hai ẩn.',
-      subject: 'math',
-      minutes: 90,
-      source: { school: 'THPT Hướng Hóa', province: 'Quảng Trị', year: '2026–2027', url: '#', note: 'Đề minh họa' },
-      questions: [['Câu nào là mệnh đề toán học?', ['Trời đẹp quá!', '17 là số nguyên tố.', 'Bạn khỏe không?', 'Cố lên!'], 1, '17 là số nguyên tố là mệnh đề đúng.']],
-      tf: [{ stem: 'Cho tập hợp A = {1, 2, 3}.', items: [['1 thuộc A', true, 'Đúng'], ['4 thuộc A', false, 'Sai']] }],
-      short: [{ text: 'Số phần tử của tập A = {1, 2, 3} là bao nhiêu?', answer: 3, unit: '', explain: 'Tập A có 3 phần tử.' }]
-    }
-  ];
+  exams = [];
 }
 
 const app = document.getElementById('app');
@@ -281,12 +247,8 @@ syncThemeToggleButton();
 function getSubjectMeta(subj) {
   if (subj === 'math') return { key: 'math', icon: 'TO', name: 'TOÁN 10', color: 'var(--subject-math-ink)', bg: 'var(--subject-math-tint)', id: 0 };
   if (subj === 'physics') return { key: 'physics', icon: 'VL', name: 'VẬT LÝ 10', color: 'var(--subject-physics-ink)', bg: 'var(--subject-physics-tint)', id: 1 };
-  if (subj === 'informatics') return { key: 'informatics', icon: 'TH', name: 'TIN HỌC 10', color: 'var(--subject-informatics-ink)', bg: 'var(--subject-informatics-tint)', id: 2 };
-  if (subj === 'agriculture') return { key: 'agriculture', icon: 'CN', name: 'CÔNG NGHỆ NÔNG NGHIỆP 10', color: 'var(--subject-agriculture-ink)', bg: 'var(--subject-agriculture-tint)', id: 3 };
-  if (subj === 'english') return { key: 'english', icon: 'TA', name: 'TIẾNG ANH 10', color: 'var(--subject-english-ink)', bg: 'var(--subject-english-tint)', id: 4 };
-  if (subj === 'chemistry') return { key: 'chemistry', icon: 'HH', name: 'HÓA HỌC 10', color: 'var(--subject-chemistry-ink)', bg: 'var(--subject-chemistry-tint)', id: 5 };
-  if (subj === 'history') return { key: 'history', icon: 'LS', name: 'LỊCH SỬ 10', color: 'var(--subject-history-ink)', bg: 'var(--subject-history-tint)', id: 6 };
-  return { key: 'physics', icon: 'VL', name: 'VẬT LÝ 10', color: 'var(--subject-physics-ink)', bg: 'var(--subject-physics-tint)', id: 1 };
+  if (subj === 'chemistry') return { key: 'chemistry', icon: 'HH', name: 'HÓA HỌC 10', color: 'var(--subject-chemistry-ink)', bg: 'var(--subject-chemistry-tint)', id: 2 };
+  return { key: 'math', icon: 'TO', name: 'TOÁN 10', color: 'var(--subject-math-ink)', bg: 'var(--subject-math-tint)', id: 0 };
 }
 
 function setNav(view) {
@@ -320,7 +282,7 @@ function sourceLine(e) {
   const yr = src.year || e.year || '';
   const note = src.note || '';
   const label = `${esc(school)}${prov ? ' · ' + esc(prov) : ''}${yr ? ' · ' + esc(yr) : ''}`;
-  return `<div class="source-line">${e.id === 'toan-10-de-13' || e.id === 'vatli-10-dong-ha-1004' ? 'Nguồn đề' : 'Nguồn tham khảo'}: ${url && url !== '#' ? `<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>` : `<span>${label}</span>`}${note ? `<small>${esc(note)}</small>` : ''}</div>`;
+  return `<div class="source-line">Nguồn đề: ${url && url !== '#' ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label} ↗</a>` : `<span>${label}</span>`}${note ? `<small>${esc(note)}</small>` : ''}</div>`;
 }
 
 function totalItems(e) {
@@ -353,20 +315,17 @@ function card(e) {
     ${sourceLine(e)}
     <div class="card-bottom">
       <span>Giữa Học kì I</span>
-      ${e.originalPdf ? `<a class="primary" href="${esc(e.source.url)}" target="_blank" rel="noopener noreferrer">Xem đề gốc PDF ↗</a>` : `<button type="button" class="primary" data-start="${esc(e.id)}">Bắt đầu làm bài</button>`}
+      <button type="button" class="primary" data-start="${esc(e.id)}">Bắt đầu làm bài</button>
     </div>
   </article>`;
 }
 
 function tiles() {
   return `<div class="subject-grid">${subjects.map((s, i) => {
-    let cnt = 0;
-    if (i === 0) cnt = exams.filter(e => e.subject === 'math').length;
-    else if (i === 1) cnt = exams.filter(e => e.subject === 'physics').length;
-    else if (i === 5) cnt = exams.filter(e => e.subject === 'chemistry').length;
-    else if (i === 6) cnt = exams.filter(e => e.subject === 'history').length;
+    const key = s[4];
+    const cnt = exams.filter(e => e.subject === key).length;
     const label = cnt > 0 ? `${cnt} đề thi sẵn sàng` : 'Sắp cập nhật đề thi';
-    return `<button class="subject-tile" data-subjectto="${i}">
+    return `<button class="subject-tile" data-subject="${key}" data-subjectto="${i}">
       <span class="tile-icon" style="background:${s[2]};color:${s[3]}">${s[1]}</span>
       <b>${s[0]}</b>
       <small>${label}</small>
@@ -380,9 +339,9 @@ function home() {
   app.innerHTML = `<div class="content">
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow">🚀&nbsp; PHÒNG LUYỆN THI TRỰC TUYẾN 2026–2027</span>
+        <span class="eyebrow">PHÒNG LUYỆN THI TRỰC TUYẾN 2026–2027</span>
         <h1>Học tập hôm nay,<br>tự tin ngày mai.</h1>
-        <p>Hệ thống ôn luyện trực tuyến với ${exams.length} đề thuộc nhiều môn lớp 10, trong đó có đề luyện Lịch sử theo ma trận chuyên Sử; nộp bài, xem điểm và hướng dẫn giải.</p>
+        <p>Hệ thống ôn luyện trực tuyến với ${exams.length} đề thi thực tế lớp 10 cho 3 môn Toán 10, Vật lý 10 và Hóa học 10; nộp bài, xem điểm và hướng dẫn giải chi tiết.</p>
       </div>
       <div class="hero-art">
         <div class="orbit"></div>
@@ -392,7 +351,7 @@ function home() {
       </div>
     </section>
     <section class="stats">
-      <div class="stat"><span class="stat-icon purple">▦</span><div><b>07</b><small>Môn học</small></div></div>
+      <div class="stat"><span class="stat-icon purple">▦</span><div><b>03</b><small>Môn học</small></div></div>
       <div class="stat"><span class="stat-icon orange">📋</span><div><b>${String(exams.length).padStart(2, '0')}</b><small>Đề thi sẵn sàng</small></div></div>
       <div class="stat"><span class="stat-icon green">🎯</span><div><b>${String(n).padStart(2, '0')}</b><small>Lượt thi đã hoàn thành</small></div></div>
     </section>
@@ -431,23 +390,15 @@ function catalog(index) {
   if (index === 0) {
     filtered = exams.filter(e => e.subject === 'math');
     title = 'Toán 10 · Kho đề thi giữa kì I';
-    subtitle = `Trọn bộ ${filtered.length} đề thi Toán 10 (thời gian làm bài 90 phút), cấu trúc chuẩn 3 phần có lời giải chi tiết.`;
+    subtitle = `Trọn bộ ${filtered.length} đề thi Toán 10 (thời gian làm bài 90 phút), cấu trúc chuẩn có lời giải chi tiết.`;
   } else if (index === 1) {
     filtered = exams.filter(e => e.subject === 'physics');
     title = 'Vật lý 10 · Kho đề thi giữa kì I';
-    subtitle = `Trọn bộ ${filtered.length} đề thi Vật lý 10 (thời gian làm bài 45 phút), cấu trúc chuẩn 3 phần có lời giải chi tiết.`;
-  } else if (index === 5) {
+    subtitle = `Trọn bộ ${filtered.length} đề thi Vật lý 10 (thời gian làm bài 45 phút), cấu trúc chuẩn có lời giải chi tiết.`;
+  } else if (index === 2) {
     filtered = exams.filter(e => e.subject === 'chemistry');
     title = 'Hóa học 10 · Kho đề thi giữa kì I';
-    subtitle = `Trọn bộ ${filtered.length} đề thi Hóa học 10 (thời gian làm bài 45 phút), cấu trúc chuẩn 3 phần có lời giải chi tiết.`;
-  } else if (index === 6) {
-    filtered = exams.filter(e => e.subject === 'history');
-    title = 'Lịch sử 10 · Đề luyện giữa kì I';
-    subtitle = `${filtered.length} đề luyện tập 90 phút, mỗi đề gồm 12 câu nhiều lựa chọn, 4 nhóm đúng/sai và 2 câu tự luận theo ma trận chuyên Sử.`;
-  } else if (index !== undefined) {
-    filtered = [];
-    title = subjects[index][0];
-    subtitle = 'Bộ đề ôn luyện cho môn học này đang được chuẩn bị và sẽ sớm ra mắt.';
+    subtitle = `Trọn bộ ${filtered.length} đề thi Hóa học 10 (thời gian làm bài 45 phút), cấu trúc chuẩn có lời giải chi tiết.`;
   }
 
   app.innerHTML = `<div class="content">
@@ -459,8 +410,7 @@ function catalog(index) {
       <button class="filter ${index === undefined ? 'active' : ''}" data-viewto="subjects">Tất cả (${exams.length})</button>
       <button class="filter ${index === 0 ? 'active' : ''}" data-subjectto="0">Toán 10 (${exams.filter(e => e.subject === 'math').length})</button>
       <button class="filter ${index === 1 ? 'active' : ''}" data-subjectto="1">Vật lý 10 (${exams.filter(e => e.subject === 'physics').length})</button>
-      <button class="filter ${index === 5 ? 'active' : ''}" data-subjectto="5">Hóa học 10 (${exams.filter(e => e.subject === 'chemistry').length})</button>
-      <button class="filter ${index === 6 ? 'active' : ''}" data-subjectto="6">Lịch sử 10 (${exams.filter(e => e.subject === 'history').length})</button>
+      <button class="filter ${index === 2 ? 'active' : ''}" data-subjectto="2">Hóa học 10 (${exams.filter(e => e.subject === 'chemistry').length})</button>
     </div>
     ${filtered.length ? `<div class="cards">${filtered.map(card).join('')}</div>` : `<div class="notice"><b>Bộ đề ${esc(title)} sẽ xuất hiện tại đây.</b><br>Hiện tại, bạn có thể luyện tập với trọn bộ ${exams.length} đề Toán 10, Vật lý 10 và Hóa học 10.<br><br><button class="primary" data-viewto="subjects">Xem tất cả đề thi ➔</button></div>`}
     ${index === undefined ? `<section class="lower-section"><div class="section-head"><h2>Danh mục môn học</h2></div>${tiles()}</section>` : ''}
@@ -697,7 +647,7 @@ function hideLeaveModal() {
 
 function leaveExamAndNavigate(actionOverride) {
   const nextAction = typeof actionOverride === 'function' ? actionOverride : pendingLeaveAction;
-  if (activeExam && !activeExam.originalPdf) {
+  if (activeExam) {
     isExamPaused = true;
     remainingMs = Math.max(0, deadline - Date.now());
     clearInterval(ticker);
@@ -738,13 +688,6 @@ function startExam(id) {
   if (typeof window !== 'undefined' && window.auth && !window.auth.requireAuth('exam')) return;
   const e = exams.find(x => x.id === id);
   if (!e) return;
-  if (e.originalPdf) {
-    clearInterval(ticker);
-    window.examPresence?.stop('viewed');
-    activeExam = e;
-    renderOriginalPdfExam(e);
-    return;
-  }
   hidePauseModal();
   hideStopModal();
   hideSubmitModal();
@@ -807,26 +750,6 @@ function persistDraft() {
       remainingMs: isExamPaused ? remainingMs : Math.max(0, deadline - Date.now())
     }));
   }
-}
-
-function renderOriginalPdfExam(e) {
-  const pdf = e.source.url;
-  const base = pdf.replace(/\.pdf$/i, '');
-  const pageCount = Math.max(1, Number(e.pageCount) || 1);
-  const sm = getSubjectMeta(e.subject);
-  const subjectIndex = { math: 0, physics: 1, agriculture: 3, english: 4, chemistry: 5, history: 6 }[e.subject];
-  const subjectLabel = String(sm.name || 'Lớp 10').toUpperCase();
-  app.innerHTML = `<div class="content original-pdf-exam">
-    <div class="original-pdf-toolbar">
-      <div><span class="subject-pill" style="background:${sm.bg};color:${sm.color}">${esc(subjectLabel)} · ĐỀ NGUYÊN GỐC</span><h1>${esc(e.title)}</h1><p>Đề gồm ${pageCount} trang · Thời gian làm bài: ${Number(e.minutes) || 45} phút</p></div>
-      <div class="original-pdf-actions"><button class="secondary" data-subjectto="${subjectIndex ?? 0}">← Kho đề ${esc(sm.name || '')}</button><a class="primary" href="${esc(pdf)}" target="_blank" rel="noopener noreferrer">Mở PDF gốc ↗</a></div>
-    </div>
-    <div class="original-pdf-pages" aria-label="Nội dung nguyên bản gồm ${pageCount} trang của ${esc(e.title)}">
-      ${Array.from({length: pageCount}, (_, index) => index + 1).map(n => `<figure class="original-pdf-page"><img src="${esc(base)}-page-${n}.png" alt="Trang ${n} trên ${pageCount} của ${esc(e.title)}" loading="${n === 1 ? 'eager' : 'lazy'}"><figcaption>Trang ${n}/${pageCount}</figcaption></figure>`).join('')}
-    </div>
-  </div>`;
-  setNav('exam');
-  window.scrollTo(0, 0);
 }
 
 function essayMode(index) {
@@ -985,10 +908,6 @@ function renderFlagButton(key) {
 
 function renderExam() {
   const e = activeExam;
-  if (e.originalPdf) {
-    renderOriginalPdfExam(e);
-    return;
-  }
   const sm = getSubjectMeta(e.subject);
   const qLen = e.questions ? e.questions.length : 0;
   const tfLen = e.tf ? e.tf.length : 0;
@@ -996,7 +915,7 @@ function renderExam() {
   const essayLen = e.essay ? e.essay.length : 0;
   const mcUnit = typeof e.mcUnit === 'number' ? e.mcUnit : 0.25;
   const shortUnit = typeof e.shortUnit === 'number' ? e.shortUnit : (e.subject === 'chemistry' ? 0.25 : 0.5);
-  const essayPoints = typeof e.essayPoints === 'number' ? e.essayPoints : (e.subject === 'english' ? 0 : 3);
+  const essayPoints = typeof e.essayPoints === 'number' ? e.essayPoints : 3;
   const fmtPt = n => typeof pointText === 'function' ? pointText(n) : Number(n).toLocaleString('vi-VN', { maximumFractionDigits: 2 });
   const summaryParts = [
     qLen ? `Phần I: ${qLen} ${e.wordBank ? 'câu/ô (gồm bài kéo thả từ)' : 'câu trắc nghiệm'} (${fmtPt(mcUnit)}đ/câu)` : null,
@@ -1023,17 +942,7 @@ function renderExam() {
           </div>
         </div>
         ${sourceLine(e)}
-        ${e.paperExam ? `<section class="paper-exam-source">
-          <div class="paper-exam-source-head">
-            <div><h2>Đề nguyên bản — Đọc đề trực tiếp trên từng trang</h2><p>Công thức và hình minh họa được giữ theo tài liệu gốc. Điền câu trả lời vào phiếu trực tuyến bên dưới.</p></div>
-            <a class="secondary" href="${esc(e.source?.url || '#')}" target="_blank" rel="noopener noreferrer">Mở PDF ↗</a>
-          </div>
-          <div class="paper-page-links">${Array.from({length:Number(e.pageCount)||1},(_,i)=>`<a href="#paper-page-${i+1}">Trang ${i+1}</a>`).join('')}</div>
-          <div class="original-pdf-pages paper-exam-pages" aria-label="${Number(e.pageCount)||1} trang đề nguyên bản">
-            ${Array.from({length:Number(e.pageCount)||1},(_,i)=>i+1).map(n=>`<figure class="original-pdf-page" id="paper-page-${n}"><img src="${esc(e.paperBase)}-page-${n}.png" alt="Trang ${n} trên ${Number(e.pageCount)||1} của ${esc(e.title)}" loading="${n===1?'eager':'lazy'}"><figcaption>Trang ${n}/${Number(e.pageCount)||1}</figcaption></figure>`).join('')}
-          </div>
-        </section><h2 class="paper-answer-heading">Phiếu trả lời trực tuyến</h2>` : ''}
-        ${qLen ? `<h2 class="part-heading">Phần I · ${e.wordBank ? 'Trắc nghiệm và kéo thả từ' : 'Nhiều lựa chọn'} (${qLen} ${e.wordBank ? 'câu/ô' : 'câu'})</h2>` : ''}
+        ${qLen ? `<h2 class="part-heading">Phần I · Nhiều lựa chọn (${qLen} câu)</h2>` : ''}
         ${(e.questions || []).map((q, i) => wordBankFor(e, i)
           ? (i === e.wordBank.start ? renderWordBankQuestion(e) : '')
           : `<div class="question" id="q-${i}">
@@ -1071,7 +980,7 @@ function renderExam() {
         </div>`).join('')}
 
         ${shortLen ? `<h2 class="part-heading">Phần III · Trả lời ngắn (${shortLen} câu · ${fmtPt(shortUnit)}đ/câu)</h2>
-        <p class="short-hint">${e.subject === 'english' ? 'Điền từ hoặc cụm từ thích hợp.' : 'Điền số đáp án chính xác (chấp nhận cả dấu phẩy và dấu chấm thập phân).'}</p>` : ''}
+        <p class="short-hint">Điền số đáp án chính xác (chấp nhận cả dấu phẩy và dấu chấm thập phân).</p>` : ''}
         ${(e.short || []).map((q, i) => `<div class="question" id="short-${i}">
           <div class="q-head">
             <span class="q-number">Câu ${i + 1}.</span>
@@ -1081,7 +990,7 @@ function renderExam() {
             <span>${questionText(q.text || q.question)}</span>
           </div>
           <div class="short-field">
-            <input type="text" inputmode="${e.subject === 'english' ? 'text' : 'decimal'}" autocomplete="off" data-kind="s" data-index="${i}" value="${esc(answers['s' + i] ?? '')}" aria-label="Trả lời ngắn câu ${i + 1}">
+            <input type="text" inputmode="decimal" autocomplete="off" data-kind="s" data-index="${i}" value="${esc(answers['s' + i] ?? '')}" aria-label="Trả lời ngắn câu ${i + 1}">
             <span>${esc(q.unit || '')}</span>
           </div>
         </div>`).join('')}
@@ -1097,7 +1006,7 @@ function renderExam() {
         </div>
         ${e.essay.map((q, i) => `<div class="question" id="essay-${i}">
           <div class="q-head">
-            <span class="q-number">${e.subject === 'english' ? `Câu ${i + 1}.` : esc(q.title || `Câu ${i + 1}.`)}</span>
+            <span class="q-number">${esc(q.title || `Câu ${i + 1}.`)}</span>
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
               <span class="essay-point-pill">${fmtPt(essayPointValue(q, e))} điểm</span>
               ${renderFlagButton('tl' + i)}
@@ -1368,6 +1277,7 @@ function submitExam(reason) {
     score: totalScore,
     points: totalScore,
     maxPoints: 10,
+    historyEpoch: (typeof window !== 'undefined' && window.auth?.HISTORY_EPOCH) || '2026-12-16-reset-30',
     answers: { ...answers },
     date: new Date().toISOString(),
     reason,
@@ -1397,10 +1307,8 @@ function renderResult(r) {
   hideSubmitModal();
   hideLeaveModal();
   const currentExam = exams.find(x => x.id === r.id);
-  const legacyHistory = typeof window !== 'undefined' && Array.isArray(window.historyMidtermLegacyExams) ? window.historyMidtermLegacyExams : [];
-  const legacyIndex = legacyHistory.findIndex(x => x.id === r.id);
-  const e = currentExam || legacyHistory[legacyIndex] || { title: r.title, questions: [], tf: [], short: [] };
-  const redoExam = currentExam || (legacyIndex >= 0 ? window.historyMidtermExams?.[legacyIndex] : null);
+  const e = currentExam || { title: r.title, questions: [], tf: [], short: [], essay: [] };
+  const redoExam = currentExam || null;
   const scoreNum = r.score !== undefined ? r.score : (r.total > 0 ? (r.correct / r.total * 10) : 0);
 
   const allCards = [];
@@ -1506,7 +1414,7 @@ function renderResult(r) {
       </div>
       <div class="solution-box theme-study">
         <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT (KIẾN THỨC LỚP 10):</div>
-        <div class="solution-body">${q.explain || q.explanation || 'Áp dụng các định luật và công thức tính toán theo chuẩn kiến thức Lớp 10.'}</div>
+        <div class="solution-body">${q.explanation || q.solution || q.explain || 'Áp dụng các định luật và công thức tính toán theo chuẩn kiến thức Lớp 10.'}</div>
       </div>
     </div>`;
     allCards.push(cardHtml);
@@ -1554,7 +1462,6 @@ function renderResult(r) {
       <p>Trả lời đúng: <b>${r.correct}</b> / ${r.total} ý hỏi · Điểm chuẩn cấu trúc Bộ GD&amp;ĐT 2026–2027.</p>
       
       ${sourceLine(e)}
-      ${e.paperExam ? `<details class="paper-review-source"><summary>Xem lại đề nguyên bản (${Number(e.pageCount)||1} trang)</summary><div class="original-pdf-pages paper-exam-pages">${Array.from({length:Number(e.pageCount)||1},(_,i)=>i+1).map(n=>`<figure class="original-pdf-page"><img src="${esc(e.paperBase)}-page-${n}.png" alt="Trang ${n} trên ${Number(e.pageCount)||1} của ${esc(e.title)}" loading="lazy"><figcaption>Trang ${n}/${Number(e.pageCount)||1}</figcaption></figure>`).join('')}</div></details>` : ''}
       
       <div class="review-actions">
         ${redoExam ? `<button type="button" class="primary" data-start="${esc(redoExam.id)}">${currentExam ? 'Làm lại đề này' : 'Làm đề phiên bản mới'}</button>` : ''}
@@ -1628,7 +1535,7 @@ document.addEventListener('drop', e => {
 });
 
 function isExamNavGuarded() {
-  return Boolean(activeExam && !activeExam.originalPdf);
+  return Boolean(activeExam);
 }
 
 function runOrGuardExamNav(e, action) {

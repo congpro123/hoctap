@@ -2,6 +2,7 @@
 (function () {
   'use strict';
   const DEFAULT_DB = 'https://hoctap-b7d06-default-rtdb.asia-southeast1.firebasedatabase.app';
+  const HISTORY_RESET_AT = Date.parse('2026-12-15T22:55:00+07:00');
   const HEARTBEAT_MS = 15000;
   const ACTIVE_FOR_MS = 120000;
   const newId = () => {
@@ -166,7 +167,7 @@
     historyHeading.textContent = '🕘 Lịch sử làm bài gần nhất';
     root.appendChild(historyHeading);
     const history = Object.values(historyRecords || {})
-      .filter(record => record && (record.userId || record.username) && record.examId)
+      .filter(record => record && (record.userId || record.username) && record.examId && Number(record.updatedAt || record.startedAt || 0) >= HISTORY_RESET_AT)
       .sort((a, b) => Number(b.updatedAt || b.startedAt || 0) - Number(a.updatedAt || a.startedAt || 0))
       .slice(0, 50);
     if (!history.length) {

@@ -285,14 +285,13 @@ svg {
   font-weight: 700;
 }
 
-/* Fallback monogram mapping for subject-link indices */
-.subject-link[data-subjectto="0"] { --subject-ink: var(--subject-math-ink); --subject-tint: var(--subject-math-tint); }
-.subject-link[data-subjectto="1"] { --subject-ink: var(--subject-physics-ink); --subject-tint: var(--subject-physics-tint); }
-.subject-link[data-subjectto="2"] { --subject-ink: var(--subject-informatics-ink); --subject-tint: var(--subject-informatics-tint); }
-.subject-link[data-subjectto="3"] { --subject-ink: var(--subject-agriculture-ink); --subject-tint: var(--subject-agriculture-tint); }
-.subject-link[data-subjectto="4"] { --subject-ink: var(--subject-english-ink); --subject-tint: var(--subject-english-tint); }
-.subject-link[data-subjectto="5"] { --subject-ink: var(--subject-chemistry-ink); --subject-tint: var(--subject-chemistry-tint); }
-.subject-link[data-subjectto="6"] { --subject-ink: var(--subject-history-ink); --subject-tint: var(--subject-history-tint); }
+/* Subject monogram mapping for subject-link indices & keys */
+.subject-link[data-subjectto="0"],
+.subject-link[data-subject="math"] { --subject-ink: var(--subject-math-ink); --subject-tint: var(--subject-math-tint); }
+.subject-link[data-subjectto="1"],
+.subject-link[data-subject="physics"] { --subject-ink: var(--subject-physics-ink); --subject-tint: var(--subject-physics-tint); }
+.subject-link[data-subjectto="2"],
+.subject-link[data-subject="chemistry"] { --subject-ink: var(--subject-chemistry-ink); --subject-tint: var(--subject-chemistry-tint); }
 
 .side-footer {
   margin-top: auto;
@@ -3671,8 +3670,28 @@ details[open] .handbook-item-chevron {
 
 .exam-figure {
   margin: var(--space-3) 0;
+  padding: var(--space-3);
   max-width: 100%;
   overflow-x: auto;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.exam-figure svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.exam-figure figcaption,
+.exam-figure-caption {
+  margin-top: var(--space-2);
+  font-size: var(--text-xs);
+  color: #475569;
 }
 
 .math-system {

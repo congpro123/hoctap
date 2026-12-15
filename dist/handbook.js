@@ -1,9 +1,9 @@
 /**
  * Sổ tay Công thức & Lý thuyết Trọng tâm Giữa kì I (Lớp 10)
- * Bám sát ma trận 39 bộ đề thi chính thức:
- * - Toán 10 (13 bộ đề): Mệnh đề, Tập hợp, BPT bậc nhất 2 ẩn, Hệ thức lượng tam giác
+ * Bám sát ma trận 30 bộ đề thi chính thức:
+ * - Toán 10 (10 bộ đề): Mệnh đề, Tập hợp, BPT bậc nhất 2 ẩn, Hệ thức lượng tam giác
  * - Vật lý 10 (10 bộ đề): An toàn, Sai số, Độ dịch chuyển, Vận tốc, Chuyển động biến đổi đều, Đồ thị, Rơi tự do (Bài 1 - 11)
- * - Hóa học 10 (16 bộ đề): Hạt nguyên tử, Đồng vị, Orbital AO, Cấu hình electron, Bảng tuần hoàn & Quy luật tuần hoàn
+ * - Hóa học 10 (10 bộ đề): Hạt nguyên tử, Đồng vị, Orbital AO, Cấu hình electron, Bảng tuần hoàn & Quy luật tuần hoàn
  */
 
 const handbookData = {
@@ -16,7 +16,7 @@ const handbookData = {
     "sections": [
       {
         "title": "Chương I: Mệnh đề & Tập hợp (Toán 10)",
-        "badge": "Trọng tâm Đề 01 – Đề 13",
+        "badge": "Trọng tâm Đề 01 – Đề 10",
         "items": [
           {
             "name": "1. Mệnh đề toán học, Mệnh đề kéo theo & Mệnh đề đảo",
@@ -29,7 +29,7 @@ const handbookData = {
           },
           {
             "name": "2. Mệnh đề phủ định & Lượng từ Với mọi (∀), Tồn tại (∃)",
-            "freq": "Xuất hiện ở tất cả 13 đề",
+            "freq": "Xuất hiện ở tất cả 10 đề",
             "forms": "Phần I (Trắc nghiệm), Phần IV (Tự luận)",
             "formula": "★ QUY TẮC LẬP MỆNH ĐỀ PHỦ ĐỊNH:<br>• Phủ định của $(\\forall x \\in X, P(x))$ là: $$\\exists x \\in X, \\overline{P}(x)$$<br>• Phủ định của $(\\exists x \\in X, P(x))$ là: $$\\forall x \\in X, \\overline{P}(x)$$<br>• Đổi dấu quan hệ: $<$ thành $\\ge$ &nbsp;|&nbsp; $>$ thành $\\le$ &nbsp;|&nbsp; $=$ thành $\\ne$ &nbsp;|&nbsp; $\\le$ thành $>$ &nbsp;|&nbsp; $\\ge$ thành $<$",
             "desc": "Để phủ định một mệnh đề chứa lượng từ, ta vừa đổi lượng từ ($\\forall \\leftrightarrow \\exists$) vừa phủ định vị ngữ $P(x)$.",
@@ -58,11 +58,11 @@ const handbookData = {
       },
       {
         "title": "Chương II: Bất phương trình & Hệ BPT bậc nhất hai ẩn",
-        "badge": "Trọng tâm Đề 01 – Đề 13",
+        "badge": "Trọng tâm Đề 01 – Đề 10",
         "items": [
           {
             "name": "1. Bất phương trình bậc nhất hai ẩn & Điểm thuộc miền nghiệm",
-            "freq": "Xuất hiện 13/13 đề thi",
+            "freq": "Xuất hiện 10/10 đề thi",
             "forms": "Phần I (Trắc nghiệm)",
             "formula": "• Dạng tổng quát: $$ax + by \\le c \\quad (\\text{hoặc } \\ge, <, > c)$$ với $a, b$ không đồng thời bằng 0 ($a^2 + b^2 \\ne 0$).<br>• Đặc điểm: Các ẩn $x$ và $y$ chỉ mang số mũ 1, không có tích $xy$, không có căn $\\sqrt{x}, \\sqrt{y}$.<br>• Cách kiểm tra nghiệm: Thay tọa độ điểm $M(x_0; y_0)$ vào vế trái:<br>&nbsp;&nbsp;+ Nếu thỏa mãn bất đẳng thức &rArr; Điểm $M$ thuộc miền nghiệm.<br>&nbsp;&nbsp;+ Nếu không thỏa mãn &rArr; Điểm $M$ KHÔNG thuộc miền nghiệm.",
             "desc": "Mỗi bất phương trình bậc nhất hai ẩn xác định một nửa mặt phẳng có bờ là đường thẳng $(d): ax + by = c$.",
@@ -91,7 +91,7 @@ const handbookData = {
       },
       {
         "title": "Chương III: Hệ thức lượng trong tam giác",
-        "badge": "Trọng tâm Đề 01 – Đề 13",
+        "badge": "Trọng tâm Đề 01 – Đề 10",
         "items": [
           {
             "name": "1. Giá trị lượng giác của một góc (0° đến 180°)",
@@ -113,7 +113,7 @@ const handbookData = {
           },
           {
             "name": "3. 5 Công thức tính diện tích tam giác & Bán kính nội tiếp r",
-            "freq": "Xuất hiện trong tất cả 13 đề",
+            "freq": "Xuất hiện trong tất cả 10 đề",
             "forms": "Phần I, Phần II, Phần III",
             "formula": "1. Theo cạnh và đường cao tương ứng: $$S = \\frac{1}{2} a h_a = \\frac{1}{2} b h_b = \\frac{1}{2} c h_c$$<br>2. Theo 2 cạnh và sin góc xen giữa: $$S = \\frac{1}{2} ab \\sin C = \\frac{1}{2} bc \\sin A = \\frac{1}{2} ca \\sin B$$<br>3. Theo 3 cạnh và bán kính ngoại tiếp $R$: $$S = \\frac{abc}{4R} \\implies R = \\frac{abc}{4S}$$<br>4. Theo nửa chu vi $p = \\frac{a+b+c}{2}$ và bán kính nội tiếp $r$: $$S = p \\cdot r \\implies r = \\frac{S}{p}$$<br>5. Công thức Heron: S = $\\sqrt{p(p - a)(p - b)(p - c)}$ (khi biết cả 3 cạnh)",
             "desc": "Tùy theo giả thiết bài toán mà chọn công thức phù hợp. Thường gặp nhất là $S = \\frac{1}{2}bc\\sin A$ và tính $r = S/p$.",
@@ -122,7 +122,7 @@ const handbookData = {
           },
           {
             "name": "4. Ứng dụng giải tam giác vào bài toán thực tế (Đo khoảng cách & Chiều cao)",
-            "freq": "Dạng bài chốt điểm 9 – 10 (Đề 01, 04, 07, 10, 13)",
+            "freq": "Dạng bài chốt điểm 9 – 10 (Đề 01 – Đề 10)",
             "forms": "Phần III (Điền số), Phần IV (Tự luận)",
             "formula": "★ DẠNG 1: HAI TÀU THỦY RỜI CẢNG $O$ GÓC $\\alpha$<br>• Sau thời gian $t$: $OM = v_1 t, ON = v_2 t$.<br>• Khoảng cách giữa 2 tàu dùng định lí Cosin: $MN = \\sqrt{OM^2 + ON^2 - 2 \\cdot OM \\cdot ON \\cdot \\cos\\alpha}$.<br><br>★ DẠNG 2: ĐO KHOẢNG CÁCH RA CÙ LAO / HẢI ĐĂNG $C$ ĐẾN BỜ $AB$<br>• Đo đoạn bờ $AB$ và 2 góc $\\widehat{A}, \\widehat{B} \\implies \\widehat{C} = 180^\\circ - (\\widehat{A} + \\widehat{B})$.<br>• Dùng định lí Sin tìm cạnh $AC$: $AC = \\frac{AB \\cdot \\sin B}{\\sin C}$.<br>• Khoảng cách từ $C$ ra bờ $AB$ là đường cao $h = AC \\cdot \\sin A$.<br><br>★ DẠNG 3: ĐO CHIỀU CAO CÂY / THÁP $CD$ TRÊN SƯỜN ĐỒI NGHIÊNG GÓC $\\beta$<br>• Xác định các góc trong tam giác ngắm $\\triangle ABD$ và dùng định lí Sin tính đoạn nối $BD$, sau đó dùng định lí Sin trong $\\triangle BCD$ để tính chiều cao $CD$.",
             "desc": "Các bài toán thực tế luôn quy về việc tìm các góc của một tam giác rồi dùng định lí Sin hoặc Cosin.",
@@ -235,7 +235,7 @@ const handbookData = {
     "sections": [
       {
         "title": "Chương 1: Cấu tạo nguyên tử & Các loại hạt cơ bản",
-        "badge": "Trọng tâm Đề 01 – Đề 16",
+        "badge": "Trọng tâm Đề 01 – Đề 10",
         "items": [
           {
             "name": "1. Thành phần nguyên tử & Bài toán lập hệ phương trình hạt (p, n, e)",
@@ -259,7 +259,7 @@ const handbookData = {
       },
       {
         "title": "Chương 2: Lớp, phân lớp electron & Cấu hình electron",
-        "badge": "Trọng tâm Đề 01 – Đề 16",
+        "badge": "Trọng tâm Đề 01 – Đề 10",
         "items": [
           {
             "name": "1. Orbital nguyên tử (AO), Lớp & Phân lớp electron",
@@ -283,7 +283,7 @@ const handbookData = {
       },
       {
         "title": "Chương 3: Bảng tuần hoàn & Quy luật biến đổi tuần hoàn",
-        "badge": "Trọng tâm Đề 01 – Đề 16",
+        "badge": "Trọng tâm Đề 01 – Đề 10",
         "items": [
           {
             "name": "1. Cấu tạo Bảng tuần hoàn & Cách xác định vị trí",
@@ -322,10 +322,7 @@ const HANDBOOK_SUBJECT_KEY = 'hoctap-handbook-subject';
 const HANDBOOK_MONOGRAMS = {
   math: 'TO',
   physics: 'VL',
-  chemistry: 'HH',
-  english: 'TA',
-  agriculture: 'CN',
-  history: 'LS'
+  chemistry: 'HH'
 };
 
 function escapeHandbookHtml(value) {
@@ -379,7 +376,7 @@ function buildHandbookContentHtml(activeSubject, filterQuery) {
               <aside class="handbook-note-stack">
                 ${item.example ? `
                   <div class="example-box">
-                    <span class="example-title">${subj.id === 'history' ? 'VÍ DỤ / CÁCH VẬN DỤNG' : 'VÍ DỤ TRONG TÀI LIỆU'}</span>
+                    <span class="example-title">VÍ DỤ TRONG TÀI LIỆU</span>
                     <p>${item.example}</p>
                   </div>
                 ` : ''}
@@ -433,7 +430,7 @@ function buildHandbookContentHtml(activeSubject, filterQuery) {
           <span class="handbook-subject-icon" data-subject="${subj.id}">${monogram}</span>
           <div>
             <h2>${subj.name}</h2>
-            <small>${subj.id === 'history' ? `${subj.sections.length} chủ đề · ${totalLessons} bài học tổng hợp, có ví dụ và cách làm bài` : 'Công thức, cách dùng và các điểm cần chú ý khi làm bài'}</small>
+            <small>Công thức, cách dùng và các điểm cần chú ý khi làm bài</small>
             ${subj.source ? `<p class="handbook-source">${subj.source}${subj.sourceHref ? ` <a href="${subj.sourceHref}" target="_blank" rel="noopener noreferrer">${subj.sourceLabel || 'Mở tài liệu nguồn'}</a>` : ''}</p>` : ''}
           </div>
         </div>
@@ -531,7 +528,7 @@ function renderHandbook(selectedSubject, filterQuery) {
 
         <div class="handbook-toolbar">
           <div class="handbook-tabs">
-            ${Object.values(handbookData).map(s => [s.id, s.id === 'english' ? 'Tiếng Anh 10' : s.name]).map(([id, label]) => `<button type="button" class="btn ${activeSubject === id ? 'btn-primary' : 'btn-outline'} btn-sm" data-handbook-subject="${id}">${label}</button>`).join('')}
+            ${Object.values(handbookData).map(s => [s.id, s.name]).map(([id, label]) => `<button type="button" class="btn ${activeSubject === id ? 'btn-primary' : 'btn-outline'} btn-sm" data-handbook-subject="${id}">${label}</button>`).join('')}
           </div>
 
           <div class="handbook-search-wrap">
@@ -539,7 +536,7 @@ function renderHandbook(selectedSubject, filterQuery) {
               type="text"
               class="handbook-search-input"
               id="handbookSearchInput"
-              placeholder="Tìm kiến thức: Heron, sai số, bị động, passive, to-infinitive..."
+              placeholder="Tìm kiến thức: Heron, sai số, chuyển động, đồng vị, orbital, bảng tuần hoàn..."
               aria-label="Tìm kiến thức trong sổ tay"
               value="${safeQuery}"
             />

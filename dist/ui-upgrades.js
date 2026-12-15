@@ -3,16 +3,12 @@ const uiPointText = n => Number(n || 0).toLocaleString('vi-VN', { maximumFractio
 const uiIcon = (name, cls = 'ui-icon') => `<span class="${cls} nav-icon-mask" style="--nav-icon:url('vendor/tabler/icons/${name}.svg')" aria-hidden="true"></span>`;
 
 const SUBJECT_META = {
-  0: { key: 'math', code: 'TO', label: 'Toán', full: 'Toán 10', desc: 'Mệnh đề, tập hợp và hệ thức lượng' },
-  1: { key: 'physics', code: 'VL', label: 'Vật lý', full: 'Vật lý 10', desc: 'Đo lường và chuyển động' },
-  2: { key: 'informatics', code: 'TH', label: 'Tin học', full: 'Tin học 10', desc: 'Đang cập nhật bộ đề' },
-  3: { key: 'agriculture', code: 'CN', label: 'Công nghệ nông nghiệp', full: 'Công nghệ nông nghiệp 10', desc: 'Trồng trọt, đất và giá thể' },
-  4: { key: 'english', code: 'TA', label: 'Tiếng Anh', full: 'Tiếng Anh 10', desc: 'REVIEW 1 · Ngữ pháp và kỹ năng' },
-  5: { key: 'chemistry', code: 'HH', label: 'Hóa học', full: 'Hóa học 10', desc: 'Nguyên tử và bảng tuần hoàn' },
-  6: { key: 'history', code: 'LS', label: 'Lịch sử', full: 'Lịch sử 10', desc: 'Sử học và các nền văn minh cổ đại' }
+  0: { key: 'math', code: 'TO', label: 'Toán', full: 'Toán 10', desc: 'Mệnh đề, tập hợp, BPT bậc nhất hai ẩn và hệ thức lượng' },
+  1: { key: 'physics', code: 'VL', label: 'Vật lý', full: 'Vật lý 10', desc: 'Đo lường, sai số, chuyển động biến đổi và rơi tự do' },
+  2: { key: 'chemistry', code: 'HH', label: 'Hóa học', full: 'Hóa học 10', desc: 'Cấu tạo nguyên tử, orbital AO và bảng tuần hoàn' }
 };
 
-const ACTIVE_HOME_SUBJECTS = [0, 1, 5, 4, 3, 6];
+const ACTIVE_HOME_SUBJECTS = [0, 1, 2];
 
 function readActiveDraft() {
   try {
@@ -21,7 +17,7 @@ function readActiveDraft() {
     if (!raw) return null;
     const parsed = JSON.parse(raw);
     if (!parsed || !parsed.id) return null;
-    const exam = exams.find(e => e.id === parsed.id && !e.originalPdf);
+    const exam = exams.find(e => e.id === parsed.id);
     return exam ? { draft: parsed, exam } : null;
   } catch (_) {
     return null;
@@ -37,19 +33,12 @@ function card(e) {
   const labels = {
     math: 'Toán 10',
     physics: 'Vật lý 10',
-    chemistry: 'Hóa học 10',
-    english: 'Tiếng Anh 10',
-    agriculture: 'Công nghệ nông nghiệp 10',
-    history: 'Lịch sử 10',
-    informatics: 'Tin học 10'
+    chemistry: 'Hóa học 10'
   };
   const totalAttempts = examAttemptCount(e.id);
   let status = '<span class="exam-status-badge pending">Chưa làm</span>';
   let action = `<button class="primary" data-start="${esc(e.id)}">Làm bài</button>`;
-  if (e.originalPdf) {
-    status = `<span class="exam-status-badge pending">Đề nguyên gốc · ${Number(e.pageCount) || 1} trang</span>`;
-    action = `<button class="primary" data-start="${esc(e.id)}">Xem đề</button>`;
-  } else if (window.auth && typeof window.auth.getExamStatus === 'function') {
+  if (window.auth && typeof window.auth.getExamStatus === 'function') {
     const st = window.auth.getExamStatus(e.id);
     if (st?.hasDone && st.bestResult) {
       const best = st.bestResult;
@@ -69,7 +58,7 @@ function card(e) {
 
 function tiles() {
   return `<div class="subject-grid">${subjects.map((s, i) => {
-    const meta = SUBJECT_META[i] || { key: 'informatics', code: 'TH', label: s[0] };
+    const meta = SUBJECT_META[i] || { key: 'math', code: 'TO', label: s[0] };
     const count = exams.filter(e => e.subject === meta.key).length;
     return `<button class="subject-tile" data-subject="${meta.key}" data-subjectto="${i}"><span class="tile-icon">${meta.code}</span><b>${meta.label}</b><small>${count ? `${count} đề thi` : 'Sắp cập nhật đề thi'}</small></button>`;
   }).join('')}</div>`;
@@ -125,7 +114,7 @@ function home() {
     ${draftBannerHtml}
     <section class="summary-strip" aria-label="Tổng quan kho học tập">
       <div><span>Đề thi trong kho</span><strong>${exams.length}</strong></div>
-      <div><span>Môn có đề luyện</span><strong>${new Set(exams.map(e => e.subject)).size}<small> / 7 môn</small></strong></div>
+      <div><span>Môn có đề luyện</span><strong>${new Set(exams.map(e => e.subject)).size}<small> / 3 môn</small></strong></div>
       <div><span>Lượt thi đã hoàn thành</span><strong>${saved().length}</strong></div>
     </section>
     <div class="overview-grid">
@@ -137,7 +126,7 @@ function home() {
         <div class="course-list">${courseRowsHtml}</div>
         <div class="card-footer">
           <span>Kiểm tra giữa Học kì I</span>
-          <button class="text-link" data-viewto="subjects">Tất cả 7 môn ${uiIcon('arrow-right')}</button>
+          <button class="text-link" data-viewto="subjects">Tất cả 3 môn ${uiIcon('arrow-right')}</button>
         </div>
       </section>
       <section class="card handbook-feature-banner">
@@ -146,7 +135,7 @@ function home() {
           ${uiIcon('book-2')}
         </div>
         <div class="card-body">
-          <p class="handbook-intro">Tra cứu nhanh công thức, ngữ pháp trọng tâm theo từng môn và theo dõi bảng xếp hạng thi đua của lớp.</p>
+          <p class="handbook-intro">Tra cứu nhanh công thức, lý thuyết trọng tâm theo từng môn và theo dõi bảng xếp hạng thi đua của lớp.</p>
           <div class="handbook-shortcuts">
             ${activeGroups.map(g => `<a href="#handbook-${g.key}"><span>${g.label}</span>${uiIcon('arrow-right', 'row-arrow')}</a>`).join('')}
             <a href="#ranking"><span>${uiIcon('trophy')} Bảng xếp hạng lớp</span>${uiIcon('arrow-right', 'row-arrow')}</a>
@@ -181,10 +170,7 @@ function catalog(index) {
   const filterItems = [
     [0, 'Toán'],
     [1, 'Vật lý'],
-    [5, 'Hóa học'],
-    [4, 'Tiếng Anh'],
-    [3, 'Công nghệ NN'],
-    [6, 'Lịch sử']
+    [2, 'Hóa học']
   ];
 
   app.innerHTML = `<div class="content">
@@ -193,7 +179,7 @@ function catalog(index) {
         <h1>${name}</h1>
         <p>${list.length ? `${list.length} bài luyện lớp 10 · Xem cấu trúc từng bài trên thẻ đề và lời giải sau khi nộp.` : 'Môn học này đang được cập nhật đề thi.'}</p>
       </div>
-      ${subjectKey && subjectKey !== 'informatics' ? `<a href="#handbook-${subjectKey}" class="secondary handbook-quick-btn">${uiIcon('book-2')} Xem sổ tay kiến thức ${name} ${uiIcon('arrow-right')}</a>` : ''}
+      ${subjectKey ? `<a href="#handbook-${subjectKey}" class="secondary handbook-quick-btn">${uiIcon('book-2')} Xem sổ tay kiến thức ${name} ${uiIcon('arrow-right')}</a>` : ''}
     </div>
     ${index === undefined ? `<div class="filter-row"><button class="filter active" data-viewto="subjects">Tất cả</button>${filterItems.map(([i, n]) => `<button class="filter" data-subjectto="${i}">${n} (${exams.filter(e => e.subject === SUBJECT_META[i].key).length})</button>`).join('')}</div>` : ''}
     ${list.length ? `<div class="catalog-toolbar"><label class="catalog-search">${uiIcon('search')}<input class="form-control" type="search" data-exam-search aria-label="Tìm đề thi" placeholder="Tìm tên đề, trường hoặc tỉnh…"></label><span class="catalog-count" data-catalog-count aria-live="polite">${list.length} đề thi</span></div><div class="cards exam-list">${list.map(card).join('')}</div><div class="catalog-empty notice" data-catalog-empty hidden>Không tìm thấy đề phù hợp. Hãy thử tên trường, tỉnh hoặc từ khóa khác.</div>` : `<div class="notice"><b>Đề thi đang được cập nhật</b>Môn ${name} chưa có bộ đề.<br><br><button class="primary" data-viewto="subjects">Xem kho đề ${uiIcon('arrow-right', 'button-icon')}</button></div>`}
@@ -260,11 +246,11 @@ function reviewPast(index) {
       const isChosen = idx === chosen;
       const cls = isKey ? 'review-option-row key-correct' : (isChosen && !ok ? 'review-option-row user-wrong' : 'review-option-row');
       const mark = isKey ? uiIcon('check') : (isChosen && !ok ? uiIcon('x') : '');
-      return `<div class="${cls}"><b>${'ABCD'[idx]}.</b> <span>${esc(cleanOptionText(opt))}</span> <span style="margin-left:auto;">${mark}</span></div>`;
+      return `<div class="${cls}"><b>${'ABCD'[idx]}.</b> <span>${cleanOptionText(opt)}</span> <span style="margin-left:auto;">${mark}</span></div>`;
     }).join('')}</div>` : '';
     const statusHtml = `<div class="review-status-row">
-      ${ok ? `<span class="badge-user-ans correct">${uiIcon('check')} Bạn đã chọn đúng (${'ABCD'[chosen]})</span>` : chosen === undefined ? `<span class="badge-user-ans unanswered">${uiIcon('alert-circle')} Bạn chưa chọn câu này (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">${uiIcon('x')} Bạn đã chọn: ${'ABCD'[chosen]}. ${esc(cleanOptionText(q[1][chosen]))}</span>`}
-      <span class="badge-correct-ans">${uiIcon('check')} Đáp án chuẩn: ${'ABCD'[q[2]]}. ${esc(cleanOptionText(q[1][q[2]]))}</span>
+      ${ok ? `<span class="badge-user-ans correct">${uiIcon('check')} Bạn đã chọn đúng (${'ABCD'[chosen]})</span>` : chosen === undefined ? `<span class="badge-user-ans unanswered">${uiIcon('alert-circle')} Bạn chưa chọn câu này (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">${uiIcon('x')} Bạn đã chọn: ${'ABCD'[chosen]}. ${cleanOptionText(q[1][chosen])}</span>`}
+      <span class="badge-correct-ans">${uiIcon('check')} Đáp án chuẩn: ${'ABCD'[q[2]]}. ${cleanOptionText(q[1][q[2]])}</span>
     </div>`;
     const explainText = q[3] || 'Áp dụng định nghĩa và kiến thức chuẩn trong chương trình SGK Lớp 10 để giải ra đáp án đúng.';
     const solutionHtml = `<div class="solution-box theme-study">
@@ -322,12 +308,12 @@ function reviewPast(index) {
 
     (e.short || []).forEach((q, i) => {
       const chosen = a['s' + i];
-      const ok = shortCorrect(chosen, q.answer);
+      const ok = shortCorrect(chosen, q.answer, q);
       const statusHtml = `<div class="review-status-row">
         ${ok ? `<span class="badge-user-ans correct">${uiIcon('check')} Bạn điền: ${esc(chosen)} (Chính xác)</span>` : chosen === undefined || String(chosen).trim() === '' ? `<span class="badge-user-ans unanswered">${uiIcon('alert-circle')} Chưa điền đáp án (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">${uiIcon('x')} Bạn đã điền: ${esc(chosen)}</span>`}
         <span class="badge-correct-ans">${uiIcon('check')} Đáp án chuẩn: <b>${esc(q.answer)}${q.unit ? ' ' + esc(q.unit) : ''}</b></span>
       </div>`;
-      const explainText = q.explain || q.explanation || 'Áp dụng các định luật và công thức tính toán theo chuẩn kiến thức Lớp 10 để giải ra kết quả trên.';
+      const explainText = q.explanation || q.solution || q.explain || 'Áp dụng các định luật và công thức tính toán theo chuẩn kiến thức Lớp 10 để giải ra kết quả trên.';
       const solutionHtml = `<div class="solution-box theme-study">
         <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT (KIẾN THỨC LỚP 10):</div>
         <div class="solution-body">${explainText}</div>
@@ -365,7 +351,7 @@ function reviewPast(index) {
           </div>
           ${mode === 'ai' && typeof essayGradeResultHtml === 'function' ? essayGradeResultHtml(i, a) : ''}
           <div class="solution-box theme-study">
-            <div class="solution-header">${e.subject === 'english' ? 'LỜI GIẢI VÀ ĐÁP ÁN:' : 'HƯỚNG DẪN GIẢI CHI TIẾT & BAREM ĐIỂM CHẤM:'}</div>
+            <div class="solution-header">HƯỚNG DẪN GIẢI CHI TIẾT &amp; BAREM ĐIỂM CHẤM:</div>
             <div class="solution-body">${essay.solution || 'Áp dụng định lý và kiến thức SGK để trình bày lời giải.'}</div>
           </div>
         </div>

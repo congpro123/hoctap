@@ -1,6 +1,9 @@
 (function () {
   'use strict';
   const DB = 'https://hoctap-b7d06-default-rtdb.asia-southeast1.firebasedatabase.app';
+  const HISTORY_EPOCH = '2026-12-16-reset-30';
+  const HISTORY_RESET_AT = Date.parse('2026-12-15T22:55:00+07:00');
+  const isCurrentEpochResult = r => Boolean(r && (r.historyEpoch === HISTORY_EPOCH || Date.parse(r.date || '') >= HISTORY_RESET_AT));
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
   const list = value => Array.isArray(value) ? value.filter(Boolean) : Object.values(value || {}).filter(Boolean);
   const pct = result => {
@@ -16,7 +19,7 @@
     const usersById = new Map(users.filter(u => u.id).map(u => [u.id, u]));
     const usersByName = new Map(users.filter(u => u.username).map(u => [String(u.username).toLowerCase(), u]));
     const groups = new Map();
-    results.forEach(result => {
+    results.filter(isCurrentEpochResult).forEach(result => {
       const value = pct(result);
       if (value === null) return;
       const username = String(result.username || '').toLowerCase();
@@ -50,7 +53,7 @@
     if (!usersResponse.ok || !resultsResponse.ok) throw new Error('Không tải được dữ liệu bảng xếp hạng.');
     return {
       users: list(await usersResponse.json()),
-      results: list(await resultsResponse.json()),
+      results: list(await resultsResponse.json()).filter(isCurrentEpochResult),
       presence: presenceResponse.ok ? list(await presenceResponse.json()) : []
     };
   }

@@ -46,6 +46,7 @@ const mockLocalStorage = {
 
 global.window = global;
 global.localStorage = mockLocalStorage;
+global.fetch = () => Promise.resolve({ ok: false, status: 503, json: () => Promise.resolve({}) });
 
 const appEl = new MockElement('div');
 appEl.id = 'app';

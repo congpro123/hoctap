@@ -9,6 +9,10 @@
   const STORAGE_USERS = 'hoctap-users';
   const STORAGE_CURRENT_USER = 'hoctap-current-user';
   const STORAGE_RESULTS = 'hoctap-results';
+  const STORAGE_DRAFT = 'hoctap-draft';
+  const HISTORY_EPOCH = '2026-12-16-reset-30';
+  const STORAGE_HISTORY_EPOCH = 'hoctap-history-epoch';
+  const HISTORY_RESET_AT = Date.parse('2026-12-15T22:55:00+07:00');
   // One-time cleanup requested on 2026-11-03. Keep later attempts, even below 3 points.
   const LOW_SCORE_CUTOFF = Date.parse('2026-11-03T16:53:42Z');
   const resultSubmittedAt = result => {
@@ -20,7 +24,24 @@
     const submittedAt = Date.parse(result?.date);
     return Number.isFinite(points) && points < 3 && Number.isFinite(submittedAt) && submittedAt <= LOW_SCORE_CUTOFF;
   };
-  const keepResults = results => results.filter(result => !isRemovedLowScore(result));
+  const keepResults = results => (Array.isArray(results) ? results : []).filter(result =>
+    result &&
+    (result.historyEpoch === HISTORY_EPOCH || resultSubmittedAt(result) >= HISTORY_RESET_AT) &&
+    !isRemovedLowScore(result)
+  );
+
+  function applyHistoryEpochMigration() {
+    try {
+      if (typeof localStorage === 'undefined') return false;
+      if (localStorage.getItem(STORAGE_HISTORY_EPOCH) !== HISTORY_EPOCH) {
+        localStorage.removeItem(STORAGE_RESULTS);
+        localStorage.removeItem(STORAGE_DRAFT);
+        localStorage.setItem(STORAGE_HISTORY_EPOCH, HISTORY_EPOCH);
+        return true;
+      }
+    } catch (_) {}
+    return false;
+  }
 
   // Cấu hình Google Firebase Realtime Database (Đồng bộ thời gian thực đa trình duyệt, đa thiết bị)
   const FIREBASE_CONFIG = {
@@ -357,6 +378,8 @@
   };
 
   const auth = {
+    HISTORY_EPOCH,
+    applyHistoryEpochMigration,
     CloudDB,
 
     // Lấy danh sách tài khoản từ localStorage
@@ -685,6 +708,7 @@
 
     // Tự động lưu kết quả bài thi: Lưu vào LocalStorage và đẩy lên Cloud Database
     saveExamResult(result) {
+      if (result && !result.historyEpoch) result.historyEpoch = HISTORY_EPOCH;
       const all = this.getLocalResults();
       if (!all.some(r => r.id === result.id && r.userId === result.userId && r.date === result.date)) all.unshift(result);
       this.saveLocalResults(all);
@@ -1418,7 +1442,7 @@
               </div>
             </td>
             <td><span class="role-badge ${isAdm ? 'admin' : 'student'}">${roleLabel}</span></td>
-            <td><b>${uResults.length}</b> / ${(typeof exams !== "undefined" && exams.length) ? exams.length : 39} đề</td>
+            <td><b>${uResults.length}</b> / ${(typeof exams !== "undefined" && exams.length) ? exams.length : 30} đề</td>
             <td><strong class="score-text-val">${uAvg}${uResults.length > 0 ? ' đ' : ''}</strong></td>
             <td>${uResults.length > 0 ? `<span class="best-score-badge">${best.toLocaleString('vi-VN')} đ</span>` : '—'}</td>
             <td><small>${lastDate}</small></td>
@@ -1519,10 +1543,7 @@
                   <button type="button" class="filter ${!filterSubject ? 'active' : ''}" data-filter-sub="">Tất cả môn (${allSelectedUserResults.length})</button>
                   <button type="button" class="filter ${filterSubject === 'math' ? 'active' : ''}" data-filter-sub="math">Toán (${allSelectedUserResults.filter(r => r.subject === 'math').length})</button>
                   <button type="button" class="filter ${filterSubject === 'physics' ? 'active' : ''}" data-filter-sub="physics">Vật lý (${allSelectedUserResults.filter(r => r.subject === 'physics').length})</button>
-                  <button type="button" class="filter ${filterSubject === 'agriculture' ? 'active' : ''}" data-filter-sub="agriculture">Công nghệ NN (${allSelectedUserResults.filter(r => r.subject === 'agriculture').length})</button>
-                  <button type="button" class="filter ${filterSubject === 'english' ? 'active' : ''}" data-filter-sub="english">Tiếng Anh (${allSelectedUserResults.filter(r => r.subject === 'english').length})</button>
                   <button type="button" class="filter ${filterSubject === 'chemistry' ? 'active' : ''}" data-filter-sub="chemistry">Hóa học (${allSelectedUserResults.filter(r => r.subject === 'chemistry').length})</button>
-                  <button type="button" class="filter ${filterSubject === 'history' ? 'active' : ''}" data-filter-sub="history">Lịch sử (${allSelectedUserResults.filter(r => r.subject === 'history').length})</button>
                 </div>
               </div>
 
@@ -1834,7 +1855,7 @@
       // Phần III (Short)
       (e.short || []).forEach((s, i) => {
         const chosen = a['s' + i];
-        const ok = (typeof shortCorrect === 'function') ? shortCorrect(chosen, s.answer) : String(chosen).trim().replace(',', '.') === String(s.answer).trim().replace(',', '.');
+        const ok = (typeof shortCorrect === 'function') ? shortCorrect(chosen, s.answer, s) : String(chosen).trim().replace(',', '.') === String(s.answer).trim().replace(',', '.');
 
         reviewCards.push(`
           <div class="review-item ${ok ? 'ok' : 'bad'}">
@@ -1849,7 +1870,7 @@
             </div>
             <div class="solution-box theme-study">
               <div class="solution-header">HƯỚNG DẪN GIẢI CHI TIẾT</div>
-              <div class="solution-body">${s.explanation || s.explain || 'Áp dụng công thức và tính toán theo chuẩn kiến thức.'}</div>
+              <div class="solution-body">${s.explanation || s.solution || s.explain || 'Áp dụng công thức và tính toán theo chuẩn kiến thức.'}</div>
             </div>
           </div>
         `);
@@ -1911,7 +1932,6 @@
             </div>
             <div class="review-actions">
               <button type="button" class="primary" id="btn-return-stats">Quay lại Bảng thống kê</button>
-              ${e.id === 'toan-10-le-loi-102' && a.m7 === 2 ? `<button type="button" class="primary" id="btn-rescore-corrected-answer">${svgIcon('check')} Đồng bộ điểm câu 8 đã sửa</button>` : ''}
               ${(e.essay || []).some((_, i) => a['tlMode' + i] !== 'draft' && String(a['tl' + i] || '').trim() && a['tlGradeError' + i]) ? `<button type="button" class="primary" id="btn-regrade-essays">${svgIcon('refresh')} Chấm lại tự luận bị lỗi</button>` : ''}
               <span id="regrade-status" role="status"></span>
             </div>
@@ -1930,20 +1950,6 @@
       window.scrollTo(0, 0);
       const retBtn = document.getElementById('btn-return-stats');
       if (retBtn) retBtn.onclick = () => this.renderStatsView(studentUser ? studentUser.id : null);
-      const rescoreBtn = document.getElementById('btn-rescore-corrected-answer');
-      if (rescoreBtn) rescoreBtn.onclick = async () => {
-        const status = document.getElementById('regrade-status');
-        rescoreBtn.disabled = true;
-        status.textContent = 'Đang lưu điểm đã chấm lại…';
-        try {
-          const updated = { ...r, points: score.points, maxPoints: score.max, correct: score.correct, total: score.total };
-          await this.updateSavedResult(updated);
-          this.renderStudentReview(updated, studentUser);
-        } catch (error) {
-          status.textContent = error.message || 'Chưa lưu được điểm mới.';
-          rescoreBtn.disabled = false;
-        }
-      };
       const regradeBtn = document.getElementById('btn-regrade-essays');
       if (regradeBtn) regradeBtn.onclick = async () => {
         const status = document.getElementById('regrade-status');
@@ -1998,6 +2004,7 @@
   }
 
   // Khởi tạo
+  applyHistoryEpochMigration();
   auth.getLocalUsers();
   auth.syncFromCloudSilently();
 
