@@ -146,7 +146,7 @@ for (const sampleId of ['toan-10-de-01', 'vatli-10-de-01', 'hoahoc-10-de-01']) {
     correct: score.correct,
     points: score.points,
     maxPoints: score.max,
-    historyEpoch: '2026-12-16-reset-30',
+    historyEpoch: '2026-12-16-final-hk1-30',
     answers,
     date: new Date().toISOString(),
     reason: 'manual'

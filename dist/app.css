@@ -1638,6 +1638,16 @@ body.exam-focus-mode .content {
   color: var(--accent-warm);
 }
 
+.q-title > span,
+.review-q-text,
+.review-stem-content,
+.solution-body,
+.review-option-row > span {
+  overflow-x: auto;
+  max-width: 100%;
+  min-width: 0;
+}
+
 .q-title {
   display: flex;
   gap: var(--space-2);

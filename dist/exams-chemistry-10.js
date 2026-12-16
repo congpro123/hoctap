@@ -1,1811 +1,2001 @@
 const examsChemistry10 = [
   {
+    "school": "Sở GD&ĐT Bắc Ninh",
+    "year": "2024–2025",
+    "province": "Bắc Ninh",
     "id": "hoahoc-10-de-01",
-    "title": "Hóa học 10 - Đề giữa kì I - THPT Quảng Trị (2026–2027)",
+    "title": "Hóa học 10 · Cuối học kì I · Sở GD&ĐT Bắc Ninh (2024–2025)",
+    "subject": "chemistry",
+    "minutes": 45,
+    "mcUnit": 0.25,
+    "shortUnit": 0.25,
+    "essayPoints": 5,
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2024–2025, Sở GD&ĐT Bắc Ninh.",
+    "source": {
+      "school": "Sở GD&ĐT Bắc Ninh",
+      "year": "2024–2025",
+      "province": "Bắc Ninh",
+      "url": "https://vndethi.com/de-cuoi-hoc-ky-1-hoa-hoc-10-nam-hoc-2024-2025-so-gddt-bac-ninh/",
+      "note": "Đề cuối học kì I và hướng dẫn chấm."
+    },
+    "questions": [
+      [
+        "Nguyên tử của nguyên tố aluminium (Z= 13) có cấu hình electron là",
+        [
+          "$1s^22s^22p^63s^23p^2$.",
+          "$1s^22s^22p^63s^23p^3$.",
+          "$1s^22s^22p^63s^2$.",
+          "$1s^22s^22p^63s^23p^1$."
+        ],
+        3,
+        "Nguyên tử Al có 13 electron. Sau 12 electron ở các phân lớp đến $3s$, electron cuối điền vào $3p$."
+      ],
+      [
+        "Độ âm điện là đại lượng đặc trưng cho khả năng hút electron liên kết của một nguyên tử trong \nphân tử. Nguyên tử có độ âm điện lớn nhất là",
+        [
+          "Chlorine ($\\mathrm{Cl}$).",
+          "Fluorine (F).",
+          "Nitrogen (N).",
+          "Sodium ($\\mathrm{Na}$)."
+        ],
+        1,
+        "Fluorine có bán kính nhỏ và hút electron liên kết mạnh nhất, độ âm điện Pauling bằng 3,98."
+      ],
+      [
+        "Liên kết hóa học trong phân tử nào dưới đây là liên kết ion?",
+        [
+          "$\\mathrm{CH_4}$.",
+          "$\\mathrm{Cl_2}$.",
+          "$\\mathrm{KCl}$.",
+          "$\\mathrm{HCl}$."
+        ],
+        2,
+        "K nhường một electron cho Cl. Hai ion trái dấu hút nhau tạo tinh thể ion."
+      ],
+      [
+        "Liên kết hóa học trong phân tử nào dưới đây là liên kết cộng hóa trị không phân cực?",
+        [
+          "$\\mathrm{H_2O}$.",
+          "$\\mathrm{O_2}$.",
+          "$\\mathrm{NaF}$.",
+          "$\\mathrm{HI}$."
+        ],
+        1,
+        "Hai nguyên tử oxygen có cùng độ âm điện nên cặp electron liên kết được chia đều."
+      ],
+      [
+        "Năng lượng liên kết (kJ/mol) của các chất có giá trị tương ứng như sau: $\\mathrm{HF}$=565, $\\mathrm{HCl}$=427, \n$\\mathrm{HBr}$=363, $\\mathrm{HI}$=295. Liên kết trong phân tử nào sau đây bền nhất?",
+        [
+          "$\\mathrm{HCl}$.",
+          "$\\mathrm{HF}$.",
+          "$\\mathrm{HI}$.",
+          "$\\mathrm{HBr}$."
+        ],
+        1,
+        "Năng lượng liên kết càng lớn càng khó phá vỡ liên kết. Giá trị lớn nhất là $565\\,\\mathrm{kJ/mol}$ của HF."
+      ],
+      [
+        "Kí hiệu phân lớp electron nào sau đây sai?",
+        [
+          "$1s$.",
+          "$2p$.",
+          "$2d$.",
+          "$3p$."
+        ],
+        2,
+        "Lớp thứ hai chỉ có hai phân lớp $2s,2p$. Phân lớp d xuất hiện từ lớp thứ ba."
+      ],
+      [
+        "Nguyên tử của nguyên tố chlorine ($\\mathrm{Cl}$) có cấu hình electron $[\\mathrm{Ne}]3s^23p^5$. Trong bảng tuần hoàn, \nnguyên tố chlorine thuộc nhóm",
+        [
+          "VA.",
+          "IIIA.",
+          "IA.",
+          "VIIA."
+        ],
+        3,
+        "Lớp ngoài cùng có $2+5=7$ electron và kết thúc bằng phân lớp p nên chlorine thuộc nhóm VIIA."
+      ],
+      [
+        "Trong chu kì 3, theo chiều tăng dần của điện tích hạt nhân nguyên tử",
+        [
+          "bán kính nguyên tử và độ âm điện đều giảm.",
+          "bán kính nguyên tử và độ âm điện đều tăng.",
+          "bán kính nguyên tử giảm và độ âm điện tăng.",
+          "bán kính nguyên tử tăng và độ âm điện giảm."
+        ],
+        2,
+        "Điện tích hạt nhân tăng trong khi số lớp electron giữ nguyên, lực hút electron mạnh hơn, bán kính giảm và độ âm điện tăng."
+      ],
+      [
+        "Cho cấu tạo mạng tinh thể $\\mathrm{NaCl}$ như hình bên:\nTrong tinh thể $\\mathrm{NaCl}$, mỗi ion $\\mathrm{Cl}^-$ được bao quanh bởi bao nhiêu \nion $\\mathrm{Na}^+$ gần nhất?<div class=\"exam-figure\"><svg viewBox=\"0 0 312 210\" role=\"img\" aria-label=\"Mạng tinh thể NaCl với các ion trái dấu xen kẽ\"><path d=\"M74 22 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M74 22 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"74\" cy=\"22\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M74 82 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M74 82 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"74\" cy=\"82\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M74 142 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"74\" cy=\"142\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M134 22 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M134 22 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"134\" cy=\"22\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M134 82 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M134 82 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"134\" cy=\"82\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M134 142 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"134\" cy=\"142\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M194 22 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"194\" cy=\"22\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M194 82 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"194\" cy=\"82\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><circle cx=\"194\" cy=\"142\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M47 43 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M47 43 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M47 43 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"47\" cy=\"43\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M47 103 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M47 103 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M47 103 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"47\" cy=\"103\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M47 163 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M47 163 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"47\" cy=\"163\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M107 43 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M107 43 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M107 43 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"107\" cy=\"43\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M107 103 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M107 103 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M107 103 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"107\" cy=\"103\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M107 163 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M107 163 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"107\" cy=\"163\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M167 43 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M167 43 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"167\" cy=\"43\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M167 103 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M167 103 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"167\" cy=\"103\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M167 163 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"167\" cy=\"163\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M20 64 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M20 64 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M20 64 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"20\" cy=\"64\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M20 124 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M20 124 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M20 124 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"20\" cy=\"124\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M20 184 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M20 184 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"20\" cy=\"184\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M80 64 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M80 64 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M80 64 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"80\" cy=\"64\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M80 124 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M80 124 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M80 124 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"80\" cy=\"124\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M80 184 l60 0\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M80 184 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"80\" cy=\"184\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M140 64 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M140 64 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"140\" cy=\"64\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><path d=\"M140 124 l0 60\" stroke=\"currentColor\" opacity=\".6\"/><path d=\"M140 124 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"140\" cy=\"124\" r=\"14\" fill=\"#269b72\" stroke=\"currentColor\"/><path d=\"M140 184 l27 -21\" stroke=\"currentColor\" opacity=\".6\"/><circle cx=\"140\" cy=\"184\" r=\"9\" fill=\"#5796e9\" stroke=\"currentColor\"/><circle cx=\"232\" cy=\"74\" r=\"14\" fill=\"#269b72\"/><circle cx=\"232\" cy=\"120\" r=\"9\" fill=\"#5796e9\"/><g fill=\"currentColor\" font-size=\"18\"><text x=\"252\" y=\"80\">Cl⁻</text><text x=\"252\" y=\"126\">Na⁺</text></g></svg></div>",
+        [
+          "3.",
+          "4.",
+          "5.",
+          "6."
+        ],
+        3,
+        "Xét ion ở tâm khối lập phương. Sáu ion trái dấu gần nhất nằm theo hai chiều của ba trục vuông góc."
+      ],
+      [
+        "Ở trạng thái cơ bản, số electron đã ghép đôi và số electron độc thân trong nguyên tử oxygen \nlần lượt là",
+        [
+          "4 và 4.",
+          "5 và 3.",
+          "6 và 2.",
+          "8 và 0."
+        ],
+        2,
+        "Oxygen có cấu hình $1s^22s^22p^4$. Hai phân lớp s có bốn electron ghép đôi. Phân lớp p có một cặp và hai electron độc thân."
+      ],
+      [
+        "Phân tử nitrogen ($\\mathrm{N_2}$) có công thức Lewis như sau: $:\\mathrm{N}\\equiv\\mathrm{N}:$ \nTrong phân tử $\\mathrm{N_2}$, giữa hai nguyên tử N có bao nhiêu cặp electron chung?",
+        [
+          "3.",
+          "2.",
+          "1.",
+          "4."
+        ],
+        0,
+        "Một liên kết ba gồm một liên kết $\\sigma$ và hai liên kết $\\pi$, tương ứng ba cặp electron chung."
+      ],
+      [
+        "Cho bảng số liệu sau: <table class=\"source-exam-table\"><tr><th>Chất</th><th>Nhiệt độ sôi ($^\\circ C$) ở 1 bar</th></tr><tr><td>Nước ($\\mathrm{H_2O}$)</td><td>100,0</td></tr><tr><td>Hydrogen sulfide ($\\mathrm{H_2S}$)</td><td>−60,7</td></tr><tr><td>Ammonia ($\\mathrm{NH_3}$)</td><td>−33,0</td></tr><tr><td>Oxygen ($\\mathrm{O_2}$)</td><td>−183,0</td></tr><tr><td>Ethanol ($\\mathrm{C_2H_5OH}$)</td><td>78,3</td></tr></table> Trong số các chất trên, có bao nhiêu chất là chất khí ở điều kiện thường?",
+        [
+          "3.",
+          "4.",
+          "2.",
+          "1."
+        ],
+        0,
+        "Ở khoảng $25^\\circ C$ và 1 bar, hydrogen sulfide, ammonia và oxygen đã vượt nhiệt độ sôi. Nước và ethanol vẫn ở thể lỏng."
+      ]
+    ],
+    "tf": [
+      {
+        "stem": "Ammonia là một hợp chất quan trọng trong công nghiệp. Mỗi năm có hàng trăm triệu tấn \nammonia được sản xuất trên toàn cầu, trong đó có khoảng 80% được sử dụng cho sản xuất phân đạm \nammonium, urea, … để cung cấp nguyên tố nitrogen cho đất và cây trồng. Ammonia có công thức \nphân tử là $\\mathrm{NH_3}$. Cho biết số hiệu nguyên tử của: H (Z=1), N (Z=7).",
+        "items": [
+          [
+            "Trong bảng tuần hoàn, nguyên tố nitrogen thuộc ô số 7.",
+            true,
+            "Số thứ tự ô bằng số hiệu nguyên tử $Z=7$."
+          ],
+          [
+            "Tổng số hạt mang điện trong một phân tử $\\mathrm{NH_3}$ là 10.",
+            false,
+            "Có $7+3=10$ proton và 10 electron, tổng số hạt mang điện bằng 20."
+          ],
+          [
+            "Liên kết hóa học trong phân tử $\\mathrm{NH_3}$ là liên kết cộng hóa trị phân cực.",
+            true,
+            "Nitrogen hút cặp electron dùng chung mạnh hơn hydrogen nên các liên kết phân cực."
+          ],
+          [
+            "Trong phân tử $\\mathrm{NH_3}$ có 3 liên kết sigma (σ).",
+            true,
+            "Ba liên kết đơn N–H đều là liên kết $\\sigma$."
+          ]
+        ]
+      },
+      {
+        "stem": "Nguyên tử của nguyên tố potassium (K) có cấu hình electron là $[\\mathrm{Ar}]4s^1$",
+        "items": [
+          [
+            "Nguyên tử potassium có 19 electron.",
+            true,
+            "Lõi argon có 18 electron, thêm một electron $4s$ là 19."
+          ],
+          [
+            "Hydroxide của nguyên tố potassium là $\\mathrm{KOH}$; $\\mathrm{KOH}$ thể hiện tính base mạnh.",
+            true,
+            "Potassium là kim loại kiềm. KOH phân li hoàn toàn trong nước tạo ion hydroxide."
+          ],
+          [
+            "Khi tham gia liên kết hóa học, nguyên tử potassium có xu hướng nhận 1 electron tạo ion $\\mathrm{K}^+$.",
+            false,
+            "K nhường electron $4s$ tạo cation mang điện tích dương."
+          ],
+          [
+            "So với các nguyên tố trong cùng chu kì, potassium có bán kính nguyên tử nhỏ nhất.",
+            false,
+            "K ở đầu chu kì 4 nên có bán kính lớn trong chu kì này."
+          ]
+        ]
+      }
+    ],
+    "short": [],
+    "essay": [
+      {
+        "title": "Câu 15",
+        "points": 2.5,
+        "question": "a) Hoàn thành các quá trình sau:<br>(1) $\\mathrm{Mg\\to Mg^{2+}}+\\ldots ?\\ldots e$<br>(2) $\\mathrm{Cl}+\\ldots ?\\ldots e\\to\\mathrm{Cl^-}$<br>(3) $\\mathrm{O}+\\ldots ?\\ldots e\\to\\mathrm{O^{2-}}$<br>b) Viết công thức phân tử của hợp chất ion tạo bởi các cặp ion sau:<br>(1) Cation $\\mathrm{Mg^{2+}}$ với anion $\\mathrm{Cl^-}$<br>(2) Cation $\\mathrm{Mg^{2+}}$ với anion $\\mathrm{O^{2-}}$.",
+        "solution": "a) Bảo toàn điện tích cho thấy Mg nhường 2 electron, Cl nhận 1 electron, O nhận 2 electron. Điền lần lượt $2,1,2$.<br>b) Để tổng điện tích bằng 0, một ion magnesium cần hai ion chloride hoặc một ion oxide. Công thức lần lượt là $\\mathrm{MgCl_2}$ và $\\mathrm{MgO}$."
+      },
+      {
+        "title": "Câu 16",
+        "points": 2.5,
+        "question": "Nguyên tử của nguyên tố X có tổng số hạt cơ bản (proton, electron, neutron) là \n24, trong đó tổng số hạt mang điện gấp hai lần tổng số hạt không mang điện.\na) Xác định nguyên tố X. (Cho biết số hiệu nguyên tử của một số nguyên tố: C=6, N=7, O=8, F=9, \n$\\mathrm{Na}$=11, $\\mathrm{Mg}$=12)\nb) Viết công thức electron, công thức Lewis, công thức cấu tạo của các phân tử: $\\mathrm{H_2X}$, $\\mathrm{CX_2}$ (H là \nnguyên tố hydrogen, C là nguyên tố carbon).\nc) Dựa vào cấu trúc phân tử, giải thích tại sao phân tử $\\mathrm{H_2X}$ phân cực, phân tử $\\mathrm{CX_2}$ không phân cực?",
+        "solution": "a) Vì $p=e$ và $2p=2n$ nên $3p=24$, suy ra $p=8$. X là oxygen.<br>b) Mỗi dấu hai chấm chỉ một cặp electron. Trong các công thức electron và Lewis, mỗi O còn hai cặp electron riêng. Công thức electron là $\\mathrm{H:O:H}$ và $\\mathrm{O::C::O}$. Đổi cặp chung thành gạch, được công thức Lewis $\\mathrm{H{-}\\overset{..}{\\underset{..}{O}}{-}H}$ và $\\mathrm{\\overset{..}{\\underset{..}{O}}{=}C{=}\\overset{..}{\\underset{..}{O}}}$. Bỏ cặp riêng thu được công thức cấu tạo $\\mathrm{H{-}O{-}H}$ và $\\mathrm{O{=}C{=}O}$.<br>c) Phân tử nước gấp khúc nên các moment lưỡng cực không triệt tiêu. Carbon dioxide thẳng, hai moment liên kết bằng nhau và ngược chiều nên triệt tiêu."
+      }
+    ]
+  },
+  {
+    "school": "Sở GD&ĐT Bắc Ninh",
+    "year": "2025–2026",
+    "province": "Bắc Ninh",
+    "id": "hoahoc-10-de-02",
+    "title": "Hóa học 10 · Cuối học kì I · Sở GD&ĐT Bắc Ninh (2025–2026)",
     "subject": "chemistry",
     "minutes": 45,
     "mcUnit": 0.25,
     "shortUnit": 0.25,
     "essayPoints": 3,
-    "school": "Trường THPT Quảng Trị",
-    "province": "Quảng Trị",
-    "year": "2026–2027",
-    "description": "Đề kiểm tra giữa học kì I môn Hóa học 10 năm học 2026–2027, Trường THPT Quảng Trị (Quảng Trị), mã đề 1001. Gồm 16 câu trắc nghiệm nhiều lựa chọn, 2 câu đúng/sai, 4 câu trả lời ngắn và 3 câu tự luận.",
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2025–2026, Sở GD&ĐT Bắc Ninh.",
     "source": {
-      "school": "Trường THPT Quảng Trị",
-      "province": "Quảng Trị",
-      "year": "2026–2027",
-      "url": "https://vndethi.com/de-giua-ki-1-hoa-hoc-10-nam-2026-2027-truong-thpt-quang-tri-quang-tri/",
-      "note": "Đề chính thức giữa HK I năm 2026–2027, Mã đề 1001, đối chiếu đáp án và hướng dẫn chấm chính thức."
+      "school": "Sở GD&ĐT Bắc Ninh",
+      "year": "2025–2026",
+      "province": "Bắc Ninh",
+      "url": "https://vndethi.com/de-cuoi-ki-1-hoa-hoc-10-nam-hoc-2025-2026-so-gddt-bac-ninh/",
+      "note": "Đề cuối học kì I và hướng dẫn chấm."
     },
     "questions": [
       [
-        "Các hạt cấu tạo nên hầu hết hạt nhân nguyên tử là",
+        "Nội dung nào dưới đây không phải là đối tượng nghiên cứu của hóa học?",
         [
-          "proton và neutron.",
-          "electron và proton.",
-          "electron, proton và neutron.",
-          "neutron và electron."
+          "Ứng dụng của chất.",
+          "Sự lớn lên và sinh sản của tế bào.",
+          "Thành phần, cấu trúc của chất.",
+          "Tính chất và sự biến đổi của chất."
         ],
-        0,
-        "Hầu hết hạt nhân nguyên tử (trừ đồng vị $^{1}_{1}\\text{H}$) được cấu tạo từ hai loại hạt là proton và neutron."
+        1,
+        "Sự sinh sản của tế bào thuộc lĩnh vực sinh học. Hóa học nghiên cứu chất, sự biến đổi của chất và ứng dụng."
       ],
       [
-        "Số orbital trong lớp L là",
+        "Trong nguyên tử, hạt không mang điện là",
         [
-          "4.",
-          "8.",
-          "1.",
-          "2."
-        ],
-        0,
-        "Lớp L ứng với $n = 2$, số orbital nguyên tử tối đa trong lớp là $n^2 = 2^2 = 4$ (gồm 1 orbital $2s$ và 3 orbital $2p$)."
-      ],
-      [
-        "Orbital nguyên tử là",
-        [
-          "đám mây chứa electron có dạng hình cầu.",
-          "đám mây chứa electron có dạng hình số 8 nổi.",
-          "khu vực không gian xung quanh hạt nhân mà xác suất tìm thấy electron là lớn nhất.",
-          "quỹ đạo chuyển động của electron xung quanh hạt nhân có kích thước và năng lượng xác định."
+          "electron.",
+          "proton và electron.",
+          "neutron.",
+          "proton."
         ],
         2,
-        "Orbital nguyên tử (AO) là khu vực không gian xung quanh hạt nhân mà tại đó xác suất có mặt (xác suất tìm thấy) electron là lớn nhất (khoảng 90%)."
+        "Electron mang điện âm, proton mang điện dương, neutron trung hòa điện."
       ],
       [
-        "Nguyên tử của các nguyên tố thuộc cùng một nhóm A (trừ He) có cùng",
+        "Orbital có dạng hình cầu là",
         [
+          "orbital s.",
+          "orbital p.",
+          "orbital d.",
+          "orbital f."
+        ],
+        0,
+        "Orbital s có đối xứng cầu quanh hạt nhân. Orbital p có hai thùy."
+      ],
+      [
+        "Số electron tối đa trong phân lớp p là",
+        [
+          "2.",
+          "6.",
+          "10.",
+          "14."
+        ],
+        1,
+        "Phân lớp p gồm ba orbital, mỗi orbital tối đa hai electron nên tổng cộng có thể chứa sáu electron."
+      ],
+      [
+        "Trong nguyên tử, số khối (A) bằng",
+        [
+          "số neutron.",
+          "tổng số proton và neutron.",
+          "số proton.",
+          "tổng proton, neutron và electron."
+        ],
+        1,
+        "Số khối là số nucleon trong hạt nhân, bằng $A=Z+N$."
+      ],
+      [
+        "Cấu hình electron của một nguyên tử được biểu diễn dưới dạng các ô orbital như sau: <div class=\"exam-figure\"><svg viewBox=\"0 0 250 48\" role=\"img\" aria-label=\"Sơ đồ phân bố electron trong các orbital\"><rect x=\"5\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"25\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑↓</text><rect x=\"65\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"85\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑↓</text><rect x=\"125\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"145\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑</text><rect x=\"165\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"185\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑</text><rect x=\"205\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"225\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑</text></svg></div>Số electron độc thân trong nguyên tử của nguyên tố hóa học này là",
+        [
+          "9.",
+          "5.",
+          "4.",
+          "3."
+        ],
+        3,
+        "Hai ô đầu đã ghép đôi. Ba ô cuối mỗi ô có một electron riêng lẻ nên có ba electron độc thân."
+      ],
+      [
+        "Nguyên tử của các nguyên tố trong cùng một nhóm A (trừ He) có cùng",
+        [
+          "số electron.",
+          "số proton.",
           "số lớp electron.",
-          "số hiệu nguyên tử.",
-          "khối lượng nguyên tử.",
           "số electron ở lớp ngoài cùng."
         ],
         3,
-        "Các nguyên tố thuộc cùng một nhóm A (trừ $\\text{He}$) có cùng số electron ở lớp ngoài cùng (bằng số thứ tự của nhóm)."
+        "Các nguyên tố cùng nhóm A trừ He có cùng số electron lớp ngoài cùng, do đó có tính chất gần nhau."
       ],
       [
-        "Cho các kí hiệu nguyên tử sau: $^{39}_{19}\\text{X}$ và $^{40}_{19}\\text{Y}$. Nhận xét nào sau đây không đúng?",
+        "Cấu hình electron nào sau đây là của nguyên tử nguyên tố thuộc nhóm A trong bảng tuần hoàn các nguyên tố hóa học?",
         [
-          "X và Y đều có 19 neutron.",
-          "X và Y có số khối khác nhau.",
-          "X và Y có cùng số electron.",
-          "X và Y là 2 nguyên tử đồng vị."
+          "$[Ne]3s^{2}3p^{3}$.",
+          "$[Ar]3d^{1}4s^{2}$.",
+          "$[Ar]3d^{7}4s^{2}$.",
+          "$[Ar]3d^{5}4s^{2}$."
         ],
         0,
-        "Số neutron của X là $39 - 19 = 20$ và của Y là $40 - 19 = 21$, do đó nhận xét \"X và Y đều có 19 neutron\" là không đúng."
-      ],
-      [
-        "Cho hình dạng của các orbital $s$ và $p$ như sau:<div class=\"exam-figure\"><svg viewBox=\"0 0 620 168\" role=\"img\" aria-label=\"Hình dạng và định hướng của 4 orbital s và p: (a) cầu, (b) theo trục x, (c) theo trục y, (d) theo trục z\"><path fill=\"#dbeafe\" fill-opacity=\"0.82\" stroke=\"#1d4ed8\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M94.8 73.9C94.8 66.0 91.6 58.4 86.0 52.7C80.4 47.1 72.8 44.0 64.9 44.0C56.9 44.0 49.3 47.1 43.7 52.7C38.1 58.4 35.0 66.0 35.0 73.9C35.0 81.8 38.1 89.4 43.7 95.0C49.3 100.6 56.9 103.8 64.9 103.8C72.8 103.8 80.4 100.6 86.0 95.0C91.6 89.4 94.8 81.8 94.8 73.9\"/><path fill=\"#93c5fd\" fill-opacity=\"0.45\" d=\"M81.6 70.3C81.6 64.9 79.5 59.7 75.7 55.9C71.9 52.1 66.7 50.0 61.3 50.0C55.9 50.0 50.7 52.1 46.9 55.9C43.1 59.7 41.0 64.9 41.0 70.3C41.0 75.7 43.1 80.9 46.9 84.7C50.7 88.5 55.9 90.6 61.3 90.6C66.7 90.6 71.9 88.5 75.7 84.7C79.5 80.9 81.6 75.7 81.6 70.3\"/><path fill=\"#ffffff\" fill-opacity=\"0.45\" d=\"M68.5 67.3C68.5 64.6 67.4 62.0 65.5 60.1C63.6 58.2 61.0 57.1 58.3 57.1C55.6 57.1 53.0 58.2 51.1 60.1C49.2 62.0 48.1 64.6 48.1 67.3C48.1 70.0 49.2 72.6 51.1 74.5C53.0 76.4 55.6 77.5 58.3 77.5C61.0 77.5 63.6 76.4 65.5 74.5C67.4 72.6 68.5 70.0 68.5 67.3\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M64.9 123.8C64.9 89.7 64.9 55.6 64.9 21.6\"/><path fill=\"#475569\" d=\"M64.9 15.1C63.8 17.3 62.7 19.4 61.7 21.6C63.8 21.6 65.9 21.6 68.1 21.6C67.0 19.4 65.9 17.3 64.9 15.1\"/><path fill=\"#0f172a\" d=\"M72.0 19.4C72.6 18.7 73.0 18.4 73.4 18.0C73.4 18.0 74.1 17.4 74.6 17.0C75.7 15.9 76.0 15.3 76.0 15.2C76.0 15.1 75.9 15.1 75.8 15.1C75.7 15.1 75.7 15.1 75.6 15.2C75.3 15.8 75.0 16.0 74.8 16.0C74.5 16.0 74.3 15.8 74.1 15.6C73.9 15.3 73.7 15.1 73.3 15.1C72.4 15.1 71.9 16.2 71.9 16.5C71.9 16.5 71.9 16.6 72.0 16.6C72.1 16.6 72.1 16.5 72.2 16.5C72.4 15.9 73.1 15.9 73.2 15.9C73.4 15.9 73.7 16.0 73.9 16.1C74.4 16.3 74.5 16.3 74.9 16.3C74.4 16.8 73.4 17.6 73.2 17.8C72.8 18.2 72.5 18.5 72.1 18.8C71.3 19.6 70.9 20.3 70.9 20.4C70.9 20.5 71.0 20.5 71.0 20.5C71.1 20.5 71.1 20.5 71.2 20.4C71.5 20.0 71.9 19.6 72.2 19.6C72.5 19.6 72.6 19.7 72.9 20.1C73.1 20.3 73.4 20.5 73.7 20.5C74.9 20.5 75.6 19.0 75.6 18.7C75.6 18.6 75.5 18.6 75.4 18.6C75.3 18.6 75.3 18.6 75.3 18.7C75.0 19.5 74.2 19.7 73.8 19.7C73.6 19.7 73.4 19.7 73.1 19.6C72.7 19.4 72.5 19.4 72.3 19.4C72.3 19.4 72.1 19.4 72.0 19.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M15.0 73.9C49.0 73.9 83.1 73.9 117.2 73.9\"/><path fill=\"#475569\" d=\"M123.6 73.9C121.5 72.8 119.3 71.8 117.2 70.7C117.2 72.8 117.2 75.0 117.2 77.1C119.3 76.0 121.5 75.0 123.6 73.9\"/><path fill=\"#0f172a\" d=\"M122.2 82.5C122.2 82.2 122.5 81.1 123.3 81.1C123.4 81.1 123.7 81.1 123.9 81.2C123.6 81.3 123.4 81.6 123.4 81.9C123.4 82.0 123.5 82.3 123.8 82.3C124.1 82.3 124.5 82.1 124.5 81.6C124.5 81.0 123.8 80.8 123.3 80.8C122.7 80.8 122.2 81.4 122.1 81.7C121.8 80.9 121.1 80.8 120.8 80.8C119.6 80.8 118.9 82.3 118.9 82.6C118.9 82.8 119.0 82.8 119.0 82.8C119.1 82.8 119.1 82.7 119.2 82.6C119.6 81.4 120.4 81.1 120.8 81.1C121.0 81.1 121.4 81.2 121.4 81.9C121.4 82.2 121.2 83.0 120.8 84.7C120.6 85.4 120.2 85.9 119.6 85.9C119.6 85.9 119.3 85.9 119.0 85.8C119.3 85.7 119.6 85.5 119.6 85.1C119.6 84.8 119.3 84.7 119.2 84.7C118.8 84.7 118.5 85.0 118.5 85.4C118.5 86.0 119.1 86.2 119.6 86.2C120.4 86.2 120.8 85.4 120.9 85.3C121.0 85.7 121.5 86.2 122.2 86.2C123.4 86.2 124.1 84.7 124.1 84.4C124.1 84.2 124.0 84.2 123.9 84.2C123.8 84.2 123.8 84.3 123.8 84.4C123.4 85.7 122.6 85.9 122.2 85.9C121.7 85.9 121.5 85.6 121.5 85.2C121.5 84.9 121.6 84.6 121.7 84.1C121.9 83.6 122.0 83.0 122.2 82.5\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M100.2 38.6C76.1 62.7 52.0 86.8 27.9 110.9\"/><path fill=\"#475569\" d=\"M23.3 115.4C25.6 114.7 27.9 113.9 30.1 113.2C28.6 111.6 27.1 110.1 25.6 108.6C24.9 110.9 24.1 113.2 23.3 115.4\"/><path fill=\"#0f172a\" d=\"M34.6 111.2C34.6 111.0 34.6 111.0 34.6 110.9C34.6 110.7 34.5 110.6 34.3 110.6C34.2 110.6 34.0 110.7 33.9 110.9C33.9 110.9 33.8 111.3 33.7 111.5C33.6 111.8 33.5 112.1 33.5 112.5C33.3 113.2 33.1 113.9 32.9 114.6C32.9 114.8 32.4 115.6 31.6 115.6C31.0 115.6 30.8 115.1 30.8 114.7C30.8 114.1 31.0 113.4 31.5 112.3C31.6 111.8 31.7 111.7 31.7 111.5C31.7 110.9 31.3 110.5 30.7 110.5C29.6 110.5 29.1 112.2 29.1 112.3C29.1 112.4 29.2 112.4 29.3 112.4C29.4 112.4 29.4 112.4 29.5 112.2C29.8 111.1 30.3 110.7 30.7 110.7C30.8 110.7 31.0 110.7 31.0 111.1C31.0 111.4 30.9 111.7 30.8 112.0C30.3 113.2 30.1 113.9 30.1 114.5C30.1 115.5 30.8 115.9 31.5 115.9C32.0 115.9 32.4 115.7 32.7 115.4C32.6 116.0 32.4 116.6 32.0 117.2C31.7 117.6 31.2 118.0 30.6 118.0C30.5 118.0 29.9 117.9 29.7 117.5C29.9 117.5 30.1 117.5 30.3 117.3C30.4 117.2 30.5 117.1 30.5 116.8C30.5 116.5 30.2 116.4 30.1 116.4C29.8 116.4 29.4 116.6 29.4 117.2C29.4 117.8 29.9 118.2 30.6 118.2C31.9 118.2 33.1 117.1 33.5 115.8C33.8 114.3 34.2 112.7 34.6 111.2\"/><path fill=\"#0f172a\" d=\"M60.4 152.8C60.4 152.7 60.4 152.7 60.2 152.4C58.5 150.7 58.0 148.1 58.0 146.0C58.0 143.6 58.5 141.2 60.2 139.4C60.4 139.3 60.4 139.2 60.4 139.2C60.4 139.1 60.4 139.1 60.3 139.1C60.2 139.1 58.9 140.0 58.1 141.8C57.4 143.3 57.2 144.8 57.2 146.0C57.2 147.1 57.4 148.7 58.1 150.3C59.0 152.0 60.2 152.9 60.3 152.9C60.4 152.9 60.4 152.9 60.4 152.8\"/><path fill=\"#0f172a\" d=\"M66.4 144.2C66.1 143.7 65.7 143.3 65.1 143.3C63.5 143.3 61.8 145.4 61.8 147.4C61.8 148.7 62.5 149.6 63.6 149.6C63.9 149.6 64.6 149.5 65.4 148.5C65.5 149.1 66.0 149.6 66.7 149.6C67.2 149.6 67.5 149.3 67.7 148.8C67.9 148.3 68.1 147.5 68.1 147.5C68.1 147.3 68.0 147.3 68.0 147.3C67.8 147.3 67.8 147.4 67.8 147.6C67.5 148.5 67.3 149.3 66.7 149.3C66.3 149.3 66.3 148.9 66.3 148.6C66.3 148.3 66.3 148.2 66.5 147.6C66.6 147.0 66.7 146.9 66.8 146.4C66.9 145.7 67.1 145.1 67.3 144.4C67.4 144.1 67.4 144.0 67.4 144.0C67.4 143.7 67.2 143.6 67.0 143.6C66.6 143.6 66.4 143.9 66.4 144.2M65.5 147.8C65.4 148.0 65.4 148.1 65.2 148.3C64.6 149.1 64.0 149.3 63.7 149.3C63.0 149.3 62.8 148.5 62.8 148.0C62.8 147.3 63.2 145.6 63.5 145.0C64.0 144.1 64.6 143.6 65.1 143.6C66.0 143.6 66.2 144.8 66.2 144.8C66.2 144.9 66.2 145.0 66.2 145.1C66.0 146.0 65.7 146.9 65.5 147.8\"/><path fill=\"#0f172a\" d=\"M72.5 146.0C72.5 144.9 72.4 143.2 71.6 141.7C70.8 140.0 69.6 139.1 69.5 139.1C69.4 139.1 69.3 139.1 69.3 139.2C69.3 139.2 69.3 139.3 69.6 139.5C70.9 140.9 71.7 143.1 71.7 146.0C71.7 148.3 71.2 150.8 69.5 152.5C69.3 152.7 69.3 152.7 69.3 152.8C69.3 152.8 69.4 152.9 69.5 152.9C69.6 152.9 70.9 152.0 71.7 150.2C72.4 148.7 72.5 147.1 72.5 146.0\"/><path fill=\"#dbeafe\" fill-opacity=\"0.84\" stroke=\"#1d4ed8\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M225.1 73.9C225.2 73.5 226.4 73.1 227.3 72.7C228.2 72.3 228.8 71.9 229.4 71.6C230.1 71.2 230.9 70.8 231.6 70.4C232.4 70.0 233.1 69.7 233.8 69.3C234.5 69.0 235.2 68.6 235.9 68.3C236.6 67.9 237.3 67.6 238.0 67.3C238.7 66.9 239.4 66.6 240.1 66.3C240.8 66.0 241.5 65.7 242.1 65.5C242.8 65.2 243.5 64.9 244.1 64.7C244.8 64.4 245.4 64.2 246.1 64.0C246.7 63.8 247.3 63.6 248.0 63.4C248.6 63.2 249.2 63.1 249.8 62.9C250.4 62.8 251.0 62.7 251.6 62.6C252.2 62.5 252.7 62.4 253.3 62.3C253.8 62.2 254.4 62.2 254.9 62.2C255.5 62.1 256.0 62.1 256.5 62.1C257.0 62.2 257.5 62.2 258.0 62.2C258.5 62.3 258.9 62.4 259.4 62.4C259.8 62.5 260.3 62.6 260.7 62.8C261.1 62.9 261.5 63.0 261.9 63.2C262.3 63.4 262.7 63.5 263.1 63.7C263.4 63.9 263.8 64.2 264.1 64.4C264.4 64.6 264.7 64.9 265.0 65.1C265.3 65.4 265.6 65.7 265.9 66.0C266.2 66.2 266.4 66.5 266.6 66.9C266.9 67.2 267.1 67.5 267.3 67.8C267.5 68.2 267.6 68.5 267.8 68.9C268.0 69.2 268.1 69.6 268.2 70.0C268.3 70.3 268.5 70.7 268.5 71.1C268.6 71.5 268.7 71.8 268.8 72.2C268.8 72.6 268.8 73.0 268.9 73.4C268.9 73.8 268.9 74.2 268.8 74.6C268.8 75.0 268.8 75.4 268.7 75.7C268.7 76.1 268.6 76.5 268.5 76.9C268.4 77.3 268.3 77.6 268.2 78.0C268.0 78.4 267.9 78.7 267.7 79.1C267.6 79.4 267.4 79.8 267.2 80.1C267.0 80.4 266.7 80.8 266.5 81.1C266.3 81.4 266.0 81.7 265.8 82.0C265.5 82.3 265.2 82.5 264.9 82.8C264.6 83.0 264.3 83.3 263.9 83.5C263.6 83.7 263.2 83.9 262.9 84.1C262.5 84.3 262.1 84.5 261.7 84.7C261.3 84.8 260.9 84.9 260.5 85.1C260.0 85.2 259.6 85.3 259.1 85.4C258.7 85.5 258.2 85.5 257.7 85.6C257.2 85.6 256.7 85.6 256.2 85.6C255.7 85.6 255.2 85.6 254.7 85.6C254.1 85.6 253.6 85.5 253.0 85.4C252.4 85.4 251.9 85.3 251.3 85.2C250.7 85.0 250.1 84.9 249.5 84.8C248.9 84.6 248.3 84.4 247.6 84.3C247.0 84.1 246.4 83.9 245.7 83.7C245.1 83.4 244.4 83.2 243.8 83.0C243.1 82.7 242.5 82.5 241.8 82.2C241.1 81.9 240.4 81.6 239.7 81.3C239.1 81.0 238.4 80.7 237.7 80.4C237.0 80.0 236.3 79.7 235.6 79.3C234.8 79.0 234.1 78.6 233.4 78.3C232.7 77.9 232.0 77.5 231.3 77.2C230.5 76.8 229.8 76.4 229.1 76.0C228.4 75.6 227.7 75.2 226.9 74.9C226.0 74.5 225.0 74.2 225.1 73.9\"/><path fill=\"#fee2e2\" fill-opacity=\"0.84\" stroke=\"#dc2626\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M225.1 73.9C225.0 74.2 223.8 74.7 222.9 75.1C222.0 75.5 221.4 75.8 220.7 76.2C220.0 76.6 219.3 77.0 218.5 77.4C217.8 77.7 217.1 78.1 216.4 78.5C215.7 78.8 214.9 79.2 214.2 79.5C213.5 79.9 212.8 80.2 212.1 80.5C211.4 80.8 210.7 81.2 210.1 81.5C209.4 81.8 208.7 82.0 208.0 82.3C207.4 82.6 206.7 82.8 206.0 83.1C205.4 83.3 204.7 83.6 204.1 83.8C203.4 84.0 202.8 84.2 202.2 84.4C201.6 84.5 201.0 84.7 200.4 84.8C199.7 85.0 199.2 85.1 198.6 85.2C198.0 85.3 197.4 85.4 196.9 85.5C196.3 85.5 195.8 85.6 195.2 85.6C194.7 85.6 194.2 85.6 193.7 85.6C193.2 85.6 192.7 85.6 192.2 85.5C191.7 85.5 191.2 85.4 190.8 85.3C190.3 85.2 189.9 85.1 189.5 85.0C189.0 84.9 188.6 84.7 188.2 84.6C187.8 84.4 187.5 84.2 187.1 84.0C186.7 83.8 186.4 83.6 186.1 83.4C185.7 83.2 185.4 82.9 185.1 82.6C184.8 82.4 184.5 82.1 184.3 81.8C184.0 81.5 183.8 81.2 183.5 80.9C183.3 80.6 183.1 80.3 182.9 79.9C182.7 79.6 182.5 79.3 182.4 78.9C182.2 78.6 182.0 78.2 181.9 77.8C181.8 77.5 181.7 77.1 181.6 76.7C181.5 76.3 181.4 75.9 181.4 75.5C181.3 75.2 181.3 74.8 181.3 74.4C181.3 74.0 181.3 73.6 181.3 73.2C181.3 72.8 181.4 72.4 181.4 72.0C181.5 71.6 181.6 71.3 181.7 70.9C181.7 70.5 181.9 70.1 182.0 69.8C182.1 69.4 182.3 69.0 182.4 68.7C182.6 68.3 182.8 68.0 183.0 67.7C183.2 67.3 183.4 67.0 183.6 66.7C183.9 66.4 184.1 66.1 184.4 65.8C184.7 65.5 185.0 65.3 185.3 65.0C185.6 64.7 185.9 64.5 186.2 64.3C186.6 64.0 186.9 63.8 187.3 63.6C187.6 63.5 188.0 63.3 188.4 63.1C188.8 63.0 189.2 62.8 189.7 62.7C190.1 62.6 190.5 62.5 191.0 62.4C191.5 62.3 191.9 62.3 192.4 62.2C192.9 62.2 193.4 62.1 193.9 62.1C194.4 62.1 195.0 62.2 195.5 62.2C196.0 62.2 196.6 62.3 197.1 62.3C197.7 62.4 198.3 62.5 198.9 62.6C199.5 62.7 200.0 62.9 200.7 63.0C201.3 63.2 201.9 63.3 202.5 63.5C203.1 63.7 203.8 63.9 204.4 64.1C205.0 64.3 205.7 64.6 206.4 64.8C207.0 65.1 207.7 65.3 208.4 65.6C209.0 65.9 209.7 66.2 210.4 66.5C211.1 66.8 211.8 67.1 212.5 67.4C213.2 67.7 213.9 68.1 214.6 68.4C215.3 68.8 216.0 69.1 216.7 69.5C217.5 69.9 218.2 70.2 218.9 70.6C219.6 71.0 220.4 71.4 221.1 71.7C221.8 72.1 222.4 72.6 223.3 72.9C224.1 73.3 225.2 73.5 225.1 73.9\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M225.1 123.8C225.1 89.7 225.1 55.6 225.1 21.6\"/><path fill=\"#475569\" d=\"M225.1 15.1C224.0 17.3 222.9 19.4 221.9 21.6C224.0 21.6 226.1 21.6 228.3 21.6C227.2 19.4 226.1 17.3 225.1 15.1\"/><path fill=\"#0f172a\" d=\"M232.2 19.4C232.8 18.7 233.2 18.4 233.6 18.0C233.6 18.0 234.3 17.4 234.8 17.0C235.9 15.9 236.2 15.3 236.2 15.2C236.2 15.1 236.0 15.1 236.0 15.1C235.9 15.1 235.9 15.1 235.8 15.2C235.5 15.8 235.2 16.0 234.9 16.0C234.7 16.0 234.5 15.8 234.3 15.6C234.1 15.3 233.9 15.1 233.5 15.1C232.6 15.1 232.1 16.2 232.1 16.5C232.1 16.5 232.1 16.6 232.2 16.6C232.3 16.6 232.3 16.5 232.4 16.5C232.6 15.9 233.3 15.9 233.4 15.9C233.6 15.9 233.9 16.0 234.1 16.1C234.6 16.3 234.7 16.3 235.1 16.3C234.6 16.8 233.6 17.6 233.4 17.8C233.0 18.2 232.7 18.5 232.3 18.8C231.5 19.6 231.1 20.3 231.1 20.4C231.1 20.5 231.2 20.5 231.2 20.5C231.3 20.5 231.3 20.5 231.4 20.4C231.7 20.0 232.1 19.6 232.4 19.6C232.7 19.6 232.8 19.7 233.1 20.1C233.3 20.3 233.5 20.5 233.9 20.5C235.1 20.5 235.8 19.0 235.8 18.7C235.8 18.6 235.7 18.6 235.6 18.6C235.5 18.6 235.5 18.6 235.5 18.7C235.2 19.5 234.4 19.7 234.0 19.7C233.8 19.7 233.6 19.7 233.3 19.6C232.9 19.4 232.7 19.4 232.5 19.4C232.5 19.4 232.3 19.4 232.2 19.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M175.1 73.9C209.2 73.9 243.3 73.9 277.4 73.9\"/><path fill=\"#475569\" d=\"M283.8 73.9C281.7 72.8 279.5 71.8 277.4 70.7C277.4 72.8 277.4 75.0 277.4 77.1C279.5 76.0 281.7 75.0 283.8 73.9\"/><path fill=\"#0f172a\" d=\"M282.3 82.5C282.4 82.2 282.7 81.1 283.5 81.1C283.6 81.1 283.9 81.1 284.1 81.2C283.8 81.3 283.6 81.6 283.6 81.9C283.6 82.0 283.7 82.3 284.0 82.3C284.3 82.3 284.7 82.1 284.7 81.6C284.7 81.0 284.0 80.8 283.5 80.8C282.9 80.8 282.4 81.4 282.3 81.7C282.0 80.9 281.3 80.8 281.0 80.8C279.7 80.8 279.1 82.3 279.1 82.6C279.1 82.8 279.2 82.8 279.2 82.8C279.3 82.8 279.3 82.7 279.4 82.6C279.8 81.4 280.6 81.1 281.0 81.1C281.2 81.1 281.6 81.2 281.6 81.9C281.6 82.2 281.4 83.0 281.0 84.7C280.8 85.4 280.4 85.9 279.8 85.9C279.8 85.9 279.5 85.9 279.2 85.8C279.5 85.7 279.8 85.5 279.8 85.1C279.8 84.8 279.5 84.7 279.4 84.7C279.0 84.7 278.7 85.0 278.7 85.4C278.7 86.0 279.3 86.2 279.8 86.2C280.6 86.2 281.0 85.4 281.1 85.3C281.2 85.7 281.7 86.2 282.4 86.2C283.6 86.2 284.3 84.7 284.3 84.4C284.3 84.2 284.2 84.2 284.1 84.2C284.0 84.2 284.0 84.3 284.0 84.4C283.6 85.7 282.8 85.9 282.4 85.9C281.9 85.9 281.7 85.6 281.7 85.2C281.7 84.9 281.8 84.6 281.9 84.1C282.1 83.6 282.2 83.0 282.3 82.5\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M260.4 38.6C236.3 62.7 212.2 86.8 188.1 110.9\"/><path fill=\"#475569\" d=\"M183.5 115.4C185.8 114.7 188.1 113.9 190.3 113.2C188.8 111.6 187.3 110.1 185.8 108.6C185.1 110.9 184.3 113.2 183.5 115.4\"/><path fill=\"#0f172a\" d=\"M194.8 111.2C194.8 111.0 194.8 111.0 194.8 110.9C194.8 110.7 194.7 110.6 194.5 110.6C194.4 110.6 194.2 110.7 194.1 110.9C194.1 110.9 194.0 111.3 193.9 111.5C193.8 111.8 193.7 112.1 193.7 112.5C193.5 113.2 193.3 113.9 193.1 114.6C193.1 114.8 192.6 115.6 191.8 115.6C191.2 115.6 191.0 115.1 191.0 114.7C191.0 114.1 191.2 113.4 191.6 112.3C191.8 111.8 191.9 111.7 191.9 111.5C191.9 110.9 191.5 110.5 190.9 110.5C189.8 110.5 189.3 112.2 189.3 112.3C189.3 112.4 189.4 112.4 189.5 112.4C189.6 112.4 189.6 112.4 189.7 112.2C190.0 111.1 190.5 110.7 190.9 110.7C191.0 110.7 191.2 110.7 191.2 111.1C191.2 111.4 191.0 111.7 191.0 112.0C190.5 113.2 190.3 113.9 190.3 114.5C190.3 115.5 191.0 115.9 191.7 115.9C192.2 115.9 192.6 115.7 192.9 115.4C192.8 116.0 192.6 116.6 192.2 117.2C191.9 117.6 191.4 118.0 190.8 118.0C190.7 118.0 190.1 117.9 189.9 117.5C190.1 117.5 190.3 117.5 190.5 117.3C190.6 117.2 190.7 117.1 190.7 116.8C190.7 116.5 190.4 116.4 190.2 116.4C190.0 116.4 189.6 116.6 189.6 117.2C189.6 117.8 190.1 118.2 190.8 118.2C192.1 118.2 193.3 117.1 193.6 115.8C194.0 114.3 194.4 112.7 194.8 111.2\"/><path fill=\"#0f172a\" d=\"M221.3 152.8C221.3 152.7 221.3 152.7 221.1 152.4C219.3 150.7 218.9 148.1 218.9 146.0C218.9 143.6 219.4 141.2 221.1 139.4C221.3 139.3 221.3 139.2 221.3 139.2C221.3 139.1 221.3 139.1 221.2 139.1C221.0 139.1 219.8 140.0 219.0 141.8C218.3 143.3 218.1 144.8 218.1 146.0C218.1 147.1 218.3 148.7 219.0 150.3C219.8 152.0 221.0 152.9 221.2 152.9C221.3 152.9 221.3 152.9 221.3 152.8\"/><path fill=\"#0f172a\" d=\"M225.4 140.0C225.4 140.0 225.4 139.8 225.2 139.8C224.9 139.8 223.9 139.9 223.6 140.0C223.4 140.0 223.3 140.0 223.3 140.2C223.3 140.4 223.4 140.4 223.6 140.4C224.3 140.4 224.3 140.5 224.3 140.7C224.3 140.7 224.2 141.2 224.1 141.5C223.7 143.0 223.4 144.5 223.0 146.0C222.8 146.7 222.8 146.9 222.8 147.4C222.8 148.7 223.5 149.6 224.5 149.6C226.2 149.6 227.9 147.5 227.9 145.5C227.9 144.3 227.1 143.3 226.0 143.3C225.4 143.3 224.8 143.7 224.4 144.2C224.7 142.8 225.1 141.4 225.4 140.0M224.1 145.2C224.2 144.9 224.2 144.9 224.3 144.7C225.0 143.8 225.6 143.6 226.0 143.6C226.5 143.6 226.9 144.0 226.9 144.9C226.9 145.7 226.4 147.3 226.2 147.9C225.7 148.8 225.1 149.3 224.5 149.3C224.0 149.3 223.6 148.9 223.6 147.9C223.6 147.6 223.6 147.4 223.8 146.5C223.9 146.1 224.0 145.6 224.1 145.2\"/><path fill=\"#0f172a\" d=\"M232.0 146.0C232.0 144.9 231.9 143.2 231.1 141.7C230.3 140.0 229.1 139.1 229.0 139.1C228.9 139.1 228.8 139.1 228.8 139.2C228.8 139.2 228.8 139.3 229.1 139.5C230.5 140.9 231.2 143.1 231.2 146.0C231.2 148.3 230.7 150.8 229.0 152.5C228.8 152.7 228.8 152.7 228.8 152.8C228.8 152.8 228.9 152.9 229.0 152.9C229.1 152.9 230.4 152.0 231.2 150.2C231.9 148.7 232.0 147.1 232.0 146.0\"/><path fill=\"#dbeafe\" fill-opacity=\"0.84\" stroke=\"#1d4ed8\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M385.3 73.9C385.5 74.2 384.9 75.3 384.6 76.2C384.3 77.0 384.1 77.7 383.9 78.4C383.7 79.1 383.5 79.9 383.2 80.6C383.0 81.4 382.7 82.1 382.5 82.8C382.3 83.5 382.0 84.3 381.8 85.0C381.5 85.7 381.3 86.4 381.0 87.1C380.8 87.8 380.5 88.4 380.3 89.1C380.0 89.8 379.8 90.4 379.5 91.0C379.2 91.7 378.9 92.3 378.7 92.9C378.4 93.5 378.1 94.1 377.8 94.7C377.5 95.3 377.2 95.8 376.9 96.3C376.6 96.9 376.3 97.4 376.0 97.9C375.7 98.4 375.4 98.9 375.1 99.4C374.8 99.8 374.4 100.3 374.1 100.7C373.8 101.1 373.4 101.5 373.1 101.9C372.8 102.3 372.4 102.6 372.1 102.9C371.7 103.3 371.4 103.6 371.0 103.9C370.6 104.2 370.3 104.4 369.9 104.7C369.6 104.9 369.2 105.1 368.8 105.3C368.4 105.5 368.1 105.7 367.7 105.9C367.3 106.0 366.9 106.2 366.6 106.3C366.2 106.4 365.8 106.5 365.4 106.5C365.1 106.6 364.7 106.7 364.3 106.7C363.9 106.7 363.5 106.7 363.2 106.7C362.8 106.7 362.4 106.6 362.1 106.6C361.7 106.5 361.3 106.4 361.0 106.4C360.6 106.3 360.3 106.1 359.9 106.0C359.6 105.9 359.2 105.7 358.9 105.6C358.6 105.4 358.2 105.2 357.9 105.0C357.6 104.8 357.3 104.6 357.0 104.4C356.7 104.2 356.4 103.9 356.2 103.7C355.9 103.4 355.6 103.1 355.4 102.9C355.1 102.6 354.9 102.3 354.7 102.0C354.4 101.7 354.2 101.4 354.0 101.1C353.8 100.7 353.7 100.4 353.5 100.1C353.3 99.8 353.2 99.4 353.1 99.1C353.0 98.7 352.8 98.4 352.8 98.0C352.7 97.6 352.6 97.3 352.5 96.9C352.5 96.5 352.5 96.2 352.5 95.8C352.4 95.4 352.5 95.0 352.5 94.7C352.5 94.3 352.6 93.9 352.6 93.5C352.7 93.2 352.8 92.8 352.9 92.4C353.1 92.0 353.2 91.6 353.4 91.3C353.5 90.9 353.7 90.5 353.9 90.2C354.1 89.8 354.4 89.4 354.6 89.1C354.9 88.7 355.1 88.3 355.4 88.0C355.7 87.6 356.0 87.3 356.4 86.9C356.7 86.6 357.1 86.2 357.5 85.9C357.9 85.5 358.3 85.2 358.7 84.9C359.1 84.6 359.6 84.2 360.0 83.9C360.5 83.6 361.0 83.3 361.5 83.0C362.0 82.7 362.5 82.4 363.1 82.1C363.6 81.8 364.2 81.5 364.8 81.2C365.3 80.9 365.9 80.6 366.6 80.3C367.2 80.1 367.8 79.8 368.4 79.5C369.1 79.3 369.7 79.0 370.4 78.7C371.1 78.5 371.7 78.2 372.4 78.0C373.1 77.7 373.8 77.5 374.5 77.3C375.3 77.0 376.0 76.8 376.7 76.5C377.4 76.3 378.2 76.1 378.9 75.8C379.6 75.6 380.4 75.3 381.1 75.1C381.9 74.9 382.6 74.8 383.4 74.5C384.2 74.1 385.1 73.6 385.3 73.9\"/><path fill=\"#fee2e2\" fill-opacity=\"0.84\" stroke=\"#dc2626\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M385.3 73.9C385.1 73.6 385.6 72.5 386.0 71.6C386.3 70.7 386.4 70.1 386.6 69.4C386.8 68.7 387.1 67.9 387.3 67.1C387.6 66.4 387.8 65.7 388.0 64.9C388.3 64.2 388.5 63.5 388.8 62.8C389.0 62.1 389.2 61.4 389.5 60.7C389.7 60.0 390.0 59.3 390.3 58.7C390.5 58.0 390.8 57.4 391.1 56.7C391.3 56.1 391.6 55.5 391.9 54.9C392.1 54.3 392.4 53.7 392.7 53.1C393.0 52.5 393.3 52.0 393.6 51.4C393.9 50.9 394.2 50.4 394.5 49.9C394.8 49.4 395.1 48.9 395.5 48.4C395.8 48.0 396.1 47.5 396.4 47.1C396.8 46.7 397.1 46.3 397.4 45.9C397.8 45.5 398.1 45.2 398.5 44.8C398.8 44.5 399.2 44.2 399.5 43.9C399.9 43.6 400.3 43.3 400.6 43.1C401.0 42.9 401.4 42.6 401.7 42.4C402.1 42.2 402.5 42.1 402.8 41.9C403.2 41.7 403.6 41.6 404.0 41.5C404.4 41.4 404.7 41.3 405.1 41.2C405.5 41.2 405.9 41.1 406.2 41.1C406.6 41.1 407.0 41.1 407.4 41.1C407.7 41.1 408.1 41.1 408.5 41.2C408.8 41.3 409.2 41.3 409.6 41.4C409.9 41.5 410.3 41.6 410.6 41.8C411.0 41.9 411.3 42.0 411.6 42.2C412.0 42.4 412.3 42.6 412.6 42.8C412.9 43.0 413.2 43.2 413.5 43.4C413.8 43.6 414.1 43.9 414.4 44.1C414.7 44.4 414.9 44.6 415.2 44.9C415.4 45.2 415.7 45.5 415.9 45.8C416.1 46.1 416.3 46.4 416.5 46.7C416.7 47.0 416.9 47.4 417.0 47.7C417.2 48.0 417.3 48.4 417.5 48.7C417.6 49.1 417.7 49.4 417.8 49.8C417.9 50.1 417.9 50.5 418.0 50.9C418.0 51.2 418.1 51.6 418.1 52.0C418.1 52.4 418.1 52.7 418.1 53.1C418.0 53.5 418.0 53.9 417.9 54.2C417.8 54.6 417.7 55.0 417.6 55.4C417.5 55.8 417.3 56.1 417.2 56.5C417.0 56.9 416.8 57.3 416.6 57.6C416.4 58.0 416.2 58.4 415.9 58.7C415.7 59.1 415.4 59.4 415.1 59.8C414.8 60.2 414.5 60.5 414.2 60.9C413.8 61.2 413.4 61.6 413.1 61.9C412.7 62.2 412.3 62.6 411.8 62.9C411.4 63.2 411.0 63.5 410.5 63.9C410.0 64.2 409.5 64.5 409.0 64.8C408.5 65.1 408.0 65.4 407.5 65.7C406.9 66.0 406.4 66.3 405.8 66.6C405.2 66.9 404.6 67.2 404.0 67.4C403.4 67.7 402.7 68.0 402.1 68.2C401.5 68.5 400.8 68.8 400.1 69.0C399.5 69.3 398.8 69.5 398.1 69.8C397.4 70.0 396.7 70.3 396.0 70.5C395.3 70.8 394.6 71.0 393.8 71.2C393.1 71.5 392.4 71.7 391.6 71.9C390.9 72.2 390.1 72.4 389.4 72.6C388.7 72.8 388.0 73.0 387.2 73.3C386.3 73.7 385.5 74.2 385.3 73.9\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M385.3 123.8C385.3 89.7 385.3 55.6 385.3 21.6\"/><path fill=\"#475569\" d=\"M385.3 15.1C384.2 17.3 383.1 19.4 382.1 21.6C384.2 21.6 386.3 21.6 388.5 21.6C387.4 19.4 386.3 17.3 385.3 15.1\"/><path fill=\"#0f172a\" d=\"M392.4 19.4C393.0 18.7 393.3 18.4 393.8 18.0C393.8 18.0 394.5 17.4 395.0 17.0C396.1 15.9 396.4 15.3 396.4 15.2C396.4 15.1 396.2 15.1 396.2 15.1C396.1 15.1 396.1 15.1 396.0 15.2C395.7 15.8 395.4 16.0 395.1 16.0C394.9 16.0 394.7 15.8 394.5 15.6C394.3 15.3 394.1 15.1 393.7 15.1C392.8 15.1 392.3 16.2 392.3 16.5C392.3 16.5 392.3 16.6 392.4 16.6C392.5 16.6 392.5 16.5 392.6 16.5C392.8 15.9 393.5 15.9 393.6 15.9C393.8 15.9 394.1 16.0 394.3 16.1C394.8 16.3 394.9 16.3 395.3 16.3C394.8 16.8 393.8 17.6 393.6 17.8C393.2 18.2 392.9 18.5 392.5 18.8C391.7 19.6 391.3 20.3 391.3 20.4C391.3 20.5 391.4 20.5 391.4 20.5C391.5 20.5 391.5 20.5 391.6 20.4C391.9 20.0 392.2 19.6 392.6 19.6C392.9 19.6 393.0 19.7 393.3 20.1C393.5 20.3 393.7 20.5 394.1 20.5C395.3 20.5 396.0 19.0 396.0 18.7C396.0 18.6 395.9 18.6 395.8 18.6C395.7 18.6 395.7 18.6 395.7 18.7C395.4 19.5 394.6 19.7 394.2 19.7C394.0 19.7 393.8 19.7 393.5 19.6C393.1 19.4 392.9 19.4 392.7 19.4C392.7 19.4 392.5 19.4 392.4 19.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M335.3 73.9C369.4 73.9 403.5 73.9 437.6 73.9\"/><path fill=\"#475569\" d=\"M444.0 73.9C441.9 72.8 439.7 71.8 437.6 70.7C437.6 72.8 437.6 75.0 437.6 77.1C439.7 76.0 441.9 75.0 444.0 73.9\"/><path fill=\"#0f172a\" d=\"M442.5 82.5C442.6 82.2 442.9 81.1 443.7 81.1C443.8 81.1 444.1 81.1 444.3 81.2C444.0 81.3 443.8 81.6 443.8 81.9C443.8 82.0 443.9 82.3 444.2 82.3C444.5 82.3 444.9 82.1 444.9 81.6C444.9 81.0 444.1 80.8 443.7 80.8C443.0 80.8 442.6 81.4 442.5 81.7C442.2 80.9 441.5 80.8 441.2 80.8C439.9 80.8 439.3 82.3 439.3 82.6C439.3 82.8 439.4 82.8 439.4 82.8C439.5 82.8 439.5 82.7 439.6 82.6C440.0 81.4 440.8 81.1 441.2 81.1C441.4 81.1 441.8 81.2 441.8 81.9C441.8 82.2 441.6 83.0 441.2 84.7C441.0 85.4 440.6 85.9 440.0 85.9C440.0 85.9 439.7 85.9 439.4 85.8C439.7 85.7 440.0 85.5 440.0 85.1C440.0 84.8 439.7 84.7 439.6 84.7C439.2 84.7 438.9 85.0 438.9 85.4C438.9 86.0 439.5 86.2 440.0 86.2C440.8 86.2 441.2 85.4 441.3 85.3C441.4 85.7 441.8 86.2 442.6 86.2C443.8 86.2 444.5 84.7 444.5 84.4C444.5 84.2 444.4 84.2 444.3 84.2C444.2 84.2 444.2 84.3 444.2 84.4C443.8 85.7 443.0 85.9 442.6 85.9C442.1 85.9 441.9 85.6 441.9 85.2C441.9 84.9 442.0 84.6 442.1 84.1C442.3 83.6 442.4 83.0 442.5 82.5\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.6 38.6C396.5 62.7 372.4 86.8 348.3 110.9\"/><path fill=\"#475569\" d=\"M343.7 115.4C346.0 114.7 348.3 113.9 350.5 113.2C349.0 111.6 347.5 110.1 346.0 108.6C345.2 110.9 344.5 113.2 343.7 115.4\"/><path fill=\"#0f172a\" d=\"M355.0 111.2C355.0 111.0 355.0 111.0 355.0 110.9C355.0 110.7 354.9 110.6 354.7 110.6C354.6 110.6 354.4 110.7 354.3 110.9C354.2 110.9 354.2 111.3 354.1 111.5C354.0 111.8 353.9 112.1 353.9 112.5C353.7 113.2 353.5 113.9 353.3 114.6C353.3 114.8 352.8 115.6 352.0 115.6C351.4 115.6 351.2 115.1 351.2 114.7C351.2 114.1 351.4 113.4 351.8 112.3C352.0 111.8 352.1 111.7 352.1 111.5C352.1 110.9 351.7 110.5 351.1 110.5C350.0 110.5 349.5 112.2 349.5 112.3C349.5 112.4 349.6 112.4 349.7 112.4C349.8 112.4 349.8 112.4 349.9 112.2C350.2 111.1 350.7 110.7 351.1 110.7C351.2 110.7 351.4 110.7 351.4 111.1C351.4 111.4 351.2 111.7 351.2 112.0C350.7 113.2 350.5 113.9 350.5 114.5C350.5 115.5 351.2 115.9 351.9 115.9C352.4 115.9 352.8 115.7 353.1 115.4C353.0 116.0 352.8 116.6 352.4 117.2C352.0 117.6 351.6 118.0 351.0 118.0C350.9 118.0 350.3 117.9 350.1 117.5C350.3 117.5 350.5 117.5 350.6 117.3C350.8 117.2 350.9 117.1 350.9 116.8C350.9 116.5 350.6 116.4 350.4 116.4C350.2 116.4 349.8 116.6 349.8 117.2C349.8 117.8 350.3 118.2 351.0 118.2C352.3 118.2 353.5 117.1 353.8 115.8C354.2 114.3 354.6 112.7 355.0 111.2\"/><path fill=\"#0f172a\" d=\"M381.5 152.8C381.5 152.7 381.5 152.7 381.2 152.4C379.5 150.7 379.1 148.1 379.1 146.0C379.1 143.6 379.6 141.2 381.3 139.4C381.5 139.3 381.5 139.2 381.5 139.2C381.5 139.1 381.4 139.1 381.3 139.1C381.2 139.1 380.0 140.0 379.1 141.8C378.4 143.3 378.3 144.8 378.3 146.0C378.3 147.1 378.4 148.7 379.2 150.3C380.0 152.0 381.2 152.9 381.3 152.9C381.4 152.9 381.5 152.9 381.5 152.8\"/><path fill=\"#0f172a\" d=\"M387.8 144.2C387.5 144.2 387.3 144.2 387.2 144.4C386.9 144.6 386.9 144.8 386.9 144.9C386.9 145.2 387.2 145.4 387.4 145.4C387.8 145.4 388.2 145.1 388.2 144.5C388.2 143.8 387.5 143.3 386.6 143.3C384.7 143.3 382.9 145.3 382.9 147.2C382.9 148.5 383.7 149.6 385.1 149.6C387.1 149.6 388.2 148.1 388.2 148.0C388.2 147.9 388.1 147.8 388.1 147.8C388.0 147.8 388.0 147.8 387.9 147.9C386.8 149.3 385.3 149.3 385.1 149.3C384.2 149.3 383.9 148.6 383.9 147.8C383.9 147.2 384.2 145.9 384.6 145.0C385.0 144.2 385.8 143.6 386.6 143.6C387.0 143.6 387.6 143.8 387.8 144.2\"/><path fill=\"#0f172a\" d=\"M392.3 146.0C392.3 144.9 392.1 143.2 391.4 141.7C390.5 140.0 389.3 139.1 389.2 139.1C389.1 139.1 389.1 139.1 389.1 139.2C389.1 139.2 389.1 139.3 389.3 139.5C390.7 140.9 391.5 143.1 391.5 146.0C391.5 148.3 391.0 150.8 389.2 152.5C389.1 152.7 389.1 152.7 389.1 152.8C389.1 152.8 389.1 152.9 389.2 152.9C389.3 152.9 390.6 152.0 391.4 150.2C392.1 148.7 392.3 147.1 392.3 146.0\"/><path fill=\"#dbeafe\" fill-opacity=\"0.84\" stroke=\"#1d4ed8\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M545.5 73.9C545.1 73.8 544.7 72.6 544.3 71.7C543.9 70.8 543.5 70.2 543.1 69.5C542.8 68.8 542.4 68.1 542.0 67.3C541.6 66.6 541.3 65.9 540.9 65.2C540.5 64.5 540.2 63.8 539.8 63.1C539.5 62.3 539.2 61.6 538.8 60.9C538.5 60.3 538.2 59.6 537.9 58.9C537.6 58.2 537.3 57.5 537.0 56.8C536.8 56.2 536.5 55.5 536.3 54.8C536.0 54.2 535.8 53.5 535.6 52.9C535.4 52.3 535.2 51.6 535.0 51.0C534.8 50.4 534.7 49.8 534.5 49.2C534.4 48.6 534.3 48.0 534.1 47.4C534.0 46.8 534.0 46.2 533.9 45.7C533.8 45.1 533.8 44.6 533.7 44.0C533.7 43.5 533.7 43.0 533.7 42.5C533.7 42.0 533.8 41.5 533.8 41.0C533.9 40.5 533.9 40.0 534.0 39.6C534.1 39.1 534.2 38.7 534.3 38.3C534.5 37.8 534.6 37.4 534.8 37.0C534.9 36.6 535.1 36.3 535.3 35.9C535.5 35.5 535.7 35.2 536.0 34.9C536.2 34.5 536.4 34.2 536.7 33.9C537.0 33.6 537.2 33.3 537.5 33.1C537.8 32.8 538.1 32.6 538.4 32.3C538.7 32.1 539.1 31.9 539.4 31.7C539.7 31.5 540.1 31.3 540.4 31.2C540.8 31.0 541.2 30.9 541.5 30.7C541.9 30.6 542.3 30.5 542.7 30.4C543.0 30.3 543.4 30.3 543.8 30.2C544.2 30.2 544.6 30.1 545.0 30.1C545.4 30.1 545.8 30.1 546.2 30.1C546.5 30.1 546.9 30.2 547.3 30.2C547.7 30.3 548.1 30.4 548.5 30.5C548.8 30.6 549.2 30.7 549.6 30.8C550.0 30.9 550.3 31.1 550.7 31.2C551.0 31.4 551.4 31.6 551.7 31.8C552.0 32.0 552.3 32.2 552.7 32.5C553.0 32.7 553.3 32.9 553.5 33.2C553.8 33.5 554.1 33.8 554.4 34.1C554.6 34.4 554.9 34.7 555.1 35.0C555.3 35.4 555.5 35.7 555.7 36.1C555.9 36.5 556.1 36.8 556.2 37.2C556.4 37.6 556.5 38.1 556.6 38.5C556.8 38.9 556.9 39.4 556.9 39.8C557.0 40.3 557.1 40.7 557.1 41.2C557.2 41.7 557.2 42.2 557.2 42.7C557.2 43.2 557.2 43.8 557.2 44.3C557.1 44.8 557.1 45.4 557.0 46.0C556.9 46.5 556.8 47.1 556.7 47.7C556.6 48.3 556.5 48.9 556.3 49.5C556.2 50.1 556.0 50.7 555.8 51.3C555.7 51.9 555.5 52.6 555.2 53.2C555.0 53.9 554.8 54.5 554.5 55.2C554.3 55.8 554.0 56.5 553.8 57.2C553.5 57.9 553.2 58.5 552.9 59.2C552.6 59.9 552.3 60.6 551.9 61.3C551.6 62.0 551.3 62.7 550.9 63.4C550.6 64.1 550.2 64.8 549.9 65.5C549.5 66.3 549.1 67.0 548.7 67.7C548.4 68.4 548.0 69.2 547.6 69.9C547.2 70.6 546.8 71.2 546.4 72.1C546.1 72.9 545.8 74.0 545.5 73.9\"/><path fill=\"#fee2e2\" fill-opacity=\"0.84\" stroke=\"#dc2626\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M545.5 73.9C545.8 74.0 546.2 75.2 546.6 76.1C547.0 77.0 547.4 77.6 547.8 78.3C548.2 78.9 548.6 79.7 548.9 80.4C549.3 81.2 549.7 81.9 550.0 82.6C550.4 83.3 550.8 84.0 551.1 84.7C551.4 85.4 551.8 86.1 552.1 86.8C552.4 87.5 552.7 88.2 553.0 88.9C553.3 89.6 553.6 90.3 553.9 90.9C554.2 91.6 554.4 92.3 554.7 92.9C554.9 93.6 555.1 94.2 555.4 94.9C555.6 95.5 555.8 96.2 555.9 96.8C556.1 97.4 556.3 98.0 556.4 98.6C556.6 99.2 556.7 99.8 556.8 100.4C556.9 101.0 557.0 101.5 557.0 102.1C557.1 102.7 557.2 103.2 557.2 103.7C557.2 104.3 557.2 104.8 557.2 105.3C557.2 105.8 557.2 106.3 557.1 106.8C557.1 107.3 557.0 107.7 556.9 108.2C556.8 108.6 556.7 109.1 556.6 109.5C556.5 109.9 556.3 110.3 556.1 110.7C556.0 111.1 555.8 111.5 555.6 111.9C555.4 112.2 555.2 112.6 555.0 112.9C554.7 113.2 554.5 113.6 554.2 113.9C554.0 114.2 553.7 114.4 553.4 114.7C553.1 115.0 552.8 115.2 552.5 115.4C552.2 115.7 551.9 115.9 551.5 116.1C551.2 116.3 550.8 116.5 550.5 116.6C550.1 116.8 549.8 116.9 549.4 117.0C549.0 117.2 548.7 117.3 548.3 117.4C547.9 117.4 547.5 117.5 547.1 117.6C546.7 117.6 546.3 117.6 546.0 117.7C545.6 117.7 545.2 117.7 544.8 117.7C544.4 117.6 544.0 117.6 543.6 117.5C543.2 117.5 542.8 117.4 542.5 117.3C542.1 117.2 541.7 117.1 541.3 117.0C541.0 116.8 540.6 116.7 540.3 116.5C539.9 116.4 539.6 116.2 539.2 116.0C538.9 115.8 538.6 115.6 538.3 115.3C538.0 115.1 537.7 114.8 537.4 114.6C537.1 114.3 536.8 114.0 536.6 113.7C536.3 113.4 536.1 113.1 535.9 112.7C535.6 112.4 535.4 112.1 535.2 111.7C535.0 111.3 534.9 110.9 534.7 110.5C534.5 110.1 534.4 109.7 534.3 109.3C534.2 108.9 534.1 108.4 534.0 108.0C533.9 107.5 533.8 107.0 533.8 106.5C533.7 106.1 533.7 105.6 533.7 105.0C533.7 104.5 533.7 104.0 533.8 103.5C533.8 102.9 533.9 102.4 533.9 101.8C534.0 101.3 534.1 100.7 534.2 100.1C534.3 99.5 534.4 98.9 534.6 98.3C534.7 97.7 534.9 97.1 535.1 96.5C535.3 95.8 535.5 95.2 535.7 94.6C535.9 93.9 536.1 93.3 536.4 92.6C536.6 91.9 536.9 91.3 537.2 90.6C537.5 89.9 537.7 89.2 538.0 88.6C538.4 87.9 538.7 87.2 539.0 86.5C539.3 85.8 539.7 85.1 540.0 84.4C540.4 83.7 540.7 82.9 541.1 82.2C541.4 81.5 541.8 80.8 542.2 80.1C542.6 79.3 542.9 78.6 543.3 77.9C543.7 77.2 544.1 76.6 544.5 75.7C544.8 74.9 545.1 73.8 545.5 73.9\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M545.5 123.8C545.5 89.7 545.5 55.6 545.5 21.6\"/><path fill=\"#475569\" d=\"M545.5 15.1C544.4 17.3 543.3 19.4 542.3 21.6C544.4 21.6 546.5 21.6 548.7 21.6C547.6 19.4 546.5 17.3 545.5 15.1\"/><path fill=\"#0f172a\" d=\"M552.5 19.4C553.2 18.7 553.5 18.4 554.0 18.0C554.0 18.0 554.7 17.4 555.1 17.0C556.3 15.9 556.5 15.3 556.5 15.2C556.5 15.1 556.4 15.1 556.4 15.1C556.3 15.1 556.3 15.1 556.2 15.2C555.9 15.8 555.6 16.0 555.3 16.0C555.1 16.0 554.9 15.8 554.7 15.6C554.5 15.3 554.3 15.1 553.9 15.1C553.0 15.1 552.5 16.2 552.5 16.5C552.5 16.5 552.5 16.6 552.6 16.6C552.7 16.6 552.7 16.5 552.8 16.5C553.0 15.9 553.7 15.9 553.8 15.9C554.0 15.9 554.2 16.0 554.5 16.1C555.0 16.3 555.1 16.3 555.4 16.3C555.0 16.8 554.0 17.6 553.8 17.8C553.4 18.2 553.1 18.5 552.7 18.8C551.9 19.6 551.5 20.3 551.5 20.4C551.5 20.5 551.6 20.5 551.6 20.5C551.7 20.5 551.7 20.5 551.8 20.4C552.1 20.0 552.4 19.6 552.8 19.6C553.1 19.6 553.2 19.7 553.5 20.1C553.7 20.3 553.9 20.5 554.3 20.5C555.5 20.5 556.2 19.0 556.2 18.7C556.2 18.6 556.1 18.6 556.0 18.6C555.9 18.6 555.9 18.6 555.9 18.7C555.6 19.5 554.8 19.7 554.4 19.7C554.2 19.7 554.0 19.7 553.7 19.6C553.3 19.4 553.1 19.4 552.9 19.4C552.8 19.4 552.7 19.4 552.5 19.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M495.5 73.9C529.6 73.9 563.7 73.9 597.8 73.9\"/><path fill=\"#475569\" d=\"M604.2 73.9C602.1 72.8 599.9 71.8 597.8 70.7C597.8 72.8 597.8 75.0 597.8 77.1C599.9 76.0 602.1 75.0 604.2 73.9\"/><path fill=\"#0f172a\" d=\"M602.7 82.5C602.8 82.2 603.1 81.1 603.9 81.1C604.0 81.1 604.3 81.1 604.5 81.2C604.2 81.3 603.9 81.6 603.9 81.9C603.9 82.0 604.1 82.3 604.4 82.3C604.7 82.3 605.0 82.1 605.0 81.6C605.0 81.0 604.3 80.8 603.9 80.8C603.2 80.8 602.8 81.4 602.7 81.7C602.4 80.9 601.7 80.8 601.4 80.8C600.1 80.8 599.5 82.3 599.5 82.6C599.5 82.8 599.6 82.8 599.6 82.8C599.7 82.8 599.7 82.7 599.8 82.6C600.2 81.4 601.0 81.1 601.4 81.1C601.6 81.1 602.0 81.2 602.0 81.9C602.0 82.2 601.8 83.0 601.4 84.7C601.2 85.4 600.8 85.9 600.2 85.9C600.2 85.9 599.9 85.9 599.6 85.8C599.9 85.7 600.2 85.5 600.2 85.1C600.2 84.8 599.9 84.7 599.7 84.7C599.4 84.7 599.1 85.0 599.1 85.4C599.1 86.0 599.7 86.2 600.2 86.2C601.0 86.2 601.4 85.4 601.5 85.3C601.6 85.7 602.0 86.2 602.8 86.2C604.0 86.2 604.7 84.7 604.7 84.4C604.7 84.2 604.6 84.2 604.5 84.2C604.4 84.2 604.4 84.3 604.4 84.4C604.0 85.7 603.2 85.9 602.8 85.9C602.3 85.9 602.1 85.6 602.1 85.2C602.1 84.9 602.2 84.6 602.3 84.1C602.5 83.6 602.6 83.0 602.7 82.5\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M580.8 38.6C556.7 62.7 532.6 86.8 508.5 110.9\"/><path fill=\"#475569\" d=\"M503.9 115.4C506.2 114.7 508.5 113.9 510.7 113.2C509.2 111.6 507.7 110.1 506.2 108.6C505.4 110.9 504.7 113.2 503.9 115.4\"/><path fill=\"#0f172a\" d=\"M515.2 111.2C515.2 111.0 515.2 111.0 515.2 110.9C515.2 110.7 515.1 110.6 514.9 110.6C514.8 110.6 514.6 110.7 514.5 110.9C514.4 110.9 514.3 111.3 514.3 111.5C514.2 111.8 514.1 112.1 514.1 112.5C513.9 113.2 513.7 113.9 513.5 114.6C513.5 114.8 513.0 115.6 512.2 115.6C511.6 115.6 511.4 115.1 511.4 114.7C511.4 114.1 511.6 113.4 512.0 112.3C512.2 111.8 512.3 111.7 512.3 111.5C512.3 110.9 511.9 110.5 511.3 110.5C510.2 110.5 509.7 112.2 509.7 112.3C509.7 112.4 509.8 112.4 509.9 112.4C510.0 112.4 510.0 112.4 510.1 112.2C510.4 111.1 510.9 110.7 511.3 110.7C511.4 110.7 511.6 110.7 511.6 111.1C511.6 111.4 511.4 111.7 511.4 112.0C510.9 113.2 510.7 113.9 510.7 114.5C510.7 115.5 511.4 115.9 512.1 115.9C512.6 115.9 513.0 115.7 513.3 115.4C513.2 116.0 513.0 116.6 512.6 117.2C512.2 117.6 511.8 118.0 511.2 118.0C511.1 118.0 510.5 117.9 510.3 117.5C510.5 117.5 510.7 117.5 510.8 117.3C511.0 117.2 511.1 117.1 511.1 116.8C511.1 116.5 510.8 116.4 510.6 116.4C510.4 116.4 510.0 116.6 510.0 117.2C510.0 117.8 510.5 118.2 511.2 118.2C512.5 118.2 513.7 117.1 514.0 115.8C514.4 114.3 514.8 112.7 515.2 111.2\"/><path fill=\"#0f172a\" d=\"M541.1 152.8C541.1 152.7 541.1 152.7 540.8 152.4C539.1 150.7 538.7 148.1 538.7 146.0C538.7 143.6 539.2 141.2 540.9 139.4C541.1 139.3 541.1 139.2 541.1 139.2C541.1 139.1 541.0 139.1 540.9 139.1C540.8 139.1 539.5 140.0 538.7 141.8C538.0 143.3 537.9 144.8 537.9 146.0C537.9 147.1 538.0 148.7 538.8 150.3C539.6 152.0 540.8 152.9 540.9 152.9C541.0 152.9 541.1 152.9 541.1 152.8\"/><path fill=\"#0f172a\" d=\"M549.0 140.0C549.0 140.0 549.0 139.8 548.8 139.8C548.6 139.8 547.3 140.0 547.1 140.0C547.0 140.0 546.9 140.1 546.9 140.2C546.9 140.4 547.0 140.4 547.2 140.4C547.9 140.4 547.9 140.5 547.9 140.7C547.9 140.7 547.9 140.8 547.9 140.9C547.6 142.0 547.3 143.1 547.0 144.2C546.8 143.7 546.4 143.3 545.8 143.3C544.1 143.3 542.4 145.4 542.4 147.4C542.4 148.7 543.2 149.6 544.3 149.6C544.5 149.6 545.2 149.5 546.1 148.5C546.2 149.1 546.7 149.6 547.3 149.6C547.8 149.6 548.1 149.3 548.3 148.8C548.6 148.3 548.8 147.5 548.8 147.5C548.8 147.3 548.6 147.3 548.6 147.3C548.5 147.3 548.4 147.4 548.4 147.6C548.2 148.5 547.9 149.3 547.3 149.3C547.0 149.3 546.9 148.9 546.9 148.6C546.9 148.3 547.0 148.2 547.0 148.0C547.7 145.3 548.3 142.7 549.0 140.0M546.1 147.8C546.1 148.0 546.1 148.1 545.9 148.3C545.2 149.1 544.7 149.3 544.3 149.3C543.6 149.3 543.4 148.5 543.4 148.0C543.4 147.3 543.9 145.6 544.2 145.0C544.6 144.1 545.2 143.6 545.8 143.6C546.7 143.6 546.9 144.8 546.9 144.8C546.9 144.9 546.8 145.0 546.8 145.1C546.6 146.0 546.4 146.9 546.1 147.8\"/><path fill=\"#0f172a\" d=\"M553.1 146.0C553.1 144.9 552.9 143.2 552.2 141.7C551.3 140.0 550.1 139.1 550.0 139.1C549.9 139.1 549.9 139.1 549.9 139.2C549.9 139.2 549.9 139.3 550.1 139.5C551.5 140.9 552.3 143.1 552.3 146.0C552.3 148.3 551.8 150.8 550.0 152.5C549.9 152.7 549.9 152.7 549.9 152.8C549.9 152.8 549.9 152.9 550.0 152.9C550.1 152.9 551.4 152.0 552.2 150.2C552.9 148.7 553.1 147.1 553.1 146.0\"/></svg></div>Hình dạng và định hướng của orbital $p_y$ là",
-        [
-          "(a).",
-          "(b).",
-          "(c).",
-          "(d)."
-        ],
-        2,
-        "Orbital $p_y$ có dạng hình số 8 nổi định hướng dọc theo trục $Oy$, tương ứng với hình (c). Hình (a) là orbital $s$, (b) là $p_x$, (d) là $p_z$."
-      ],
-      [
-        "Phát biểu nào dưới đây không đúng?",
-        [
-          "Nguyên tử có cấu trúc đặc khít, gồm vỏ nguyên tử và hạt nhân nguyên tử.",
-          "Hầu hết hạt nhân nguyên tử được cấu thành từ các hạt proton và neutron.",
-          "Vỏ nguyên tử được cấu thành bởi các hạt electron.",
-          "Trong nguyên tử, số proton bằng số electron."
-        ],
-        0,
-        "Nguyên tử có cấu trúc rỗng vì kích thước hạt nhân rất nhỏ so với kích thước nguyên tử; phát biểu \"cấu trúc đặc khít\" là không đúng."
-      ],
-      [
-        "Hai nguyên tố X và Y đứng kế tiếp nhau trong một chu kỳ có tổng số proton trong hai hạt nhân nguyên tử là 29 ($Z_{\\text{X}} < Z_{\\text{Y}}$). Tính chất hoá học của X, Y là",
-        [
-          "X, Y đều là kim loại.",
-          "X, Y đều là phi kim.",
-          "X là phi kim, Y là kim loại.",
-          "X là kim loại, Y là phi kim."
-        ],
-        1,
-        "Ta có $Z_{\\text{X}} + Z_{\\text{Y}} = 29$ và $Z_{\\text{Y}} - Z_{\\text{X}} = 1 \\Rightarrow Z_{\\text{X}} = 14$ ($\\text{Si}$) và $Z_{\\text{Y}} = 15$ ($\\text{P}$). Cả hai đều là phi kim."
-      ],
-      [
-        "Lớp M có các phân lớp electron là",
-        [
-          "$3s\\,3p$.",
-          "$2s\\,2p$.",
-          "$2s\\,2p\\,2d$.",
-          "$3s\\,3p\\,3d$."
-        ],
-        3,
-        "Lớp M là lớp thứ 3 ($n = 3$) nên có 3 phân lớp là $3s$, $3p$ và $3d$."
-      ],
-      [
-        "Theo mô hình hiện đại, trong nguyên tử, các electron chuyển động xung quanh hạt nhân",
-        [
-          "theo những quỹ đạo tròn xác định.",
-          "với tốc độ rất nhanh và theo quỹ đạo xác định.",
-          "với tốc độ rất nhanh và không theo quỹ đạo xác định.",
-          "theo những quỹ đạo hình elip xác định."
-        ],
-        2,
-        "Theo mô hình hiện đại, các electron chuyển động rất nhanh xung quanh hạt nhân và không theo quỹ đạo xác định."
-      ],
-      [
-        "Nội dung nào dưới đây thuộc đối tượng nghiên cứu của Hóa học?",
-        [
-          "Sự sinh trưởng và phát triển của tế bào.",
-          "Quy luật chuyển động của các hành tinh.",
-          "Sự phát triển của xã hội loài người.",
-          "Cấu tạo, tính chất và sự biến đổi của chất."
-        ],
-        3,
-        "Đối tượng nghiên cứu của Hóa học là thành phần, cấu trúc, tính chất và sự biến đổi của các chất cũng như ứng dụng của chúng."
-      ],
-      [
-        "Bảng tuần hoàn hiện nay không áp dụng nguyên tắc sắp xếp nào sau đây?",
-        [
-          "Các nguyên tố được xếp theo chiều tăng dần khối lượng nguyên tử.",
-          "Các nguyên tố có cùng số lớp electron trong nguyên tử được xếp vào cùng một hàng.",
-          "Các nguyên tố có cùng số electron hóa trị trong nguyên tử được xếp vào cùng một cột.",
-          "Các nguyên tố được xếp theo chiều tăng dần của điện tích hạt nhân."
-        ],
-        0,
-        "Bảng tuần hoàn hiện đại sắp xếp các nguyên tố theo chiều tăng dần điện tích hạt nhân nguyên tử, không phải theo chiều tăng dần khối lượng nguyên tử."
-      ],
-      [
-        "Cấu hình electron nào sau đây là của kim loại?",
-        [
-          "$1s^2 2s^2 2p^6 3s^2 3p^5$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^4$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^1$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^3$."
-        ],
-        2,
-        "Cấu hình $1s^2 2s^2 2p^6 3s^2 3p^1$ ($Z = 13$, $\\text{Al}$) có 3 electron ở lớp ngoài cùng nên là kim loại; các cấu hình còn lại có 5, 6, 7 electron ngoài cùng là phi kim."
-      ],
-      [
-        "Nguyên tử của nguyên tố X có cấu hình electron $1s^2 2s^2 2p^6 3s^2 3p^5$. Trong bảng tuần hoàn X thuộc",
-        [
-          "chu kì 3, nhóm IIIA.",
-          "chu kì 3, nhóm VA.",
-          "chu kì 2, nhóm VIIA.",
-          "chu kì 3, nhóm VIIA."
-        ],
-        3,
-        "X có 3 lớp electron nên thuộc chu kì 3; là nguyên tố $p$ có 7 electron lớp ngoài cùng nên thuộc nhóm VIIA."
-      ],
-      [
-        "Nguyên tố hóa học là tập hợp những nguyên tử có cùng",
-        [
-          "số electron ở lớp ngoài cùng.",
-          "số proton.",
-          "số khối.",
-          "số neutron."
-        ],
-        1,
-        "Nguyên tố hóa học là tập hợp các nguyên tử có cùng điện tích hạt nhân (cùng số proton)."
-      ],
-      [
-        "Trong nguyên tử, hạt mang điện tích $+1{,}602 \\times 10^{-19}\\text{ C}$ là",
-        [
-          "electron.",
-          "proton.",
-          "neutron.",
-          "hạt nhân."
-        ],
-        1,
-        "Hạt proton mang điện tích dương $+1{,}602 \\times 10^{-19}\\text{ C}$."
-      ]
-    ],
-    "tf": [
-      {
-        "stem": "Nguyên tố X trong tự nhiên có hai đồng vị bền. Đồng vị thứ nhất có kí hiệu nguyên tử là $^{39}_{19}\\text{X}$.",
-        "items": [
-          [
-            "Lớp vỏ nguyên tử X có 20 electron.",
-            false,
-            "Nguyên tử trung hòa có số electron bằng số proton: $E = Z = 19$ (không phải 20)."
-          ],
-          [
-            "Trong nguyên tử đồng vị thứ nhất, số hạt mang điện nhiều hơn hạt không mang điện là 18.",
-            true,
-            "Số hạt mang điện là $2Z = 38$, số neutron là $39 - 19 = 20$, hiệu là $38 - 20 = 18$."
-          ],
-          [
-            "X là kim loại, có 2 electron lớp ngoài cùng.",
-            false,
-            "Cấu hình của X ($Z = 19$, $\\text{K}$) là $1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$, có 1 electron lớp ngoài cùng (không phải 2)."
-          ],
-          [
-            "Đồng vị thứ hai có tổng số hạt nhiều hơn đồng vị thứ nhất là 2 hạt. Nguyên tử khối trung bình của X là $39{,}098$. Trong $0{,}02\\text{ mol}$ phân tử $\\text{X}_2\\text{O}$ có $1{,}58\\text{ gam}$ đồng vị thứ nhất.",
-            false,
-            "Đồng vị thứ hai có số khối $A_2 = 39 + 2 = 41$. Gọi $x$ là phần trăm đồng vị $^{39}\\text{X}$: $39x + 41(1 - x) = 39{,}098 \\Rightarrow x = 0{,}951$. Trong $0{,}02\\text{ mol } \\text{X}_2\\text{O}$ có $0{,}04\\text{ mol X}$, nên khối lượng $^{39}\\text{X}$ là $0{,}04 \\times 0{,}951 \\times 39 \\approx 1{,}484\\text{ g} \\neq 1{,}58\\text{ g}$."
-          ]
-        ]
-      },
-      {
-        "stem": "Nguyên tử của nguyên tố X có phân lớp electron cuối cùng là $3p^1$. Tổng số hạt mang điện của nguyên tử Y nhiều hơn nguyên tử X là 8 hạt.",
-        "items": [
-          [
-            "X ở chu kỳ 3, nhóm IA trong bảng tuần hoàn.",
-            false,
-            "Cấu hình của X là $1s^2 2s^2 2p^6 3s^2 3p^1$ ($Z = 13$, $\\text{Al}$), có 3 lớp electron và 3 electron ngoài cùng nên thuộc chu kì 3, nhóm IIIA."
-          ],
-          [
-            "X là kim loại, Y là phi kim.",
-            true,
-            "Ta có $2Z_{\\text{Y}} - 2Z_{\\text{X}} = 8 \\Rightarrow Z_{\\text{Y}} = 13 + 4 = 17$ ($\\text{Cl}$). $\\text{Al}$ là kim loại, $\\text{Cl}$ là phi kim."
-          ],
-          [
-            "X là nguyên tố $p$ và Y là nguyên tố $d$.",
-            false,
-            "Cấu hình của Y ($Z = 17$) là $1s^2 2s^2 2p^6 3s^2 3p^5$ nên Y cũng là nguyên tố $p$, không phải nguyên tố $d$."
-          ],
-          [
-            "Hợp chất tạo thành giữa X và Y là $\\text{XY}_3$ có tổng số proton là 64.",
-            true,
-            "Tổng số proton trong $\\text{XY}_3$ ($\\text{AlCl}_3$) là $13 + 3 \\times 17 = 64$."
-          ]
-        ]
-      }
-    ],
-    "short": [
-      {
-        "question": "Nguyên tử của nguyên tố X có kí hiệu $^{31}_{15}\\text{X}$, số neutron của 1 nguyên tử X là bao nhiêu?",
-        "answer": "16",
-        "explain": "Số neutron $N = A - Z = 31 - 15 = 16$."
-      },
-      {
-        "question": "Nguyên tử X có tổng số hạt proton, neutron, electron là 52, trong đó số hạt mang điện nhiều hơn số hạt không mang điện là 16. Trong 1 phân tử $\\text{HXO}_3$ có tổng số hạt mang điện là bao nhiêu? (Cho $^{1}_{1}\\text{H}$, $^{16}_{8}\\text{O}$).",
-        "answer": "84",
-        "explain": "Ta có $2Z + N = 52$ và $2Z - N = 16 \\Rightarrow Z = 17$, $N = 18$. Tổng số proton trong $\\text{HXO}_3$ là $1 + 17 + 3 \\times 8 = 42$, suy ra tổng số hạt mang điện (proton và electron) là $2 \\times 42 = 84$."
-      },
-      {
-        "question": "Trong tự nhiên, nitrogen có 2 đồng vị bền là $^{14}_{7}\\text{N}$ và $^{15}_{7}\\text{N}$; oxygen có 3 đồng vị bền là $^{16}_{8}\\text{O}$, $^{17}_{8}\\text{O}$ và $^{18}_{8}\\text{O}$. Số loại phân tử $\\text{NO}_2$ khác nhau có thể tạo ra từ các đồng vị này là bao nhiêu?",
-        "answer": "12",
-        "explain": "Chọn 1 trong 2 đồng vị $\\text{N}$ có 2 cách; chọn 2 nguyên tử $\\text{O}$ (không phân biệt thứ tự) từ 3 đồng vị có $3 + \\binom{3}{2} = 6$ cách. Tổng số loại phân tử $\\text{NO}_2$ là $2 \\times 6 = 12$."
-      },
-      {
-        "question": "Cho nguyên tử các nguyên tố sau đây: $\\text{Mg}$: $[\\text{Ne}]3s^2$, $\\text{Cl}$: $[\\text{Ne}]3s^2 3p^5$, $\\text{Fe}$: $[\\text{Ar}]3d^6 4s^2$, $\\text{Al}$: $[\\text{Ne}]3s^2 3p^1$, $\\text{Cu}$: $[\\text{Ar}]3d^{10} 4s^1$. Trong các nguyên tố trên số nguyên tố $s$, $p$, $d$ lần lượt là bao nhiêu? (Ghi theo thứ tự, ví dụ: 212)",
-        "answer": "122",
-        "explain": "Nguyên tố $s$: $\\text{Mg}$ (1); nguyên tố $p$: $\\text{Cl}, \\text{Al}$ (2); nguyên tố $d$: $\\text{Fe}, \\text{Cu}$ (2). Vậy ghi kết quả là 122."
-      }
-    ],
-    "essay": [
-      {
-        "title": "Câu 1",
-        "points": 1,
-        "question": "Cho nguyên tử nguyên tố Y có tổng số hạt proton, neutron và electron là 46. Tính nguyên tử khối của Y. Biết lớp vỏ nguyên tử Y có 5 electron ở lớp ngoài cùng.",
-        "solution": "Ta có $2Z + N = 46 \\Rightarrow N = 46 - 2Z$. Áp dụng điều kiện bền của hạt nhân ($1 \\le \\frac{N}{Z} \\le 1{,}52$): $1 \\le \\frac{46 - 2Z}{Z} \\le 1{,}52 \\Rightarrow 13{,}1 \\le Z \\le 15{,}3 \\Rightarrow Z \\in \\{14; 15\\}$.<br>• Với $Z = 14$: $[\\text{Ne}]3s^2 3p^2$ có 4 electron lớp ngoài cùng (loại).<br>• Với $Z = 15$: $[\\text{Ne}]3s^2 3p^3$ có 5 electron lớp ngoài cùng (nhận).<br>Vậy $Z = 15 \\Rightarrow N = 46 - 30 = 16 \\Rightarrow A = Z + N = 31$."
-      },
-      {
-        "title": "Câu 2",
-        "points": 1,
-        "question": "Viết cấu hình electron nguyên tử, xác định vị trí của nguyên tố trong bảng tuần hoàn và cho biết tính chất hoá học cơ bản (tính kim loại, phi kim, khí hiếm) của mỗi nguyên tố sau:<br>a) Nguyên tố (R), nguyên tử có tổng số electron ở các phân lớp $p$ là 11.<br>b) Nguyên tố (M), nguyên tử có lớp electron ngoài cùng là $4s^2$; ở trạng thái cơ bản, M có 5 electron độc thân.",
-        "solution": "a) Tổng số electron phân lớp $p$ là 11 ($2p^6$ và $3p^5$):<br>• Cấu hình electron: $1s^2 2s^2 2p^6 3s^2 3p^5$ ($Z = 17$, $\\text{Cl}$).<br>• Vị trí: ô số 17, chu kì 3, nhóm VIIA.<br>• Tính chất cơ bản: phi kim (có 7 electron lớp ngoài cùng).<br>b) Lớp ngoài cùng là $4s^2$ và có 5 electron độc thân (ở phân lớp $3d^5$):<br>• Cấu hình electron: $1s^2 2s^2 2p^6 3s^2 3p^6 3d^5 4s^2$ ($Z = 25$, $\\text{Mn}$).<br>• Vị trí: ô số 25, chu kì 4, nhóm VIIB.<br>• Tính chất cơ bản: kim loại."
-      },
-      {
-        "title": "Câu 3",
-        "points": 1,
-        "question": "a) Đồng vị phóng xạ cobalt ($\\text{Co-60}$) phát ra tia $\\gamma$ có khả năng đâm xuyên mạnh, dùng điều trị các khối u sâu trong cơ thể. Cobalt có 3 đồng vị: $^{59}_{27}\\text{Co}$ (chiếm $98\\%$), $^{58}_{27}\\text{Co}$ và $^{60}_{27}\\text{Co}$; nguyên tử khối trung bình là $58{,}982$. Xác định hàm lượng $\\%$ của đồng vị phóng xạ $\\text{Co-60}$.<br>b) Một hợp chất có công thức $\\text{MX}_2$, trong đó M chiếm $46{,}67\\%$ về khối lượng. Tổng số proton trong một phân tử $\\text{MX}_2$ là 58. Trong hạt nhân M, số neutron nhiều hơn proton là 4 hạt. Trong hạt nhân X, số neutron bằng proton. Tìm công thức phân tử $\\text{MX}_2$.<br><i>(Cho số hiệu nguyên tử một số nguyên tố: $_{11}\\text{Na}$, $_{12}\\text{Mg}$, $_{13}\\text{Al}$, $_{16}\\text{S}$, $_{15}\\text{P}$, $_{17}\\text{Cl}$, $_{24}\\text{Cr}$, $_{26}\\text{Fe}$, $_{30}\\text{Zn}$)</i>",
-        "solution": "a) Gọi tỉ lệ phần trăm (dạng thập phân) của $^{58}_{27}\\text{Co}$ và $^{60}_{27}\\text{Co}$ lần lượt là $x$ và $y$. Ta có hệ:<br>$58x + 59 \\cdot 0{,}98 + 60y = 58{,}982$ và $x + y = 1 - 0{,}98 = 0{,}02$.<br>Giải hệ thu được $y = 0{,}001$, tức hàm lượng $\\%$ của đồng vị phóng xạ $^{60}_{27}\\text{Co}$ là $0{,}1\\%$.<br>b) Gọi $P_1, N_1$ là số proton, neutron của M; $P_2, N_2$ là số proton, neutron của X. Ta có:<br>• $P_1 + 2P_2 = 58$, $N_1 = P_1 + 4$, $N_2 = P_2$.<br>• Phần trăm khối lượng của M: $\\frac{P_1 + N_1}{(P_1 + N_1) + 2(P_2 + N_2)} \\times 100\\% = 46{,}67\\% \\Rightarrow \\frac{2P_1 + 4}{2(P_1 + 2P_2) + 4} = 0{,}4667 \\Rightarrow \\frac{2P_1 + 4}{120} = 0{,}4667 \\Rightarrow P_1 = 26$ ($\\text{Fe}$), suy ra $P_2 = \\frac{58 - 26}{2} = 16$ ($\\text{S}$).<br>Vậy công thức phân tử của hợp chất là $\\text{FeS}_2$."
-      }
-    ]
-  },
-  {
-    "id": "hoahoc-10-de-02",
-    "title": "Hóa học 10 - Đề giữa kì I - THPT Thuận Thành số 2 (2026–2027)",
-    "subject": "chemistry",
-    "minutes": 45,
-    "mcUnit": 0.25,
-    "shortUnit": 0.5,
-    "essayPoints": 3,
-    "school": "Trường THPT Thuận Thành số 2",
-    "province": "Bắc Ninh",
-    "year": "2026–2027",
-    "description": "Đề kiểm tra giữa học kì I môn Hóa học 10 năm học 2026–2027, Trường THPT Thuận Thành số 2 (Bắc Ninh), mã đề 3001. Gồm 12 câu trắc nghiệm nhiều lựa chọn, 2 câu đúng/sai, 4 câu trả lời ngắn và 3 câu tự luận.",
-    "source": {
-      "school": "Trường THPT Thuận Thành số 2",
-      "province": "Bắc Ninh",
-      "year": "2026–2027",
-      "url": "https://vndethi.com/de-giua-hoc-ki-1-hoa-hoc-10-nam-2026-2027-truong-thpt-thuan-thanh-2-bac-ninh/",
-      "note": "Đề chính thức giữa HK I năm 2026–2027, Mã đề 3001, đối chiếu đáp án và biểu điểm chính thức."
-    },
-    "questions": [
-      [
-        "Trong hạt nhân nguyên tử, loại hạt mang điện tích dương là",
-        [
-          "electron.",
-          "proton.",
-          "neutron.",
-          "positron."
-        ],
-        1,
-        "Trong hạt nhân nguyên tử, hạt proton mang điện tích dương, còn hạt neutron không mang điện."
-      ],
-      [
-        "Thành phần hạt nhân của hầu hết các nguyên tử bao gồm",
-        [
-          "proton và electron.",
-          "proton và neutron.",
-          "neutron và electron.",
-          "chỉ có electron."
-        ],
-        1,
-        "Hạt nhân của hầu hết các nguyên tử được cấu tạo từ proton và neutron."
-      ],
-      [
-        "Ion $\\text{X}^{2+}$ có cấu hình electron ở trạng thái cơ bản là $1s^2 2s^2 2p^6$. Số hạt mang điện trong ion $\\text{X}^{2+}$ là",
-        [
-          "16.",
-          "18.",
-          "20.",
-          "22."
-        ],
-        3,
-        "Ion $\\text{X}^{2+}$ có 10 electron nên số proton của X là $Z = 10 + 2 = 12$. Tổng số hạt mang điện trong ion $\\text{X}^{2+}$ là $12 + 10 = 22$."
-      ],
-      [
-        "Nguyên tử nitrogen ($\\text{N}$) có 7 proton, 7 electron và 7 neutron. Số khối của nitrogen là",
-        [
-          "7.",
-          "10.",
-          "14.",
-          "21."
-        ],
-        2,
-        "Số khối $A = Z + N = 7 + 7 = 14$."
-      ],
-      [
-        "Các đồng vị của cùng một nguyên tố hóa học là những nguyên tử có cùng",
-        [
-          "số neutron nhưng khác số proton.",
-          "số khối nhưng khác số proton.",
-          "số proton nhưng khác số neutron.",
-          "số khối và số neutron."
-        ],
-        2,
-        "Đồng vị của cùng một nguyên tố là những nguyên tử có cùng số proton ($Z$) nhưng khác nhau về số neutron ($N$), do đó khác số khối ($A$)."
-      ],
-      [
-        "Phân lớp $s$, $p$, $d$ chứa số orbital nguyên tử (AO) tối đa lần lượt là",
-        [
-          "1, 3, 5.",
-          "2, 6, 10.",
-          "1, 4, 9.",
-          "3, 5, 7."
-        ],
-        0,
-        "Các phân lớp $s, p, d, f$ có số orbital tương ứng là $1, 3, 5, 7$."
-      ],
-      [
-        "Cấu hình electron nguyên tử nào sau đây là của nguyên tố khí hiếm?",
-        [
-          "$1s^2 2s^2 2p^6 3s^1$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^5$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^6$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^1$."
-        ],
-        2,
-        "Cấu hình $1s^2 2s^2 2p^6 3s^2 3p^6$ ($Z = 18$, $\\text{Ar}$) có 8 electron ở lớp ngoài cùng bão hòa nên là nguyên tố khí hiếm."
-      ],
-      [
-        "Các nguyên tố trong bảng tuần hoàn hiện đại được sắp xếp theo chiều tăng dần của",
-        [
-          "khối lượng nguyên tử.",
-          "điện tích hạt nhân nguyên tử.",
-          "số neutron trong hạt nhân.",
-          "bán kính nguyên tử."
-        ],
-        1,
-        "Trong bảng tuần hoàn hiện đại, các nguyên tố được xếp theo chiều tăng dần của điện tích hạt nhân nguyên tử."
-      ],
-      [
-        "Nguyên tử aluminium (nhôm, $Z = 13$) có số khối $A = 27$. Số hạt proton, neutron và electron trong nguyên tử nhôm lần lượt là",
-        [
-          "13, 14, 13.",
-          "13, 13, 14.",
-          "14, 13, 13.",
-          "13, 27, 13."
-        ],
-        0,
-        "Ta có $p = e = Z = 13$ và $n = A - Z = 27 - 13 = 14$."
-      ],
-      [
-        "Dãy nào sau đây gồm các đồng vị của cùng một nguyên tố hóa học?",
-        [
-          "$^{14}_{6}\\text{X},\\; ^{14}_{7}\\text{Y},\\; ^{14}_{8}\\text{Z}$.",
-          "$^{19}_{9}\\text{X},\\; ^{19}_{10}\\text{Y},\\; ^{20}_{10}\\text{Z}$.",
-          "$^{28}_{14}\\text{X},\\; ^{29}_{14}\\text{Y},\\; ^{30}_{14}\\text{Z}$.",
-          "$^{40}_{18}\\text{X},\\; ^{40}_{19}\\text{Y},\\; ^{40}_{20}\\text{Z}$."
-        ],
-        2,
-        "Ba nguyên tử $^{28}_{14}\\text{X},\\; ^{29}_{14}\\text{Y},\\; ^{30}_{14}\\text{Z}$ có cùng số hiệu nguyên tử $Z = 14$ và khác số khối nên là các đồng vị của cùng một nguyên tố ($\\text{Si}$)."
-      ],
-      [
-        "Cấu hình electron nguyên tử của nguyên tố chlorine ($Z = 17$) ở trạng thái cơ bản là",
-        [
-          "$1s^2 2s^2 2p^6 3s^2 3p^4$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^5$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^6$.",
-          "$1s^2 2s^2 2p^6 3s^1 3p^6$."
-        ],
-        1,
-        "Chlorine có $Z = 17$ nên phân bố 17 electron theo thứ tự mức năng lượng là $1s^2 2s^2 2p^6 3s^2 3p^5$."
-      ],
-      [
-        "Nguyên tử nguyên tố X có cấu hình electron là $1s^2 2s^2 2p^6 3s^2 3p^3$. Vị trí của X trong bảng tuần hoàn là",
-        [
-          "ô số 15, chu kì 3, nhóm VA.",
-          "ô số 15, chu kì 3, nhóm IIIA.",
-          "ô số 13, chu kì 3, nhóm VA.",
-          "ô số 15, chu kì 2, nhóm VA."
-        ],
-        0,
-        "X có tổng số electron $Z = 15$ (ô số 15), 3 lớp electron (chu kì 3) và 5 electron hóa trị ở phân lớp $s, p$ ngoài cùng (nhóm VA)."
-      ]
-    ],
-    "tf": [
-      {
-        "stem": "Iron (sắt, kí hiệu $\\text{Fe}$) là nguyên tố phổ biến thứ tư trong vỏ Trái Đất và đóng vai trò quan trọng trong vận chuyển oxygen trong máu. Một nguyên tử iron có kí hiệu là $^{56}_{26}\\text{Fe}$.",
-        "items": [
-          [
-            "Nguyên tử iron có 26 proton và 26 electron.",
-            true,
-            "Từ kí hiệu $^{56}_{26}\\text{Fe}$ ta có $Z = 26$, nên nguyên tử trung hòa có 26 proton và 26 electron."
-          ],
-          [
-            "Số khối của nguyên tử iron bằng 56 và số neutron bằng 30.",
-            true,
-            "Số khối $A = 56$ và số neutron $N = A - Z = 56 - 26 = 30$."
-          ],
-          [
-            "Điện tích hạt nhân của nguyên tử iron là $+30$.",
-            false,
-            "Điện tích hạt nhân bằng $+Z = +26$ (không phải $+30$)."
-          ],
-          [
-            "Tỉ lệ số hạt mang điện so với hạt không mang điện trong hạt nhân iron là $26/30$.",
-            true,
-            "Trong hạt nhân $^{56}_{26}\\text{Fe}$ có 26 proton (mang điện) và 30 neutron (không mang điện), nên tỉ lệ là $26/30$."
-          ]
-        ]
-      },
-      {
-        "stem": "Các phát biểu sau là đúng hay sai?",
-        "items": [
-          [
-            "Các nguyên tố $s$ và $p$ là những nguyên tố mà nguyên tử có electron cuối cùng được điền vào phân lớp $s$ và $p$.",
-            true,
-            "Theo định nghĩa khối nguyên tố theo cấu hình electron, nguyên tố $s$ và $p$ có electron cuối cùng điền vào phân lớp tương ứng $s$ và $p$."
-          ],
-          [
-            "Nguyên tố $\\text{Na}$ ($Z = 11$) và $\\text{Al}$ ($Z = 13$) đều là nguyên tố $s$.",
-            false,
-            "$\\text{Na}$ ($[\\text{Ne}]3s^1$) là nguyên tố $s$, còn $\\text{Al}$ ($[\\text{Ne}]3s^2 3p^1$) có electron cuối cùng điền vào phân lớp $3p$ nên là nguyên tố $p$."
-          ],
-          [
-            "Các nguyên tố nhóm A (gồm các nguyên tố $s$ và nguyên tố $p$).",
-            true,
-            "Khối nhóm A trong bảng tuần hoàn gồm tất cả các nguyên tố $s$ và nguyên tố $p$."
-          ],
-          [
-            "Các nguyên tố nhóm B (gồm các nguyên tố $d$ và nguyên tố $f$).",
-            true,
-            "Khối nhóm B trong bảng tuần hoàn gồm các nguyên tố $d$ và nguyên tố $f$."
-          ]
-        ]
-      }
-    ],
-    "short": [
-      {
-        "question": "Bảng tuần hoàn các nguyên tố hóa học hiện nay có bao nhiêu nhóm A?",
-        "answer": "8",
-        "explain": "Bảng tuần hoàn gồm 8 nhóm A, đánh số từ IA đến VIIIA."
-      },
-      {
-        "question": "Biết hydrogen có 3 đồng vị $^{1}_{1}\\text{H},\\; ^{2}_{1}\\text{H},\\; ^{3}_{1}\\text{H}$ và oxygen có 3 đồng vị $^{16}_{8}\\text{O},\\; ^{17}_{8}\\text{O},\\; ^{18}_{8}\\text{O}$. Số loại phân tử $\\text{H}_2\\text{O}$ có thể tạo thành là bao nhiêu?",
-        "answer": "18",
-        "explain": "Số tổ hợp 2 nguyên tử $\\text{H}$ từ 3 đồng vị là $3 + \\binom{3}{2} = 6$; kết hợp với 3 đồng vị $\\text{O}$ tạo ra $6 \\times 3 = 18$ loại phân tử $\\text{H}_2\\text{O}$."
-      },
-      {
-        "question": "Nguyên tử của nguyên tố X có 3 lớp electron và có 2 electron ở lớp ngoài cùng. Số hiệu nguyên tử của X là bao nhiêu?",
-        "answer": "12",
-        "explain": "Cấu hình electron của X là $1s^2 2s^2 2p^6 3s^2$, suy ra $Z = 12$."
-      },
-      {
-        "question": "Nguyên tử nguyên tố X có cấu hình electron là $1s^2 2s^2 2p^6 3s^2 3p^4$. Nguyên tố X nằm ở chu kì mấy trong bảng tuần hoàn các nguyên tố hóa học?",
-        "answer": "3",
-        "explain": "X có 3 lớp electron nên nằm ở chu kì 3."
-      }
-    ],
-    "essay": [
-      {
-        "title": "Câu 1",
-        "points": 1.5,
-        "question": "Cho số hiệu nguyên tử của hai nguyên tố X và Y lần lượt là $Z_{\\text{X}} = 11$ và $Z_{\\text{Y}} = 17$.<br>a) Viết cấu hình electron nguyên tử của nguyên tố X và Y.<br>b) Xác định vị trí (ô nguyên tố, chu kì, nhóm) của X và Y trong bảng tuần hoàn các nguyên tố hóa học. Cho biết X, Y là kim loại, phi kim hay khí hiếm?",
-        "solution": "a) Cấu hình electron nguyên tử:<br>• X ($Z = 11$): $1s^2 2s^2 2p^6 3s^1$.<br>• Y ($Z = 17$): $1s^2 2s^2 2p^6 3s^2 3p^5$.<br>b) Vị trí và tính chất:<br>• X nằm ở ô số 11, chu kì 3 (3 lớp electron), nhóm IA (1 electron lớp ngoài cùng); X là kim loại.<br>• Y nằm ở ô số 17, chu kì 3 (3 lớp electron), nhóm VIIA (7 electron lớp ngoài cùng); Y là phi kim."
-      },
-      {
-        "title": "Câu 2",
-        "points": 1,
-        "question": "Trong tự nhiên, nguyên tố copper (đồng) có 2 đồng vị bền là $^{63}\\text{Cu}$ và $^{65}\\text{Cu}$. Nguyên tử khối trung bình của copper là $63{,}546$.<br>a) Tính phần trăm số nguyên tử của mỗi đồng vị $^{63}\\text{Cu}$ và $^{65}\\text{Cu}$ trong tự nhiên.<br>b) Tính phần trăm khối lượng của đồng vị $^{63}\\text{Cu}$ có trong hợp chất $\\text{CuCl}_2$ (biết nguyên tử khối trung bình của chlorine $\\text{Cl} = 35{,}5$).",
-        "solution": "a) Gọi $x$ ($\\%$) là phần trăm số nguyên tử của đồng vị $^{63}\\text{Cu}$, suy ra đồng vị $^{65}\\text{Cu}$ chiếm $(100 - x)\\%$.<br>Ta có $\\frac{63x + 65(100 - x)}{100} = 63{,}546 \\Rightarrow x = 72{,}7\\%$.<br>Vậy $^{63}\\text{Cu}$ chiếm $72{,}7\\%$ và $^{65}\\text{Cu}$ chiếm $27{,}3\\%$.<br>b) Phân tử khối trung bình của $\\text{CuCl}_2$ là $63{,}546 + 2 \\times 35{,}5 = 134{,}546$.<br>Phần trăm khối lượng của $^{63}\\text{Cu}$ trong $\\text{CuCl}_2$ là $\\%m_{^{63}\\text{Cu}} = \\frac{63 \\times 0{,}727}{134{,}546} \\times 100\\% \\approx 34{,}04\\%$."
-      },
-      {
-        "title": "Câu 3",
-        "points": 0.5,
-        "question": "Anion $\\text{X}^{2-}$ có cấu hình electron ở trạng thái cơ bản là $1s^2 2s^2 2p^6 3s^2 3p^6$. Viết cấu hình electron nguyên tử đầy đủ của nguyên tố X và cho biết X là kim loại hay phi kim?",
-        "solution": "Anion $\\text{X}^{2-}$ có 18 electron (do nguyên tử X nhận thêm 2 electron), nên nguyên tử X có $Z = 18 - 2 = 16$.<br>Cấu hình electron đầy đủ của X là $1s^2 2s^2 2p^6 3s^2 3p^4$. Lớp ngoài cùng có 6 electron nên X là phi kim."
-      }
-    ]
-  },
-  {
-    "id": "hoahoc-10-de-03",
-    "title": "Hóa học 10 - Đề giữa kì I - THPT số 1 Ngô Gia Tự (2026–2027)",
-    "subject": "chemistry",
-    "minutes": 45,
-    "mcUnit": 0.25,
-    "shortUnit": 0.25,
-    "essayPoints": 3,
-    "school": "Trường THPT số 1 Ngô Gia Tự",
-    "province": "Đắk Lắk",
-    "year": "2026–2027",
-    "description": "Đề kiểm tra giữa học kì I môn Hóa học 10 năm học 2026–2027, Trường THPT số 1 Ngô Gia Tự (Đắk Lắk), mã đề 0001. Gồm 16 câu trắc nghiệm nhiều lựa chọn, 2 câu đúng/sai, 4 câu trả lời ngắn và 3 câu tự luận.",
-    "source": {
-      "school": "Trường THPT số 1 Ngô Gia Tự",
-      "province": "Đắk Lắk",
-      "year": "2026–2027",
-      "url": "https://vndethi.com/de-giua-hoc-ki-1-hoa-hoc-10-nam-2026-2027-truong-thpt-so-1-ngo-gia-tu-dak-lak/",
-      "note": "Đề chính thức giữa HK I năm 2026–2027, Mã đề 0001, đối chiếu đáp án và biểu điểm chính thức."
-    },
-    "questions": [
-      [
-        "Trong thí nghiệm khám phá hạt nhân nguyên tử bằng cách bắn phá lá vàng mỏng bằng các hạt alpha ($\\alpha$), Rutherford đã nhận thấy hầu hết các hạt $\\alpha$ đều truyền thẳng. Kết quả này chứng minh điều gì về cấu tạo nguyên tử?",
-        [
-          "Vỏ nguyên tử chiếm phần lớn khối lượng.",
-          "Hạt nhân mang điện tích âm.",
-          "Nguyên tử có cấu trúc đặc khít.",
-          "Nguyên tử có cấu trúc rỗng."
-        ],
-        3,
-        "Hầu hết hạt $\\alpha$ xuyên thẳng qua lá vàng chứng tỏ phần lớn không gian trong nguyên tử là rỗng, tức nguyên tử có cấu trúc rỗng."
-      ],
-      [
-        "Theo nguyên lý vững bền, các electron trong nguyên tử ở trạng thái cơ bản lần lượt chiếm các mức năng lượng từ thấp đến cao. Phân lớp nào được lấp đầy electron trước phân lớp $4s$?",
-        [
-          "$3d$.",
-          "$4s$.",
-          "$4p$.",
-          "$3p$."
-        ],
-        3,
-        "Thứ tự mức năng lượng các phân lớp là $1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p$, do đó phân lớp $3p$ được điền đầy trước phân lớp $4s$."
-      ],
-      [
-        "Hai đồng vị của nguyên tố X khác nhau về:",
-        [
-          "Số hiệu của nguyên tử.",
-          "Số khối của hạt nhân.",
-          "Số electron trong nguyên tử.",
-          "Số proton trong hạt nhân."
-        ],
-        1,
-        "Hai đồng vị của cùng một nguyên tố có cùng số proton ($Z$) nhưng khác nhau về số neutron ($N$) nên khác nhau về số khối ($A = Z + N$)."
-      ],
-      [
-        "Mỗi electron mang điện tích $-1{,}602 \\times 10^{-19}\\text{ C}$. Hạt nhân của nguyên tử X có điện tích là $32{,}04 \\times 10^{-19}\\text{ C}$. Nguyên tử X có bao nhiêu electron lớp ngoài cùng?",
-        [
-          "5.",
-          "2.",
-          "4.",
-          "1."
-        ],
-        1,
-        "Số proton của X là $Z = \\frac{32{,}04 \\times 10^{-19}}{1{,}602 \\times 10^{-19}} = 20$ ($\\text{Ca}$). Cấu hình electron: $1s^2 2s^2 2p^6 3s^2 3p^6 4s^2$, có 2 electron lớp ngoài cùng."
-      ],
-      [
-        "Các nguyên tố hóa học thuộc cùng một nhóm A trong bảng tuần hoàn có điểm chung nào sau đây?",
-        [
-          "Cùng khối lượng nguyên tử.",
-          "Cùng số lớp electron.",
-          "Cùng số electron hóa trị.",
-          "Cùng số neutron trong hạt nhân."
-        ],
-        2,
-        "Các nguyên tố thuộc cùng một nhóm A có cùng số electron hóa trị (bằng số electron lớp ngoài cùng, trừ $\\text{He}$)."
-      ],
-      [
-        "Nguyên tử khối trung bình của nguyên tố X được tính dựa trên biểu thức nào (với $A_1, A_2$ là số khối của 2 đồng vị và $x_1, x_2$ là phần trăm số nguyên tử tương ứng)?",
-        [
-          "$\\overline{A} = \\dfrac{A_1 + A_2}{2}$.",
-          "$\\overline{A} = \\dfrac{A_1 x_1 + A_2 x_2}{x_1 + x_2}$.",
-          "$\\overline{A} = \\dfrac{x_1 + x_2}{A_1 x_1 + A_2 x_2}$.",
-          "$\\overline{A} = A_1 x_1 + A_2 x_2$."
-        ],
-        1,
-        "Công thức tính nguyên tử khối trung bình của nguyên tố gồm hai đồng vị là $\\overline{A} = \\dfrac{A_1 x_1 + A_2 x_2}{x_1 + x_2}$ (với $x_1 + x_2 = 100$)."
-      ],
-      [
-        "Nhóm nào trong bảng tuần hoàn hiện nay chứa nguyên tố có số hiệu nguyên tử là 15?",
-        [
-          "IA.",
-          "IIIA.",
-          "VA.",
-          "VIIA."
-        ],
-        2,
-        "Nguyên tố có $Z = 15$ ($\\text{P}$) có cấu hình $1s^2 2s^2 2p^6 3s^2 3p^3$, là nguyên tố $p$ có 5 electron hóa trị nên thuộc nhóm VA."
-      ],
-      [
-        "Kích thước của hạt nhân nguyên tử nhỏ hơn kích thước của nguyên tử khoảng bao nhiêu lần?",
-        [
-          "$1000$ lần.",
-          "$10000$ lần.",
-          "$10$ lần.",
-          "$100$ lần."
-        ],
-        1,
-        "Đường kính nguyên tử khoảng $10^{-10}\\text{ m}$ còn đường kính hạt nhân khoảng $10^{-14}\\text{ m}$, nên kích thước hạt nhân nhỏ hơn kích thước nguyên tử khoảng $10000$ lần."
-      ],
-      [
-        "Số đơn vị điện tích hạt nhân của nguyên tử fluorine ($\\text{F}$) là 9. Số electron ở phân mức năng lượng cao nhất là?",
-        [
-          "7.",
-          "9.",
-          "5.",
-          "2."
-        ],
-        2,
-        "Cấu hình electron của $\\text{F}$ ($Z = 9$) là $1s^2 2s^2 2p^5$. Phân mức năng lượng cao nhất là $2p$ chứa 5 electron."
-      ],
-      [
-        "Trong chu kỳ 3 nguyên tử có bán kính lớn nhất là:",
-        [
-          "$\\text{Cl}$ ($Z = 17$).",
-          "$\\text{Ar}$ ($Z = 18$).",
-          "$\\text{Na}$ ($Z = 11$).",
-          "$\\text{Mg}$ ($Z = 12$)."
-        ],
-        2,
-        "Trong một chu kì, theo chiều tăng dần điện tích hạt nhân thì bán kính nguyên tử giảm dần; do đó nguyên tố đầu chu kì 3 là $\\text{Na}$ ($Z = 11$) có bán kính lớn nhất."
-      ],
-      [
-        "Bảng tuần hoàn hiện nay có số cột, số nhóm A và số nhóm B lần lượt là",
-        [
-          "18, 8, 8.",
-          "18, 8, 10.",
-          "18, 10, 8.",
-          "16, 8, 8."
-        ],
-        0,
-        "Bảng tuần hoàn hiện đại gồm 18 cột, chia thành 8 nhóm A (từ IA đến VIIIA) và 8 nhóm B (từ IB đến VIIIB, trong đó nhóm VIIIB gồm 3 cột)."
-      ],
-      [
-        "Phân lớp electron nào dưới đây đã đạt trạng thái bão hòa?",
-        [
-          "$p^4$.",
-          "$f^2$.",
-          "$d^{10}$.",
-          "$s^1$."
-        ],
-        2,
-        "Phân lớp $d$ chứa tối đa 10 electron nên $d^{10}$ là phân lớp bão hòa."
-      ],
-      [
-        "Bảng tuần hoàn các nguyên tố hóa học hiện nay có bao nhiêu chu kì?",
-        [
-          "8.",
-          "7.",
-          "5.",
-          "6."
-        ],
-        1,
-        "Bảng tuần hoàn hiện nay gồm 7 chu kì (3 chu kì nhỏ và 4 chu kì lớn)."
-      ],
-      [
-        "Số electron của nguyên tử nguyên tố X được phân bố trên 3 lớp, lớp thứ 3 có 8 electron. Điện tích hạt nhân của nguyên tử nguyên tố X là",
-        [
-          "16.",
-          "18.",
-          "10.",
-          "$+18$."
-        ],
-        3,
-        "Tổng số electron là $2 + 8 + 8 = 18$, suy ra điện tích hạt nhân của X là $+18$ (chú ý phân biệt với số đơn vị điện tích hạt nhân là 18)."
-      ],
-      [
-        "Các nguyên tố X, Y, T ($Z_{\\text{X}} < Z_{\\text{Y}} < Z_{\\text{T}}$) liên tiếp trong một chu kì có tổng số hạt mang điện trong nguyên tử là 36. Số electron lớp ngoài cùng của các nguyên tử X, Y, T lần lượt là",
-        [
-          "1, 2, 3.",
-          "3, 4, 5.",
-          "5, 6, 7.",
-          "2, 3, 4."
-        ],
-        1,
-        "Tổng số hạt mang điện là $2(Z_{\\text{X}} + Z_{\\text{Y}} + Z_{\\text{T}}) = 36 \\Rightarrow Z_{\\text{X}} + Z_{\\text{Y}} + Z_{\\text{T}} = 18$. Do liên tiếp nên $Z_{\\text{X}} = 5$ ($\\text{B}$), $Z_{\\text{Y}} = 6$ ($\\text{C}$), $Z_{\\text{T}} = 7$ ($\\text{N}$), có số electron lớp ngoài cùng lần lượt là 3, 4, 5."
-      ],
-      [
-        "Kí hiệu nguyên tử nào sau đây biểu diễn nguyên tử có 26 proton và 30 neutron?",
-        [
-          "$^{56}_{30}\\text{Fe}$.",
-          "$^{30}_{26}\\text{Fe}$.",
-          "$^{56}_{26}\\text{Fe}$.",
-          "$^{26}_{56}\\text{Fe}$."
-        ],
-        2,
-        "Nguyên tử có $Z = 26$ và $A = 26 + 30 = 56$ nên kí hiệu nguyên tử là $^{56}_{26}\\text{Fe}$."
-      ]
-    ],
-    "tf": [
-      {
-        "stem": "Cho hai nguyên tố X ($Z = 19$) và Y ($Z = 17$). Đây là hai nguyên tố có vai trò quan trọng đối với sinh học (ion $\\text{X}^+$ và $\\text{Y}^-$ tham gia duy trì áp suất thẩm thấu và dẫn truyền xung thần kinh trong cơ thể con người).",
-        "items": [
-          [
-            "Nguyên tử nguyên tố Y có 7 electron ở lớp ngoài cùng, thuộc nhóm VIIA.",
-            true,
-            "Y ($Z = 17$, $\\text{Cl}$) có cấu hình $[\\text{Ne}]3s^2 3p^5$, có 7 electron lớp ngoài cùng nên thuộc nhóm VIIA."
-          ],
-          [
-            "Dung dịch chứa hydroxide ứng với oxide cao nhất của X làm quỳ tím hóa đỏ, còn dung dịch chứa hydroxide ứng với oxide cao nhất của Y làm quỳ tím hóa xanh.",
-            false,
-            "Hydroxide của X ($\\text{KOH}$) là base mạnh làm quỳ tím hóa xanh, còn hydroxide của Y ($\\text{HClO}_4$) là acid mạnh làm quỳ tím hóa đỏ."
-          ],
-          [
-            "Nguyên tố X là một phi kim hoạt động mạnh, còn Y là một kim loại điển hình.",
-            false,
-            "X ($\\text{K}$) là kim loại kiềm điển hình, còn Y ($\\text{Cl}$) là phi kim hoạt động mạnh."
-          ],
-          [
-            "Nguyên tử nguyên tố X có 4 lớp electron, thuộc chu kì 4 trong bảng tuần hoàn.",
-            true,
-            "Cấu hình của X ($Z = 19$) là $1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$, có 4 lớp electron nên thuộc chu kì 4."
-          ]
-        ]
-      },
-      {
-        "stem": "Silicon ($\\text{Si}$) là nguyên tố bán dẫn cốt lõi trong ngành công nghiệp sản xuất chip vi xử lý và vi mạch điện tử. Trong tự nhiên, Silicon tồn tại 3 đồng vị bền là $^{28}\\text{Si}$, $^{29}\\text{Si}$ và $^{30}\\text{Si}$.",
-        "items": [
-          [
-            "Do có số neutron khác nhau nên tính chất hóa học cơ bản của các đồng vị Silicon trong các phản ứng hóa học là hoàn toàn khác nhau.",
-            false,
-            "Các đồng vị có cùng số proton và cùng cấu hình electron nên có tính chất hóa học tương tự nhau."
-          ],
-          [
-            "Nếu tỉ lệ số nguyên tử của đồng vị $^{29}\\text{Si}$ và $^{30}\\text{Si}$ bằng nhau, thì đồng vị $^{28}\\text{Si}$ phải chiếm nhiều hơn $91\\%$ tổng số nguyên tử.",
-            true,
-            "Nguyên tử khối trung bình của silicon là $\\overline{A}_{\\text{Si}} \\approx 28{,}09$. Đặt $x$ là tỉ lệ của mỗi đồng vị $^{29}\\text{Si}$ và $^{30}\\text{Si}$: $28(1 - 2x) + 29x + 30x = 28{,}09 \\Rightarrow 3x = 0{,}09 \\Rightarrow x = 3\\%$. Khi đó $\\%^{28}\\text{Si} = 100\\% - 6\\% = 94\\% > 91\\%$."
-          ],
-          [
-            "Đồng vị $^{30}\\text{Si}$ có chứa 16 hạt neutron trong hạt nhân.",
-            true,
-            "Số hiệu nguyên tử của $\\text{Si}$ là $Z = 14$, nên số neutron của $^{30}\\text{Si}$ là $30 - 14 = 16$."
-          ],
-          [
-            "Cả 3 đồng vị $^{28}\\text{Si}$, $^{29}\\text{Si}$ và $^{30}\\text{Si}$ đều có cùng số proton trong hạt nhân là 14.",
-            true,
-            "Các đồng vị của cùng nguyên tố $\\text{Si}$ đều có cùng số proton $Z = 14$."
-          ]
-        ]
-      }
-    ],
-    "short": [
-      {
-        "question": "Một nguyên tử nguyên tố X ở trạng thái cơ bản có tổng số electron ở các phân lớp $p$ bằng 7. Số hiệu nguyên tử của X bằng bao nhiêu?",
-        "answer": "13",
-        "explain": "Tổng số electron phân lớp $p$ là 7 ($2p^6$ và $3p^1$) nên cấu hình là $1s^2 2s^2 2p^6 3s^2 3p^1 \\Rightarrow Z = 13$."
-      },
-      {
-        "question": "Cho các đồng vị bền của potassium ($\\text{K}$) và chlorine ($\\text{Cl}$) như sau: $^{39}\\text{K}$, $^{41}\\text{K}$ và $^{35}\\text{Cl}$, $^{37}\\text{Cl}$. Số loại phân tử potassium chloride $\\text{KCl}$ tạo thành là bao nhiêu?",
-        "answer": "4",
-        "explain": "Có 2 cách chọn đồng vị $\\text{K}$ và 2 cách chọn đồng vị $\\text{Cl}$, tạo thành $2 \\times 2 = 4$ loại phân tử $\\text{KCl}$."
-      },
-      {
-        "question": "Phân lớp $f$ chứa tối đa bao nhiêu electron?",
-        "answer": "14",
-        "explain": "Phân lớp $f$ gồm 7 orbital, mỗi orbital chứa tối đa 2 electron nên chứa tối đa $7 \\times 2 = 14$ electron."
-      },
-      {
-        "question": "Cho các nguyên tử của các nguyên tố sau: $\\text{Li}$ ($Z = 3$), $\\text{P}$ ($Z = 15$), $\\text{F}$ ($Z = 9$), $\\text{Na}$ ($Z = 11$). Có bao nhiêu nguyên tố thuộc chu kì 2?",
-        "answer": "2",
-        "explain": "Các nguyên tố thuộc chu kì 2 có 2 lớp electron ($3 \\le Z \\le 10$): gồm $\\text{Li}$ ($Z = 3$) và $\\text{F}$ ($Z = 9$). Vậy có 2 nguyên tố."
-      }
-    ],
-    "essay": [
-      {
-        "title": "Câu 1",
-        "points": 1,
-        "question": "Cho nguyên tử của nguyên tố X có $Z = 12$. Xác định vị trí nguyên tố X trong bảng tuần hoàn?",
-        "solution": "• Cấu hình electron của nguyên tử X ($Z = 12$): $1s^2 2s^2 2p^6 3s^2$.<br>• Vị trí của X trong bảng tuần hoàn: ô số 12 (do $Z = 12$), chu kì 3 (do có 3 lớp electron), nhóm IIA (do là nguyên tố $s$ có 2 electron lớp ngoài cùng)."
-      },
-      {
-        "title": "Câu 2",
-        "points": 1,
-        "question": "Nguyên tử nguyên tố Y có electron ở mức năng lượng cao nhất thuộc phân lớp $3p^4$.<br>a) Viết cấu hình electron đầy đủ của nguyên tử Y.<br>b) Y là kim loại, phi kim hay khí hiếm? Vì sao?",
-        "solution": "a) Cấu hình electron đầy đủ của nguyên tử Y: $1s^2 2s^2 2p^6 3s^2 3p^4$ ($Z = 16$, $\\text{S}$).<br>b) Y là phi kim vì nguyên tử Y có 6 electron ở lớp ngoài cùng."
-      },
-      {
-        "title": "Câu 3",
-        "points": 1,
-        "question": "Bromine ($\\text{Br}$) trong tự nhiên là hỗn hợp của hai đồng vị bền là $^{79}\\text{Br}$ và $^{81}\\text{Br}$. Biết nguyên tử khối trung bình của bromine là $79{,}90$.<br>a) Tính phần trăm số nguyên tử của mỗi đồng vị $^{79}\\text{Br}$ và $^{81}\\text{Br}$ trong tự nhiên.<br>b) Tính khối lượng của đồng vị $^{79}\\text{Br}$ có trong $15{,}98\\text{ gam}$ hơi bromine đơn chất ($\\text{Br}_2$).",
-        "solution": "a) Gọi phần trăm số nguyên tử của $^{79}\\text{Br}$ và $^{81}\\text{Br}$ lần lượt là $x\\%$ và $y\\%$.<br>Ta có hệ: $x + y = 100$ và $\\frac{79x + 81y}{100} = 79{,}90$.<br>Giải hệ thu được $x = 55\\%$ ($^{79}\\text{Br}$) và $y = 45\\%$ ($^{81}\\text{Br}$).<br>b) Số mol nguyên tử $\\text{Br}$ có trong $15{,}98\\text{ g } \\text{Br}_2$ là $n_{\\text{Br}} = \\frac{15{,}98}{79{,}90} = 0{,}2\\text{ mol}$.<br>Số mol đồng vị $^{79}\\text{Br}$ là $0{,}2 \\times 55\\% = 0{,}11\\text{ mol}$, suy ra $m_{^{79}\\text{Br}} = 0{,}11 \\times 79 = 8{,}69\\text{ g}$."
-      }
-    ]
-  },
-  {
-    "id": "hoahoc-10-de-04",
-    "title": "Hóa học 10 - Đề giữa kì I - THPT Nguyễn Trãi (2025–2026)",
-    "subject": "chemistry",
-    "minutes": 45,
-    "mcUnit": 0.25,
-    "shortUnit": 0.5,
-    "essayPoints": 3,
-    "school": "Trường THPT Nguyễn Trãi",
-    "province": "Đà Nẵng",
-    "year": "2025–2026",
-    "description": "Đề kiểm tra giữa học kì I môn Hóa học 10 năm học 2025–2026, Trường THPT Nguyễn Trãi – Hội An (Đà Nẵng), mã đề 3001. Gồm 12 câu trắc nghiệm nhiều lựa chọn, 2 câu đúng/sai, 4 câu trả lời ngắn và 3 câu tự luận.",
-    "source": {
-      "school": "Trường THPT Nguyễn Trãi",
-      "province": "Đà Nẵng",
-      "year": "2025–2026",
-      "url": "https://vndethi.com/de-giua-hoc-ky-1-hoa-hoc-10-nam-2025-2026-truong-thpt-nguyen-trai-da-nang/",
-      "note": "Đề chính thức giữa HK I năm 2025–2026, Mã đề 3001, đối chiếu hướng dẫn chấm chính thức."
-    },
-    "questions": [
-      [
-        "Hình nào sau đây biểu diễn orbital $s$?<div class=\"exam-figure\"><svg viewBox=\"0 0 620 168\" role=\"img\" aria-label=\"Bốn hình biểu diễn orbital A, B, C, D: A là hình cầu, B là số 8 dọc trục y, C là số 8 dọc trục x, D là số 8 dọc trục z\"><path fill=\"#fee2e2\" fill-opacity=\"0.82\" stroke=\"#dc2626\" stroke-width=\"1.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M89.6 74.9C89.6 67.5 86.7 60.3 81.4 55.1C76.2 49.8 69.0 46.9 61.6 46.9C54.2 46.9 47.1 49.8 41.8 55.1C36.6 60.3 33.6 67.5 33.6 74.9C33.6 82.3 36.6 89.4 41.8 94.7C47.1 99.9 54.2 102.9 61.6 102.9C69.0 102.9 76.2 99.9 81.4 94.7C86.7 89.4 89.6 82.3 89.6 74.9\"/><path fill=\"#fca5a5\" fill-opacity=\"0.45\" d=\"M77.3 71.5C77.3 66.5 75.3 61.6 71.7 58.1C68.1 54.5 63.3 52.5 58.2 52.5C53.2 52.5 48.4 54.5 44.8 58.1C41.2 61.6 39.2 66.5 39.2 71.5C39.2 76.6 41.2 81.4 44.8 85.0C48.4 88.6 53.2 90.6 58.2 90.6C63.3 90.6 68.1 88.6 71.7 85.0C75.3 81.4 77.3 76.6 77.3 71.5\"/><path fill=\"#ffffff\" fill-opacity=\"0.45\" d=\"M65.0 68.7C65.0 66.2 64.0 63.8 62.2 62.0C60.4 60.2 58.0 59.2 55.4 59.2C52.9 59.2 50.5 60.2 48.7 62.0C46.9 63.8 45.9 66.2 45.9 68.7C45.9 71.2 46.9 73.7 48.7 75.5C50.5 77.2 52.9 78.2 55.4 78.2C58.0 78.2 60.4 77.2 62.2 75.5C64.0 73.7 65.0 71.2 65.0 68.7\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M61.6 125.2C61.6 90.9 61.6 56.5 61.6 22.1\"/><path fill=\"#475569\" d=\"M61.6 15.7C60.5 17.8 59.5 20.0 58.4 22.1C60.5 22.1 62.7 22.1 64.8 22.1C63.8 20.0 62.7 17.8 61.6 15.7\"/><path fill=\"#0f172a\" d=\"M68.2 19.4C68.9 18.7 69.2 18.4 69.6 18.0C69.6 18.0 70.4 17.4 70.8 16.9C72.0 15.8 72.2 15.2 72.2 15.2C72.2 15.1 72.1 15.1 72.1 15.1C72.0 15.1 72.0 15.1 71.9 15.2C71.6 15.8 71.3 16.0 71.0 16.0C70.7 16.0 70.6 15.8 70.4 15.6C70.2 15.3 70.0 15.1 69.6 15.1C68.7 15.1 68.1 16.2 68.1 16.5C68.1 16.5 68.1 16.6 68.3 16.6C68.4 16.6 68.4 16.5 68.4 16.5C68.6 15.9 69.3 15.9 69.4 15.9C69.7 15.9 69.9 16.0 70.2 16.1C70.7 16.2 70.8 16.2 71.1 16.2C70.7 16.8 69.7 17.6 69.5 17.8C69.1 18.2 68.7 18.5 68.4 18.8C67.5 19.6 67.1 20.3 67.1 20.4C67.1 20.5 67.2 20.5 67.3 20.5C67.4 20.5 67.4 20.5 67.5 20.4C67.7 20.0 68.1 19.6 68.5 19.6C68.8 19.6 68.9 19.7 69.2 20.1C69.4 20.3 69.6 20.5 70.0 20.5C71.2 20.5 71.9 19.0 71.9 18.7C71.9 18.6 71.8 18.6 71.7 18.6C71.6 18.6 71.6 18.6 71.5 18.7C71.3 19.5 70.5 19.7 70.1 19.7C69.9 19.7 69.6 19.7 69.4 19.6C69.0 19.4 68.8 19.4 68.5 19.4C68.5 19.4 68.3 19.4 68.2 19.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M15.4 54.8C47.0 68.5 78.5 82.2 110.0 95.9\"/><path fill=\"#475569\" d=\"M115.9 98.5C114.4 96.6 112.8 94.8 111.3 93.0C110.4 94.9 109.6 96.9 108.7 98.9C111.1 98.8 113.5 98.6 115.9 98.5\"/><path fill=\"#0f172a\" d=\"M117.7 107.1C117.7 106.8 118.0 105.7 118.9 105.7C118.9 105.7 119.2 105.7 119.5 105.9C119.1 105.9 118.9 106.2 118.9 106.5C118.9 106.7 119.0 106.9 119.3 106.9C119.6 106.9 120.0 106.7 120.0 106.2C120.0 105.6 119.3 105.5 118.9 105.5C118.2 105.5 117.8 106.1 117.6 106.4C117.3 105.6 116.7 105.5 116.3 105.5C115.1 105.5 114.4 107.0 114.4 107.3C114.4 107.4 114.5 107.4 114.5 107.4C114.6 107.4 114.6 107.4 114.7 107.3C115.1 106.0 115.9 105.7 116.3 105.7C116.5 105.7 116.9 105.8 116.9 106.5C116.9 106.9 116.7 107.7 116.3 109.4C116.1 110.1 115.7 110.7 115.1 110.7C115.1 110.7 114.8 110.7 114.5 110.5C114.8 110.4 115.1 110.2 115.1 109.8C115.1 109.5 114.8 109.4 114.7 109.4C114.3 109.4 114.0 109.7 114.0 110.1C114.0 110.7 114.6 110.9 115.1 110.9C115.9 110.9 116.4 110.1 116.4 110.0C116.5 110.4 117.0 110.9 117.7 110.9C118.9 110.9 119.6 109.4 119.6 109.1C119.6 108.9 119.5 108.9 119.5 108.9C119.4 108.9 119.3 109.0 119.3 109.1C118.9 110.4 118.1 110.7 117.7 110.7C117.2 110.7 117.1 110.3 117.1 109.9C117.1 109.6 117.1 109.3 117.3 108.8C117.4 108.2 117.5 107.7 117.7 107.1\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M15.4 95.0C47.0 81.2 78.5 67.5 110.0 53.8\"/><path fill=\"#475569\" d=\"M115.9 51.3C113.5 51.1 111.1 51.0 108.7 50.9C109.6 52.9 110.4 54.8 111.3 56.8C112.8 55.0 114.4 53.1 115.9 51.3\"/><path fill=\"#0f172a\" d=\"M119.7 39.5C119.8 39.3 119.8 39.3 119.8 39.2C119.8 39.0 119.6 38.9 119.4 38.9C119.3 38.9 119.1 39.0 119.0 39.1C119.0 39.2 118.9 39.6 118.8 39.8C118.8 40.1 118.7 40.4 118.6 40.7C118.4 41.5 118.2 42.2 118.1 42.9C118.0 43.1 117.5 43.9 116.7 43.9C116.1 43.9 115.9 43.4 115.9 43.0C115.9 42.4 116.1 41.7 116.6 40.6C116.7 40.1 116.8 40.0 116.8 39.7C116.8 39.2 116.4 38.7 115.8 38.7C114.7 38.7 114.2 40.5 114.2 40.6C114.2 40.7 114.3 40.7 114.4 40.7C114.5 40.7 114.5 40.7 114.6 40.5C114.9 39.4 115.4 39.0 115.8 39.0C115.9 39.0 116.1 39.0 116.1 39.4C116.1 39.7 116.0 40.0 115.9 40.2C115.4 41.5 115.2 42.2 115.2 42.8C115.2 43.9 115.9 44.2 116.6 44.2C117.1 44.2 117.5 44.0 117.9 43.7C117.7 44.3 117.6 44.9 117.1 45.5C116.8 45.9 116.3 46.3 115.7 46.3C115.6 46.3 115.0 46.3 114.8 45.8C115.0 45.8 115.2 45.8 115.3 45.6C115.5 45.5 115.6 45.4 115.6 45.1C115.6 44.8 115.3 44.7 115.1 44.7C114.9 44.7 114.5 44.9 114.5 45.5C114.5 46.1 115.0 46.6 115.7 46.6C117.0 46.6 118.2 45.5 118.6 44.1C119.0 42.6 119.3 41.0 119.7 39.5\"/><path fill=\"#0f172a\" d=\"M62.0 142.6C61.9 142.4 61.8 142.3 61.6 142.3C61.4 142.3 61.3 142.4 61.3 142.6C60.2 145.5 59.2 148.5 58.2 151.4C57.9 152.2 57.4 152.4 56.6 152.4C56.6 152.5 56.6 152.7 56.6 152.8C56.9 152.8 57.5 152.8 58.1 152.8C58.5 152.8 59.3 152.8 59.8 152.8C59.8 152.7 59.8 152.5 59.8 152.4C59.0 152.4 58.6 152.0 58.6 151.6C58.6 151.6 58.7 151.4 58.7 151.4C58.9 150.8 59.1 150.1 59.4 149.5C60.6 149.5 61.8 149.5 63.0 149.5C63.3 150.2 63.5 151.0 63.8 151.7C63.8 151.8 63.8 151.9 63.8 151.9C63.8 152.4 63.0 152.4 62.6 152.4C62.6 152.5 62.6 152.7 62.6 152.8C63.1 152.8 64.2 152.8 64.7 152.8C65.4 152.8 66.0 152.8 66.7 152.8C66.7 152.7 66.7 152.5 66.7 152.4C66.6 152.4 66.5 152.4 66.4 152.4C65.5 152.4 65.3 152.3 65.1 151.8C64.1 148.7 63.0 145.7 62.0 142.6M61.2 144.2C61.7 145.8 62.3 147.4 62.8 149.0C61.7 149.0 60.6 149.0 59.5 149.0C60.1 147.4 60.6 145.8 61.2 144.2\"/><path fill=\"#d1fae5\" fill-opacity=\"0.84\" stroke=\"#047857\" stroke-width=\"1.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M223.1 74.9C223.1 74.5 224.0 73.7 224.6 73.0C225.3 72.3 225.7 71.7 226.2 71.1C226.6 70.5 227.2 69.9 227.7 69.2C228.2 68.6 228.7 68.0 229.2 67.4C229.7 66.8 230.2 66.2 230.7 65.7C231.2 65.1 231.7 64.5 232.3 63.9C232.8 63.4 233.3 62.8 233.8 62.3C234.3 61.8 234.8 61.3 235.3 60.8C235.8 60.2 236.3 59.8 236.8 59.3C237.3 58.8 237.8 58.4 238.3 57.9C238.8 57.5 239.3 57.1 239.8 56.7C240.2 56.3 240.7 55.9 241.2 55.5C241.7 55.2 242.2 54.8 242.7 54.5C243.2 54.2 243.7 53.9 244.1 53.6C244.6 53.3 245.1 53.1 245.6 52.8C246.0 52.6 246.5 52.4 247.0 52.2C247.4 52.0 247.9 51.8 248.3 51.7C248.8 51.5 249.2 51.4 249.7 51.3C250.1 51.2 250.6 51.2 251.0 51.1C251.4 51.0 251.8 51.0 252.3 51.0C252.7 51.0 253.1 51.0 253.5 51.0C253.9 51.1 254.3 51.1 254.7 51.2C255.1 51.3 255.4 51.4 255.8 51.5C256.2 51.6 256.5 51.7 256.9 51.9C257.2 52.0 257.6 52.2 257.9 52.4C258.2 52.6 258.6 52.8 258.9 53.0C259.2 53.2 259.5 53.4 259.7 53.7C260.0 53.9 260.3 54.2 260.5 54.5C260.8 54.8 261.0 55.0 261.3 55.3C261.5 55.7 261.7 56.0 261.9 56.3C262.1 56.6 262.3 56.9 262.4 57.3C262.6 57.6 262.7 58.0 262.9 58.3C263.0 58.7 263.1 59.0 263.2 59.4C263.3 59.8 263.4 60.1 263.4 60.5C263.5 60.9 263.6 61.2 263.6 61.6C263.6 62.0 263.6 62.4 263.6 62.7C263.6 63.1 263.5 63.5 263.5 63.9C263.4 64.2 263.4 64.6 263.3 65.0C263.2 65.3 263.1 65.7 262.9 66.1C262.8 66.4 262.6 66.8 262.5 67.1C262.3 67.5 262.1 67.8 261.9 68.1C261.6 68.5 261.4 68.8 261.2 69.1C260.9 69.4 260.6 69.7 260.3 70.0C260.0 70.3 259.7 70.6 259.4 70.9C259.0 71.1 258.6 71.4 258.3 71.7C257.9 71.9 257.5 72.1 257.1 72.4C256.6 72.6 256.2 72.8 255.7 73.0C255.3 73.2 254.8 73.4 254.3 73.6C253.8 73.8 253.3 74.0 252.7 74.1C252.2 74.3 251.7 74.4 251.1 74.5C250.5 74.7 249.9 74.8 249.3 74.9C248.7 75.0 248.1 75.1 247.5 75.2C246.8 75.3 246.2 75.3 245.5 75.4C244.9 75.5 244.2 75.5 243.5 75.6C242.8 75.6 242.1 75.6 241.4 75.6C240.7 75.7 239.9 75.7 239.2 75.7C238.5 75.7 237.7 75.7 237.0 75.7C236.2 75.6 235.4 75.6 234.7 75.6C233.9 75.6 233.1 75.5 232.3 75.5C231.5 75.4 230.8 75.4 230.0 75.4C229.2 75.3 228.3 75.3 227.6 75.2C226.8 75.1 226.0 75.0 225.1 75.0C224.2 75.1 223.2 75.2 223.1 74.9\"/><path fill=\"#d1fae5\" fill-opacity=\"0.84\" stroke=\"#047857\" stroke-width=\"1.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M223.1 74.9C223.2 75.2 222.3 76.1 221.6 76.8C220.9 77.5 220.5 78.1 220.1 78.7C219.6 79.3 219.1 79.9 218.6 80.5C218.0 81.1 217.5 81.7 217.0 82.3C216.5 82.9 216.0 83.5 215.5 84.1C215.0 84.7 214.5 85.3 214.0 85.8C213.5 86.4 213.0 86.9 212.5 87.4C212.0 88.0 211.5 88.5 211.0 89.0C210.5 89.5 210.0 90.0 209.5 90.5C209.0 90.9 208.5 91.4 208.0 91.8C207.5 92.3 207.0 92.7 206.5 93.1C206.0 93.5 205.5 93.9 205.0 94.2C204.5 94.6 204.0 94.9 203.6 95.3C203.1 95.6 202.6 95.9 202.1 96.2C201.6 96.4 201.2 96.7 200.7 96.9C200.2 97.2 199.8 97.4 199.3 97.6C198.8 97.8 198.4 97.9 197.9 98.1C197.5 98.2 197.0 98.3 196.6 98.4C196.1 98.5 195.7 98.6 195.3 98.7C194.8 98.7 194.4 98.7 194.0 98.8C193.6 98.8 193.2 98.8 192.8 98.7C192.4 98.7 192.0 98.6 191.6 98.6C191.2 98.5 190.8 98.4 190.4 98.3C190.1 98.2 189.7 98.0 189.4 97.9C189.0 97.7 188.7 97.6 188.3 97.4C188.0 97.2 187.7 97.0 187.4 96.8C187.1 96.6 186.8 96.3 186.5 96.1C186.2 95.8 186.0 95.6 185.7 95.3C185.5 95.0 185.2 94.7 185.0 94.4C184.8 94.1 184.6 93.8 184.4 93.5C184.2 93.2 184.0 92.8 183.8 92.5C183.7 92.1 183.5 91.8 183.4 91.4C183.2 91.1 183.1 90.7 183.0 90.4C182.9 90.0 182.9 89.6 182.8 89.3C182.7 88.9 182.7 88.5 182.7 88.1C182.7 87.8 182.6 87.4 182.7 87.0C182.7 86.6 182.7 86.3 182.8 85.9C182.8 85.5 182.9 85.2 183.0 84.8C183.1 84.4 183.2 84.1 183.3 83.7C183.5 83.3 183.6 83.0 183.8 82.6C184.0 82.3 184.2 82.0 184.4 81.6C184.6 81.3 184.8 81.0 185.1 80.7C185.4 80.4 185.6 80.0 185.9 79.8C186.2 79.5 186.6 79.2 186.9 78.9C187.2 78.6 187.6 78.4 188.0 78.1C188.4 77.9 188.8 77.6 189.2 77.4C189.6 77.2 190.1 76.9 190.5 76.7C191.0 76.5 191.5 76.3 192.0 76.2C192.5 76.0 193.0 75.8 193.5 75.6C194.0 75.5 194.6 75.3 195.2 75.2C195.7 75.1 196.3 75.0 196.9 74.9C197.5 74.8 198.1 74.7 198.8 74.6C199.4 74.5 200.1 74.4 200.7 74.4C201.4 74.3 202.1 74.2 202.8 74.2C203.5 74.2 204.2 74.1 204.9 74.1C205.6 74.1 206.3 74.1 207.0 74.1C207.8 74.1 208.5 74.1 209.3 74.1C210.0 74.1 210.8 74.1 211.6 74.2C212.4 74.2 213.1 74.2 213.9 74.3C214.7 74.3 215.5 74.4 216.3 74.4C217.1 74.4 217.9 74.5 218.7 74.6C219.5 74.6 220.2 74.8 221.1 74.7C222.0 74.7 223.1 74.5 223.1 74.9\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M223.1 125.2C223.1 90.9 223.1 56.5 223.1 22.1\"/><path fill=\"#475569\" d=\"M223.1 15.7C222.0 17.8 221.0 20.0 219.9 22.1C222.0 22.1 224.2 22.1 226.4 22.1C225.3 20.0 224.2 17.8 223.1 15.7\"/><path fill=\"#0f172a\" d=\"M229.7 19.4C230.4 18.7 230.7 18.4 231.2 18.0C231.2 18.0 231.9 17.4 232.3 16.9C233.5 15.8 233.8 15.2 233.8 15.2C233.8 15.1 233.7 15.1 233.6 15.1C233.5 15.1 233.5 15.1 233.4 15.2C233.1 15.8 232.8 16.0 232.5 16.0C232.3 16.0 232.1 15.8 231.9 15.6C231.7 15.3 231.5 15.1 231.1 15.1C230.2 15.1 229.6 16.2 229.6 16.5C229.6 16.5 229.7 16.6 229.8 16.6C229.9 16.6 229.9 16.5 229.9 16.5C230.2 15.9 230.9 15.9 231.0 15.9C231.2 15.9 231.4 16.0 231.7 16.1C232.2 16.2 232.3 16.2 232.6 16.2C232.2 16.8 231.2 17.6 231.0 17.8C230.6 18.2 230.2 18.5 229.9 18.8C229.1 19.6 228.6 20.3 228.6 20.4C228.6 20.5 228.8 20.5 228.8 20.5C228.9 20.5 228.9 20.5 229.0 20.4C229.3 20.0 229.6 19.6 230.0 19.6C230.3 19.6 230.4 19.7 230.7 20.1C230.9 20.3 231.1 20.5 231.5 20.5C232.7 20.5 233.4 19.0 233.4 18.7C233.4 18.6 233.3 18.6 233.2 18.6C233.1 18.6 233.1 18.6 233.1 18.7C232.8 19.5 232.0 19.7 231.6 19.7C231.4 19.7 231.2 19.7 230.9 19.6C230.5 19.4 230.3 19.4 230.1 19.4C230.0 19.4 229.8 19.4 229.7 19.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M177.0 54.8C208.5 68.5 240.0 82.2 271.5 95.9\"/><path fill=\"#475569\" d=\"M277.4 98.5C275.9 96.6 274.3 94.8 272.8 93.0C271.9 94.9 271.1 96.9 270.2 98.9C272.6 98.8 275.0 98.6 277.4 98.5\"/><path fill=\"#0f172a\" d=\"M279.2 107.1C279.3 106.8 279.5 105.7 280.4 105.7C280.4 105.7 280.7 105.7 281.0 105.9C280.7 105.9 280.4 106.2 280.4 106.5C280.4 106.7 280.5 106.9 280.9 106.9C281.1 106.9 281.5 106.7 281.5 106.2C281.5 105.6 280.8 105.5 280.4 105.5C279.7 105.5 279.3 106.1 279.1 106.4C278.8 105.6 278.2 105.5 277.8 105.5C276.6 105.5 275.9 107.0 275.9 107.3C275.9 107.4 276.0 107.4 276.0 107.4C276.1 107.4 276.2 107.4 276.2 107.3C276.6 106.0 277.4 105.7 277.8 105.7C278.0 105.7 278.5 105.8 278.5 106.5C278.5 106.9 278.2 107.7 277.8 109.4C277.6 110.1 277.2 110.7 276.7 110.7C276.6 110.7 276.3 110.7 276.1 110.5C276.4 110.4 276.6 110.2 276.6 109.8C276.6 109.5 276.4 109.4 276.2 109.4C275.8 109.4 275.5 109.7 275.5 110.1C275.5 110.7 276.1 110.9 276.6 110.9C277.4 110.9 277.9 110.1 277.9 110.0C278.1 110.4 278.5 110.9 279.2 110.9C280.5 110.9 281.1 109.4 281.1 109.1C281.1 108.9 281.0 108.9 281.0 108.9C280.9 108.9 280.9 109.0 280.8 109.1C280.4 110.4 279.6 110.7 279.2 110.7C278.8 110.7 278.6 110.3 278.6 109.9C278.6 109.6 278.6 109.3 278.8 108.8C278.9 108.2 279.1 107.7 279.2 107.1\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M177.0 95.0C208.5 81.2 240.0 67.5 271.5 53.8\"/><path fill=\"#475569\" d=\"M277.4 51.3C275.0 51.1 272.6 51.0 270.2 50.9C271.1 52.9 271.9 54.8 272.8 56.8C274.3 55.0 275.9 53.1 277.4 51.3\"/><path fill=\"#0f172a\" d=\"M281.2 39.5C281.3 39.3 281.3 39.3 281.3 39.2C281.3 39.0 281.1 38.9 280.9 38.9C280.8 38.9 280.6 39.0 280.5 39.1C280.5 39.2 280.4 39.6 280.4 39.8C280.3 40.1 280.2 40.4 280.1 40.7C279.9 41.5 279.8 42.2 279.6 42.9C279.5 43.1 279.0 43.9 278.2 43.9C277.6 43.9 277.5 43.4 277.5 43.0C277.5 42.4 277.7 41.7 278.1 40.6C278.3 40.1 278.3 40.0 278.3 39.7C278.3 39.2 277.9 38.7 277.3 38.7C276.2 38.7 275.7 40.5 275.7 40.6C275.7 40.7 275.9 40.7 275.9 40.7C276.0 40.7 276.0 40.7 276.1 40.5C276.4 39.4 276.9 39.0 277.3 39.0C277.4 39.0 277.6 39.0 277.6 39.4C277.6 39.7 277.5 40.0 277.4 40.2C276.9 41.5 276.7 42.2 276.7 42.8C276.7 43.9 277.4 44.2 278.2 44.2C278.6 44.2 279.0 44.0 279.4 43.7C279.2 44.3 279.1 44.9 278.6 45.5C278.3 45.9 277.8 46.3 277.3 46.3C277.1 46.3 276.6 46.3 276.3 45.8C276.5 45.8 276.7 45.8 276.9 45.6C277.0 45.5 277.1 45.4 277.1 45.1C277.1 44.8 276.8 44.7 276.7 44.7C276.4 44.7 276.0 44.9 276.0 45.5C276.0 46.1 276.5 46.6 277.3 46.6C278.5 46.6 279.8 45.5 280.1 44.1C280.5 42.6 280.9 41.0 281.2 39.5\"/><path fill=\"#0f172a\" d=\"M221.3 147.2C221.3 146.0 221.3 144.8 221.3 143.6C221.3 143.1 221.4 143.0 222.1 143.0C222.7 143.0 223.3 143.0 223.9 143.0C225.3 143.0 225.8 144.2 225.8 145.0C225.8 146.0 225.1 147.2 223.5 147.2C222.8 147.2 222.0 147.2 221.3 147.2M224.8 147.3C226.2 147.1 227.3 146.1 227.3 145.0C227.3 143.7 225.9 142.5 224.0 142.5C222.2 142.5 220.4 142.5 218.6 142.5C218.6 142.7 218.6 142.8 218.6 143.0C218.7 143.0 218.8 143.0 218.9 143.0C220.1 143.0 220.1 143.1 220.1 143.7C220.1 146.3 220.1 148.9 220.1 151.4C220.1 152.0 220.1 152.1 218.9 152.1C218.8 152.1 218.7 152.1 218.6 152.1C218.6 152.3 218.6 152.4 218.6 152.6C220.5 152.6 222.4 152.6 224.4 152.6C226.3 152.6 227.7 151.3 227.7 149.9C227.7 148.6 226.5 147.5 224.8 147.3M223.9 152.1C223.3 152.1 222.7 152.1 222.1 152.1C221.4 152.1 221.3 152.0 221.3 151.6C221.3 150.2 221.3 148.9 221.3 147.5C222.3 147.5 223.2 147.5 224.1 147.5C225.6 147.5 226.2 148.9 226.2 149.9C226.2 150.9 225.4 152.1 223.9 152.1\"/><path fill=\"#d1fae5\" fill-opacity=\"0.84\" stroke=\"#047857\" stroke-width=\"1.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M384.6 74.9C384.8 74.6 386.1 74.7 387.1 74.7C388.0 74.7 388.7 74.6 389.5 74.5C390.2 74.5 391.1 74.4 391.9 74.4C392.7 74.3 393.5 74.3 394.2 74.3C395.0 74.2 395.8 74.2 396.6 74.2C397.3 74.1 398.1 74.1 398.9 74.1C399.6 74.1 400.4 74.1 401.1 74.1C401.8 74.1 402.6 74.1 403.3 74.1C404.0 74.2 404.7 74.2 405.4 74.2C406.0 74.3 406.7 74.3 407.4 74.4C408.0 74.5 408.7 74.5 409.3 74.6C409.9 74.7 410.6 74.8 411.2 74.9C411.7 75.0 412.3 75.1 412.9 75.3C413.5 75.4 414.0 75.6 414.5 75.7C415.1 75.9 415.6 76.1 416.1 76.2C416.6 76.4 417.0 76.6 417.5 76.8C417.9 77.0 418.4 77.3 418.8 77.5C419.2 77.7 419.6 78.0 420.0 78.2C420.4 78.5 420.7 78.8 421.0 79.0C421.4 79.3 421.7 79.6 422.0 79.9C422.3 80.2 422.5 80.5 422.8 80.8C423.1 81.1 423.3 81.5 423.5 81.8C423.7 82.1 423.9 82.5 424.1 82.8C424.2 83.2 424.4 83.5 424.5 83.9C424.6 84.2 424.7 84.6 424.8 85.0C424.9 85.3 425.0 85.7 425.0 86.1C425.1 86.5 425.1 86.8 425.1 87.2C425.1 87.6 425.1 88.0 425.1 88.3C425.1 88.7 425.0 89.1 424.9 89.4C424.9 89.8 424.8 90.2 424.7 90.5C424.6 90.9 424.5 91.3 424.3 91.6C424.2 92.0 424.0 92.3 423.9 92.7C423.7 93.0 423.5 93.3 423.3 93.6C423.1 94.0 422.9 94.3 422.7 94.6C422.4 94.9 422.2 95.1 421.9 95.4C421.7 95.7 421.4 95.9 421.1 96.2C420.8 96.4 420.5 96.7 420.2 96.9C419.9 97.1 419.6 97.3 419.3 97.5C418.9 97.7 418.6 97.8 418.2 98.0C417.9 98.1 417.5 98.2 417.2 98.3C416.8 98.4 416.4 98.5 416.0 98.6C415.6 98.7 415.2 98.7 414.8 98.7C414.4 98.8 414.0 98.8 413.6 98.8C413.2 98.7 412.7 98.7 412.3 98.6C411.9 98.6 411.4 98.5 411.0 98.4C410.5 98.3 410.1 98.1 409.6 98.0C409.2 97.8 408.7 97.7 408.2 97.5C407.8 97.3 407.3 97.0 406.8 96.8C406.4 96.6 405.9 96.3 405.4 96.0C404.9 95.7 404.4 95.4 404.0 95.1C403.5 94.8 403.0 94.4 402.5 94.1C402.0 93.7 401.5 93.3 401.0 92.9C400.5 92.5 400.0 92.1 399.5 91.6C399.0 91.2 398.5 90.7 398.0 90.2C397.5 89.8 397.0 89.3 396.5 88.7C396.0 88.2 395.5 87.7 395.0 87.2C394.5 86.6 394.0 86.1 393.5 85.5C393.0 85.0 392.5 84.4 392.0 83.8C391.5 83.2 391.0 82.6 390.5 82.0C390.0 81.4 389.5 80.8 389.0 80.2C388.4 79.6 387.9 79.0 387.4 78.3C387.0 77.7 386.5 77.1 385.9 76.5C385.3 75.8 384.4 75.2 384.6 74.9\"/><path fill=\"#d1fae5\" fill-opacity=\"0.84\" stroke=\"#047857\" stroke-width=\"1.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M384.6 74.9C384.4 75.2 383.2 75.1 382.2 75.1C381.3 75.1 380.6 75.2 379.8 75.2C379.0 75.3 378.2 75.3 377.4 75.4C376.6 75.4 375.8 75.5 375.0 75.5C374.3 75.5 373.5 75.6 372.7 75.6C371.9 75.6 371.2 75.6 370.4 75.7C369.7 75.7 368.9 75.7 368.2 75.7C367.5 75.7 366.7 75.7 366.0 75.6C365.3 75.6 364.6 75.6 363.9 75.5C363.2 75.5 362.6 75.4 361.9 75.4C361.3 75.3 360.6 75.2 360.0 75.1C359.4 75.1 358.7 75.0 358.1 74.8C357.5 74.7 357.0 74.6 356.4 74.5C355.8 74.3 355.3 74.2 354.8 74.0C354.2 73.9 353.7 73.7 353.2 73.5C352.7 73.3 352.3 73.1 351.8 72.9C351.3 72.7 350.9 72.5 350.5 72.3C350.1 72.0 349.7 71.8 349.3 71.5C348.9 71.3 348.6 71.0 348.2 70.7C347.9 70.4 347.6 70.2 347.3 69.9C347.0 69.6 346.7 69.2 346.5 68.9C346.2 68.6 346.0 68.3 345.8 68.0C345.6 67.6 345.4 67.3 345.2 66.9C345.1 66.6 344.9 66.2 344.8 65.9C344.7 65.5 344.5 65.2 344.5 64.8C344.4 64.4 344.3 64.0 344.3 63.7C344.2 63.3 344.2 62.9 344.2 62.6C344.2 62.2 344.2 61.8 344.2 61.4C344.2 61.1 344.3 60.7 344.4 60.3C344.4 59.9 344.5 59.6 344.6 59.2C344.7 58.8 344.8 58.5 345.0 58.1C345.1 57.8 345.3 57.4 345.4 57.1C345.6 56.8 345.8 56.4 346.0 56.1C346.2 55.8 346.4 55.5 346.6 55.2C346.9 54.9 347.1 54.6 347.4 54.3C347.6 54.1 347.9 53.8 348.2 53.6C348.5 53.3 348.8 53.1 349.1 52.9C349.4 52.7 349.7 52.5 350.0 52.3C350.4 52.1 350.7 51.9 351.1 51.8C351.4 51.6 351.8 51.5 352.1 51.4C352.5 51.3 352.9 51.2 353.3 51.2C353.7 51.1 354.1 51.0 354.5 51.0C354.9 51.0 355.3 51.0 355.7 51.0C356.1 51.0 356.6 51.1 357.0 51.1C357.4 51.2 357.9 51.3 358.3 51.4C358.8 51.5 359.2 51.6 359.7 51.8C360.1 51.9 360.6 52.1 361.1 52.3C361.5 52.5 362.0 52.7 362.5 52.9C362.9 53.2 363.4 53.5 363.9 53.7C364.4 54.0 364.8 54.3 365.3 54.7C365.8 55.0 366.3 55.3 366.8 55.7C367.3 56.1 367.8 56.5 368.3 56.9C368.8 57.3 369.3 57.7 369.8 58.1C370.2 58.6 370.7 59.0 371.2 59.5C371.7 60.0 372.2 60.5 372.8 61.0C373.3 61.5 373.8 62.0 374.3 62.6C374.8 63.1 375.3 63.7 375.8 64.2C376.3 64.8 376.8 65.4 377.3 66.0C377.8 66.5 378.3 67.1 378.8 67.7C379.3 68.3 379.8 68.9 380.3 69.6C380.8 70.2 381.4 70.8 381.9 71.4C382.3 72.0 382.7 72.7 383.4 73.3C384.0 73.9 384.8 74.6 384.6 74.9\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M384.6 125.2C384.6 90.9 384.6 56.5 384.6 22.1\"/><path fill=\"#475569\" d=\"M384.6 15.7C383.6 17.8 382.5 20.0 381.4 22.1C383.6 22.1 385.7 22.1 387.9 22.1C386.8 20.0 385.7 17.8 384.6 15.7\"/><path fill=\"#0f172a\" d=\"M391.2 19.4C391.9 18.7 392.3 18.4 392.7 18.0C392.7 18.0 393.4 17.4 393.9 16.9C395.0 15.8 395.3 15.2 395.3 15.2C395.3 15.1 395.2 15.1 395.1 15.1C395.1 15.1 395.0 15.1 395.0 15.2C394.6 15.8 394.4 16.0 394.1 16.0C393.8 16.0 393.6 15.8 393.4 15.6C393.2 15.3 393.0 15.1 392.6 15.1C391.7 15.1 391.2 16.2 391.2 16.5C391.2 16.5 391.2 16.6 391.3 16.6C391.4 16.6 391.4 16.5 391.5 16.5C391.7 15.9 392.4 15.9 392.5 15.9C392.7 15.9 393.0 16.0 393.2 16.1C393.7 16.2 393.9 16.2 394.2 16.2C393.7 16.8 392.7 17.6 392.5 17.8C392.1 18.2 391.8 18.5 391.4 18.8C390.6 19.6 390.2 20.3 390.2 20.4C390.2 20.5 390.3 20.5 390.3 20.5C390.4 20.5 390.4 20.5 390.5 20.4C390.8 20.0 391.1 19.6 391.5 19.6C391.8 19.6 391.9 19.7 392.2 20.1C392.4 20.3 392.6 20.5 393.0 20.5C394.2 20.5 394.9 19.0 394.9 18.7C394.9 18.6 394.8 18.6 394.7 18.6C394.6 18.6 394.6 18.6 394.6 18.7C394.3 19.5 393.5 19.7 393.1 19.7C392.9 19.7 392.7 19.7 392.4 19.6C392.0 19.4 391.8 19.4 391.6 19.4C391.6 19.4 391.4 19.4 391.2 19.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M338.5 54.8C370.0 68.5 401.5 82.2 433.0 95.9\"/><path fill=\"#475569\" d=\"M439.0 98.5C437.4 96.6 435.9 94.8 434.3 93.0C433.5 94.9 432.6 96.9 431.7 98.9C434.1 98.8 436.6 98.6 439.0 98.5\"/><path fill=\"#0f172a\" d=\"M440.7 107.1C440.8 106.8 441.1 105.7 441.9 105.7C442.0 105.7 442.3 105.7 442.5 105.9C442.2 105.9 441.9 106.2 441.9 106.5C441.9 106.7 442.1 106.9 442.4 106.9C442.7 106.9 443.0 106.7 443.0 106.2C443.0 105.6 442.3 105.5 441.9 105.5C441.2 105.5 440.8 106.1 440.7 106.4C440.3 105.6 439.7 105.5 439.3 105.5C438.1 105.5 437.4 107.0 437.4 107.3C437.4 107.4 437.5 107.4 437.5 107.4C437.6 107.4 437.7 107.4 437.7 107.3C438.1 106.0 438.9 105.7 439.3 105.7C439.6 105.7 440.0 105.8 440.0 106.5C440.0 106.9 439.8 107.7 439.3 109.4C439.1 110.1 438.7 110.7 438.2 110.7C438.1 110.7 437.8 110.7 437.6 110.5C437.9 110.4 438.1 110.2 438.1 109.8C438.1 109.5 437.9 109.4 437.7 109.4C437.3 109.4 437.0 109.7 437.0 110.1C437.0 110.7 437.6 110.9 438.2 110.9C439.0 110.9 439.4 110.1 439.4 110.0C439.6 110.4 440.0 110.9 440.7 110.9C442.0 110.9 442.7 109.4 442.7 109.1C442.7 108.9 442.6 108.9 442.5 108.9C442.4 108.9 442.4 109.0 442.4 109.1C442.0 110.4 441.1 110.7 440.8 110.7C440.3 110.7 440.1 110.3 440.1 109.9C440.1 109.6 440.2 109.3 440.3 108.8C440.4 108.2 440.6 107.7 440.7 107.1\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M338.5 95.0C370.0 81.2 401.5 67.5 433.0 53.8\"/><path fill=\"#475569\" d=\"M439.0 51.3C436.6 51.1 434.1 51.0 431.7 50.9C432.6 52.9 433.5 54.8 434.3 56.8C435.9 55.0 437.4 53.1 439.0 51.3\"/><path fill=\"#0f172a\" d=\"M442.8 39.5C442.8 39.3 442.8 39.3 442.8 39.2C442.8 39.0 442.6 38.9 442.5 38.9C442.3 38.9 442.2 39.0 442.0 39.1C442.0 39.2 441.9 39.6 441.9 39.8C441.8 40.1 441.7 40.4 441.6 40.7C441.5 41.5 441.3 42.2 441.1 42.9C441.0 43.1 440.5 43.9 439.7 43.9C439.1 43.9 439.0 43.4 439.0 43.0C439.0 42.4 439.2 41.7 439.6 40.6C439.8 40.1 439.8 40.0 439.8 39.7C439.8 39.2 439.4 38.7 438.8 38.7C437.7 38.7 437.3 40.5 437.3 40.6C437.3 40.7 437.4 40.7 437.4 40.7C437.5 40.7 437.5 40.7 437.6 40.5C437.9 39.4 438.4 39.0 438.8 39.0C438.9 39.0 439.1 39.0 439.1 39.4C439.1 39.7 439.0 40.0 438.9 40.2C438.4 41.5 438.2 42.2 438.2 42.8C438.2 43.9 439.0 44.2 439.7 44.2C440.1 44.2 440.6 44.0 440.9 43.7C440.7 44.3 440.6 44.9 440.1 45.5C439.8 45.9 439.3 46.3 438.8 46.3C438.6 46.3 438.1 46.3 437.9 45.8C438.1 45.8 438.2 45.8 438.4 45.6C438.5 45.5 438.6 45.4 438.6 45.1C438.6 44.8 438.3 44.7 438.2 44.7C437.9 44.7 437.5 44.9 437.5 45.5C437.5 46.1 438.0 46.6 438.8 46.6C440.0 46.6 441.3 45.5 441.6 44.1C442.0 42.6 442.4 41.0 442.8 39.5\"/><path fill=\"#0f172a\" d=\"M380.2 147.6C380.2 150.6 382.5 152.9 385.3 152.9C387.7 152.9 389.1 150.9 389.1 149.2C389.1 149.0 389.1 148.9 388.9 148.9C388.8 148.9 388.8 149.0 388.8 149.1C388.7 151.3 387.1 152.5 385.5 152.5C384.6 152.5 381.7 152.0 381.7 147.6C381.7 143.2 384.5 142.7 385.4 142.7C387.1 142.7 388.4 144.0 388.7 146.2C388.7 146.4 388.7 146.4 388.9 146.4C389.1 146.4 389.1 146.4 389.1 146.1C389.1 144.9 389.1 143.7 389.1 142.6C389.1 142.3 389.1 142.2 389.0 142.2C388.9 142.2 388.9 142.2 388.7 142.4C388.5 142.7 388.2 143.1 388.0 143.5C387.5 142.9 386.7 142.2 385.3 142.2C382.5 142.2 380.2 144.5 380.2 147.6\"/><path fill=\"#d1fae5\" fill-opacity=\"0.84\" stroke=\"#047857\" stroke-width=\"1.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M546.2 74.9C545.8 74.8 545.4 73.6 545.0 72.7C544.7 71.8 544.3 71.2 543.9 70.6C543.6 69.9 543.2 69.2 542.8 68.4C542.5 67.7 542.1 67.0 541.8 66.3C541.4 65.6 541.1 64.9 540.7 64.2C540.4 63.5 540.1 62.8 539.8 62.2C539.5 61.5 539.2 60.8 538.9 60.1C538.6 59.4 538.3 58.8 538.1 58.1C537.8 57.4 537.5 56.8 537.3 56.1C537.1 55.5 536.9 54.9 536.7 54.2C536.4 53.6 536.3 53.0 536.1 52.4C535.9 51.8 535.8 51.2 535.6 50.6C535.5 50.0 535.4 49.4 535.3 48.8C535.2 48.2 535.1 47.7 535.0 47.1C535.0 46.6 534.9 46.0 534.9 45.5C534.9 45.0 534.9 44.5 534.9 44.0C534.9 43.5 534.9 43.0 535.0 42.5C535.0 42.0 535.1 41.6 535.2 41.1C535.2 40.7 535.3 40.3 535.5 39.8C535.6 39.4 535.7 39.0 535.9 38.6C536.0 38.2 536.2 37.9 536.4 37.5C536.6 37.2 536.8 36.8 537.0 36.5C537.2 36.2 537.5 35.9 537.7 35.6C538.0 35.3 538.3 35.0 538.5 34.7C538.8 34.5 539.1 34.2 539.4 34.0C539.7 33.8 540.0 33.6 540.3 33.4C540.7 33.2 541.0 33.0 541.3 32.9C541.7 32.7 542.0 32.6 542.4 32.4C542.7 32.3 543.1 32.2 543.5 32.1C543.8 32.0 544.2 32.0 544.6 31.9C544.9 31.9 545.3 31.8 545.7 31.8C546.1 31.8 546.4 31.8 546.8 31.8C547.2 31.8 547.6 31.9 547.9 31.9C548.3 32.0 548.7 32.1 549.1 32.2C549.4 32.3 549.8 32.4 550.1 32.5C550.5 32.6 550.8 32.8 551.2 32.9C551.5 33.1 551.8 33.3 552.2 33.5C552.5 33.7 552.8 33.9 553.1 34.1C553.4 34.4 553.7 34.6 553.9 34.9C554.2 35.1 554.5 35.4 554.7 35.7C555.0 36.0 555.2 36.3 555.4 36.7C555.6 37.0 555.8 37.3 556.0 37.7C556.2 38.1 556.4 38.4 556.5 38.8C556.7 39.2 556.8 39.6 556.9 40.1C557.0 40.5 557.1 40.9 557.2 41.4C557.3 41.8 557.4 42.3 557.4 42.8C557.4 43.2 557.5 43.7 557.5 44.2C557.5 44.7 557.5 45.3 557.4 45.8C557.4 46.3 557.3 46.9 557.3 47.4C557.2 48.0 557.1 48.5 557.0 49.1C556.9 49.7 556.8 50.3 556.6 50.9C556.5 51.5 556.3 52.1 556.2 52.7C556.0 53.3 555.8 53.9 555.6 54.5C555.4 55.2 555.1 55.8 554.9 56.5C554.7 57.1 554.4 57.8 554.1 58.4C553.9 59.1 553.6 59.8 553.3 60.5C553.0 61.1 552.7 61.8 552.4 62.5C552.1 63.2 551.8 63.9 551.4 64.6C551.1 65.3 550.7 66.0 550.4 66.7C550.0 67.4 549.7 68.1 549.3 68.8C549.0 69.5 548.6 70.3 548.2 70.9C547.8 71.6 547.4 72.3 547.1 73.1C546.8 73.9 546.5 75.0 546.2 74.9\"/><path fill=\"#d1fae5\" fill-opacity=\"0.84\" stroke=\"#047857\" stroke-width=\"1.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M546.2 74.9C546.5 75.0 546.9 76.1 547.3 77.0C547.7 77.9 548.0 78.5 548.4 79.2C548.8 79.8 549.1 80.6 549.5 81.3C549.9 82.0 550.2 82.7 550.6 83.4C550.9 84.1 551.3 84.8 551.6 85.5C551.9 86.2 552.2 86.9 552.5 87.6C552.9 88.3 553.2 89.0 553.4 89.6C553.7 90.3 554.0 91.0 554.3 91.7C554.5 92.3 554.8 93.0 555.0 93.6C555.3 94.3 555.5 94.9 555.7 95.5C555.9 96.2 556.1 96.8 556.2 97.4C556.4 98.0 556.6 98.6 556.7 99.2C556.8 99.8 557.0 100.4 557.1 100.9C557.2 101.5 557.2 102.1 557.3 102.6C557.4 103.2 557.4 103.7 557.4 104.2C557.5 104.8 557.5 105.3 557.5 105.8C557.5 106.3 557.4 106.8 557.4 107.2C557.3 107.7 557.3 108.2 557.2 108.6C557.1 109.1 557.0 109.5 556.9 109.9C556.7 110.3 556.6 110.7 556.4 111.1C556.3 111.5 556.1 111.9 555.9 112.2C555.7 112.6 555.5 112.9 555.3 113.3C555.1 113.6 554.8 113.9 554.6 114.2C554.3 114.5 554.1 114.8 553.8 115.0C553.5 115.3 553.2 115.5 552.9 115.8C552.6 116.0 552.3 116.2 552.0 116.4C551.7 116.6 551.3 116.7 551.0 116.9C550.7 117.1 550.3 117.2 550.0 117.3C549.6 117.4 549.2 117.6 548.9 117.6C548.5 117.7 548.1 117.8 547.8 117.8C547.4 117.9 547.0 117.9 546.6 117.9C546.3 118.0 545.9 118.0 545.5 117.9C545.1 117.9 544.8 117.9 544.4 117.8C544.0 117.8 543.6 117.7 543.3 117.6C542.9 117.5 542.6 117.4 542.2 117.3C541.8 117.1 541.5 117.0 541.2 116.8C540.8 116.7 540.5 116.5 540.2 116.3C539.9 116.1 539.5 115.9 539.2 115.6C538.9 115.4 538.7 115.2 538.4 114.9C538.1 114.6 537.9 114.3 537.6 114.0C537.4 113.7 537.1 113.4 536.9 113.1C536.7 112.8 536.5 112.4 536.3 112.1C536.1 111.7 536.0 111.3 535.8 110.9C535.7 110.5 535.5 110.1 535.4 109.7C535.3 109.3 535.2 108.8 535.1 108.4C535.0 107.9 535.0 107.5 534.9 107.0C534.9 106.5 534.9 106.0 534.9 105.5C534.9 105.0 534.9 104.5 534.9 104.0C534.9 103.4 535.0 102.9 535.1 102.3C535.1 101.8 535.2 101.2 535.3 100.7C535.4 100.1 535.6 99.5 535.7 98.9C535.8 98.3 536.0 97.7 536.2 97.1C536.4 96.5 536.5 95.8 536.8 95.2C537.0 94.6 537.2 93.9 537.4 93.3C537.7 92.6 537.9 92.0 538.2 91.3C538.5 90.7 538.7 90.0 539.0 89.3C539.3 88.6 539.6 87.9 539.9 87.3C540.3 86.6 540.6 85.9 540.9 85.2C541.2 84.5 541.6 83.8 541.9 83.1C542.3 82.4 542.6 81.7 543.0 81.0C543.4 80.2 543.7 79.5 544.1 78.8C544.5 78.1 544.9 77.5 545.2 76.7C545.6 75.8 545.8 74.8 546.2 74.9\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M546.2 125.2C546.2 90.9 546.2 56.5 546.2 22.1\"/><path fill=\"#475569\" d=\"M546.2 15.7C545.1 17.8 544.0 20.0 542.9 22.1C545.1 22.1 547.2 22.1 549.4 22.1C548.3 20.0 547.2 17.8 546.2 15.7\"/><path fill=\"#0f172a\" d=\"M552.8 19.4C553.4 18.7 553.8 18.4 554.2 18.0C554.2 18.0 555.0 17.4 555.4 16.9C556.5 15.8 556.8 15.2 556.8 15.2C556.8 15.1 556.7 15.1 556.7 15.1C556.6 15.1 556.5 15.1 556.5 15.2C556.1 15.8 555.9 16.0 555.6 16.0C555.3 16.0 555.1 15.8 555.0 15.6C554.7 15.3 554.5 15.1 554.1 15.1C553.2 15.1 552.7 16.2 552.7 16.5C552.7 16.5 552.7 16.6 552.8 16.6C552.9 16.6 552.9 16.5 553.0 16.5C553.2 15.9 553.9 15.9 554.0 15.9C554.3 15.9 554.5 16.0 554.8 16.1C555.2 16.2 555.4 16.2 555.7 16.2C555.3 16.8 554.2 17.6 554.0 17.8C553.6 18.2 553.3 18.5 552.9 18.8C552.1 19.6 551.7 20.3 551.7 20.4C551.7 20.5 551.8 20.5 551.8 20.5C551.9 20.5 551.9 20.5 552.0 20.4C552.3 20.0 552.7 19.6 553.0 19.6C553.3 19.6 553.4 19.7 553.7 20.1C554.0 20.3 554.2 20.5 554.5 20.5C555.7 20.5 556.4 19.0 556.4 18.7C556.4 18.6 556.4 18.6 556.3 18.6C556.2 18.6 556.1 18.6 556.1 18.7C555.8 19.5 555.0 19.7 554.7 19.7C554.4 19.7 554.2 19.7 553.9 19.6C553.5 19.4 553.3 19.4 553.1 19.4C553.1 19.4 552.9 19.4 552.8 19.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M500.0 54.8C531.5 68.5 563.0 82.2 594.6 95.9\"/><path fill=\"#475569\" d=\"M600.5 98.5C598.9 96.6 597.4 94.8 595.8 93.0C595.0 94.9 594.1 96.9 593.3 98.9C595.7 98.8 598.1 98.6 600.5 98.5\"/><path fill=\"#0f172a\" d=\"M602.2 107.1C602.3 106.8 602.6 105.7 603.4 105.7C603.5 105.7 603.8 105.7 604.0 105.9C603.7 105.9 603.4 106.2 603.4 106.5C603.4 106.7 603.6 106.9 603.9 106.9C604.2 106.9 604.6 106.7 604.6 106.2C604.6 105.6 603.8 105.5 603.4 105.5C602.7 105.5 602.3 106.1 602.2 106.4C601.9 105.6 601.2 105.5 600.9 105.5C599.6 105.5 598.9 107.0 598.9 107.3C598.9 107.4 599.0 107.4 599.1 107.4C599.2 107.4 599.2 107.4 599.2 107.3C599.6 106.0 600.4 105.7 600.8 105.7C601.1 105.7 601.5 105.8 601.5 106.5C601.5 106.9 601.3 107.7 600.8 109.4C600.6 110.1 600.2 110.7 599.7 110.7C599.6 110.7 599.3 110.7 599.1 110.5C599.4 110.4 599.7 110.2 599.7 109.8C599.7 109.5 599.4 109.4 599.2 109.4C598.9 109.4 598.5 109.7 598.5 110.1C598.5 110.7 599.2 110.9 599.7 110.9C600.5 110.9 600.9 110.1 601.0 110.0C601.1 110.4 601.5 110.9 602.3 110.9C603.5 110.9 604.2 109.4 604.2 109.1C604.2 108.9 604.1 108.9 604.0 108.9C603.9 108.9 603.9 109.0 603.9 109.1C603.5 110.4 602.7 110.7 602.3 110.7C601.8 110.7 601.6 110.3 601.6 109.9C601.6 109.6 601.7 109.3 601.8 108.8C602.0 108.2 602.1 107.7 602.2 107.1\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.29\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M500.0 95.0C531.5 81.2 563.0 67.5 594.6 53.8\"/><path fill=\"#475569\" d=\"M600.5 51.3C598.1 51.1 595.7 51.0 593.3 50.9C594.1 52.9 595.0 54.8 595.8 56.8C597.4 55.0 598.9 53.1 600.5 51.3\"/><path fill=\"#0f172a\" d=\"M604.3 39.5C604.3 39.3 604.3 39.3 604.3 39.2C604.3 39.0 604.2 38.9 604.0 38.9C603.9 38.9 603.7 39.0 603.6 39.1C603.5 39.2 603.4 39.6 603.4 39.8C603.3 40.1 603.2 40.4 603.2 40.7C603.0 41.5 602.8 42.2 602.6 42.9C602.6 43.1 602.0 43.9 601.2 43.9C600.6 43.9 600.5 43.4 600.5 43.0C600.5 42.4 600.7 41.7 601.1 40.6C601.3 40.1 601.4 40.0 601.4 39.7C601.4 39.2 601.0 38.7 600.4 38.7C599.2 38.7 598.8 40.5 598.8 40.6C598.8 40.7 598.9 40.7 598.9 40.7C599.0 40.7 599.1 40.7 599.1 40.5C599.4 39.4 599.9 39.0 600.3 39.0C600.4 39.0 600.6 39.0 600.6 39.4C600.6 39.7 600.5 40.0 600.4 40.2C599.9 41.5 599.7 42.2 599.7 42.8C599.7 43.9 600.5 44.2 601.2 44.2C601.7 44.2 602.1 44.0 602.4 43.7C602.3 44.3 602.1 44.9 601.6 45.5C601.3 45.9 600.9 46.3 600.3 46.3C600.1 46.3 599.6 46.3 599.4 45.8C599.6 45.8 599.7 45.8 599.9 45.6C600.0 45.5 600.1 45.4 600.1 45.1C600.1 44.8 599.8 44.7 599.7 44.7C599.4 44.7 599.0 44.9 599.0 45.5C599.0 46.1 599.6 46.6 600.3 46.6C601.5 46.6 602.8 45.5 603.1 44.1C603.5 42.6 603.9 41.0 604.3 39.5\"/><path fill=\"#0f172a\" d=\"M541.2 142.5C541.2 142.7 541.2 142.8 541.2 143.0C541.3 143.0 541.4 143.0 541.6 143.0C542.7 143.0 542.7 143.1 542.7 143.7C542.7 146.3 542.7 148.9 542.7 151.4C542.7 152.0 542.7 152.1 541.6 152.1C541.4 152.1 541.3 152.1 541.2 152.1C541.2 152.3 541.2 152.4 541.2 152.6C543.0 152.6 544.8 152.6 546.6 152.6C549.1 152.6 551.1 150.4 551.1 147.6C551.1 144.8 549.1 142.5 546.6 142.5C544.8 142.5 543.0 142.5 541.2 142.5M544.7 152.1C544.0 152.1 544.0 152.0 544.0 151.6C544.0 148.9 544.0 146.2 544.0 143.6C544.0 143.1 544.0 143.0 544.7 143.0C545.2 143.0 545.7 143.0 546.2 143.0C547.1 143.0 548.1 143.3 548.9 144.4C549.5 145.2 549.6 146.5 549.6 147.6C549.6 149.3 549.4 150.2 548.8 150.9C548.5 151.3 547.7 152.1 546.2 152.1C545.7 152.1 545.2 152.1 544.7 152.1\"/></svg></div>",
-        [
-          "Hình A.",
-          "Hình B.",
-          "Hình C.",
-          "Hình D."
-        ],
-        0,
-        "Orbital $s$ có dạng hình cầu đối xứng quanh tâm hạt nhân, tương ứng với hình A; các hình B, C, D biểu diễn các orbital $p$."
-      ],
-      [
-        "Một nguyên tử X gồm 16 proton, 16 electron và 16 neutron. Nguyên tử X có kí hiệu là",
-        [
-          "$^{48}_{16}\\text{S}$.",
-          "$^{32}_{16}\\text{S}$.",
-          "$^{16}_{32}\\text{Ge}$.",
-          "$^{16}_{32}\\text{S}$."
-        ],
-        1,
-        "Nguyên tử có $Z = 16$ ($\\text{S}$) và số khối $A = 16 + 16 = 32$, nên kí hiệu nguyên tử là $^{32}_{16}\\text{S}$."
-      ],
-      [
-        "Các hạt cấu tạo nên hầu hết các nguyên tử là",
-        [
-          "Electron và neutron.",
-          "Neutron và proton.",
-          "Electron và proton.",
-          "Electron, neutron và proton."
-        ],
-        3,
-        "Hầu hết các nguyên tử đều được cấu tạo từ 3 loại hạt cơ bản là proton, neutron và electron."
-      ],
-      [
-        "Chu kì là tập hợp các nguyên tố mà nguyên tử của chúng có cùng",
-        [
-          "số electron hóa trị.",
-          "số electron lớp ngoài cùng.",
-          "số hiệu nguyên tử.",
-          "số lớp electron."
-        ],
-        3,
-        "Các nguyên tố trong cùng một chu kì có cùng số lớp electron (bằng số thứ tự của chu kì)."
-      ],
-      [
-        "Phát biểu nào sau đây không đúng?",
-        [
-          "Trong nguyên tử số lượng proton và electron là bằng nhau.",
-          "Khối lượng nguyên tử tập trung ở hạt nhân do khối lượng của lớp vỏ electron không đáng kể.",
-          "Hạt nhân của hầu hết nguyên tử cấu tạo bởi các hạt proton và neutron.",
-          "Nguyên tử có cấu trúc đặc khít, gồm vỏ nguyên tử và hạt nhân nguyên tử."
-        ],
-        3,
-        "Nguyên tử có cấu trúc rỗng chứ không phải cấu trúc đặc khít."
-      ],
-      [
-        "Nguyên tố hóa học là tập hợp các nguyên tử có cùng",
-        [
-          "số electron.",
-          "số proton.",
-          "neutron.",
-          "số khối."
-        ],
-        1,
-        "Nguyên tố hóa học là tập hợp các nguyên tử có cùng số proton (cùng điện tích hạt nhân)."
-      ],
-      [
-        "Nguyên tử X có cấu hình electron $1s^2 2s^2 2p^6 3s^2 3p^4$. X là nguyên tố kim loại, phi kim hay khí hiếm?",
-        [
-          "Kim loại.",
-          "Không xác định được.",
-          "Phi kim.",
-          "Khí hiếm."
-        ],
-        2,
-        "Nguyên tử X ($Z = 16$, $\\text{S}$) có 6 electron ở lớp ngoài cùng nên là nguyên tố phi kim."
-      ],
-      [
-        "Từ hai đồng vị hydrogen ($^{1}_{1}\\text{H}$ và $^{2}_{1}\\text{H}$) và hai đồng vị oxygen ($^{16}_{8}\\text{O}$ và $^{17}_{8}\\text{O}$). Số loại phân tử $\\text{H}_2\\text{O}$ có thể được tạo thành tối đa từ các đồng vị đã cho là",
-        [
-          "4.",
-          "5.",
-          "8.",
-          "6."
-        ],
-        3,
-        "Hai vị trí $\\text{H}$ từ 2 đồng vị tạo 3 cặp ($^1\\text{H}-^1\\text{H}$, $^1\\text{H}-^2\\text{H}$, $^2\\text{H}-^2\\text{H}$); kết hợp với 2 đồng vị $\\text{O}$ cho $3 \\times 2 = 6$ loại phân tử $\\text{H}_2\\text{O}$."
-      ],
-      [
-        "X, Y là 2 nguyên tố thuộc cùng nhóm A ở hai chu kỳ liên tiếp trong bảng tuần hoàn ($Z_{\\text{Y}} > Z_{\\text{X}}$), có tổng số proton trong hai hạt nhân là 22. Nguyên tố Y thuộc chu kỳ",
-        [
-          "1.",
-          "3.",
-          "2.",
-          "4."
-        ],
-        1,
-        "Hai nguyên tố cùng nhóm A ở hai chu kì liên tiếp có $Z_{\\text{Y}} - Z_{\\text{X}} = 8$ và $Z_{\\text{X}} + Z_{\\text{Y}} = 22 \\Rightarrow Z_{\\text{X}} = 7$ ($\\text{N}$, chu kì 2) và $Z_{\\text{Y}} = 15$ ($\\text{P}$, chu kì 3). Vậy Y thuộc chu kì 3."
-      ],
-      [
-        "Nguyên tố calcium thuộc chu kì 4, nhóm IIA. Phát biểu sai là",
-        [
-          "Calcium là nguyên tố $s$.",
-          "Calcium là nguyên tố kim loại.",
-          "Calcium có 4 lớp electron.",
-          "Hạt nhân nguyên tử calcium có 20 electron."
-        ],
-        3,
-        "Các electron nằm ở lớp vỏ nguyên tử, không nằm trong hạt nhân; hạt nhân nguyên tử calcium chứa 20 proton."
-      ],
-      [
-        "Hiện tượng nào sau đây là hiện tượng hoá học?",
-        [
-          "Băng tan ở 2 cực.",
-          "Sắt bị nam châm hút.",
-          "Nước hoá đá ở $0^{\\circ}\\text{C}$.",
-          "Cơm bị ôi thiu."
-        ],
-        3,
-        "Cơm bị ôi thiu có sự biến đổi chất thành chất mới (lên men, phân hủy tinh bột) nên là hiện tượng hóa học; các hiện tượng còn lại là hiện tượng vật lí."
-      ],
-      [
-        "Ô nguyên tố không cho biết thông tin nào sau đây?",
-        [
-          "Kí hiệu nguyên tố.",
-          "Tên nguyên tố.",
-          "Số neutron.",
-          "Số hiệu nguyên tử."
-        ],
-        2,
-        "Ô nguyên tố cho biết số hiệu nguyên tử, kí hiệu hóa học, tên nguyên tố, nguyên tử khối trung bình, độ âm điện, cấu hình electron... nhưng không cho biết số neutron."
-      ]
-    ],
-    "tf": [
-      {
-        "stem": "Một loại nguyên tử hydrogen có cấu tạo đơn giản nhất, chỉ tạo nên từ 1 electron và 1 proton. Cho các phát biểu sau khi nói về nguyên tử hydrogen:",
-        "items": [
-          [
-            "Đây là nguyên tử nhẹ nhất trong số các nguyên tử được biết đến nay.",
-            true,
-            "Đồng vị $^{1}_{1}\\text{H}$ chỉ gồm 1 proton và 1 electron (không có neutron) nên là nguyên tử nhẹ nhất."
-          ],
-          [
-            "Cho rằng trong tự nhiên nguyên tố hydrogen có hai đồng vị là $^{1}_{1}\\text{H}$ và $^{2}_{1}\\text{H}$, trong đó đồng vị $^{2}_{1}\\text{H}$ chiếm $0{,}8\\%$ số nguyên tử trong tự nhiên, nguyên tử khối trung bình của hydrogen là $1{,}008$.",
-            true,
-            "$\\overline{A}_{\\text{H}} = \\frac{1 \\times 99{,}2 + 2 \\times 0{,}8}{100} = 1{,}008$."
-          ],
-          [
-            "Electron của nguyên tử hydrogen được phân bố trên orbital $s$.",
-            true,
-            "Cấu hình electron của $\\text{H}$ là $1s^1$ nên electron nằm trên orbital $1s$."
-          ],
-          [
-            "Khối lượng nguyên tử xấp xỉ $2\\text{ amu}$.",
-            false,
-            "Nguyên tử $^{1}_{1}\\text{H}$ có 1 proton và 1 electron nên khối lượng xấp xỉ $1\\text{ amu}$, không phải $2\\text{ amu}$."
-          ]
-        ]
-      },
-      {
-        "stem": "Trong bảng tuần hoàn, Oxygen ($Z = 8$), Sodium ($Z = 11$), Aluminium ($Z = 13$).",
-        "items": [
-          [
-            "Ở trạng thái cơ bản, nguyên tử của nguyên tố oxygen có 2 electron độc thân.",
-            true,
-            "Oxygen ($Z = 8$) có cấu hình $1s^2 2s^2 2p^4$, trên 3 orbital $2p$ có 1 cặp ghép đôi và 2 electron độc thân."
-          ],
-          [
-            "Aluminium tạo với oxygen một oxide có tổng số hạt mang điện là 100.",
-            true,
-            "Oxide là $\\text{Al}_2\\text{O}_3$ có tổng số proton là $2 \\times 13 + 3 \\times 8 = 50$, nên tổng số hạt mang điện (proton và electron) là $2 \\times 50 = 100$."
-          ],
-          [
-            "Sodium, aluminium đều là các nguyên tố kim loại và thuộc nhóm IA.",
-            false,
-            "Sodium ($\\text{Na}$) thuộc nhóm IA, còn aluminium ($\\text{Al}$) có 3 electron lớp ngoài cùng nên thuộc nhóm IIIA."
-          ],
-          [
-            "Là những nguyên tố nằm ở chu kì 3.",
-            false,
-            "Oxygen ($Z = 8$) chỉ có 2 lớp electron nên nằm ở chu kì 2, không phải chu kì 3."
-          ]
-        ]
-      }
-    ],
-    "short": [
-      {
-        "question": "Tổng số hạt cơ bản ($p, n, e$) của phân tử $\\text{MCl}_2$ là 140, trong đó tổng số hạt mang điện hơn số hạt không mang điện là 44. Cho $Z_{\\text{Cl}} = 17$, số hiệu nguyên tử M là bao nhiêu?",
-        "answer": "12",
-        "explain": "Trong $\\text{MCl}_2$: $2Z_{\\text{MCl}_2} + N = 140$ và $2Z_{\\text{MCl}_2} - N = 44 \\Rightarrow 2Z_{\\text{MCl}_2} = 92 \\Rightarrow Z_{\\text{M}} + 2 \\times 17 = 46 \\Rightarrow Z_{\\text{M}} = 12$."
-      },
-      {
-        "question": "Một nguyên tử X có 16 hạt không mang điện, điện tích lớp vỏ bằng $-24{,}03 \\times 10^{-19}\\text{ C}$. Tổng số hạt proton, neutron, electron trong nguyên tử là bao nhiêu? (Cho 1 hạt electron có điện tích bằng $-1{,}602 \\times 10^{-19}\\text{ C}$)",
-        "answer": "46",
-        "explain": "Số electron (và số proton) của X là $Z = \\frac{24{,}03 \\times 10^{-19}}{1{,}602 \\times 10^{-19}} = 15$. Tổng số hạt cơ bản là $2Z + N = 2 \\times 15 + 16 = 46$."
-      },
-      {
-        "question": "Cho các nguyên tố có số hiệu nguyên tử lần lượt là 3, 7, 10, 19. Có bao nhiêu nguyên tố thuộc chu kì 2 trong bảng tuần hoàn?",
-        "answer": "3",
-        "explain": "Các nguyên tố thuộc chu kì 2 có $3 \\le Z \\le 10$, gồm $Z = 3$ ($\\text{Li}$), $Z = 7$ ($\\text{N}$) và $Z = 10$ ($\\text{Ne}$). Vậy có 3 nguyên tố."
-      },
-      {
-        "question": "Cho mô hình nguyên tử nguyên tố magnesium như sau:<div class=\"exam-figure\"><svg viewBox=\"0 0 268 280\" role=\"img\" aria-label=\"Mô hình nguyên tử magnesium với hạt nhân +12 và 3 lớp electron gồm 2, 8, 2 electron\"><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.56\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.2 140.0C189.2 125.4 183.4 111.3 173.0 101.0C162.7 90.6 148.6 84.8 134.0 84.8C119.4 84.8 105.3 90.6 95.0 101.0C84.6 111.3 78.8 125.4 78.8 140.0C78.8 154.6 84.6 168.7 95.0 179.0C105.3 189.4 119.4 195.2 134.0 195.2C148.6 195.2 162.7 189.4 173.0 179.0C183.4 168.7 189.2 154.6 189.2 140.0\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.56\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M219.8 140.0C219.8 117.3 210.7 95.4 194.6 79.4C178.6 63.3 156.7 54.2 134.0 54.2C111.3 54.2 89.4 63.3 73.4 79.4C57.3 95.4 48.2 117.3 48.2 140.0C48.2 162.7 57.3 184.6 73.4 200.6C89.4 216.7 111.3 225.8 134.0 225.8C156.7 225.8 178.6 216.7 194.6 200.6C210.7 184.6 219.8 162.7 219.8 140.0\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.56\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M249.6 140.0C249.6 109.3 237.5 79.9 215.8 58.2C194.1 36.5 164.7 24.4 134.0 24.4C103.3 24.4 73.9 36.5 52.2 58.2C30.5 79.9 18.4 109.3 18.4 140.0C18.4 170.7 30.5 200.1 52.2 221.8C73.9 243.5 103.3 255.6 134.0 255.6C164.7 255.6 194.1 243.5 215.8 221.8C237.5 200.1 249.6 170.7 249.6 140.0\"/><path fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.87\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M161.3 140.0C161.3 132.8 158.4 125.8 153.3 120.7C148.2 115.6 141.2 112.7 134.0 112.7C126.8 112.7 119.8 115.6 114.7 120.7C109.6 125.8 106.7 132.8 106.7 140.0C106.7 147.2 109.6 154.2 114.7 159.3C119.8 164.4 126.8 167.3 134.0 167.3C141.2 167.3 148.2 164.4 153.3 159.3C158.4 154.2 161.3 147.2 161.3 140.0\"/><path fill=\"#ffffff\" d=\"M125.3 141.1C126.9 141.1 128.6 141.1 130.3 141.1C130.6 141.1 130.9 141.1 130.9 140.8C130.9 140.4 130.6 140.4 130.3 140.4C128.6 140.4 126.9 140.4 125.3 140.4C125.3 138.7 125.3 137.0 125.3 135.3C125.3 135.1 125.3 134.7 124.9 134.7C124.5 134.7 124.5 135.1 124.5 135.3C124.5 137.0 124.5 138.7 124.5 140.4C122.8 140.4 121.2 140.4 119.5 140.4C119.2 140.4 118.9 140.4 118.9 140.8C118.9 141.1 119.2 141.1 119.5 141.1C121.2 141.1 122.8 141.1 124.5 141.1C124.5 142.8 124.5 144.5 124.5 146.2C124.5 146.4 124.5 146.8 124.9 146.8C125.3 146.8 125.3 146.4 125.3 146.2C125.3 144.5 125.3 142.8 125.3 141.1\"/><path fill=\"#ffffff\" d=\"M137.3 133.7C137.3 133.2 137.3 133.2 136.9 133.2C135.7 134.4 134.1 134.4 133.6 134.4C133.6 134.6 133.6 134.7 133.6 134.9C133.9 134.9 135.0 134.9 135.9 134.5C135.9 137.6 135.9 140.7 135.9 143.9C135.9 144.5 135.9 144.7 134.2 144.7C134.0 144.7 133.9 144.7 133.7 144.7C133.7 144.9 133.7 145.1 133.7 145.3C134.3 145.2 135.9 145.2 136.6 145.2C137.3 145.2 138.9 145.2 139.5 145.3C139.5 145.1 139.5 144.9 139.5 144.7C139.3 144.7 139.1 144.7 139.0 144.7C137.3 144.7 137.3 144.5 137.3 143.9C137.3 140.5 137.3 137.1 137.3 133.7\"/><path fill=\"#ffffff\" d=\"M143.3 143.9C143.9 143.3 144.6 142.6 145.2 142.0C148.1 139.5 149.1 138.5 149.1 136.7C149.1 134.7 147.5 133.2 145.3 133.2C143.2 133.2 141.9 134.9 141.9 136.5C141.9 137.5 142.8 137.5 142.9 137.5C143.2 137.5 143.8 137.3 143.8 136.5C143.8 136.1 143.5 135.6 142.9 135.6C142.7 135.6 142.7 135.6 142.6 135.6C143.0 134.4 144.0 133.8 145.1 133.8C146.7 133.8 147.5 135.2 147.5 136.7C147.5 138.2 146.6 139.6 145.6 140.7C144.4 142.0 143.3 143.3 142.1 144.6C141.9 144.8 141.9 144.8 141.9 145.3C144.1 145.3 146.4 145.3 148.6 145.3C148.8 144.2 149.0 143.2 149.1 142.1C149.0 142.1 148.8 142.1 148.7 142.1C148.6 142.7 148.5 143.5 148.3 143.7C148.2 143.9 147.0 143.9 146.6 143.9C145.5 143.9 144.4 143.9 143.3 143.9\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M140.2 84.8C140.2 83.1 139.5 81.6 138.4 80.4C137.2 79.3 135.6 78.6 134.0 78.6C132.4 78.6 130.8 79.3 129.6 80.4C128.5 81.6 127.8 83.1 127.8 84.8C127.8 86.4 128.5 88.0 129.6 89.1C130.8 90.3 132.4 91.0 134.0 91.0C135.6 91.0 137.2 90.3 138.4 89.1C139.5 88.0 140.2 86.4 140.2 84.8\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M140.2 195.2C140.2 193.6 139.5 192.0 138.4 190.9C137.2 189.7 135.6 189.0 134.0 189.0C132.4 189.0 130.8 189.7 129.6 190.9C128.5 192.0 127.8 193.6 127.8 195.2C127.8 196.9 128.5 198.4 129.6 199.6C130.8 200.7 132.4 201.4 134.0 201.4C135.6 201.4 137.2 200.7 138.4 199.6C139.5 198.4 140.2 196.9 140.2 195.2\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M225.9 140.0C225.9 138.4 225.3 136.8 224.1 135.6C223.0 134.5 221.4 133.8 219.8 133.8C218.1 133.8 216.5 134.5 215.4 135.6C214.2 136.8 213.6 138.4 213.6 140.0C213.6 141.6 214.2 143.2 215.4 144.4C216.5 145.5 218.1 146.2 219.8 146.2C221.4 146.2 223.0 145.5 224.1 144.4C225.3 143.2 225.9 141.6 225.9 140.0\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.8 79.4C200.8 77.7 200.2 76.2 199.0 75.0C197.8 73.8 196.3 73.2 194.6 73.2C193.0 73.2 191.4 73.8 190.3 75.0C189.1 76.2 188.5 77.7 188.5 79.4C188.5 81.0 189.1 82.6 190.3 83.7C191.4 84.9 193.0 85.5 194.6 85.5C196.3 85.5 197.8 84.9 199.0 83.7C200.2 82.6 200.8 81.0 200.8 79.4\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M140.2 54.2C140.2 52.6 139.5 51.0 138.4 49.9C137.2 48.7 135.6 48.1 134.0 48.1C132.4 48.1 130.8 48.7 129.6 49.9C128.5 51.0 127.8 52.6 127.8 54.2C127.8 55.9 128.5 57.5 129.6 58.6C130.8 59.8 132.4 60.4 134.0 60.4C135.6 60.4 137.2 59.8 138.4 58.6C139.5 57.5 140.2 55.9 140.2 54.2\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.5 79.4C79.5 77.7 78.9 76.2 77.7 75.0C76.6 73.8 75.0 73.2 73.4 73.2C71.7 73.2 70.2 73.8 69.0 75.0C67.8 76.2 67.2 77.7 67.2 79.4C67.2 81.0 67.8 82.6 69.0 83.7C70.2 84.9 71.7 85.5 73.4 85.5C75.0 85.5 76.6 84.9 77.7 83.7C78.9 82.6 79.5 81.0 79.5 79.4\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M54.4 140.0C54.4 138.4 53.8 136.8 52.6 135.6C51.5 134.5 49.9 133.8 48.2 133.8C46.6 133.8 45.0 134.5 43.9 135.6C42.7 136.8 42.1 138.4 42.1 140.0C42.1 141.6 42.7 143.2 43.9 144.4C45.0 145.5 46.6 146.2 48.2 146.2C49.9 146.2 51.5 145.5 52.6 144.4C53.8 143.2 54.4 141.6 54.4 140.0\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.5 200.6C79.5 199.0 78.9 197.4 77.7 196.3C76.6 195.1 75.0 194.5 73.4 194.5C71.7 194.5 70.2 195.1 69.0 196.3C67.8 197.4 67.2 199.0 67.2 200.6C67.2 202.3 67.8 203.8 69.0 205.0C70.2 206.2 71.7 206.8 73.4 206.8C75.0 206.8 76.6 206.2 77.7 205.0C78.9 203.8 79.5 202.3 79.5 200.6\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M140.2 225.8C140.2 224.1 139.5 222.5 138.4 221.4C137.2 220.2 135.6 219.6 134.0 219.6C132.4 219.6 130.8 220.2 129.6 221.4C128.5 222.5 127.8 224.1 127.8 225.8C127.8 227.4 128.5 229.0 129.6 230.1C130.8 231.3 132.4 231.9 134.0 231.9C135.6 231.9 137.2 231.3 138.4 230.1C139.5 229.0 140.2 227.4 140.2 225.8\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.8 200.6C200.8 199.0 200.2 197.4 199.0 196.3C197.8 195.1 196.3 194.5 194.6 194.5C193.0 194.5 191.4 195.1 190.3 196.3C189.1 197.4 188.5 199.0 188.5 200.6C188.5 202.3 189.1 203.8 190.3 205.0C191.4 206.2 193.0 206.8 194.6 206.8C196.3 206.8 197.8 206.2 199.0 205.0C200.2 203.8 200.8 202.3 200.8 200.6\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M140.2 24.4C140.2 22.7 139.5 21.2 138.4 20.0C137.2 18.8 135.6 18.2 134.0 18.2C132.4 18.2 130.8 18.8 129.6 20.0C128.5 21.2 127.8 22.7 127.8 24.4C127.8 26.0 128.5 27.6 129.6 28.7C130.8 29.9 132.4 30.5 134.0 30.5C135.6 30.5 137.2 29.9 138.4 28.7C139.5 27.6 140.2 26.0 140.2 24.4\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M140.2 255.6C140.2 254.0 139.5 252.4 138.4 251.3C137.2 250.1 135.6 249.5 134.0 249.5C132.4 249.5 130.8 250.1 129.6 251.3C128.5 252.4 127.8 254.0 127.8 255.6C127.8 257.3 128.5 258.8 129.6 260.0C130.8 261.2 132.4 261.8 134.0 261.8C135.6 261.8 137.2 261.2 138.4 260.0C139.5 258.8 140.2 257.3 140.2 255.6\"/></svg></div>Số electron trong lớp L là bao nhiêu?",
-        "answer": "8",
-        "explain": "Từ mô hình nguyên tử $\\text{Mg}$ ($Z = 12$), lớp thứ nhất (K) có 2 electron, lớp thứ hai (L) có 8 electron và lớp thứ ba (M) có 2 electron."
-      }
-    ],
-    "essay": [
-      {
-        "title": "Câu 1",
-        "points": 1,
-        "question": "Thực hiện các yêu cầu sau:<table class=\"source-exam-table\"><thead><tr><th>Nguyên tố Potassium</th><th>$\\text{K}$ (19 proton, 20 neutron)</th></tr></thead><tbody><tr><td>Viết ký hiệu nguyên tử</td><td>?</td></tr><tr><td>Viết cấu hình electron</td><td>?</td></tr><tr><td>Phân bố vào ô orbital</td><td>?</td></tr><tr><td>Xác định loại nguyên tố $s, p, d, f$?</td><td>?</td></tr></tbody></table>",
-        "solution": "• Kí hiệu nguyên tử: $^{39}_{19}\\text{K}$ (vì $Z = 19$, $A = 19 + 20 = 39$).<br>• Cấu hình electron: $1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$.<br>• Phân bố vào ô orbital: $1s$ (1 ô: $\\uparrow\\downarrow$), $2s$ (1 ô: $\\uparrow\\downarrow$), $2p$ (3 ô: $\\uparrow\\downarrow\\;\\uparrow\\downarrow\\;\\uparrow\\downarrow$), $3s$ (1 ô: $\\uparrow\\downarrow$), $3p$ (3 ô: $\\uparrow\\downarrow\\;\\uparrow\\downarrow\\;\\uparrow\\downarrow$), $4s$ (1 ô: $\\uparrow$).<br>• Loại nguyên tố: nguyên tố $s$ (electron cuối cùng điền vào phân lớp $4s$)."
-      },
-      {
-        "title": "Câu 2",
-        "points": 1,
-        "question": "Trong bảng tuần hoàn, nguyên tử của nguyên tố X thuộc chu kỳ 3, nhóm VIIA. Hạt nhân nguyên tử của nguyên tố Y nhiều hơn X là 2 hạt proton. Xác định vị trí của Y trong bảng tuần hoàn, cho biết Y là kim loại, phi kim hay khí hiếm? Vì sao?",
-        "solution": "• X thuộc chu kì 3, nhóm VIIA nên cấu hình electron của X là $1s^2 2s^2 2p^6 3s^2 3p^5 \\Rightarrow Z_{\\text{X}} = 17$.<br>• Hạt nhân Y nhiều hơn X 2 proton nên $Z_{\\text{Y}} = 17 + 2 = 19$.<br>• Cấu hình electron của Y: $1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$.<br>• Vị trí của Y: ô số 19, chu kì 4, nhóm IA.<br>• Y là kim loại vì nguyên tử Y có 1 electron ở lớp ngoài cùng."
-      },
-      {
-        "title": "Câu 3",
-        "points": 1,
-        "question": "Trong tự nhiên, chlorine có hai đồng vị là $^{35}\\text{Cl}$ và $^{37}\\text{Cl}$, trong đó $^{37}\\text{Cl}$ chiếm $24{,}23\\%$ số nguyên tử trong tự nhiên.<br>a) Tính nguyên tử khối trung bình của chlorine.<br>b) Phần trăm khối lượng $^{35}\\text{Cl}$ trong hợp chất $\\text{HClO}_n$ là $31{,}39\\%$. Xác định giá trị $n$? (Cho nguyên tử khối của $\\text{H} = 1$; $\\text{O} = 16$)",
-        "solution": "a) Phần trăm đồng vị $^{35}\\text{Cl}$ là $100\\% - 24{,}23\\% = 75{,}77\\%$.<br>Nguyên tử khối trung bình của chlorine: $\\overline{A}_{\\text{Cl}} = \\frac{35 \\times 75{,}77 + 37 \\times 24{,}23}{100} = 35{,}4846$.<br>b) Ta có $\\%m_{^{35}\\text{Cl}} = \\frac{35 \\times 75{,}77}{1 + 35{,}4846 + 16n} = 31{,}39 \\Rightarrow 36{,}4846 + 16n = \\frac{2651{,}95}{31{,}39} \\approx 84{,}484 \\Rightarrow 16n \\approx 48 \\Rightarrow n = 3$ (hợp chất là $\\text{HClO}_3$)."
-      }
-    ]
-  },
-  {
-    "id": "hoahoc-10-de-05",
-    "title": "Hóa học 10 - Đề giữa kì I - THPT Hướng Hóa (2025–2026)",
-    "subject": "chemistry",
-    "minutes": 45,
-    "mcUnit": 0.25,
-    "shortUnit": 0.25,
-    "essayPoints": 3,
-    "school": "Trường THPT Hướng Hóa",
-    "province": "Quảng Trị",
-    "year": "2025–2026",
-    "description": "Đề kiểm tra giữa học kì I môn Hóa học 10 năm học 2025–2026, Trường THPT Hướng Hóa (Quảng Trị), mã đề 0309. Gồm 16 câu trắc nghiệm nhiều lựa chọn, 2 câu đúng/sai, 4 câu trả lời ngắn và 3 câu tự luận.",
-    "source": {
-      "school": "Trường THPT Hướng Hóa",
-      "province": "Quảng Trị",
-      "year": "2025–2026",
-      "url": "https://vndethi.com/de-giua-ky-1-hoa-hoc-10-nam-2025-2026-truong-thpt-huong-hoa-quang-tri/",
-      "note": "Đề chính thức giữa HK I năm 2025–2026, Mã đề 0309, đối chiếu đáp án chính thức và kiểm chứng độc lập."
-    },
-    "questions": [
-      [
-        "Các hạt cấu tạo nên hạt nhân của hầu hết các nguyên tử là",
-        [
-          "neutron và electron.",
-          "proton và neutron.",
-          "electron và proton.",
-          "electron, proton và neutron."
-        ],
-        1,
-        "Hạt nhân của hầu hết các nguyên tử (trừ $^{1}_{1}\\text{H}$) được cấu tạo từ proton và neutron."
-      ],
-      [
-        "Nội dung nào dưới đây không phải là đối tượng nghiên cứu của Hóa học?",
-        [
-          "Tính chất và sự biến đổi của chất.",
-          "Thành phần cấu trúc của chất.",
-          "Ứng dụng của chất.",
-          "Sự lớn lên và sinh sản của tế bào."
-        ],
-        3,
-        "Sự lớn lên và sinh sản của tế bào thuộc đối tượng nghiên cứu của Sinh học."
-      ],
-      [
-        "Trong nguyên tử, nhận định nào sau đây đúng?",
-        [
-          "Nguyên tử có cấu tạo rỗng, kích thước hạt nhân lớn hơn nhiều so với kích thước nguyên tử.",
-          "Nguyên tử có cấu tạo rỗng, kích thước hạt nhân rất nhỏ so với kích thước của nguyên tử.",
-          "Nguyên tử có cấu tạo rỗng, hạt nhân có khối lượng không đáng kể so với khối lượng nguyên tử.",
-          "Nguyên tử có cấu tạo đặc khít, kích thước hạt nhân gần bằng kích thước nguyên tử."
-        ],
-        1,
-        "Nguyên tử có cấu tạo rỗng; hạt nhân mang điện dương nằm ở tâm có kích thước rất nhỏ nhưng tập trung hầu hết khối lượng nguyên tử."
-      ],
-      [
-        "Hạt nhân nguyên tử $\\text{Na}$ có 11 proton và 12 neutron. Số electron trong nguyên tử $\\text{Na}$ là",
-        [
-          "12.",
-          "11.",
-          "22.",
-          "23."
-        ],
-        1,
-        "Nguyên tử trung hòa về điện nên số electron bằng số proton: $E = Z = 11$."
-      ],
-      [
-        "Số lượng electron độc thân của nguyên tử $\\text{S}$ ($Z = 16$) là",
-        [
-          "0.",
-          "6.",
-          "2.",
-          "1."
-        ],
-        2,
-        "Cấu hình electron của $\\text{S}$ ($Z = 16$) là $1s^2 2s^2 2p^6 3s^2 3p^4$. Phân lớp $3p^4$ có 3 orbital gồm 1 cặp ghép đôi và 2 electron độc thân."
-      ],
-      [
-        "Các nguyên tử của cùng một nguyên tố hoá học là đồng vị của nhau có sự khác nhau về",
-        [
-          "điện tích hạt nhân.",
-          "số electron.",
-          "số proton.",
-          "số neutron."
-        ],
-        3,
-        "Các đồng vị của cùng một nguyên tố hóa học có cùng số proton ($Z$) nhưng khác nhau về số neutron ($N$)."
-      ],
-      [
-        "Cho các nguyên tử sau: B ($Z = 8, A = 16$), D ($Z = 9, A = 19$), E ($Z = 8, A = 18$), G ($Z = 7, A = 15$). Các nguyên tử thuộc cùng một nguyên tố hóa học là",
-        [
-          "D và G.",
-          "B và E.",
-          "D và E.",
-          "B và D."
-        ],
-        1,
-        "Hai nguyên tử B và E có cùng số hiệu nguyên tử $Z = 8$ nên thuộc cùng một nguyên tố hóa học (oxygen)."
-      ],
-      [
-        "Mỗi orbital nguyên tử chứa tối đa",
-        [
-          "2 electron.",
-          "4 electron.",
-          "1 electron.",
-          "3 electron."
-        ],
-        0,
-        "Theo nguyên lí Pauli, mỗi orbital nguyên tử (AO) chứa tối đa 2 electron có chiều tự quay ngược nhau."
-      ],
-      [
-        "Trong bảng tuần hoàn hiện nay, số cột, số nhóm A và số nhóm B lần lượt là",
-        [
-          "18, 10, 8.",
-          "16, 8, 8.",
-          "18, 8, 8.",
-          "18, 8, 10."
-        ],
-        2,
-        "Bảng tuần hoàn gồm 18 cột, chia thành 8 nhóm A (IA đến VIIIA) và 8 nhóm B (IB đến VIIIB)."
+        "Phương án A có electron cuối vào phân lớp p, còn các trường hợp khác có phân lớp d chưa bão hòa của kim loại chuyển tiếp."
       ],
       [
         "Nguyên tố X ở chu kì 3, nhóm IIIA, cấu hình electron nguyên tử của nguyên tố X là",
         [
-          "$1s^2 2s^2 2p^5$.",
-          "$1s^2 2s^2 2p^3$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^3$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^1$."
+          "$1s^{2}2s^{2}2p^{3}$.",
+          "$1s^{2}2s^{2}2p^{6}3s^{2}3p^{1}$.",
+          "$1s^{2}2s^{2}2p^{1}$.",
+          "$1s^{2}2s^{2}2p^{6}3s^{2}3p^{3}$."
         ],
-        3,
-        "X thuộc chu kì 3 (3 lớp electron) và nhóm IIIA (3 electron lớp ngoài cùng thuộc phân lớp $s, p$) nên cấu hình là $1s^2 2s^2 2p^6 3s^2 3p^1$."
+        1,
+        "Chu kì 3 và nhóm IIIA ứng với ba lớp electron và ba electron ở lớp ngoài cùng, tức $3s^23p^1$."
       ],
       [
-        "Cấu hình electron nào sau đây viết sai?",
+        "Nguyên tử của nguyên tố X có cấu hình electron $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}4s^{2}$. Trong bảng tuần hoàn, nguyên tố X thuộc chu kì",
         [
-          "$1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 4p^5$.",
-          "$1s^2 2s^2 2p^5$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^6 3d^3 4s^2$."
+          "3.",
+          "1.",
+          "19.",
+          "4."
+        ],
+        3,
+        "Số lượng tử chính lớn nhất có electron bằng 4 nên X nằm ở chu kì 4."
+      ],
+      [
+        "Nguyên tử của nguyên tố X có cấu hình electron là $1s^{2}2s^{2}2p^{6}3s^{2}3p^{3}$. Hãy cho biết X thuộc khối nguyên tố nào sau đây?",
+        [
+          "Nguyên tố s.",
+          "Nguyên tố p.",
+          "Nguyên tố d.",
+          "Nguyên tố f."
+        ],
+        1,
+        "Electron cuối điền vào phân lớp $3p$ nên nguyên tố thuộc khối p."
+      ],
+      [
+        "Độ âm điện là đại lượng đặc trưng cho khả năng hút electron liên kết của một nguyên tử trong phân tử. Nguyên tố có độ âm điện lớn nhất là",
+        [
+          "oxygen (O).",
+          "fluorine (F).",
+          "chlorine ($\\mathrm{Cl}$).",
+          "sodium ($\\mathrm{Na}$)."
+        ],
+        1,
+        "Fluorine hút electron liên kết mạnh nhất trong bảng tuần hoàn với độ âm điện Pauling bằng 3,98."
+      ],
+      [
+        "\"Liên kết ion được hình thành bởi ….(1)… giữa các …(2)….mang điện tích trái dấu\". Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+        [
+          "lực hút tĩnh điện, ion.",
+          "lực hút tĩnh điện, nguyên tử.",
+          "góp chung electron, ion.",
+          "góp chung electron, nguyên tử."
         ],
         0,
-        "Theo thứ tự mức năng lượng $4s < 3d < 4p$, sau phân lớp $4s^2$ phải điền đầy phân lớp $3d^{10}$ rồi mới đến $4p$, nên $1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 4p^5$ viết sai."
+        "Các ion trái dấu hút nhau bằng lực tĩnh điện tạo nên liên kết ion."
       ],
       [
-        "Các nguyên tố xếp ở chu kì 6 có số lớp electron trong nguyên tử là",
+        "Theo quy tắc octet, khi hình thành liên kết hóa học các nguyên tử có xu hướng nhường, nhận hoặc góp chung electron để đạt tới cấu hình electron bền vững giống như",
         [
-          "7.",
-          "6.",
-          "5.",
-          "3."
-        ],
-        1,
-        "Số thứ tự của chu kì bằng số lớp electron trong nguyên tử, nên các nguyên tố chu kì 6 có 6 lớp electron."
-      ],
-      [
-        "Cho các nguyên tử sau: $^{5}_{2}\\text{X},\\; ^{7}_{3}\\text{Y},\\; ^{9}_{4}\\text{Z},\\; ^{11}_{5}\\text{M},\\; ^{12}_{5}\\text{T}$. Những nguyên tử đồng vị của nhau là",
-        [
-          "Y và Z.",
-          "X và M.",
-          "X và T.",
-          "M và T."
+          "kim loại kiềm gần nhất.",
+          "kim loại kiềm thổ gần nhất.",
+          "nguyên tử halogen gần nhất.",
+          "nguyên tử khí hiếm gần nhất."
         ],
         3,
-        "$^{11}_{5}\\text{M}$ và $^{12}_{5}\\text{T}$ có cùng số proton $Z = 5$ và khác số khối nên là đồng vị của nhau."
+        "Cấu hình bền của khí hiếm có lớp ngoài cùng bão hòa với tám electron, riêng helium có hai."
       ],
       [
-        "Cấu hình electron nào sau đây của nguyên tố kim loại?",
+        "Để đạt quy tắc octet khi tham gia liên kết, nguyên tử của nguyên tố potassium (cấu hình electron nguyên tử là $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}4s^{1}$) phải nhường đi",
         [
-          "$1s^2 2s^2 2p^6 3s^2 3p^3$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^1$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^6$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^5$."
-        ],
-        1,
-        "$1s^2 2s^2 2p^6 3s^2 3p^1$ ($Z = 13$, $\\text{Al}$) có 3 electron lớp ngoài cùng nên là kim loại."
-      ],
-      [
-        "Một nguyên tử X có 16 proton, 16 electron và 16 neutron. Kí hiệu nguyên tử của X là",
-        [
-          "$^{48}_{16}\\text{S}$.",
-          "$^{16}_{32}\\text{Ge}$.",
-          "$^{32}_{16}\\text{S}$.",
-          "$^{16}_{32}\\text{S}$."
+          "2 electron.",
+          "3 electron.",
+          "1 electron.",
+          "4 electron."
         ],
         2,
-        "Với $Z = 16$ và $A = 16 + 16 = 32$, kí hiệu nguyên tử của X là $^{32}_{16}\\text{S}$."
+        "K mất electron ở phân lớp $4s$ để đạt cấu hình bền của argon."
       ],
       [
-        "Chu kì là dãy các nguyên tố được xếp theo chiều điện tích hạt nhân tăng dần, nguyên tử của chúng có cùng",
+        "Liên kết hóa học trong chất nào sau đây là liên kết ion?",
         [
-          "số electron.",
-          "số electron ở lớp ngoài cùng.",
-          "số lớp electron.",
-          "số electron hóa trị."
+          "$\\mathrm{H_2}$.",
+          "$\\mathrm{Cl_2}$.",
+          "$\\mathrm{KCl}$.",
+          "$\\mathrm{NH_3}$."
         ],
         2,
-        "Các nguyên tố trong cùng một chu kì có cùng số lớp electron."
+        "K nhường một electron, Cl nhận một electron. Hai ion trái dấu liên kết bằng lực hút tĩnh điện."
+      ],
+      [
+        "Liên kết hóa học giữa các nguyên tử trong phân tử $\\mathrm{N_2}$ thuộc loại liên kết",
+        [
+          "cộng hóa trị có cực.",
+          "hydrogen.",
+          "cộng hóa trị không cực.",
+          "ion."
+        ],
+        2,
+        "Hai nguyên tử N có độ âm điện như nhau nên các cặp electron dùng chung không lệch về bên nào."
+      ],
+      [
+        "Nguyên tử của nguyên tố X có cấu hình electron $1s^{2}2s^{2}2p^{6}3s^{2}$, nguyên tử của nguyên tố Y có cấu hình electron $1s^{2}2s^{2}2p^{5}$. Liên kết hoá học giữa X và Y thuộc loại liên kết",
+        [
+          "kim loại.",
+          "cộng hoá trị.",
+          "ion.",
+          "cho nhận."
+        ],
+        2,
+        "X là Mg nhường hai electron và mỗi Y là F nhận một electron. Các ion tạo muối $\\mathrm{MgF_2}$."
       ]
     ],
     "tf": [
       {
-        "stem": "Cấu hình electron của nguyên tử nguyên tố X có dạng $1s^2 2s^2 2p^6 3s^2$.",
+        "stem": "Chlorine ($\\mathrm{Cl}$) là nguyên tố hóa học có trong thành phần của nhiều chất sát khuẩn. Đơn chất chlorine và một số hợp chất của nguyên tố này ở liều lượng phù hợp thường được sử dụng với mục đích khử trùng và tẩy trắng trong nhiều lĩnh vực như: thủy sản, dệt nhuộm, xử lí nước cấp, nước thải, nước bể bơi,.... Ở trạng thái cơ bản, cấu hình electron của nguyên tử $\\mathrm{Cl}$ là $1s^{2}2s^{2}2p^{6}3s^{2}3p^{5}$.",
         "items": [
           [
-            "X ở chu kỳ 2 trong bảng tuần hoàn.",
-            false,
-            "X có 3 lớp electron nên thuộc chu kì 3 (không phải chu kì 2)."
-          ],
-          [
-            "X là một phi kim.",
-            false,
-            "X ($Z = 12$, $\\text{Mg}$) có 2 electron lớp ngoài cùng nên là kim loại, không phải phi kim."
-          ],
-          [
-            "Nguyên tử của nguyên tố X có 1 electron độc thân.",
-            false,
-            "Tất cả các phân lớp $1s^2, 2s^2, 2p^6, 3s^2$ đều đã ghép đôi nên X có 0 electron độc thân."
-          ],
-          [
-            "Nguyên tử của nguyên tố X có 4 phân lớp electron.",
+            "Lớp vỏ nguyên tử của $\\mathrm{Cl}$ có 17 electron.",
             true,
-            "X có 4 phân lớp chứa electron là $1s, 2s, 2p$ và $3s$."
+            "Cộng số electron được $2+2+6+2+5=17$."
+          ],
+          [
+            "Chlorine thuộc chu kì 3 trong bảng tuần hoàn.",
+            true,
+            "Lớp electron ngoài cùng có $n=3$, tương ứng chu kì 3."
+          ],
+          [
+            "Chlorine thuộc nhóm VA trong bảng tuần hoàn.",
+            false,
+            "Có bảy electron ngoài cùng nên chlorine thuộc nhóm VIIA."
+          ],
+          [
+            "Ở trạng thái cơ bản, nguyên tử chlorine có 2 electron độc thân.",
+            false,
+            "Phân lớp $3p^5$ gồm hai cặp và một electron độc thân."
           ]
         ]
       },
       {
-        "stem": "Nguyên tử của nguyên tố X có tổng số hạt electron trong các phân lớp $p$ là 7. Số hạt mang điện của một nguyên tử Y nhiều hơn số hạt mang điện của một nguyên tử X là 8 hạt.",
+        "stem": "Sodium chloride có rất nhiều ứng dụng trong đời sống như: làm gia vị, bảo quản thực phẩm,... và trong y tế như: pha chế dung dịch truyền tĩnh mạch, sát trùng, rửa vết thương,... Sodium chloride có công thức là $\\mathrm{NaCl}$.",
         "items": [
           [
-            "Cấu hình electron nguyên tử của Y là: $1s^2 2s^2 2p^6 3s^2 3p^5$.",
+            "Liên kết hoá học trong $\\mathrm{NaCl}$ là liên kết ion.",
             true,
-            "X có tổng số electron phân lớp $p$ là 7 ($2p^6, 3p^1$) nên $Z_{\\text{X}} = 13$ ($\\text{Al}$). Ta có $2Z_{\\text{Y}} - 2Z_{\\text{X}} = 8 \\Rightarrow Z_{\\text{Y}} = 17$ ($\\text{Cl}$), cấu hình $1s^2 2s^2 2p^6 3s^2 3p^5$."
+            "Ion sodium và ion chloride hút nhau do điện tích trái dấu."
           ],
           [
-            "X là kim loại; Y là phi kim.",
-            true,
-            "X ($Z = 13$, $\\text{Al}$) có 3 electron lớp ngoài cùng là kim loại; Y ($Z = 17$, $\\text{Cl}$) có 7 electron lớp ngoài cùng là phi kim."
-          ],
-          [
-            "Số hiệu nguyên tử của Y là 13.",
+            "Ở điều kiện thường, $\\mathrm{NaCl}$ là chất lỏng.",
             false,
-            "Số hiệu nguyên tử của Y là $Z_{\\text{Y}} = 17$ (13 là số hiệu nguyên tử của X)."
+            "Mạng tinh thể ion bền khiến muối ở thể rắn ở nhiệt độ phòng."
           ],
           [
-            "X ở nhóm IIIA còn Y ở nhóm VIIA.",
+            "Hợp chất $\\mathrm{NaCl}$ tan tốt trong nước.",
             true,
-            "X là nguyên tố $p$ có 3 electron ngoài cùng (nhóm IIIA); Y là nguyên tố $p$ có 7 electron ngoài cùng (nhóm VIIA)."
+            "Nước phân cực bao quanh và ổn định các ion tách khỏi mạng tinh thể."
+          ],
+          [
+            "Trong tinh thể $\\mathrm{NaCl}$, xung quanh mỗi ion có tối đa 3 ion ngược dấu gần nhất.",
+            false,
+            "Mỗi ion có sáu ion trái dấu gần nhất theo ba trục vuông góc."
           ]
         ]
       }
     ],
     "short": [
       {
-        "question": "Trong tự nhiên, nguyên tố $\\text{Cu}$ có hai đồng vị là $^{63}\\text{Cu}$ và $^{65}\\text{Cu}$. Nguyên tử khối trung bình của $\\text{Cu}$ là $63{,}54$. Thành phần phần trăm số nguyên tử của đồng vị $^{63}\\text{Cu}$ là bao nhiêu?",
-        "answer": "73",
-        "unit": "%",
-        "explain": "Gọi $x$ ($\\%$) là phần trăm số nguyên tử của $^{63}\\text{Cu}$: $\\frac{63x + 65(100 - x)}{100} = 63{,}54 \\Rightarrow 6500 - 2x = 6354 \\Rightarrow x = 73\\%$."
-      },
-      {
-        "question": "Nguyên tử nguyên tố X có 4 lớp electron, lớp thứ 3 có 14 electron. Số hiệu nguyên tử của nguyên tố X là bao nhiêu?",
-        "answer": "26",
-        "explain": "Lớp thứ 3 có 14 electron gồm $3s^2 3p^6 3d^6$, lớp ngoài cùng là $4s^2$. Cấu hình electron của X là $1s^2 2s^2 2p^6 3s^2 3p^6 3d^6 4s^2$, suy ra $Z = 26$ ($\\text{Fe}$)."
-      },
-      {
-        "question": "Cho cấu hình electron các nguyên tố sau đây: $\\text{Na}$: $[\\text{Ne}]3s^1$, $\\text{Cr}$: $[\\text{Ar}]3d^5 4s^1$, $\\text{Br}$: $[\\text{Ar}]3d^{10} 4s^2 4p^5$, $\\text{F}$: $1s^2 2s^2 2p^5$, $\\text{Cu}$: $[\\text{Ar}]3d^{10} 4s^1$. Tổng số nguyên tố $s$ và nguyên tố $p$ là bao nhiêu?",
+        "question": "Cho 4 nguyên tố X, Y, Z, T có cấu hình electron nguyên tử tương ứng là X ($1s^{2}2s^{2}2p^{1}$), Y ($1s^{2}2s^{2}2p^{3}$), Z ($1s^{2}2s^{2}2p^{6}$), T ($1s^{2}2s^{2}2p^{6}3s^{2}3p^{1}$). Có bao nhiêu nguyên tố thuộc chu kì 2 trong bảng tuần hoàn các nguyên tố hoá học?",
         "answer": "3",
-        "explain": "Nguyên tố $s$: $\\text{Na}$ (1); nguyên tố $p$: $\\text{Br}, \\text{F}$ (2); $\\text{Cr}, \\text{Cu}$ là nguyên tố $d$. Tổng số nguyên tố $s$ và $p$ là $1 + 2 = 3$."
+        "explain": "X, Y, Z có lớp ngoài cùng ứng với $n=2$. T có ba lớp electron nên thuộc chu kì 3."
       },
       {
-        "question": "Trong tự nhiên, oxygen có 3 đồng vị là $^{16}\\text{O}$, $^{17}\\text{O}$ và $^{18}\\text{O}$. Có bao nhiêu loại phân tử $\\text{O}_2$?",
+        "question": "Cho các chất sau: $\\mathrm{Cl_2}$, $\\mathrm{CO_2}$, $\\mathrm{MgO}$, $\\mathrm{HCl}$, $\\mathrm{CH_4}$, $\\mathrm{NaNO_3}$, $\\mathrm{H_2O}$. Có bao nhiêu chất chứa liên kết cộng hoá trị?",
         "answer": "6",
-        "explain": "Số loại phân tử $\\text{O}_2$ tạo thành từ 3 đồng vị là $3 + \\binom{3}{2} = 6$ loại."
+        "explain": "Chỉ $\\mathrm{MgO}$ là hợp chất ion không có liên kết cộng hóa trị. Trong $\\mathrm{NaNO_3}$, ion nitrate có các liên kết cộng hóa trị N–O. Vậy có $7-1=6$ chất."
       }
     ],
     "essay": [
       {
-        "title": "Câu 1",
-        "points": 1,
-        "question": "Nguyên tử của nguyên tố X có tổng số hạt cơ bản là 36. Trong đó, số hạt mang điện nhiều gấp đôi số hạt không mang điện.<br>a) Viết kí hiệu hóa học của nguyên tử nguyên tố X.<br>b) Xác định vị trí của X trong bảng tuần hoàn.",
-        "solution": "a) Ta có $2Z + N = 36$ và $2Z = 2N \\Rightarrow Z = N = 12$. Số khối $A = Z + N = 24$.<br>Kí hiệu nguyên tử của X là $^{24}_{12}\\text{Mg}$.<br>b) Cấu hình electron của $\\text{Mg}$ ($Z = 12$): $1s^2 2s^2 2p^6 3s^2$.<br>Vị trí trong bảng tuần hoàn: ô số 12, chu kì 3, nhóm IIA."
+        "title": "Câu 23",
+        "points": 1.5,
+        "question": "Trong tự nhiên, nguyên tố nitrogen (N) có đồng vị bền $^{15}_7\\mathrm{N}$ . a) Xác định số hạt proton, neutron và electron của đồng vị trên? b) Viết cấu hình electron nguyên tử của nguyên tố nitrogen (N). Cho biết vị trí của nguyên tố N trong bảng tuần hoàn (ô nguyên tố, chu kì, nhóm). c) Viết công thức phân tử hợp chất oxide cao nhất của nguyên tố N.",
+        "solution": "a) Số proton và số electron cùng bằng $Z=7$. Số neutron là $15-7=8$.<br>b) Cấu hình $1s^22s^22p^3$ có hai lớp, năm electron ngoài cùng nên N ở ô 7, chu kì 2, nhóm VA.<br>c) Hóa trị cao nhất của N với oxygen là V nên oxide cao nhất là $\\mathrm{N_2O_5}$."
       },
       {
-        "title": "Câu 2",
-        "points": 1,
-        "question": "Viết cấu hình electron nguyên tử và cho biết loại nguyên tố và tính chất của mỗi nguyên tố sau:<br>a) X ($Z = 14$).<br>b) Y ($Z = 25$).",
-        "solution": "a) X ($Z = 14$, $\\text{Si}$): $1s^2 2s^2 2p^6 3s^2 3p^2$. X là nguyên tố $p$, có 4 electron lớp ngoài cùng (phi kim/á kim).<br>b) Y ($Z = 25$, $\\text{Mn}$): $1s^2 2s^2 2p^6 3s^2 3p^6 3d^5 4s^2$. Y là nguyên tố $d$, có 2 electron lớp ngoài cùng nên là kim loại."
-      },
-      {
-        "title": "Câu 3",
-        "points": 1,
-        "question": "Trong bảng tuần hoàn, X, Y là hai nguyên tố liên tiếp nhau trong cùng một nhóm, có tổng số proton bằng 30.<br>a) Tìm hai nguyên tố X, Y.<br>b) Viết phương trình phản ứng có thể xảy ra giữa đơn chất của X và Y với nước.",
-        "solution": "a) Giả sử $Z_{\\text{X}} < Z_{\\text{Y}}$. Do X, Y đứng liên tiếp trong cùng một nhóm và $Z_{\\text{X}} + Z_{\\text{Y}} = 30$:<br>• Trường hợp $Z_{\\text{Y}} - Z_{\\text{X}} = 8 \\Rightarrow Z_{\\text{X}} = 11$ ($\\text{Na}$, chu kì 3, nhóm IA) và $Z_{\\text{Y}} = 19$ ($\\text{K}$, chu kì 4, nhóm IA) — thỏa mãn.<br>• Trường hợp $Z_{\\text{Y}} - Z_{\\text{X}} = 18 \\Rightarrow Z_{\\text{X}} = 6, Z_{\\text{Y}} = 24$ (không cùng nhóm, loại).<br>Vậy X là $\\text{Na}$ và Y là $\\text{K}$.<br>b) Phương trình hóa học với nước:<br>$2\\text{Na} + 2\\text{H}_2\\text{O} \\rightarrow 2\\text{NaOH} + \\text{H}_2\\uparrow$<br>$2\\text{K} + 2\\text{H}_2\\text{O} \\rightarrow 2\\text{KOH} + \\text{H}_2\\uparrow$"
+        "title": "Câu 24",
+        "points": 1.5,
+        "question": "Cho các hợp chất ion: $\\mathrm{Na_2O, MgO, MgCl_2}$<br>a) Hoàn thành các phương trình biểu diễn sự hình thành các ion sau:<br>(1) $\\mathrm{Na\\to Na^+}+\\ldots e$; (2) $\\mathrm{Mg}\\to\\ldots+2e$;<br>(3) $\\mathrm{Cl}+1e\\to\\ldots$; (4) $\\mathrm O+\\ldots e\\to\\mathrm{O^{2-}}$.<br>b) Giải thích vì sao nhiệt độ nóng chảy của $\\mathrm{MgO}$ ($2852^\\circ C$) cao hơn rất nhiều so với $\\mathrm{Na_2O}$ ($1132^\\circ C$)?",
+        "solution": "a) Bảo toàn điện tích, điền lần lượt $1$, $\\mathrm{Mg^{2+}}$, $\\mathrm{Cl^-}$ và $2$.<br>b) Ion $\\mathrm{Mg^{2+}}$ nhỏ hơn và mang điện tích lớn hơn $\\mathrm{Na^+}$ nên hút ion oxide mạnh hơn. Phá vỡ trật tự mạng tinh thể MgO cần nhiều năng lượng hơn."
       }
-    ]
+    ],
+    "tfScoring": "per-item"
   },
   {
-    "id": "hoahoc-10-de-06",
-    "title": "Hóa học 10 - Đề giữa kì I - THPT Lý Tự Trọng (2025–2026)",
+    "school": "THPT Nguyễn Khuyến",
+    "year": "2025–2026",
+    "province": "TP.HCM",
+    "id": "hoahoc-10-de-03",
+    "title": "Hóa học 10 · Cuối học kì I · THPT Nguyễn Khuyến (2025–2026)",
     "subject": "chemistry",
     "minutes": 45,
     "mcUnit": 0.25,
     "shortUnit": 0.5,
     "essayPoints": 3,
-    "school": "Trường THPT Lý Tự Trọng",
-    "province": "Đà Nẵng",
-    "year": "2025–2026",
-    "description": "Đề kiểm tra giữa học kì I môn Hóa học 10 năm học 2025–2026, Trường THPT Lý Tự Trọng (Đà Nẵng), mã đề 301. Gồm 12 câu trắc nghiệm nhiều lựa chọn, 2 câu đúng/sai, 4 câu trả lời ngắn (có phổ khối lượng MS của Li) và 3 câu tự luận.",
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2025–2026, THPT Nguyễn Khuyến.",
     "source": {
-      "school": "Trường THPT Lý Tự Trọng",
-      "province": "Đà Nẵng",
+      "school": "THPT Nguyễn Khuyến",
       "year": "2025–2026",
-      "url": "https://vndethi.com/de-giua-ky-1-hoa-hoc-10-nam-2025-2026-truong-thpt-ly-tu-trong-da-nang/",
-      "note": "Đề chính thức giữa HK I năm 2025–2026, Mã đề 301, đối chiếu bảng đáp án chính thức."
+      "province": "TP.HCM",
+      "url": "https://vndethi.com/de-cuoi-ky-1-hoa-hoc-10-nam-2025-2026-truong-thpt-nguyen-khuyen-tp-hcm/",
+      "note": "Đề cuối học kì I và hướng dẫn chấm. Mã đề 101. Tự luận câu 3 tính 1 điểm theo hướng dẫn chấm trang 3 thay cho 0,5 điểm in ở đề."
     },
     "questions": [
       [
-        "Đối tượng nghiên cứu không phải của hóa học là",
+        "Năng lượng liên kết của (1) H-H, (2) H-Br, (3) H-I, (4) H-$\\mathrm{Cl}$ lần lượt là 436 kJ/mol, 364 kJ/mol, 297 kJ/mol và 431 kJ/mol. Vậy liên kết nào sau đây là bền nhất?",
         [
-          "sự phá hủy tầng ozone bởi freon-12.",
-          "giải pháp nhằm giảm thiểu tác hại của mưa acid.",
-          "sự tự quay của Trái Đất quanh trục riêng.",
-          "sự chuyển hóa thức ăn trong hệ tiêu hóa."
+          "H-I",
+          "H-Br",
+          "H-H",
+          "H-$\\mathrm{Cl}$"
         ],
         2,
-        "Sự tự quay của Trái Đất quanh trục riêng thuộc lĩnh vực Vật lí và Thiên văn học, không phải đối tượng nghiên cứu của Hóa học."
+        "Năng lượng cần để phá liên kết H–H bằng $436\\,\\mathrm{kJ/mol}$, lớn nhất trong bốn giá trị."
       ],
       [
-        "Các electron trong cùng một phân lớp thì có năng lượng",
+        "Nguyên tắc sắp xếp các nguyên tố trong bảng tuần hoàn nào sau đây là sai?",
         [
-          "bằng nhau.",
-          "không xác định được.",
-          "gần bằng nhau.",
-          "giảm dần theo thứ tự $s$-$p$-$d$-$f$."
+          "Các nguyên tố mà nguyên tử có cùng số electron hóa trị được xếp thành một cột.",
+          "Các nguyên tố mà nguyên tử có cùng số lớp electron được xếp thành một hàng.",
+          "Các nguyên tố được sắp xếp theo chiều tăng dần của khối lượng nguyên tử.",
+          "Các nguyên tố được sắp xếp theo chiều tăng dần của điện tích hạt nhân của nguyên tử."
         ],
-        0,
-        "Các electron thuộc cùng một phân lớp có mức năng lượng bằng nhau (còn trong cùng một lớp thì có năng lượng gần bằng nhau)."
+        2,
+        "Bảng tuần hoàn hiện đại sắp xếp theo số proton tăng dần. Khối lượng nguyên tử có thể giảm giữa hai ô kế tiếp."
       ],
       [
-        "Hạt mang điện trong hạt nhân nguyên tử là",
+        "Chất có liên kết cộng hóa trị phân cực là",
         [
-          "neutron.",
-          "proton.",
-          "proton và neutron.",
-          "electron."
+          "$\\mathrm{O_2}$.",
+          "$\\mathrm{Cl_2}$.",
+          "$\\mathrm{NH_3}$.",
+          "$\\mathrm{H_2}$."
+        ],
+        2,
+        "Liên kết N–H có sự lệch cặp electron chung về phía N. Ba phân tử còn lại gồm các nguyên tử giống nhau."
+      ],
+      [
+        "Nguyên tố R có số hiệu nguyên tử bằng 15. Vị trí của R trong bảng hệ thống tuần hoàn là",
+        [
+          "chu kỳ 2, nhóm VA.",
+          "chu kỳ 3, nhóm VA.",
+          "chu kỳ 3, nhóm IIIA.",
+          "chu kỳ 2, nhóm IIIA."
         ],
         1,
-        "Trong hạt nhân nguyên tử, proton mang điện tích dương, còn neutron không mang điện."
+        "Nguyên tử có 15 electron, phân bố theo lớp là 2, 8, 5. Ba lớp và năm electron ngoài cùng ứng với chu kì 3, nhóm VA."
       ],
       [
-        "Mendeleev sắp xếp các nguyên tố hóa học vào bảng tuần hoàn dựa theo sự tăng dần về",
+        "Cho các nguyên tử sau: $^{5}_{2}X, ^{7}_{3}Y, ^{9}_{4}Z, ^{11}_{5}M, ^{12}_{5}T$. Những nguyên tử đồng vị của nhau là",
         [
-          "số hiệu nguyên tử.",
-          "cấu hình electron.",
-          "số khối.",
-          "khối lượng nguyên tử."
+          "X và T.",
+          "X và M.",
+          "Y và Z.",
+          "M và T."
         ],
         3,
-        "Năm 1869, Mendeleev sắp xếp các nguyên tố theo chiều tăng dần của khối lượng nguyên tử."
+        "M và T cùng số proton là 5, khác số khối là 11 và 12 nên là đồng vị."
       ],
       [
-        "Tập hợp các nguyên tử thuộc cùng một nguyên tố hóa học có cùng",
+        "Kí hiệu nguyên tử nào sau đây được viết sai?",
         [
-          "số proton.",
-          "neutron.",
-          "số electron.",
-          "số khối."
+          "$^{27}_{13}\\mathrm{Al}$.",
+          "$^{23}_{11}\\mathrm{Na}$.",
+          "$^{20}_{40}\\mathrm{Ca}$.",
+          "$^{56}_{26}\\mathrm{Fe}$."
         ],
-        0,
-        "Nguyên tố hóa học là tập hợp các nguyên tử có cùng số proton (cùng điện tích hạt nhân)."
+        2,
+        "Số khối phải ít nhất bằng số proton. Kí hiệu ở C lại cho $20<40$, không thể có số neutron âm."
       ],
       [
-        "Nguyên tắc sắp xếp nào sau đây không được áp dụng trong bảng tuần hoàn hiện nay?",
+        "Nguyên tố $_{20}\\mathrm{Ca}$ thuộc loại nguyên tố",
         [
-          "Các nguyên tố được sắp xếp theo chiều tăng dần khối lượng nguyên tử.",
-          "Các nguyên tố được sắp xếp theo chiều tăng dần của điện tích hạt nhân nguyên tử.",
-          "Các nguyên tố mà nguyên tử có cấu hình electron tương tự nhau được xếp cùng một nhóm.",
-          "Các nguyên tố có cùng số lớp electron trong nguyên tử được xếp thành một chu kì."
+          "f.",
+          "s.",
+          "p.",
+          "d."
         ],
-        0,
-        "Bảng tuần hoàn hiện nay sắp xếp các nguyên tố theo chiều tăng dần điện tích hạt nhân, không theo khối lượng nguyên tử."
+        1,
+        "Cấu hình ngoài cùng của calcium là $4s^2$. Electron cuối được điền vào phân lớp s."
       ],
       [
-        "Hình vẽ mô tả nguyên lý Pauli khi điền electron vào AO? Chọn phương án đúng nhất:<div class=\"exam-figure\"><svg viewBox=\"0 0 460 122\" role=\"img\" aria-label=\"Bốn ô lượng tử: (1) có hai mũi tên ngược chiều, (2) có một mũi tên lên, (3) có ba mũi tên, (4) có hai mũi tên cùng chiều lên\"><path fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"1.76\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M75.9 17.3C56.3 17.3 36.7 17.3 17.1 17.3C17.1 36.9 17.1 56.4 17.1 76.0C36.7 76.0 56.3 76.0 75.9 76.0C75.9 56.4 75.9 36.9 75.9 17.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M36.7 63.8C36.7 55.2 36.7 46.6 36.7 38.1\"/><path fill=\"#0f172a\" d=\"M36.7 29.5C35.3 32.4 33.8 35.2 32.4 38.1C35.3 38.1 38.1 38.1 41.0 38.1C39.6 35.2 38.1 32.4 36.7 29.5\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M56.3 29.5C56.3 38.1 56.3 46.6 56.3 55.2\"/><path fill=\"#0f172a\" d=\"M56.3 63.8C57.7 60.9 59.1 58.1 60.6 55.2C57.7 55.2 54.8 55.2 52.0 55.2C53.4 58.1 54.8 60.9 56.3 63.8\"/><path fill=\"#0f172a\" d=\"M41.6 104.6C41.6 104.5 41.6 104.5 41.3 104.2C39.4 102.2 38.9 99.2 38.9 96.8C38.9 94.0 39.5 91.3 41.4 89.3C41.6 89.1 41.6 89.1 41.6 89.0C41.6 88.9 41.6 88.9 41.5 88.9C41.3 88.9 39.9 90.0 38.9 92.0C38.1 93.7 37.9 95.5 37.9 96.8C37.9 98.0 38.1 100.0 39.0 101.7C39.9 103.7 41.3 104.7 41.5 104.7C41.6 104.7 41.6 104.7 41.6 104.6\"/><path fill=\"#0f172a\" d=\"M47.2 90.6C47.2 90.2 47.2 90.2 46.8 90.2C45.8 91.2 44.5 91.2 43.9 91.2C43.9 91.4 43.9 91.5 43.9 91.7C44.3 91.7 45.2 91.7 46.0 91.3C46.0 94.0 46.0 96.8 46.0 99.5C46.0 100.1 46.0 100.3 44.5 100.3C44.4 100.3 44.2 100.3 44.0 100.3C44.0 100.4 44.0 100.6 44.0 100.8C44.6 100.7 46.0 100.7 46.6 100.7C47.2 100.7 48.6 100.7 49.2 100.8C49.2 100.6 49.2 100.4 49.2 100.3C49.0 100.3 48.8 100.3 48.7 100.3C47.2 100.3 47.2 100.1 47.2 99.5C47.2 96.5 47.2 93.6 47.2 90.6\"/><path fill=\"#0f172a\" d=\"M55.0 96.8C55.0 95.6 54.9 93.6 54.0 91.9C53.0 89.9 51.7 88.9 51.5 88.9C51.4 88.9 51.4 88.9 51.4 89.0C51.4 89.1 51.4 89.1 51.7 89.4C53.2 91.0 54.1 93.5 54.1 96.8C54.1 99.5 53.5 102.3 51.6 104.3C51.4 104.5 51.4 104.5 51.4 104.6C51.4 104.7 51.4 104.7 51.5 104.7C51.7 104.7 53.1 103.6 54.0 101.6C54.8 99.9 55.0 98.1 55.0 96.8\"/><path fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"1.76\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M198.2 17.3C178.6 17.3 159.0 17.3 139.5 17.3C139.5 36.9 139.5 56.4 139.5 76.0C159.0 76.0 178.6 76.0 198.2 76.0C198.2 56.4 198.2 36.9 198.2 17.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M168.8 63.8C168.8 55.2 168.8 46.6 168.8 38.1\"/><path fill=\"#0f172a\" d=\"M168.8 29.5C167.4 32.4 166.0 35.2 164.5 38.1C167.4 38.1 170.3 38.1 173.1 38.1C171.7 35.2 170.3 32.4 168.8 29.5\"/><path fill=\"#0f172a\" d=\"M164.0 104.6C164.0 104.5 164.0 104.5 163.7 104.2C161.7 102.2 161.2 99.2 161.2 96.8C161.2 94.0 161.8 91.3 163.8 89.3C164.0 89.1 164.0 89.1 164.0 89.0C164.0 88.9 163.9 88.9 163.8 88.9C163.6 88.9 162.2 90.0 161.3 92.0C160.5 93.7 160.3 95.5 160.3 96.8C160.3 98.0 160.5 100.0 161.3 101.7C162.3 103.7 163.6 104.7 163.8 104.7C163.9 104.7 164.0 104.7 164.0 104.6\"/><path fill=\"#0f172a\" d=\"M166.9 99.5C167.4 99.0 168.0 98.5 168.6 97.9C171.0 95.7 172.0 94.9 172.0 93.3C172.0 91.5 170.6 90.2 168.6 90.2C166.8 90.2 165.7 91.7 165.7 93.1C165.7 94.0 166.5 94.0 166.5 94.0C166.8 94.0 167.3 93.8 167.3 93.1C167.3 92.7 167.0 92.3 166.5 92.3C166.4 92.3 166.3 92.3 166.3 92.3C166.7 91.3 167.5 90.7 168.4 90.7C169.9 90.7 170.5 92.0 170.5 93.3C170.5 94.5 169.8 95.8 168.9 96.8C167.9 97.9 166.9 99.0 165.8 100.2C165.7 100.3 165.7 100.4 165.7 100.8C167.6 100.8 169.6 100.8 171.5 100.8C171.7 99.8 171.8 98.9 172.0 98.0C171.9 98.0 171.7 98.0 171.6 98.0C171.5 98.5 171.4 99.2 171.2 99.4C171.1 99.5 170.1 99.5 169.7 99.5C168.8 99.5 167.8 99.5 166.9 99.5\"/><path fill=\"#0f172a\" d=\"M177.4 96.8C177.4 95.6 177.2 93.6 176.3 91.9C175.4 89.9 174.0 88.9 173.9 88.9C173.8 88.9 173.7 88.9 173.7 89.0C173.7 89.1 173.7 89.1 174.0 89.4C175.6 91.0 176.5 93.5 176.5 96.8C176.5 99.5 175.9 102.3 173.9 104.3C173.7 104.5 173.7 104.5 173.7 104.6C173.7 104.7 173.8 104.7 173.9 104.7C174.0 104.7 175.4 103.6 176.4 101.6C177.2 99.9 177.4 98.1 177.4 96.8\"/><path fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"1.76\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M320.5 17.3C301.0 17.3 281.4 17.3 261.8 17.3C261.8 36.9 261.8 56.4 261.8 76.0C281.4 76.0 301.0 76.0 320.5 76.0C320.5 56.4 320.5 36.9 320.5 17.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M276.5 63.8C276.5 55.2 276.5 46.6 276.5 38.1\"/><path fill=\"#0f172a\" d=\"M276.5 29.5C275.1 32.4 273.6 35.2 272.2 38.1C275.1 38.1 277.9 38.1 280.8 38.1C279.3 35.2 277.9 32.4 276.5 29.5\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M291.2 29.5C291.2 38.1 291.2 46.6 291.2 55.2\"/><path fill=\"#0f172a\" d=\"M291.2 63.8C292.6 60.9 294.0 58.1 295.5 55.2C292.6 55.2 289.7 55.2 286.9 55.2C288.3 58.1 289.7 60.9 291.2 63.8\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M305.9 63.8C305.9 55.2 305.9 46.6 305.9 38.1\"/><path fill=\"#0f172a\" d=\"M305.9 29.5C304.4 32.4 303.0 35.2 301.6 38.1C304.4 38.1 307.3 38.1 310.1 38.1C308.7 35.2 307.3 32.4 305.9 29.5\"/><path fill=\"#0f172a\" d=\"M286.3 104.6C286.3 104.5 286.3 104.5 286.0 104.2C284.0 102.2 283.5 99.2 283.5 96.8C283.5 94.0 284.1 91.3 286.1 89.3C286.3 89.1 286.3 89.1 286.3 89.0C286.3 88.9 286.2 88.9 286.1 88.9C286.0 88.9 284.6 90.0 283.6 92.0C282.8 93.7 282.6 95.5 282.6 96.8C282.6 98.0 282.8 100.0 283.7 101.7C284.6 103.7 286.0 104.7 286.1 104.7C286.2 104.7 286.3 104.7 286.3 104.6\"/><path fill=\"#0f172a\" d=\"M291.8 95.2C293.1 94.8 294.0 93.6 294.0 92.4C294.0 91.1 292.6 90.2 291.1 90.2C289.5 90.2 288.3 91.2 288.3 92.4C288.3 92.9 288.7 93.2 289.1 93.2C289.6 93.2 289.9 92.8 289.9 92.4C289.9 91.6 289.2 91.6 288.9 91.6C289.4 90.8 290.5 90.6 291.1 90.6C291.7 90.6 292.6 91.0 292.6 92.4C292.6 92.6 292.5 93.5 292.1 94.2C291.7 94.9 291.1 95.0 290.7 95.0C290.6 95.0 290.2 95.1 290.1 95.1C290.0 95.1 289.9 95.1 289.9 95.2C289.9 95.4 290.0 95.4 290.2 95.4C290.5 95.4 290.7 95.4 290.9 95.4C292.2 95.4 292.8 96.5 292.8 98.1C292.8 100.2 291.7 100.7 291.0 100.7C290.4 100.7 289.2 100.4 288.6 99.5C289.2 99.5 289.7 99.2 289.7 98.6C289.7 98.0 289.2 97.7 288.8 97.7C288.4 97.7 287.9 97.9 287.9 98.6C287.9 100.1 289.4 101.1 291.1 101.1C293.0 101.1 294.5 99.7 294.5 98.1C294.5 96.8 293.5 95.5 291.8 95.2\"/><path fill=\"#0f172a\" d=\"M299.7 96.8C299.7 95.6 299.5 93.6 298.7 91.9C297.7 89.9 296.4 88.9 296.2 88.9C296.1 88.9 296.0 88.9 296.0 89.0C296.0 89.1 296.0 89.1 296.3 89.4C297.9 91.0 298.8 93.5 298.8 96.8C298.8 99.5 298.2 102.3 296.2 104.3C296.0 104.5 296.0 104.5 296.0 104.6C296.0 104.7 296.1 104.7 296.2 104.7C296.4 104.7 297.8 103.6 298.7 101.6C299.5 99.9 299.7 98.1 299.7 96.8\"/><path fill=\"#f8fafc\" stroke=\"#1d4ed8\" stroke-width=\"1.76\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M442.9 17.3C423.3 17.3 403.7 17.3 384.1 17.3C384.1 36.9 384.1 56.4 384.1 76.0C403.7 76.0 423.3 76.0 442.9 76.0C442.9 56.4 442.9 36.9 442.9 17.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M403.7 63.8C403.7 55.2 403.7 46.6 403.7 38.1\"/><path fill=\"#0f172a\" d=\"M403.7 29.5C402.3 32.4 400.9 35.2 399.4 38.1C402.3 38.1 405.2 38.1 408.0 38.1C406.6 35.2 405.2 32.4 403.7 29.5\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M423.3 63.8C423.3 55.2 423.3 46.6 423.3 38.1\"/><path fill=\"#0f172a\" d=\"M423.3 29.5C421.9 32.4 420.4 35.2 419.0 38.1C421.9 38.1 424.7 38.1 427.6 38.1C426.2 35.2 424.7 32.4 423.3 29.5\"/><path fill=\"#0f172a\" d=\"M408.6 104.6C408.6 104.5 408.6 104.5 408.4 104.2C406.4 102.2 405.9 99.2 405.9 96.8C405.9 94.0 406.5 91.3 408.4 89.3C408.6 89.1 408.6 89.1 408.6 89.0C408.6 88.9 408.6 88.9 408.5 88.9C408.3 88.9 406.9 90.0 406.0 92.0C405.2 93.7 405.0 95.5 405.0 96.8C405.0 98.0 405.1 100.0 406.0 101.7C407.0 103.7 408.3 104.7 408.5 104.7C408.6 104.7 408.6 104.7 408.6 104.6\"/><path fill=\"#0f172a\" d=\"M414.2 98.1C414.2 98.6 414.2 99.1 414.2 99.5C414.2 100.1 414.2 100.3 413.0 100.3C412.9 100.3 412.8 100.3 412.7 100.3C412.7 100.4 412.7 100.6 412.7 100.8C413.3 100.7 414.2 100.7 414.8 100.7C415.5 100.7 416.3 100.7 417.0 100.8C417.0 100.6 417.0 100.4 417.0 100.3C416.9 100.3 416.8 100.3 416.6 100.3C415.5 100.3 415.4 100.1 415.4 99.5C415.4 99.1 415.4 98.6 415.4 98.1C416.0 98.1 416.5 98.1 417.0 98.1C417.0 98.0 417.0 97.8 417.0 97.7C416.5 97.7 416.0 97.7 415.4 97.7C415.4 95.3 415.4 92.8 415.4 90.4C415.4 90.1 415.4 90.0 415.2 90.0C415.0 90.0 415.0 90.0 414.9 90.2C413.2 92.7 411.6 95.2 410.0 97.7C410.0 97.8 410.0 98.0 410.0 98.1C411.4 98.1 412.8 98.1 414.2 98.1M414.3 97.7C413.0 97.7 411.7 97.7 410.4 97.7C411.7 95.7 413.0 93.7 414.3 91.7C414.3 93.7 414.3 95.7 414.3 97.7\"/><path fill=\"#0f172a\" d=\"M422.1 96.8C422.1 95.6 421.9 93.6 421.0 91.9C420.1 89.9 418.7 88.9 418.5 88.9C418.4 88.9 418.4 88.9 418.4 89.0C418.4 89.1 418.4 89.1 418.7 89.4C420.2 91.0 421.1 93.5 421.1 96.8C421.1 99.5 420.6 102.3 418.6 104.3C418.4 104.5 418.4 104.5 418.4 104.6C418.4 104.7 418.4 104.7 418.5 104.7C418.7 104.7 420.1 103.6 421.1 101.6C421.9 99.9 422.1 98.1 422.1 96.8\"/></svg></div>",
+        "Liên kết ion thường tạo thành giữa hai nguyên tử",
         [
-          "(1) và (2).",
-          "(1) và (3).",
-          "(3) và (4).",
-          "(2) và (4)."
-        ],
-        0,
-        "Theo nguyên lí Pauli, mỗi AO chứa tối đa 2 electron và nếu có 2 electron thì chúng phải có chiều tự quay ngược nhau. Do đó (1) và (2) đúng; (3) chứa 3 electron và (4) có 2 electron cùng chiều spin đều sai."
-      ],
-      [
-        "Hóa học có vai trò gì trong ngành dược phẩm?",
-        [
-          "Không có vai trò gì.",
-          "Phát triển các công nghệ mới cho năng lượng tái tạo.",
-          "Làm tăng tốc độ xử lý nước thải.",
-          "Tạo ra các loại thuốc điều trị bệnh."
+          "kim loại điển hình",
+          "kim loại và phi kim",
+          "phi kim điển hình.",
+          "kim loại điển hình và phi kim điển hình."
         ],
         3,
-        "Trong ngành dược phẩm, hóa học giúp nghiên cứu, tổng hợp và bào chế các loại thuốc điều trị bệnh."
+        "Kim loại điển hình dễ nhường electron, phi kim điển hình dễ nhận electron, tạo hai ion trái dấu hút nhau."
       ],
       [
-        "Khái niệm orbital nguyên tử (AO) là",
+        "……………….. là lực tương tác yếu giữa các phân tử, hình thành do sự xuất hiện của các lưỡng cực cảm ứng và lưỡng cực tạm thời trong phân tử. Cụm từ cần điền vào dấu … là",
         [
-          "đám mây chứa electron có dạng hình số 8 nổi.",
-          "khu vực không gian xung quanh hạt nhân mà tại đó xác suất có mặt electron lớn nhất.",
-          "quỹ đạo chuyển động của electron quay quanh hạt nhân có kích thước năng lượng xác định.",
-          "đám mây chứa electron có dạng hình cầu."
+          "liên kết ion.",
+          "tương tác van der Waals.",
+          "liên kết cộng hóa trị.",
+          "liên kết cho – nhận"
         ],
         1,
-        "Orbital nguyên tử (AO) là khu vực không gian xung quanh hạt nhân mà tại đó xác suất có mặt electron là lớn nhất (khoảng 90%)."
+        "Lưỡng cực tạm thời gây cảm ứng lên phân tử lân cận, tạo lực hút phân tán thuộc tương tác van der Waals."
       ],
       [
-        "Đồng vị là những nguyên tử của cùng một nguyên tố hóa học, nhưng khác nhau về",
+        "Trong cùng một nhóm A, theo chiều tăng của điện tích nhân, bán kính của các nguyên tử",
         [
-          "số electron.",
-          "số khối.",
-          "số proton.",
-          "tính chất hóa học."
+          "không thay đổi.",
+          "tăng dần.",
+          "giảm dần.",
+          "biến đổi không theo quy luật."
         ],
         1,
-        "Các đồng vị có cùng số proton nhưng khác số neutron nên khác nhau về số khối."
+        "Đi từ trên xuống dưới nhóm A, số lớp electron tăng khiến lớp ngoài cùng cách xa hạt nhân hơn."
       ],
       [
-        "Chu kỳ là dãy các nguyên tố mà nguyên tử của chúng có cùng",
+        "Phân lớp p chứa tối đa",
         [
-          "số lớp electron, được xếp theo chiều khối lượng nguyên tử tăng dần.",
-          "số lớp electron được xếp theo chiều số khối tăng dần.",
-          "số lớp electron, được xếp theo chiều số neutron tăng dần.",
-          "số lớp electron, được xếp theo chiều điện tích hạt nhân nguyên tử tăng dần."
+          "6 electron.",
+          "10 electron.",
+          "2 electron.",
+          "14 electron."
         ],
-        3,
-        "Chu kì là dãy các nguyên tố mà nguyên tử của chúng có cùng số lớp electron, được xếp theo chiều điện tích hạt nhân tăng dần."
+        0,
+        "Ba orbital p, mỗi orbital chứa tối đa hai electron nên sức chứa là $3\\times2=6$."
       ],
       [
-        "Trong các AO sau, AO nào là AO $s$?<div class=\"exam-figure\"><svg viewBox=\"0 0 620 167\" role=\"img\" aria-label=\"Bốn orbital (1) hình cầu, (2) hình số 8 dọc trục x, (3) hình số 8 dọc trục z, (4) hình số 8 dọc trục y\"><path fill=\"#d1fae5\" fill-opacity=\"0.82\" stroke=\"#047857\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M92.5 72.8C92.5 65.4 89.6 58.4 84.3 53.2C79.1 47.9 72.0 45.0 64.7 45.0C57.3 45.0 50.2 47.9 45.0 53.2C39.8 58.4 36.8 65.4 36.8 72.8C36.8 80.2 39.8 87.3 45.0 92.5C50.2 97.7 57.3 100.7 64.7 100.7C72.0 100.7 79.1 97.7 84.3 92.5C89.6 87.3 92.5 80.2 92.5 72.8\"/><path fill=\"#fca5a5\" fill-opacity=\"0.45\" d=\"M80.3 69.5C80.3 64.5 78.3 59.7 74.7 56.1C71.2 52.6 66.3 50.6 61.3 50.6C56.3 50.6 51.5 52.6 47.9 56.1C44.4 59.7 42.4 64.5 42.4 69.5C42.4 74.5 44.4 79.3 47.9 82.9C51.5 86.4 56.3 88.4 61.3 88.4C66.3 88.4 71.2 86.4 74.7 82.9C78.3 79.3 80.3 74.5 80.3 69.5\"/><path fill=\"#ffffff\" fill-opacity=\"0.45\" d=\"M68.0 66.7C68.0 64.2 67.0 61.8 65.2 60.0C63.5 58.2 61.1 57.2 58.5 57.2C56.0 57.2 53.6 58.2 51.9 60.0C50.1 61.8 49.1 64.2 49.1 66.7C49.1 69.2 50.1 71.6 51.9 73.4C53.6 75.2 56.0 76.2 58.5 76.2C61.1 76.2 63.5 75.2 65.2 73.4C67.0 71.6 68.0 69.2 68.0 66.7\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M64.7 122.0C64.7 88.5 64.7 55.0 64.7 21.4\"/><path fill=\"#475569\" d=\"M64.7 15.0C63.6 17.2 62.5 19.3 61.5 21.4C63.6 21.4 65.7 21.4 67.9 21.4C66.8 19.3 65.7 17.2 64.7 15.0\"/><path fill=\"#0f172a\" d=\"M71.2 19.3C71.9 18.6 72.2 18.3 72.7 17.9C72.7 17.9 73.4 17.3 73.8 16.8C75.0 15.7 75.2 15.2 75.2 15.1C75.2 15.0 75.1 15.0 75.1 15.0C75.0 15.0 75.0 15.0 74.9 15.1C74.6 15.7 74.3 15.9 74.0 15.9C73.7 15.9 73.6 15.7 73.4 15.5C73.2 15.2 73.0 15.0 72.6 15.0C71.7 15.0 71.1 16.1 71.1 16.4C71.1 16.4 71.2 16.5 71.3 16.5C71.4 16.5 71.4 16.4 71.4 16.4C71.7 15.8 72.4 15.8 72.5 15.8C72.7 15.8 72.9 15.9 73.2 16.0C73.7 16.1 73.8 16.1 74.1 16.1C73.7 16.7 72.7 17.5 72.5 17.7C72.1 18.1 71.7 18.4 71.4 18.7C70.6 19.5 70.2 20.2 70.2 20.3C70.2 20.4 70.3 20.4 70.3 20.4C70.4 20.4 70.4 20.4 70.5 20.3C70.8 19.8 71.1 19.5 71.5 19.5C71.8 19.5 71.9 19.6 72.2 20.0C72.4 20.2 72.6 20.4 73.0 20.4C74.2 20.4 74.9 18.9 74.9 18.6C74.9 18.5 74.8 18.5 74.7 18.5C74.6 18.5 74.6 18.5 74.5 18.6C74.3 19.4 73.5 19.6 73.1 19.6C72.9 19.6 72.6 19.5 72.4 19.5C72.0 19.3 71.8 19.3 71.6 19.3C71.5 19.3 71.3 19.3 71.2 19.3\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M15.5 72.8C49.0 72.8 82.5 72.8 116.0 72.8\"/><path fill=\"#475569\" d=\"M122.5 72.8C120.3 71.8 118.2 70.7 116.0 69.6C116.0 71.8 116.0 73.9 116.0 76.0C118.2 75.0 120.3 73.9 122.5 72.8\"/><path fill=\"#0f172a\" d=\"M120.5 81.4C120.5 81.1 120.8 80.0 121.7 80.0C121.7 80.0 122.0 80.0 122.3 80.2C121.9 80.2 121.7 80.5 121.7 80.8C121.7 81.0 121.8 81.2 122.1 81.2C122.4 81.2 122.8 81.0 122.8 80.5C122.8 79.9 122.1 79.7 121.7 79.7C121.0 79.7 120.5 80.4 120.4 80.7C120.1 79.9 119.5 79.7 119.1 79.7C117.9 79.7 117.2 81.3 117.2 81.6C117.2 81.7 117.3 81.7 117.3 81.7C117.4 81.7 117.5 81.7 117.5 81.6C117.9 80.3 118.7 80.0 119.1 80.0C119.3 80.0 119.7 80.1 119.7 80.8C119.7 81.2 119.5 82.0 119.1 83.7C118.9 84.4 118.5 84.9 117.9 84.9C117.9 84.9 117.6 84.9 117.3 84.8C117.6 84.7 117.9 84.4 117.9 84.1C117.9 83.8 117.6 83.7 117.5 83.7C117.1 83.7 116.8 84.0 116.8 84.4C116.8 84.9 117.4 85.2 117.9 85.2C118.7 85.2 119.2 84.3 119.2 84.3C119.3 84.7 119.8 85.2 120.5 85.2C121.7 85.2 122.4 83.6 122.4 83.3C122.4 83.2 122.3 83.2 122.3 83.2C122.2 83.2 122.1 83.3 122.1 83.3C121.7 84.6 120.9 84.9 120.5 84.9C120.0 84.9 119.9 84.5 119.9 84.1C119.9 83.9 119.9 83.6 120.1 83.1C120.2 82.5 120.3 82.0 120.5 81.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M29.9 107.6C53.6 83.9 77.3 60.2 101.0 36.5\"/><path fill=\"#475569\" d=\"M105.5 32.0C103.3 32.7 101.0 33.5 98.7 34.2C100.2 35.7 101.8 37.3 103.3 38.8C104.0 36.5 104.8 34.2 105.5 32.0\"/><path fill=\"#0f172a\" d=\"M115.7 33.1C115.8 32.9 115.8 32.9 115.8 32.8C115.8 32.6 115.6 32.5 115.4 32.5C115.3 32.5 115.1 32.6 115.0 32.7C115.0 32.8 114.9 33.2 114.9 33.4C114.8 33.7 114.7 34.0 114.6 34.3C114.4 35.1 114.3 35.8 114.1 36.5C114.0 36.7 113.5 37.5 112.7 37.5C112.1 37.5 112.0 37.0 112.0 36.6C112.0 36.0 112.2 35.3 112.6 34.2C112.8 33.7 112.8 33.6 112.8 33.3C112.8 32.8 112.4 32.4 111.8 32.4C110.7 32.4 110.3 34.1 110.3 34.2C110.3 34.3 110.4 34.3 110.4 34.3C110.5 34.3 110.5 34.3 110.6 34.1C110.9 33.0 111.4 32.6 111.8 32.6C111.9 32.6 112.1 32.6 112.1 33.0C112.1 33.3 112.0 33.6 111.9 33.8C111.4 35.1 111.2 35.8 111.2 36.4C111.2 37.4 112.0 37.8 112.7 37.8C113.1 37.8 113.6 37.6 113.9 37.3C113.7 37.9 113.6 38.5 113.1 39.1C112.8 39.5 112.3 39.9 111.8 39.9C111.6 39.9 111.1 39.8 110.9 39.4C111.1 39.4 111.2 39.4 111.4 39.2C111.5 39.1 111.6 38.9 111.6 38.7C111.6 38.3 111.3 38.3 111.2 38.3C110.9 38.3 110.5 38.5 110.5 39.1C110.5 39.7 111.0 40.1 111.8 40.1C113.0 40.1 114.3 39.0 114.6 37.7C115.0 36.1 115.4 34.6 115.7 33.1\"/><path fill=\"#0f172a\" d=\"M60.4 151.9C60.4 151.8 60.4 151.8 60.2 151.6C58.4 149.8 58.0 147.2 58.0 145.1C58.0 142.7 58.5 140.3 60.2 138.5C60.4 138.4 60.4 138.3 60.4 138.3C60.4 138.2 60.3 138.2 60.3 138.2C60.1 138.2 58.9 139.1 58.1 140.9C57.4 142.4 57.2 143.9 57.2 145.1C57.2 146.2 57.3 147.8 58.1 149.4C58.9 151.1 60.1 152.0 60.3 152.0C60.3 152.0 60.4 152.0 60.4 151.9\"/><path fill=\"#0f172a\" d=\"M65.3 139.7C65.3 139.3 65.3 139.3 65.0 139.3C64.1 140.2 62.9 140.2 62.4 140.2C62.4 140.3 62.4 140.5 62.4 140.6C62.7 140.6 63.5 140.6 64.3 140.3C64.3 142.7 64.3 145.1 64.3 147.5C64.3 148.0 64.2 148.1 63.0 148.1C62.8 148.1 62.7 148.1 62.5 148.1C62.5 148.3 62.5 148.4 62.5 148.5C63.0 148.5 64.2 148.5 64.8 148.5C65.3 148.5 66.5 148.5 67.0 148.5C67.0 148.4 67.0 148.3 67.0 148.1C66.9 148.1 66.7 148.1 66.6 148.1C65.3 148.1 65.3 148.0 65.3 147.5C65.3 144.9 65.3 142.3 65.3 139.7\"/><path fill=\"#0f172a\" d=\"M72.1 145.1C72.1 144.0 72.0 142.3 71.2 140.8C70.4 139.1 69.2 138.2 69.1 138.2C69.0 138.2 68.9 138.2 68.9 138.3C68.9 138.3 68.9 138.4 69.2 138.6C70.6 140.0 71.3 142.2 71.3 145.1C71.3 147.5 70.8 149.9 69.1 151.6C68.9 151.8 68.9 151.8 68.9 151.9C68.9 152.0 69.0 152.0 69.1 152.0C69.2 152.0 70.5 151.1 71.3 149.3C72.0 147.8 72.1 146.2 72.1 145.1\"/><path fill=\"#d1fae5\" fill-opacity=\"0.84\" stroke=\"#047857\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M225.2 72.8C225.3 72.5 226.4 72.1 227.3 71.8C228.1 71.4 228.7 71.0 229.3 70.7C229.9 70.4 230.6 70.0 231.3 69.7C232.0 69.3 232.6 69.0 233.3 68.7C234.0 68.3 234.6 68.0 235.3 67.7C235.9 67.4 236.6 67.1 237.2 66.8C237.9 66.5 238.5 66.2 239.2 65.9C239.8 65.7 240.4 65.4 241.1 65.2C241.7 64.9 242.3 64.7 242.9 64.4C243.5 64.2 244.1 64.0 244.7 63.8C245.3 63.6 245.9 63.5 246.5 63.3C247.1 63.1 247.6 63.0 248.2 62.9C248.8 62.7 249.3 62.6 249.8 62.5C250.4 62.4 250.9 62.3 251.4 62.3C252.0 62.2 252.5 62.2 253.0 62.2C253.5 62.1 253.9 62.1 254.4 62.1C254.9 62.1 255.3 62.2 255.8 62.2C256.2 62.3 256.7 62.3 257.1 62.4C257.5 62.5 257.9 62.6 258.3 62.7C258.7 62.8 259.1 62.9 259.5 63.1C259.8 63.2 260.2 63.4 260.5 63.6C260.8 63.8 261.2 64.0 261.5 64.2C261.8 64.4 262.1 64.6 262.4 64.8C262.6 65.1 262.9 65.3 263.1 65.6C263.4 65.9 263.6 66.1 263.8 66.4C264.0 66.7 264.2 67.0 264.4 67.3C264.6 67.6 264.8 67.9 264.9 68.3C265.1 68.6 265.2 68.9 265.3 69.2C265.4 69.6 265.5 69.9 265.6 70.3C265.7 70.6 265.8 71.0 265.8 71.3C265.8 71.7 265.9 72.0 265.9 72.4C265.9 72.7 265.9 73.1 265.9 73.5C265.9 73.8 265.8 74.2 265.8 74.5C265.7 74.9 265.7 75.2 265.6 75.6C265.5 75.9 265.4 76.3 265.3 76.6C265.1 76.9 265.0 77.2 264.8 77.6C264.7 77.9 264.5 78.2 264.3 78.5C264.1 78.8 263.9 79.1 263.7 79.4C263.5 79.7 263.3 79.9 263.0 80.2C262.8 80.5 262.5 80.7 262.2 80.9C261.9 81.2 261.6 81.4 261.3 81.6C261.0 81.8 260.7 82.0 260.3 82.2C260.0 82.3 259.6 82.5 259.3 82.6C258.9 82.8 258.5 82.9 258.1 83.0C257.7 83.1 257.3 83.2 256.9 83.3C256.5 83.4 256.0 83.4 255.6 83.5C255.1 83.5 254.6 83.5 254.2 83.5C253.7 83.5 253.2 83.5 252.7 83.5C252.2 83.5 251.7 83.4 251.2 83.3C250.6 83.3 250.1 83.2 249.6 83.1C249.0 83.0 248.5 82.9 247.9 82.7C247.3 82.6 246.8 82.5 246.2 82.3C245.6 82.1 245.0 81.9 244.4 81.7C243.8 81.5 243.2 81.3 242.6 81.1C242.0 80.9 241.4 80.6 240.8 80.4C240.1 80.1 239.5 79.9 238.9 79.6C238.2 79.3 237.6 79.0 236.9 78.7C236.3 78.4 235.6 78.1 235.0 77.8C234.3 77.5 233.6 77.2 233.0 76.8C232.3 76.5 231.6 76.2 231.0 75.8C230.3 75.5 229.6 75.1 228.9 74.8C228.3 74.4 227.7 74.0 226.9 73.7C226.1 73.4 225.2 73.1 225.2 72.8\"/><path fill=\"#fee2e2\" fill-opacity=\"0.84\" stroke=\"#dc2626\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M225.2 72.8C225.2 73.1 224.0 73.5 223.2 73.9C222.4 74.3 221.8 74.6 221.2 75.0C220.5 75.3 219.8 75.7 219.1 76.0C218.5 76.3 217.8 76.7 217.1 77.0C216.5 77.3 215.8 77.6 215.2 78.0C214.5 78.3 213.9 78.6 213.2 78.9C212.6 79.2 211.9 79.5 211.3 79.7C210.6 80.0 210.0 80.3 209.4 80.5C208.8 80.8 208.1 81.0 207.5 81.2C206.9 81.4 206.3 81.6 205.7 81.8C205.1 82.0 204.5 82.2 204.0 82.4C203.4 82.5 202.8 82.7 202.3 82.8C201.7 82.9 201.2 83.0 200.6 83.1C200.1 83.2 199.5 83.3 199.0 83.4C198.5 83.4 198.0 83.5 197.5 83.5C197.0 83.5 196.5 83.5 196.0 83.5C195.6 83.5 195.1 83.5 194.7 83.4C194.2 83.4 193.8 83.3 193.4 83.3C192.9 83.2 192.5 83.1 192.1 83.0C191.7 82.8 191.4 82.7 191.0 82.6C190.6 82.4 190.3 82.2 189.9 82.1C189.6 81.9 189.3 81.7 189.0 81.5C188.7 81.3 188.4 81.0 188.1 80.8C187.8 80.6 187.6 80.3 187.3 80.1C187.1 79.8 186.8 79.5 186.6 79.2C186.4 78.9 186.2 78.7 186.0 78.3C185.9 78.0 185.7 77.7 185.5 77.4C185.4 77.1 185.3 76.8 185.1 76.4C185.0 76.1 184.9 75.7 184.8 75.4C184.8 75.0 184.7 74.7 184.7 74.3C184.6 74.0 184.6 73.6 184.6 73.3C184.5 72.9 184.5 72.6 184.6 72.2C184.6 71.8 184.6 71.5 184.7 71.1C184.7 70.8 184.8 70.4 184.9 70.1C185.0 69.7 185.1 69.4 185.2 69.1C185.3 68.7 185.5 68.4 185.6 68.1C185.8 67.8 185.9 67.5 186.1 67.2C186.3 66.9 186.5 66.6 186.7 66.3C187.0 66.0 187.2 65.7 187.4 65.5C187.7 65.2 188.0 65.0 188.2 64.7C188.5 64.5 188.8 64.3 189.1 64.1C189.4 63.9 189.8 63.7 190.1 63.5C190.5 63.3 190.8 63.2 191.2 63.0C191.6 62.9 191.9 62.8 192.3 62.6C192.7 62.5 193.2 62.4 193.6 62.4C194.0 62.3 194.4 62.2 194.9 62.2C195.3 62.2 195.8 62.1 196.3 62.1C196.8 62.1 197.3 62.1 197.8 62.2C198.3 62.2 198.8 62.2 199.3 62.3C199.8 62.4 200.3 62.5 200.9 62.6C201.4 62.7 202.0 62.8 202.5 62.9C203.1 63.1 203.7 63.2 204.3 63.4C204.8 63.5 205.4 63.7 206.0 63.9C206.6 64.1 207.2 64.3 207.8 64.6C208.5 64.8 209.1 65.0 209.7 65.3C210.3 65.5 211.0 65.8 211.6 66.1C212.2 66.3 212.9 66.6 213.5 66.9C214.2 67.2 214.8 67.5 215.5 67.9C216.2 68.2 216.8 68.5 217.5 68.8C218.1 69.2 218.8 69.5 219.5 69.8C220.2 70.2 220.9 70.5 221.5 70.9C222.2 71.2 222.8 71.6 223.5 71.9C224.3 72.3 225.3 72.5 225.2 72.8\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M225.2 122.0C225.2 88.5 225.2 55.0 225.2 21.4\"/><path fill=\"#475569\" d=\"M225.2 15.0C224.2 17.2 223.1 19.3 222.0 21.4C224.2 21.4 226.3 21.4 228.4 21.4C227.4 19.3 226.3 17.2 225.2 15.0\"/><path fill=\"#0f172a\" d=\"M231.8 19.3C232.4 18.6 232.8 18.3 233.2 17.9C233.2 17.9 234.0 17.3 234.4 16.8C235.5 15.7 235.8 15.2 235.8 15.1C235.8 15.0 235.7 15.0 235.7 15.0C235.6 15.0 235.5 15.0 235.5 15.1C235.1 15.7 234.9 15.9 234.6 15.9C234.3 15.9 234.2 15.7 234.0 15.5C233.7 15.2 233.5 15.0 233.1 15.0C232.2 15.0 231.7 16.1 231.7 16.4C231.7 16.4 231.7 16.5 231.8 16.5C231.9 16.5 232.0 16.4 232.0 16.4C232.2 15.8 232.9 15.8 233.0 15.8C233.3 15.8 233.5 15.9 233.8 16.0C234.3 16.1 234.4 16.1 234.7 16.1C234.3 16.7 233.3 17.5 233.0 17.7C232.7 18.1 232.3 18.4 231.9 18.7C231.1 19.5 230.7 20.2 230.7 20.3C230.7 20.4 230.8 20.4 230.9 20.4C231.0 20.4 231.0 20.4 231.0 20.3C231.3 19.8 231.7 19.5 232.1 19.5C232.3 19.5 232.5 19.6 232.8 20.0C233.0 20.2 233.2 20.4 233.5 20.4C234.7 20.4 235.4 18.9 235.4 18.6C235.4 18.5 235.4 18.5 235.3 18.5C235.2 18.5 235.1 18.5 235.1 18.6C234.8 19.4 234.1 19.6 233.7 19.6C233.4 19.6 233.2 19.5 233.0 19.5C232.5 19.3 232.4 19.3 232.1 19.3C232.1 19.3 231.9 19.3 231.8 19.3\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M176.1 72.8C209.6 72.8 243.1 72.8 276.6 72.8\"/><path fill=\"#475569\" d=\"M283.0 72.8C280.9 71.8 278.7 70.7 276.6 69.6C276.6 71.8 276.6 73.9 276.6 76.0C278.7 75.0 280.9 73.9 283.0 72.8\"/><path fill=\"#0f172a\" d=\"M281.0 81.4C281.1 81.1 281.4 80.0 282.2 80.0C282.3 80.0 282.6 80.0 282.8 80.2C282.5 80.2 282.2 80.5 282.2 80.8C282.2 81.0 282.4 81.2 282.7 81.2C283.0 81.2 283.3 81.0 283.3 80.5C283.3 79.9 282.6 79.7 282.2 79.7C281.5 79.7 281.1 80.4 281.0 80.7C280.7 79.9 280.0 79.7 279.7 79.7C278.4 79.7 277.7 81.3 277.7 81.6C277.7 81.7 277.9 81.7 277.9 81.7C278.0 81.7 278.0 81.7 278.0 81.6C278.4 80.3 279.2 80.0 279.6 80.0C279.9 80.0 280.3 80.1 280.3 80.8C280.3 81.2 280.1 82.0 279.6 83.7C279.5 84.4 279.0 84.9 278.5 84.9C278.4 84.9 278.2 84.9 277.9 84.8C278.2 84.7 278.5 84.4 278.5 84.1C278.5 83.8 278.2 83.7 278.0 83.7C277.7 83.7 277.4 84.0 277.4 84.4C277.4 84.9 278.0 85.2 278.5 85.2C279.3 85.2 279.7 84.3 279.8 84.3C279.9 84.7 280.3 85.2 281.1 85.2C282.3 85.2 283.0 83.6 283.0 83.3C283.0 83.2 282.9 83.2 282.8 83.2C282.7 83.2 282.7 83.3 282.7 83.3C282.3 84.6 281.5 84.9 281.1 84.9C280.6 84.9 280.4 84.5 280.4 84.1C280.4 83.9 280.5 83.6 280.6 83.1C280.8 82.5 280.9 82.0 281.0 81.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M190.5 107.6C214.2 83.9 237.9 60.2 261.6 36.5\"/><path fill=\"#475569\" d=\"M266.1 32.0C263.8 32.7 261.6 33.5 259.3 34.2C260.8 35.7 262.3 37.3 263.8 38.8C264.6 36.5 265.3 34.2 266.1 32.0\"/><path fill=\"#0f172a\" d=\"M276.3 33.1C276.4 32.9 276.4 32.9 276.4 32.8C276.4 32.6 276.2 32.5 276.0 32.5C275.9 32.5 275.7 32.6 275.6 32.7C275.6 32.8 275.5 33.2 275.4 33.4C275.3 33.7 275.3 34.0 275.2 34.3C275.0 35.1 274.8 35.8 274.6 36.5C274.6 36.7 274.1 37.5 273.3 37.5C272.7 37.5 272.5 37.0 272.5 36.6C272.5 36.0 272.7 35.3 273.2 34.2C273.3 33.7 273.4 33.6 273.4 33.3C273.4 32.8 273.0 32.4 272.4 32.4C271.3 32.4 270.8 34.1 270.8 34.2C270.8 34.3 270.9 34.3 271.0 34.3C271.1 34.3 271.1 34.3 271.2 34.1C271.5 33.0 272.0 32.6 272.4 32.6C272.5 32.6 272.7 32.6 272.7 33.0C272.7 33.3 272.6 33.6 272.5 33.8C272.0 35.1 271.8 35.8 271.8 36.4C271.8 37.4 272.5 37.8 273.2 37.8C273.7 37.8 274.1 37.6 274.5 37.3C274.3 37.9 274.2 38.5 273.7 39.1C273.4 39.5 272.9 39.9 272.4 39.9C272.2 39.9 271.6 39.8 271.4 39.4C271.6 39.4 271.8 39.4 272.0 39.2C272.1 39.1 272.2 38.9 272.2 38.7C272.2 38.3 271.9 38.3 271.8 38.3C271.5 38.3 271.1 38.5 271.1 39.1C271.1 39.7 271.6 40.1 272.4 40.1C273.6 40.1 274.8 39.0 275.2 37.7C275.5 36.1 275.9 34.6 276.3 33.1\"/><path fill=\"#0f172a\" d=\"M221.0 151.9C221.0 151.8 221.0 151.8 220.7 151.6C219.0 149.8 218.6 147.2 218.6 145.1C218.6 142.7 219.1 140.3 220.8 138.5C221.0 138.4 221.0 138.3 221.0 138.3C221.0 138.2 220.9 138.2 220.8 138.2C220.7 138.2 219.4 139.1 218.6 140.9C217.9 142.4 217.7 143.9 217.7 145.1C217.7 146.2 217.9 147.8 218.7 149.4C219.5 151.1 220.7 152.0 220.8 152.0C220.9 152.0 221.0 152.0 221.0 151.9\"/><path fill=\"#0f172a\" d=\"M223.5 147.5C224.0 147.0 224.5 146.5 225.0 146.1C227.2 144.1 228.0 143.4 228.0 142.0C228.0 140.4 226.7 139.3 225.1 139.3C223.5 139.3 222.5 140.6 222.5 141.8C222.5 142.6 223.2 142.6 223.2 142.6C223.4 142.6 223.9 142.4 223.9 141.9C223.9 141.5 223.7 141.1 223.2 141.1C223.1 141.1 223.0 141.1 223.0 141.2C223.3 140.3 224.1 139.7 224.9 139.7C226.1 139.7 226.7 140.9 226.7 142.0C226.7 143.1 226.0 144.2 225.3 145.1C224.4 146.1 223.5 147.0 222.6 148.0C222.5 148.2 222.5 148.2 222.5 148.5C224.2 148.5 225.9 148.5 227.6 148.5C227.7 147.7 227.9 146.9 228.0 146.1C227.9 146.1 227.8 146.1 227.6 146.1C227.6 146.6 227.5 147.2 227.3 147.4C227.2 147.5 226.3 147.5 226.0 147.5C225.2 147.5 224.4 147.5 223.5 147.5\"/><path fill=\"#0f172a\" d=\"M232.7 145.1C232.7 144.0 232.6 142.3 231.8 140.8C231.0 139.1 229.8 138.2 229.6 138.2C229.5 138.2 229.5 138.2 229.5 138.3C229.5 138.3 229.5 138.4 229.8 138.6C231.1 140.0 231.9 142.2 231.9 145.1C231.9 147.5 231.4 149.9 229.7 151.6C229.5 151.8 229.5 151.8 229.5 151.9C229.5 152.0 229.5 152.0 229.6 152.0C229.8 152.0 231.0 151.1 231.8 149.3C232.5 147.8 232.7 146.2 232.7 145.1\"/><path fill=\"#d1fae5\" fill-opacity=\"0.84\" stroke=\"#047857\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M385.8 72.8C385.5 72.8 385.1 71.6 384.7 70.8C384.4 70.0 384.0 69.4 383.7 68.8C383.3 68.1 383.0 67.4 382.6 66.8C382.3 66.1 382.0 65.4 381.6 64.7C381.3 64.1 381.0 63.4 380.7 62.8C380.3 62.1 380.0 61.5 379.7 60.8C379.5 60.2 379.2 59.5 378.9 58.9C378.6 58.2 378.4 57.6 378.1 57.0C377.9 56.4 377.6 55.7 377.4 55.1C377.2 54.5 377.0 53.9 376.8 53.3C376.6 52.7 376.4 52.1 376.3 51.6C376.1 51.0 375.9 50.4 375.8 49.9C375.7 49.3 375.6 48.8 375.5 48.2C375.4 47.7 375.3 47.1 375.2 46.6C375.2 46.1 375.1 45.6 375.1 45.1C375.1 44.6 375.1 44.1 375.1 43.7C375.1 43.2 375.1 42.7 375.2 42.3C375.2 41.8 375.3 41.4 375.4 41.0C375.4 40.5 375.5 40.1 375.7 39.7C375.8 39.3 375.9 39.0 376.1 38.6C376.2 38.2 376.4 37.9 376.6 37.5C376.7 37.2 376.9 36.9 377.1 36.6C377.3 36.3 377.6 36.0 377.8 35.7C378.0 35.4 378.3 35.2 378.6 34.9C378.8 34.7 379.1 34.4 379.4 34.2C379.7 34.0 380.0 33.8 380.3 33.6C380.6 33.5 380.9 33.3 381.2 33.1C381.5 33.0 381.9 32.9 382.2 32.7C382.5 32.6 382.9 32.5 383.2 32.5C383.6 32.4 383.9 32.3 384.3 32.3C384.6 32.2 385.0 32.2 385.3 32.2C385.7 32.1 386.1 32.2 386.4 32.2C386.8 32.2 387.1 32.2 387.5 32.3C387.8 32.3 388.2 32.4 388.5 32.5C388.9 32.6 389.2 32.7 389.5 32.8C389.9 32.9 390.2 33.1 390.5 33.2C390.8 33.4 391.2 33.5 391.5 33.7C391.8 33.9 392.1 34.1 392.3 34.3C392.6 34.6 392.9 34.8 393.2 35.0C393.4 35.3 393.7 35.6 393.9 35.8C394.1 36.1 394.3 36.4 394.5 36.7C394.8 37.0 394.9 37.4 395.1 37.7C395.3 38.1 395.5 38.4 395.6 38.8C395.7 39.2 395.9 39.5 396.0 39.9C396.1 40.3 396.2 40.8 396.3 41.2C396.3 41.6 396.4 42.0 396.4 42.5C396.5 42.9 396.5 43.4 396.5 43.9C396.5 44.4 396.5 44.9 396.5 45.4C396.4 45.9 396.4 46.4 396.3 46.9C396.2 47.4 396.2 47.9 396.1 48.5C396.0 49.0 395.8 49.6 395.7 50.1C395.6 50.7 395.4 51.3 395.2 51.9C395.1 52.4 394.9 53.0 394.7 53.6C394.5 54.2 394.3 54.8 394.1 55.4C393.8 56.1 393.6 56.7 393.3 57.3C393.1 57.9 392.8 58.6 392.5 59.2C392.3 59.8 392.0 60.5 391.7 61.1C391.4 61.8 391.1 62.4 390.8 63.1C390.4 63.8 390.1 64.4 389.8 65.1C389.5 65.7 389.1 66.4 388.8 67.1C388.4 67.8 388.1 68.5 387.7 69.1C387.4 69.8 387.0 70.4 386.7 71.1C386.4 71.9 386.1 72.9 385.8 72.8\"/><path fill=\"#fee2e2\" fill-opacity=\"0.84\" stroke=\"#dc2626\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M385.8 72.8C386.1 72.9 386.5 74.0 386.9 74.9C387.2 75.7 387.6 76.3 387.9 76.9C388.3 77.5 388.6 78.2 389.0 78.9C389.3 79.6 389.6 80.2 390.0 80.9C390.3 81.6 390.6 82.2 390.9 82.9C391.2 83.6 391.5 84.2 391.8 84.9C392.1 85.5 392.4 86.1 392.7 86.8C393.0 87.4 393.2 88.0 393.5 88.7C393.7 89.3 394.0 89.9 394.2 90.5C394.4 91.1 394.6 91.7 394.8 92.3C395.0 92.9 395.2 93.5 395.3 94.1C395.5 94.7 395.6 95.2 395.8 95.8C395.9 96.4 396.0 96.9 396.1 97.4C396.2 98.0 396.3 98.5 396.3 99.0C396.4 99.6 396.4 100.1 396.5 100.6C396.5 101.1 396.5 101.5 396.5 102.0C396.5 102.5 396.5 102.9 396.4 103.4C396.4 103.8 396.3 104.3 396.2 104.7C396.1 105.1 396.0 105.5 395.9 105.9C395.8 106.3 395.7 106.7 395.5 107.1C395.4 107.4 395.2 107.8 395.0 108.1C394.9 108.4 394.7 108.8 394.4 109.1C394.2 109.4 394.0 109.7 393.8 110.0C393.5 110.2 393.3 110.5 393.0 110.7C392.8 111.0 392.5 111.2 392.2 111.4C391.9 111.6 391.6 111.8 391.3 112.0C391.0 112.2 390.7 112.4 390.4 112.5C390.0 112.7 389.7 112.8 389.4 112.9C389.0 113.0 388.7 113.1 388.4 113.2C388.0 113.3 387.7 113.4 387.3 113.4C386.9 113.5 386.6 113.5 386.2 113.5C385.9 113.5 385.5 113.5 385.2 113.5C384.8 113.5 384.5 113.4 384.1 113.4C383.7 113.3 383.4 113.3 383.1 113.2C382.7 113.1 382.4 113.0 382.0 112.9C381.7 112.7 381.4 112.6 381.1 112.4C380.7 112.3 380.4 112.1 380.1 111.9C379.8 111.7 379.5 111.5 379.2 111.3C379.0 111.1 378.7 110.9 378.4 110.6C378.2 110.4 377.9 110.1 377.7 109.8C377.5 109.5 377.2 109.2 377.0 108.9C376.8 108.6 376.6 108.3 376.5 107.9C376.3 107.6 376.1 107.2 376.0 106.9C375.8 106.5 375.7 106.1 375.6 105.7C375.5 105.3 375.4 104.9 375.3 104.5C375.3 104.1 375.2 103.6 375.2 103.2C375.1 102.7 375.1 102.2 375.1 101.8C375.1 101.3 375.1 100.8 375.1 100.3C375.2 99.8 375.2 99.3 375.3 98.8C375.3 98.2 375.4 97.7 375.5 97.2C375.6 96.6 375.7 96.1 375.9 95.5C376.0 95.0 376.2 94.4 376.3 93.8C376.5 93.2 376.7 92.6 376.9 92.0C377.1 91.4 377.3 90.8 377.5 90.2C377.7 89.6 378.0 89.0 378.2 88.4C378.5 87.7 378.8 87.1 379.0 86.5C379.3 85.8 379.6 85.2 379.9 84.5C380.2 83.9 380.5 83.2 380.8 82.6C381.1 81.9 381.5 81.2 381.8 80.6C382.1 79.9 382.5 79.2 382.8 78.6C383.1 77.9 383.5 77.2 383.8 76.5C384.2 75.9 384.6 75.3 384.9 74.5C385.2 73.7 385.5 72.8 385.8 72.8\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M385.8 122.0C385.8 88.5 385.8 55.0 385.8 21.4\"/><path fill=\"#475569\" d=\"M385.8 15.0C384.7 17.2 383.6 19.3 382.6 21.4C384.7 21.4 386.9 21.4 389.0 21.4C387.9 19.3 386.9 17.2 385.8 15.0\"/><path fill=\"#0f172a\" d=\"M392.4 19.3C393.0 18.6 393.4 18.3 393.8 17.9C393.8 17.9 394.5 17.3 395.0 16.8C396.1 15.7 396.4 15.2 396.4 15.1C396.4 15.0 396.3 15.0 396.2 15.0C396.1 15.0 396.1 15.0 396.0 15.1C395.7 15.7 395.4 15.9 395.2 15.9C394.9 15.9 394.7 15.7 394.5 15.5C394.3 15.2 394.1 15.0 393.7 15.0C392.8 15.0 392.3 16.1 392.3 16.4C392.3 16.4 392.3 16.5 392.4 16.5C392.5 16.5 392.5 16.4 392.6 16.4C392.8 15.8 393.5 15.8 393.6 15.8C393.8 15.8 394.1 15.9 394.3 16.0C394.8 16.1 394.9 16.1 395.3 16.1C394.8 16.7 393.8 17.5 393.6 17.7C393.2 18.1 392.9 18.4 392.5 18.7C391.7 19.5 391.3 20.2 391.3 20.3C391.3 20.4 391.4 20.4 391.4 20.4C391.5 20.4 391.5 20.4 391.6 20.3C391.9 19.8 392.2 19.5 392.6 19.5C392.9 19.5 393.0 19.6 393.3 20.0C393.5 20.2 393.7 20.4 394.1 20.4C395.3 20.4 396.0 18.9 396.0 18.6C396.0 18.5 395.9 18.5 395.8 18.5C395.7 18.5 395.7 18.5 395.7 18.6C395.4 19.4 394.6 19.6 394.2 19.6C394.0 19.6 393.8 19.5 393.5 19.5C393.1 19.3 392.9 19.3 392.7 19.3C392.7 19.3 392.5 19.3 392.4 19.3\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M336.7 72.8C370.2 72.8 403.7 72.8 437.2 72.8\"/><path fill=\"#475569\" d=\"M443.6 72.8C441.5 71.8 439.3 70.7 437.2 69.6C437.2 71.8 437.2 73.9 437.2 76.0C439.3 75.0 441.5 73.9 443.6 72.8\"/><path fill=\"#0f172a\" d=\"M441.6 81.4C441.7 81.1 441.9 80.0 442.8 80.0C442.8 80.0 443.1 80.0 443.4 80.2C443.0 80.2 442.8 80.5 442.8 80.8C442.8 81.0 442.9 81.2 443.3 81.2C443.5 81.2 443.9 81.0 443.9 80.5C443.9 79.9 443.2 79.7 442.8 79.7C442.1 79.7 441.7 80.4 441.5 80.7C441.2 79.9 440.6 79.7 440.2 79.7C439.0 79.7 438.3 81.3 438.3 81.6C438.3 81.7 438.4 81.7 438.4 81.7C438.5 81.7 438.6 81.7 438.6 81.6C439.0 80.3 439.8 80.0 440.2 80.0C440.4 80.0 440.9 80.1 440.9 80.8C440.9 81.2 440.7 82.0 440.2 83.7C440.0 84.4 439.6 84.9 439.1 84.9C439.0 84.9 438.7 84.9 438.5 84.8C438.8 84.7 439.0 84.4 439.0 84.1C439.0 83.8 438.8 83.7 438.6 83.7C438.2 83.7 437.9 84.0 437.9 84.4C437.9 84.9 438.5 85.2 439.1 85.2C439.8 85.2 440.3 84.3 440.3 84.3C440.5 84.7 440.9 85.2 441.6 85.2C442.8 85.2 443.5 83.6 443.5 83.3C443.5 83.2 443.4 83.2 443.4 83.2C443.3 83.2 443.3 83.3 443.2 83.3C442.8 84.6 442.0 84.9 441.6 84.9C441.2 84.9 441.0 84.5 441.0 84.1C441.0 83.9 441.0 83.6 441.2 83.1C441.3 82.5 441.5 82.0 441.6 81.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M351.0 107.6C374.7 83.9 398.4 60.2 422.1 36.5\"/><path fill=\"#475569\" d=\"M426.7 32.0C424.4 32.7 422.1 33.5 419.9 34.2C421.4 35.7 422.9 37.3 424.4 38.8C425.1 36.5 425.9 34.2 426.7 32.0\"/><path fill=\"#0f172a\" d=\"M436.9 33.1C436.9 32.9 436.9 32.9 436.9 32.8C436.9 32.6 436.8 32.5 436.6 32.5C436.5 32.5 436.3 32.6 436.2 32.7C436.1 32.8 436.0 33.2 436.0 33.4C435.9 33.7 435.8 34.0 435.7 34.3C435.6 35.1 435.4 35.8 435.2 36.5C435.2 36.7 434.6 37.5 433.8 37.5C433.2 37.5 433.1 37.0 433.1 36.6C433.1 36.0 433.3 35.3 433.7 34.2C433.9 33.7 434.0 33.6 434.0 33.3C434.0 32.8 433.6 32.4 433.0 32.4C431.8 32.4 431.4 34.1 431.4 34.2C431.4 34.3 431.5 34.3 431.5 34.3C431.7 34.3 431.7 34.3 431.7 34.1C432.1 33.0 432.5 32.6 432.9 32.6C433.0 32.6 433.2 32.6 433.2 33.0C433.2 33.3 433.1 33.6 433.0 33.8C432.6 35.1 432.3 35.8 432.3 36.4C432.3 37.4 433.1 37.8 433.8 37.8C434.3 37.8 434.7 37.6 435.0 37.3C434.9 37.9 434.7 38.5 434.2 39.1C433.9 39.5 433.5 39.9 432.9 39.9C432.7 39.9 432.2 39.8 432.0 39.4C432.2 39.4 432.4 39.4 432.5 39.2C432.6 39.1 432.8 38.9 432.8 38.7C432.8 38.3 432.4 38.3 432.3 38.3C432.0 38.3 431.6 38.5 431.6 39.1C431.6 39.7 432.2 40.1 432.9 40.1C434.1 40.1 435.4 39.0 435.7 37.7C436.1 36.1 436.5 34.6 436.9 33.1\"/><path fill=\"#0f172a\" d=\"M381.5 151.9C381.5 151.8 381.5 151.8 381.3 151.6C379.6 149.8 379.1 147.2 379.1 145.1C379.1 142.7 379.6 140.3 381.3 138.5C381.5 138.4 381.5 138.3 381.5 138.3C381.5 138.2 381.5 138.2 381.4 138.2C381.3 138.2 380.0 139.1 379.2 140.9C378.5 142.4 378.3 143.9 378.3 145.1C378.3 146.2 378.5 147.8 379.2 149.4C380.1 151.1 381.3 152.0 381.4 152.0C381.5 152.0 381.5 152.0 381.5 151.9\"/><path fill=\"#0f172a\" d=\"M386.4 143.7C387.5 143.3 388.3 142.3 388.3 141.2C388.3 140.1 387.1 139.3 385.7 139.3C384.3 139.3 383.3 140.1 383.3 141.2C383.3 141.7 383.6 141.9 384.0 141.9C384.4 141.9 384.7 141.6 384.7 141.2C384.7 140.5 384.0 140.5 383.8 140.5C384.3 139.8 385.2 139.7 385.7 139.7C386.3 139.7 387.0 140.0 387.0 141.2C387.0 141.4 387.0 142.2 386.6 142.8C386.2 143.5 385.7 143.5 385.4 143.5C385.3 143.5 385.0 143.6 384.9 143.6C384.7 143.6 384.6 143.6 384.6 143.7C384.6 143.9 384.7 143.9 385.0 143.9C385.2 143.9 385.4 143.9 385.6 143.9C386.7 143.9 387.2 144.8 387.2 146.2C387.2 148.1 386.3 148.5 385.7 148.5C385.1 148.5 384.0 148.2 383.6 147.4C384.0 147.5 384.5 147.2 384.5 146.6C384.5 146.1 384.1 145.9 383.7 145.9C383.4 145.9 382.9 146.1 382.9 146.7C382.9 147.9 384.2 148.9 385.7 148.9C387.4 148.9 388.7 147.6 388.7 146.2C388.7 145.0 387.8 144.0 386.4 143.7\"/><path fill=\"#0f172a\" d=\"M393.3 145.1C393.3 144.0 393.1 142.3 392.4 140.8C391.5 139.1 390.3 138.2 390.2 138.2C390.1 138.2 390.1 138.2 390.1 138.3C390.1 138.3 390.1 138.4 390.3 138.6C391.7 140.0 392.5 142.2 392.5 145.1C392.5 147.5 392.0 149.9 390.2 151.6C390.1 151.8 390.1 151.8 390.1 151.9C390.1 152.0 390.1 152.0 390.2 152.0C390.3 152.0 391.6 151.1 392.4 149.3C393.1 147.8 393.3 146.2 393.3 145.1\"/><path fill=\"#d1fae5\" fill-opacity=\"0.84\" stroke=\"#047857\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M546.4 72.8C546.2 72.6 546.7 71.5 547.0 70.7C547.4 69.9 547.5 69.3 547.7 68.6C547.9 67.9 548.2 67.2 548.4 66.5C548.7 65.8 548.9 65.1 549.1 64.5C549.4 63.8 549.6 63.1 549.8 62.5C550.1 61.8 550.3 61.1 550.6 60.5C550.8 59.8 551.1 59.2 551.3 58.6C551.6 58.0 551.8 57.4 552.1 56.8C552.4 56.2 552.6 55.6 552.9 55.0C553.2 54.4 553.4 53.9 553.7 53.4C554.0 52.8 554.3 52.3 554.6 51.8C554.9 51.3 555.2 50.8 555.5 50.3C555.8 49.8 556.1 49.4 556.4 49.0C556.7 48.5 557.0 48.1 557.3 47.7C557.6 47.3 557.9 46.9 558.3 46.6C558.6 46.2 558.9 45.9 559.3 45.6C559.6 45.2 559.9 44.9 560.3 44.7C560.6 44.4 560.9 44.1 561.3 43.9C561.6 43.7 562.0 43.4 562.3 43.2C562.7 43.1 563.0 42.9 563.4 42.7C563.7 42.6 564.1 42.4 564.4 42.3C564.8 42.2 565.1 42.1 565.5 42.1C565.9 42.0 566.2 41.9 566.6 41.9C566.9 41.9 567.3 41.9 567.6 41.9C567.9 41.9 568.3 41.9 568.6 41.9C569.0 42.0 569.3 42.1 569.6 42.1C570.0 42.2 570.3 42.3 570.6 42.4C570.9 42.5 571.2 42.7 571.5 42.8C571.8 43.0 572.1 43.1 572.4 43.3C572.7 43.5 573.0 43.7 573.3 43.9C573.5 44.1 573.8 44.3 574.1 44.5C574.3 44.8 574.5 45.0 574.8 45.3C575.0 45.5 575.2 45.8 575.4 46.0C575.6 46.3 575.8 46.6 576.0 46.9C576.1 47.2 576.3 47.5 576.4 47.8C576.6 48.1 576.7 48.4 576.8 48.7C576.9 49.1 577.0 49.4 577.1 49.7C577.2 50.1 577.2 50.4 577.3 50.7C577.3 51.1 577.3 51.4 577.3 51.8C577.3 52.1 577.3 52.5 577.3 52.8C577.2 53.2 577.2 53.5 577.1 53.9C577.0 54.2 576.9 54.6 576.8 54.9C576.7 55.3 576.5 55.6 576.4 56.0C576.2 56.3 576.0 56.7 575.8 57.0C575.6 57.4 575.4 57.7 575.2 58.1C574.9 58.4 574.7 58.8 574.4 59.1C574.1 59.4 573.8 59.8 573.5 60.1C573.1 60.4 572.8 60.8 572.4 61.1C572.1 61.4 571.7 61.7 571.3 62.0C570.9 62.3 570.4 62.7 570.0 63.0C569.6 63.3 569.1 63.6 568.6 63.9C568.1 64.2 567.7 64.5 567.1 64.7C566.6 65.0 566.1 65.3 565.6 65.6C565.0 65.9 564.5 66.1 563.9 66.4C563.3 66.7 562.7 67.0 562.1 67.2C561.5 67.5 560.9 67.7 560.3 68.0C559.6 68.2 559.0 68.5 558.4 68.7C557.7 69.0 557.1 69.2 556.4 69.5C555.7 69.7 555.1 70.0 554.4 70.2C553.7 70.4 553.0 70.6 552.3 70.9C551.6 71.1 550.9 71.4 550.2 71.6C549.5 71.8 548.9 71.9 548.1 72.3C547.4 72.6 546.5 73.1 546.4 72.8\"/><path fill=\"#fee2e2\" fill-opacity=\"0.84\" stroke=\"#dc2626\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M546.4 72.8C546.5 73.1 546.0 74.1 545.7 74.9C545.3 75.8 545.2 76.4 545.0 77.1C544.8 77.7 544.5 78.4 544.3 79.1C544.1 79.8 543.8 80.5 543.6 81.2C543.4 81.9 543.1 82.5 542.9 83.2C542.6 83.9 542.4 84.5 542.1 85.2C541.9 85.8 541.6 86.4 541.4 87.1C541.1 87.7 540.9 88.3 540.6 88.9C540.3 89.5 540.1 90.1 539.8 90.6C539.5 91.2 539.3 91.8 539.0 92.3C538.7 92.8 538.4 93.4 538.1 93.9C537.8 94.4 537.5 94.9 537.2 95.3C536.9 95.8 536.6 96.3 536.3 96.7C536.0 97.1 535.7 97.6 535.4 98.0C535.1 98.4 534.8 98.7 534.4 99.1C534.1 99.4 533.8 99.8 533.5 100.1C533.1 100.4 532.8 100.7 532.4 101.0C532.1 101.3 531.8 101.5 531.4 101.8C531.1 102.0 530.7 102.2 530.4 102.4C530.0 102.6 529.7 102.8 529.3 102.9C529.0 103.1 528.6 103.2 528.3 103.3C527.9 103.4 527.6 103.5 527.2 103.6C526.9 103.7 526.5 103.7 526.2 103.8C525.8 103.8 525.5 103.8 525.1 103.8C524.8 103.8 524.4 103.8 524.1 103.7C523.7 103.7 523.4 103.6 523.1 103.5C522.7 103.4 522.4 103.3 522.1 103.2C521.8 103.1 521.5 103.0 521.2 102.8C520.9 102.7 520.6 102.5 520.3 102.4C520.0 102.2 519.7 102.0 519.4 101.8C519.2 101.6 518.9 101.4 518.7 101.1C518.4 100.9 518.2 100.7 517.9 100.4C517.7 100.2 517.5 99.9 517.3 99.6C517.1 99.3 516.9 99.1 516.7 98.8C516.6 98.5 516.4 98.2 516.3 97.9C516.1 97.6 516.0 97.2 515.9 96.9C515.8 96.6 515.7 96.3 515.6 95.9C515.5 95.6 515.5 95.3 515.5 94.9C515.4 94.6 515.4 94.2 515.4 93.9C515.4 93.6 515.4 93.2 515.4 92.9C515.5 92.5 515.5 92.1 515.6 91.8C515.7 91.4 515.8 91.1 515.9 90.7C516.0 90.4 516.2 90.0 516.3 89.7C516.5 89.3 516.7 89.0 516.9 88.6C517.1 88.3 517.3 87.9 517.5 87.6C517.8 87.2 518.0 86.9 518.3 86.6C518.6 86.2 518.9 85.9 519.2 85.6C519.6 85.2 519.9 84.9 520.3 84.6C520.6 84.3 521.0 83.9 521.4 83.6C521.8 83.3 522.3 83.0 522.7 82.7C523.1 82.4 523.6 82.1 524.1 81.8C524.6 81.5 525.1 81.2 525.6 80.9C526.1 80.6 526.6 80.3 527.1 80.1C527.7 79.8 528.3 79.5 528.8 79.2C529.4 79.0 530.0 78.7 530.6 78.4C531.2 78.2 531.8 77.9 532.4 77.7C533.1 77.4 533.7 77.2 534.3 76.9C535.0 76.7 535.6 76.4 536.3 76.2C537.0 75.9 537.7 75.7 538.3 75.5C539.0 75.2 539.7 75.0 540.4 74.8C541.1 74.5 541.8 74.3 542.5 74.1C543.2 73.9 543.8 73.7 544.6 73.4C545.3 73.1 546.2 72.6 546.4 72.8\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M546.4 122.0C546.4 88.5 546.4 55.0 546.4 21.4\"/><path fill=\"#475569\" d=\"M546.4 15.0C545.3 17.2 544.2 19.3 543.1 21.4C545.3 21.4 547.4 21.4 549.6 21.4C548.5 19.3 547.4 17.2 546.4 15.0\"/><path fill=\"#0f172a\" d=\"M552.9 19.3C553.6 18.6 553.9 18.3 554.3 17.9C554.3 17.9 555.1 17.3 555.5 16.8C556.7 15.7 556.9 15.2 556.9 15.1C556.9 15.0 556.8 15.0 556.8 15.0C556.7 15.0 556.7 15.0 556.6 15.1C556.3 15.7 556.0 15.9 555.7 15.9C555.4 15.9 555.3 15.7 555.1 15.5C554.9 15.2 554.7 15.0 554.3 15.0C553.4 15.0 552.8 16.1 552.8 16.4C552.8 16.4 552.9 16.5 553.0 16.5C553.1 16.5 553.1 16.4 553.1 16.4C553.3 15.8 554.0 15.8 554.1 15.8C554.4 15.8 554.6 15.9 554.9 16.0C555.4 16.1 555.5 16.1 555.8 16.1C555.4 16.7 554.4 17.5 554.2 17.7C553.8 18.1 553.4 18.4 553.1 18.7C552.3 19.5 551.8 20.2 551.8 20.3C551.8 20.4 552.0 20.4 552.0 20.4C552.1 20.4 552.1 20.4 552.2 20.3C552.4 19.8 552.8 19.5 553.2 19.5C553.5 19.5 553.6 19.6 553.9 20.0C554.1 20.2 554.3 20.4 554.7 20.4C555.8 20.4 556.5 18.9 556.5 18.6C556.5 18.5 556.5 18.5 556.4 18.5C556.3 18.5 556.3 18.5 556.2 18.6C556.0 19.4 555.2 19.6 554.8 19.6C554.5 19.6 554.3 19.5 554.1 19.5C553.7 19.3 553.5 19.3 553.2 19.3C553.2 19.3 553.0 19.3 552.9 19.3\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M497.2 72.8C530.7 72.8 564.2 72.8 597.7 72.8\"/><path fill=\"#475569\" d=\"M604.2 72.8C602.0 71.8 599.9 70.7 597.7 69.6C597.7 71.8 597.7 73.9 597.7 76.0C599.9 75.0 602.0 73.9 604.2 72.8\"/><path fill=\"#0f172a\" d=\"M602.2 81.4C602.2 81.1 602.5 80.0 603.3 80.0C603.4 80.0 603.7 80.0 603.9 80.2C603.6 80.2 603.4 80.5 603.4 80.8C603.4 81.0 603.5 81.2 603.8 81.2C604.1 81.2 604.5 81.0 604.5 80.5C604.5 79.9 603.8 79.7 603.4 79.7C602.7 79.7 602.2 80.4 602.1 80.7C601.8 79.9 601.1 79.7 600.8 79.7C599.5 79.7 598.9 81.3 598.9 81.6C598.9 81.7 599.0 81.7 599.0 81.7C599.1 81.7 599.1 81.7 599.2 81.6C599.6 80.3 600.4 80.0 600.8 80.0C601.0 80.0 601.4 80.1 601.4 80.8C601.4 81.2 601.2 82.0 600.8 83.7C600.6 84.4 600.2 84.9 599.6 84.9C599.6 84.9 599.3 84.9 599.0 84.8C599.3 84.7 599.6 84.4 599.6 84.1C599.6 83.8 599.3 83.7 599.2 83.7C598.8 83.7 598.5 84.0 598.5 84.4C598.5 84.9 599.1 85.2 599.6 85.2C600.4 85.2 600.8 84.3 600.9 84.3C601.0 84.7 601.5 85.2 602.2 85.2C603.4 85.2 604.1 83.6 604.1 83.3C604.1 83.2 604.0 83.2 604.0 83.2C603.8 83.2 603.8 83.3 603.8 83.3C603.4 84.6 602.6 84.9 602.2 84.9C601.7 84.9 601.5 84.5 601.5 84.1C601.5 83.9 601.6 83.6 601.7 83.1C601.9 82.5 602.0 82.0 602.2 81.4\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M511.6 107.6C535.3 83.9 559.0 60.2 582.7 36.5\"/><path fill=\"#475569\" d=\"M587.2 32.0C585.0 32.7 582.7 33.5 580.4 34.2C581.9 35.7 583.4 37.3 585.0 38.8C585.7 36.5 586.5 34.2 587.2 32.0\"/><path fill=\"#0f172a\" d=\"M597.4 33.1C597.5 32.9 597.5 32.9 597.5 32.8C597.5 32.6 597.3 32.5 597.1 32.5C597.0 32.5 596.8 32.6 596.7 32.7C596.7 32.8 596.6 33.2 596.5 33.4C596.5 33.7 596.4 34.0 596.3 34.3C596.1 35.1 595.9 35.8 595.8 36.5C595.7 36.7 595.2 37.5 594.4 37.5C593.8 37.5 593.7 37.0 593.7 36.6C593.7 36.0 593.9 35.3 594.3 34.2C594.5 33.7 594.5 33.6 594.5 33.3C594.5 32.8 594.1 32.4 593.5 32.4C592.4 32.4 592.0 34.1 592.0 34.2C592.0 34.3 592.1 34.3 592.1 34.3C592.2 34.3 592.2 34.3 592.3 34.1C592.6 33.0 593.1 32.6 593.5 32.6C593.6 32.6 593.8 32.6 593.8 33.0C593.8 33.3 593.7 33.6 593.6 33.8C593.1 35.1 592.9 35.8 592.9 36.4C592.9 37.4 593.7 37.8 594.4 37.8C594.8 37.8 595.2 37.6 595.6 37.3C595.4 37.9 595.3 38.5 594.8 39.1C594.5 39.5 594.0 39.9 593.5 39.9C593.3 39.9 592.8 39.8 592.6 39.4C592.8 39.4 592.9 39.4 593.1 39.2C593.2 39.1 593.3 38.9 593.3 38.7C593.3 38.3 593.0 38.3 592.9 38.3C592.6 38.3 592.2 38.5 592.2 39.1C592.2 39.7 592.7 40.1 593.5 40.1C594.7 40.1 595.9 39.0 596.3 37.7C596.7 36.1 597.1 34.6 597.4 33.1\"/><path fill=\"#0f172a\" d=\"M542.1 151.9C542.1 151.8 542.1 151.8 541.9 151.6C540.1 149.8 539.7 147.2 539.7 145.1C539.7 142.7 540.2 140.3 541.9 138.5C542.1 138.4 542.1 138.3 542.1 138.3C542.1 138.2 542.0 138.2 542.0 138.2C541.8 138.2 540.6 139.1 539.7 140.9C539.0 142.4 538.9 143.9 538.9 145.1C538.9 146.2 539.0 147.8 539.8 149.4C540.6 151.1 541.8 152.0 542.0 152.0C542.0 152.0 542.1 152.0 542.1 151.9\"/><path fill=\"#0f172a\" d=\"M547.0 146.3C547.0 146.7 547.0 147.1 547.0 147.5C547.0 148.0 546.9 148.1 545.9 148.1C545.8 148.1 545.7 148.1 545.6 148.1C545.6 148.3 545.6 148.4 545.6 148.5C546.2 148.5 546.9 148.5 547.5 148.5C548.1 148.5 548.8 148.5 549.4 148.5C549.4 148.4 549.4 148.3 549.4 148.1C549.3 148.1 549.2 148.1 549.1 148.1C548.1 148.1 548.0 148.0 548.0 147.5C548.0 147.1 548.0 146.7 548.0 146.3C548.5 146.3 549.0 146.3 549.4 146.3C549.4 146.1 549.4 146.0 549.4 145.8C549.0 145.8 548.5 145.8 548.0 145.8C548.0 143.7 548.0 141.6 548.0 139.5C548.0 139.2 548.0 139.2 547.8 139.2C547.7 139.2 547.6 139.2 547.5 139.3C546.1 141.5 544.7 143.7 543.3 145.8C543.3 146.0 543.3 146.1 543.3 146.3C544.5 146.3 545.7 146.3 547.0 146.3M547.1 145.8C545.9 145.8 544.8 145.8 543.7 145.8C544.8 144.1 545.9 142.4 547.1 140.7C547.1 142.4 547.1 144.1 547.1 145.8\"/><path fill=\"#0f172a\" d=\"M553.8 145.1C553.8 144.0 553.7 142.3 552.9 140.8C552.1 139.1 550.9 138.2 550.8 138.2C550.7 138.2 550.6 138.2 550.6 138.3C550.6 138.3 550.6 138.4 550.9 138.6C552.2 140.0 553.0 142.2 553.0 145.1C553.0 147.5 552.5 149.9 550.8 151.6C550.6 151.8 550.6 151.8 550.6 151.9C550.6 152.0 550.7 152.0 550.8 152.0C550.9 152.0 552.1 151.1 553.0 149.3C553.7 147.8 553.8 146.2 553.8 145.1\"/></svg></div>",
+        "Hạt nào mang điện tích âm trong nguyên tử?",
         [
-          "(3).",
-          "(1).",
-          "(2).",
-          "(4)."
+          "Hạt nhân.",
+          "Electron.",
+          "Neutron.",
+          "Proton."
         ],
         1,
-        "AO $s$ có dạng hình cầu đối xứng quanh tâm hạt nhân, tương ứng với hình (1)."
+        "Electron mang điện tích $-e$, proton mang điện tích dương và neutron trung hòa."
       ]
     ],
     "tf": [
       {
-        "stem": "Cấu hình electron của nguyên tử nguyên tố Chlorine ($\\text{Cl}$) là $1s^2 2s^2 2p^6 3s^2 3p^5$.",
+        "stem": "Sodium sulfide ($\\mathrm{Na_2S}$) là một hợp chất hóa học được sử dụng trong ngành công nghiệp giấy và bột giấy, xử lí nước, công nghiệp dệt may và các quy trình sản xuất hóa chất khác như sản xuất cao su; thuốc nhuộm lưu huỳnh và thu hồi dầu, … Sodium ($_{11}\\mathrm{Na}$) và Sulfur ($_{16}\\mathrm{S}$) thuộc chu kì 3 trong bảng tuần hoàn các nguyên tố hóa học.",
         "items": [
           [
-            "Nguyên tử Chlorine có 3 electron độc thân ở trạng thái cơ bản.",
-            false,
-            "Phân lớp $3p^5$ phân bố vào 3 orbital gồm 2 cặp ghép đôi và chỉ có 1 electron độc thân."
-          ],
-          [
-            "Khối lượng lớp vỏ của nguyên tử Chlorine bằng $17\\text{ amu}$.",
-            false,
-            "Khối lượng 1 electron chỉ khoảng $0{,}00055\\text{ amu}$, nên khối lượng lớp vỏ 17 electron rất nhỏ ($\\approx 0{,}00935\\text{ amu}$), không phải $17\\text{ amu}$."
-          ],
-          [
-            "Chlorine thuộc chu kỳ 3, nhóm VIIA.",
+            "Bán kính của nguyên tử $\\mathrm{Na}$ lớn hơn bán kính nguyên tử S.",
             true,
-            "Chlorine có 3 lớp electron (chu kì 3) và 7 electron hóa trị ở phân lớp $s, p$ (nhóm VIIA)."
+            "Na đứng trước S trong chu kì 3, lực hút electron ngoài cùng yếu hơn nên bán kính lớn hơn."
           ],
           [
-            "Nguyên tử của nguyên tố Chlorine có 17 electron.",
+            "Hợp chất hydroxide của S tan trong nước, thu được dung dịch làm quỳ tím hóa đỏ.",
             true,
-            "Tổng số electron trong cấu hình $1s^2 2s^2 2p^6 3s^2 3p^5$ là $2 + 2 + 6 + 2 + 5 = 17$."
+            "Hydroxide ứng với oxide cao nhất của S là $\\mathrm{H_2SO_4}$, có tính acid."
+          ],
+          [
+            "$\\mathrm{Na}$ và S đều có 3 electron hóa trị.",
+            false,
+            "Na có một electron hóa trị, S có sáu electron hóa trị."
+          ],
+          [
+            "Nguyên tử $\\mathrm{Na}$ và S nằm cùng 1 chu kỳ, theo chiều tăng của điện tích hạt nhân, lực hút giữa hạt nhân với các electron lớp ngoài cùng giảm, nên độ âm điện S lớn hơn độ âm điện $\\mathrm{Na}$.",
+            false,
+            "Độ âm điện tăng vì lực hút electron tăng trong cùng chu kì. Phần nói lực hút giảm sai."
           ]
         ]
       },
       {
-        "stem": "Trong lịch sử các thuyết về mô hình nguyên tử có mô hình hành tinh nguyên tử (mô hình Rutherford – Bohr) và mô hình hiện đại của nguyên tử.<div class=\"exam-figure\"><svg viewBox=\"0 0 472 240\" role=\"img\" aria-label=\"Mô hình (1) Rutherford-Bohr có quỹ đạo tròn xác định với 1 electron và Mô hình (2) hiện đại có đám mây xác suất electron quanh hạt nhân\"><path fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M179.0 97.9C179.0 76.4 170.4 55.8 155.2 40.6C140.0 25.4 119.4 16.9 97.9 16.9C76.4 16.9 55.8 25.4 40.6 40.6C25.4 55.8 16.8 76.4 16.8 97.9C16.8 119.4 25.4 140.1 40.6 155.3C55.8 170.5 76.4 179.0 97.9 179.0C119.4 179.0 140.0 170.5 155.2 155.3C170.4 140.1 179.0 119.4 179.0 97.9\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M155.5 97.9C155.5 95.8 155.4 93.6 155.2 91.5\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M154.1 85.1C153.6 83.0 153.0 80.9 152.3 78.9\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M149.8 72.9C148.9 71.0 147.8 69.1 146.7 67.3\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M143.0 62.0C141.6 60.3 140.2 58.7 138.6 57.2\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M133.8 52.9C132.1 51.5 130.4 50.3 128.6 49.1\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M122.9 46.0C121.0 45.1 119.0 44.2 116.9 43.5\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M110.7 41.7C108.6 41.3 106.5 40.9 104.3 40.7\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M97.9 40.3C97.9 40.3 97.9 40.3 97.9 40.3C95.7 40.3 93.6 40.4 91.4 40.7\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M85.1 41.7C82.9 42.2 80.9 42.8 78.8 43.5\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M72.9 46.0C70.9 46.9 69.0 48.0 67.2 49.1\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M61.9 52.9C60.3 54.2 58.7 55.6 57.1 57.2\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M52.8 62.0C51.5 63.7 50.2 65.5 49.1 67.3\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M45.9 72.9C45.0 74.9 44.2 76.9 43.5 78.9\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M41.7 85.1C41.2 87.2 40.8 89.3 40.6 91.5\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M40.2 97.9C40.2 97.9 40.2 97.9 40.2 97.9C40.2 100.1 40.4 102.3 40.6 104.4\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M41.7 110.8C42.2 112.9 42.8 115.0 43.5 117.0\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M45.9 123.0C46.9 124.9 47.9 126.8 49.1 128.6\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M52.8 133.9C54.1 135.6 55.6 137.2 57.1 138.7\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M61.9 143.0C63.6 144.4 65.4 145.6 67.2 146.8\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M72.9 149.9C74.8 150.8 76.8 151.6 78.8 152.4\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M85.1 154.1C87.1 154.6 89.3 155.0 91.4 155.2\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M97.9 155.6C97.9 155.6 97.9 155.6 97.9 155.6C100.1 155.6 102.2 155.5 104.3 155.2\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M110.7 154.1C112.8 153.7 114.9 153.1 116.9 152.4\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M122.9 149.9C124.8 148.9 126.7 147.9 128.6 146.8\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M133.8 143.0C135.5 141.7 137.1 140.2 138.6 138.7C138.6 138.7 138.6 138.7 138.6 138.7\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M143.0 133.9C144.3 132.2 145.6 130.4 146.7 128.6\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M149.8 123.0C150.8 121.0 151.6 119.0 152.3 117.0\"/><path fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M154.1 110.8C154.6 108.7 154.9 106.6 155.2 104.4\"/><path fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.15\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M106.3 97.9C106.3 95.7 105.4 93.6 103.8 92.0C102.3 90.4 100.1 89.5 97.9 89.5C95.7 89.5 93.5 90.4 91.9 92.0C90.4 93.6 89.5 95.7 89.5 97.9C89.5 100.2 90.4 102.3 91.9 103.9C93.5 105.5 95.7 106.4 97.9 106.4C100.1 106.4 102.3 105.5 103.8 103.9C105.4 102.3 106.3 100.2 106.3 97.9\"/><path fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M158.0 79.8C158.0 78.4 157.4 77.0 156.4 76.0C155.4 75.0 154.0 74.4 152.6 74.4C151.2 74.4 149.8 75.0 148.8 76.0C147.8 77.0 147.2 78.4 147.2 79.8C147.2 81.2 147.8 82.6 148.8 83.6C149.8 84.6 151.2 85.2 152.6 85.2C154.0 85.2 155.4 84.6 156.4 83.6C157.4 82.6 158.0 81.2 158.0 79.8\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.1\" d=\"M455.2 97.9C455.2 76.4 446.6 55.8 431.4 40.6C416.2 25.4 395.6 16.9 374.1 16.9C352.6 16.9 332.0 25.4 316.8 40.6C301.6 55.8 293.0 76.4 293.0 97.9C293.0 119.4 301.6 140.1 316.8 155.3C332.0 170.5 352.6 179.0 374.1 179.0C395.6 179.0 416.2 170.5 431.4 155.3C446.6 140.1 455.2 119.4 455.2 97.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.16\" d=\"M437.2 97.9C437.2 81.2 430.5 65.2 418.7 53.4C406.9 41.5 390.8 34.9 374.1 34.9C357.4 34.9 341.4 41.5 329.5 53.4C317.7 65.2 311.1 81.2 311.1 97.9C311.1 114.7 317.7 130.7 329.5 142.5C341.4 154.4 357.4 161.0 374.1 161.0C390.8 161.0 406.9 154.4 418.7 142.5C430.5 130.7 437.2 114.7 437.2 97.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.24\" d=\"M421.0 97.9C421.0 85.5 416.0 73.6 407.2 64.8C398.5 56.0 386.5 51.1 374.1 51.1C361.7 51.1 349.8 56.0 341.0 64.8C332.2 73.6 327.3 85.5 327.3 97.9C327.3 110.4 332.2 122.3 341.0 131.1C349.8 139.8 361.7 144.8 374.1 144.8C386.5 144.8 398.5 139.8 407.2 131.1C416.0 122.3 421.0 110.4 421.0 97.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.34\" d=\"M405.3 97.9C405.3 89.7 402.1 81.7 396.2 75.9C390.3 70.0 382.4 66.7 374.1 66.7C365.8 66.7 357.9 70.0 352.0 75.9C346.2 81.7 342.9 89.7 342.9 97.9C342.9 106.2 346.2 114.2 352.0 120.0C357.9 125.9 365.8 129.2 374.1 129.2C382.4 129.2 390.3 125.9 396.2 120.0C402.1 114.2 405.3 106.2 405.3 97.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.45\" d=\"M392.1 97.9C392.1 93.2 390.2 88.6 386.9 85.2C383.5 81.8 378.9 79.9 374.1 79.9C369.3 79.9 364.8 81.8 361.4 85.2C358.0 88.6 356.1 93.2 356.1 97.9C356.1 102.7 358.0 107.3 361.4 110.7C364.8 114.1 369.3 116.0 374.1 116.0C378.9 116.0 383.5 114.1 386.9 110.7C390.2 107.3 392.1 102.7 392.1 97.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M359.8 117.0C359.8 116.6 359.7 116.2 359.4 116.0C359.1 115.7 358.7 115.5 358.3 115.5C357.9 115.5 357.5 115.7 357.3 116.0C357.0 116.2 356.8 116.6 356.8 117.0C356.8 117.4 357.0 117.8 357.3 118.1C357.5 118.4 357.9 118.5 358.3 118.5C358.7 118.5 359.1 118.4 359.4 118.1C359.7 117.8 359.8 117.4 359.8 117.0\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M334.9 54.9C334.9 54.5 334.8 54.1 334.5 53.8C334.2 53.6 333.8 53.4 333.4 53.4C333.0 53.4 332.7 53.6 332.4 53.8C332.1 54.1 331.9 54.5 331.9 54.9C331.9 55.3 332.1 55.7 332.4 56.0C332.7 56.2 333.0 56.4 333.4 56.4C333.8 56.4 334.2 56.2 334.5 56.0C334.8 55.7 334.9 55.3 334.9 54.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M380.6 117.2C380.6 116.8 380.5 116.5 380.2 116.2C379.9 115.9 379.5 115.7 379.1 115.7C378.7 115.7 378.4 115.9 378.1 116.2C377.8 116.5 377.6 116.8 377.6 117.2C377.6 117.6 377.8 118.0 378.1 118.3C378.4 118.6 378.7 118.7 379.1 118.7C379.5 118.7 379.9 118.6 380.2 118.3C380.5 118.0 380.6 117.6 380.6 117.2\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M395.3 108.8C395.3 108.4 395.2 108.0 394.9 107.7C394.6 107.5 394.2 107.3 393.8 107.3C393.4 107.3 393.0 107.5 392.7 107.7C392.5 108.0 392.3 108.4 392.3 108.8C392.3 109.2 392.5 109.6 392.7 109.9C393.0 110.1 393.4 110.3 393.8 110.3C394.2 110.3 394.6 110.1 394.9 109.9C395.2 109.6 395.3 109.2 395.3 108.8\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M357.4 91.8C357.4 91.4 357.3 91.1 357.0 90.8C356.7 90.5 356.3 90.3 355.9 90.3C355.5 90.3 355.2 90.5 354.9 90.8C354.6 91.1 354.4 91.4 354.4 91.8C354.4 92.2 354.6 92.6 354.9 92.9C355.2 93.2 355.5 93.3 355.9 93.3C356.3 93.3 356.7 93.2 357.0 92.9C357.3 92.6 357.4 92.2 357.4 91.8\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M372.6 81.1C372.6 80.7 372.5 80.3 372.2 80.0C371.9 79.7 371.5 79.6 371.1 79.6C370.7 79.6 370.4 79.7 370.1 80.0C369.8 80.3 369.6 80.7 369.6 81.1C369.6 81.5 369.8 81.9 370.1 82.1C370.4 82.4 370.7 82.6 371.1 82.6C371.5 82.6 371.9 82.4 372.2 82.1C372.5 81.9 372.6 81.5 372.6 81.1\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M333.3 104.9C333.3 104.5 333.1 104.1 332.8 103.8C332.5 103.5 332.2 103.4 331.8 103.4C331.4 103.4 331.0 103.5 330.7 103.8C330.4 104.1 330.3 104.5 330.3 104.9C330.3 105.3 330.4 105.7 330.7 105.9C331.0 106.2 331.4 106.4 331.8 106.4C332.2 106.4 332.5 106.2 332.8 105.9C333.1 105.7 333.3 105.3 333.3 104.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M365.0 115.5C365.0 115.1 364.8 114.7 364.5 114.4C364.3 114.1 363.9 114.0 363.5 114.0C363.1 114.0 362.7 114.1 362.4 114.4C362.1 114.7 362.0 115.1 362.0 115.5C362.0 115.9 362.1 116.3 362.4 116.5C362.7 116.8 363.1 117.0 363.5 117.0C363.9 117.0 364.3 116.8 364.5 116.5C364.8 116.3 365.0 115.9 365.0 115.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M362.3 82.9C362.3 82.5 362.2 82.1 361.9 81.9C361.6 81.6 361.2 81.4 360.8 81.4C360.4 81.4 360.1 81.6 359.8 81.9C359.5 82.1 359.3 82.5 359.3 82.9C359.3 83.3 359.5 83.7 359.8 84.0C360.1 84.3 360.4 84.4 360.8 84.4C361.2 84.4 361.6 84.3 361.9 84.0C362.2 83.7 362.3 83.3 362.3 82.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M357.2 110.4C357.2 110.0 357.0 109.7 356.7 109.4C356.5 109.1 356.1 108.9 355.7 108.9C355.3 108.9 354.9 109.1 354.6 109.4C354.3 109.7 354.2 110.0 354.2 110.4C354.2 110.8 354.3 111.2 354.6 111.5C354.9 111.8 355.3 111.9 355.7 111.9C356.1 111.9 356.5 111.8 356.7 111.5C357.0 111.2 357.2 110.8 357.2 110.4\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M363.8 61.4C363.8 61.0 363.6 60.6 363.3 60.4C363.0 60.1 362.6 59.9 362.2 59.9C361.9 59.9 361.5 60.1 361.2 60.4C360.9 60.6 360.7 61.0 360.7 61.4C360.7 61.8 360.9 62.2 361.2 62.5C361.5 62.8 361.9 62.9 362.2 62.9C362.6 62.9 363.0 62.8 363.3 62.5C363.6 62.2 363.8 61.8 363.8 61.4\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M401.4 123.8C401.4 123.4 401.2 123.0 400.9 122.8C400.7 122.5 400.3 122.3 399.9 122.3C399.5 122.3 399.1 122.5 398.8 122.8C398.5 123.0 398.4 123.4 398.4 123.8C398.4 124.2 398.5 124.6 398.8 124.9C399.1 125.2 399.5 125.3 399.9 125.3C400.3 125.3 400.7 125.2 400.9 124.9C401.2 124.6 401.4 124.2 401.4 123.8\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M363.1 107.9C363.1 107.5 362.9 107.1 362.7 106.8C362.4 106.5 362.0 106.4 361.6 106.4C361.2 106.4 360.8 106.5 360.5 106.8C360.3 107.1 360.1 107.5 360.1 107.9C360.1 108.3 360.3 108.7 360.5 108.9C360.8 109.2 361.2 109.4 361.6 109.4C362.0 109.4 362.4 109.2 362.7 108.9C362.9 108.7 363.1 108.3 363.1 107.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M400.2 106.5C400.2 106.1 400.1 105.7 399.8 105.4C399.5 105.1 399.1 105.0 398.7 105.0C398.3 105.0 397.9 105.1 397.7 105.4C397.4 105.7 397.2 106.1 397.2 106.5C397.2 106.9 397.4 107.3 397.7 107.5C397.9 107.8 398.3 108.0 398.7 108.0C399.1 108.0 399.5 107.8 399.8 107.5C400.1 107.3 400.2 106.9 400.2 106.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M350.4 86.6C350.4 86.2 350.2 85.8 350.0 85.5C349.7 85.3 349.3 85.1 348.9 85.1C348.5 85.1 348.1 85.3 347.8 85.5C347.6 85.8 347.4 86.2 347.4 86.6C347.4 87.0 347.6 87.4 347.8 87.7C348.1 87.9 348.5 88.1 348.9 88.1C349.3 88.1 349.7 87.9 350.0 87.7C350.2 87.4 350.4 87.0 350.4 86.6\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M368.8 83.3C368.8 82.9 368.6 82.5 368.3 82.2C368.1 81.9 367.7 81.7 367.3 81.7C366.9 81.7 366.5 81.9 366.2 82.2C365.9 82.5 365.8 82.9 365.8 83.3C365.8 83.6 365.9 84.0 366.2 84.3C366.5 84.6 366.9 84.8 367.3 84.8C367.7 84.8 368.1 84.6 368.3 84.3C368.6 84.0 368.8 83.6 368.8 83.3\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M369.4 83.4C369.4 83.0 369.3 82.6 369.0 82.3C368.7 82.0 368.3 81.9 367.9 81.9C367.5 81.9 367.2 82.0 366.9 82.3C366.6 82.6 366.4 83.0 366.4 83.4C366.4 83.8 366.6 84.2 366.9 84.4C367.2 84.7 367.5 84.9 367.9 84.9C368.3 84.9 368.7 84.7 369.0 84.4C369.3 84.2 369.4 83.8 369.4 83.4\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M378.3 78.5C378.3 78.1 378.2 77.7 377.9 77.5C377.6 77.2 377.2 77.0 376.8 77.0C376.4 77.0 376.1 77.2 375.8 77.5C375.5 77.7 375.3 78.1 375.3 78.5C375.3 78.9 375.5 79.3 375.8 79.6C376.1 79.9 376.4 80.0 376.8 80.0C377.2 80.0 377.6 79.9 377.9 79.6C378.2 79.3 378.3 78.9 378.3 78.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M336.1 119.7C336.1 119.3 335.9 118.9 335.7 118.6C335.4 118.3 335.0 118.2 334.6 118.2C334.2 118.2 333.8 118.3 333.5 118.6C333.3 118.9 333.1 119.3 333.1 119.7C333.1 120.1 333.3 120.5 333.5 120.7C333.8 121.0 334.2 121.2 334.6 121.2C335.0 121.2 335.4 121.0 335.7 120.7C335.9 120.5 336.1 120.1 336.1 119.7\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M373.0 120.3C373.0 119.9 372.8 119.5 372.5 119.2C372.3 118.9 371.9 118.8 371.5 118.8C371.1 118.8 370.7 118.9 370.4 119.2C370.1 119.5 370.0 119.9 370.0 120.3C370.0 120.7 370.1 121.0 370.4 121.3C370.7 121.6 371.1 121.8 371.5 121.8C371.9 121.8 372.3 121.6 372.5 121.3C372.8 121.0 373.0 120.7 373.0 120.3\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M357.2 115.6C357.2 115.2 357.1 114.8 356.8 114.5C356.5 114.2 356.1 114.1 355.7 114.1C355.3 114.1 354.9 114.2 354.6 114.5C354.4 114.8 354.2 115.2 354.2 115.6C354.2 116.0 354.4 116.3 354.6 116.6C354.9 116.9 355.3 117.1 355.7 117.1C356.1 117.1 356.5 116.9 356.8 116.6C357.1 116.3 357.2 116.0 357.2 115.6\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M326.0 88.5C326.0 88.1 325.8 87.7 325.5 87.4C325.3 87.1 324.9 87.0 324.5 87.0C324.1 87.0 323.7 87.1 323.4 87.4C323.1 87.7 323.0 88.1 323.0 88.5C323.0 88.9 323.1 89.2 323.4 89.5C323.7 89.8 324.1 90.0 324.5 90.0C324.9 90.0 325.3 89.8 325.5 89.5C325.8 89.2 326.0 88.9 326.0 88.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M357.3 107.6C357.3 107.2 357.1 106.8 356.8 106.5C356.6 106.3 356.2 106.1 355.8 106.1C355.4 106.1 355.0 106.3 354.7 106.5C354.4 106.8 354.3 107.2 354.3 107.6C354.3 108.0 354.4 108.4 354.7 108.7C355.0 108.9 355.4 109.1 355.8 109.1C356.2 109.1 356.6 108.9 356.8 108.7C357.1 108.4 357.3 108.0 357.3 107.6\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M389.4 97.8C389.4 97.4 389.3 97.0 389.0 96.7C388.7 96.4 388.3 96.3 387.9 96.3C387.5 96.3 387.2 96.4 386.9 96.7C386.6 97.0 386.4 97.4 386.4 97.8C386.4 98.2 386.6 98.6 386.9 98.8C387.2 99.1 387.5 99.3 387.9 99.3C388.3 99.3 388.7 99.1 389.0 98.8C389.3 98.6 389.4 98.2 389.4 97.8\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M335.4 97.9C335.4 97.5 335.2 97.2 335.0 96.9C334.7 96.6 334.3 96.4 333.9 96.4C333.5 96.4 333.1 96.6 332.8 96.9C332.6 97.2 332.4 97.5 332.4 97.9C332.4 98.3 332.6 98.7 332.8 99.0C333.1 99.3 333.5 99.4 333.9 99.4C334.3 99.4 334.7 99.3 335.0 99.0C335.2 98.7 335.4 98.3 335.4 97.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M413.6 123.9C413.6 123.5 413.5 123.1 413.2 122.8C412.9 122.5 412.5 122.4 412.1 122.4C411.7 122.4 411.3 122.5 411.1 122.8C410.8 123.1 410.6 123.5 410.6 123.9C410.6 124.3 410.8 124.7 411.1 124.9C411.3 125.2 411.7 125.4 412.1 125.4C412.5 125.4 412.9 125.2 413.2 124.9C413.5 124.7 413.6 124.3 413.6 123.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M404.3 86.8C404.3 86.4 404.2 86.1 403.9 85.8C403.6 85.5 403.2 85.3 402.8 85.3C402.4 85.3 402.0 85.5 401.8 85.8C401.5 86.1 401.3 86.4 401.3 86.8C401.3 87.2 401.5 87.6 401.8 87.9C402.0 88.2 402.4 88.3 402.8 88.3C403.2 88.3 403.6 88.2 403.9 87.9C404.2 87.6 404.3 87.2 404.3 86.8\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M371.8 127.9C371.8 127.5 371.7 127.2 371.4 126.9C371.1 126.6 370.7 126.4 370.3 126.4C369.9 126.4 369.6 126.6 369.3 126.9C369.0 127.2 368.8 127.5 368.8 127.9C368.8 128.3 369.0 128.7 369.3 129.0C369.6 129.3 369.9 129.4 370.3 129.4C370.7 129.4 371.1 129.3 371.4 129.0C371.7 128.7 371.8 128.3 371.8 127.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M349.6 109.6C349.6 109.2 349.4 108.8 349.2 108.5C348.9 108.3 348.5 108.1 348.1 108.1C347.7 108.1 347.3 108.3 347.0 108.5C346.8 108.8 346.6 109.2 346.6 109.6C346.6 110.0 346.8 110.4 347.0 110.7C347.3 110.9 347.7 111.1 348.1 111.1C348.5 111.1 348.9 110.9 349.2 110.7C349.4 110.4 349.6 110.0 349.6 109.6\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M378.4 116.3C378.4 115.9 378.3 115.5 378.0 115.2C377.7 114.9 377.3 114.8 376.9 114.8C376.5 114.8 376.1 114.9 375.9 115.2C375.6 115.5 375.4 115.9 375.4 116.3C375.4 116.7 375.6 117.0 375.9 117.3C376.1 117.6 376.5 117.8 376.9 117.8C377.3 117.8 377.7 117.6 378.0 117.3C378.3 117.0 378.4 116.7 378.4 116.3\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M404.7 122.5C404.7 122.1 404.5 121.7 404.2 121.4C403.9 121.1 403.5 121.0 403.2 121.0C402.8 121.0 402.4 121.1 402.1 121.4C401.8 121.7 401.6 122.1 401.6 122.5C401.6 122.9 401.8 123.2 402.1 123.5C402.4 123.8 402.8 124.0 403.2 124.0C403.5 124.0 403.9 123.8 404.2 123.5C404.5 123.2 404.7 122.9 404.7 122.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M404.7 52.0C404.7 51.6 404.5 51.2 404.2 50.9C403.9 50.7 403.6 50.5 403.2 50.5C402.8 50.5 402.4 50.7 402.1 50.9C401.8 51.2 401.7 51.6 401.7 52.0C401.7 52.4 401.8 52.8 402.1 53.1C402.4 53.3 402.8 53.5 403.2 53.5C403.6 53.5 403.9 53.3 404.2 53.1C404.5 52.8 404.7 52.4 404.7 52.0\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M445.2 87.5C445.2 87.1 445.1 86.7 444.8 86.5C444.5 86.2 444.1 86.0 443.7 86.0C443.3 86.0 443.0 86.2 442.7 86.5C442.4 86.7 442.2 87.1 442.2 87.5C442.2 87.9 442.4 88.3 442.7 88.6C443.0 88.9 443.3 89.0 443.7 89.0C444.1 89.0 444.5 88.9 444.8 88.6C445.1 88.3 445.2 87.9 445.2 87.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M368.7 63.7C368.7 63.3 368.6 62.9 368.3 62.6C368.0 62.3 367.6 62.2 367.2 62.2C366.8 62.2 366.4 62.3 366.2 62.6C365.9 62.9 365.7 63.3 365.7 63.7C365.7 64.1 365.9 64.4 366.2 64.7C366.4 65.0 366.8 65.2 367.2 65.2C367.6 65.2 368.0 65.0 368.3 64.7C368.6 64.4 368.7 64.1 368.7 63.7\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M392.6 86.7C392.6 86.3 392.5 85.9 392.2 85.7C391.9 85.4 391.5 85.2 391.1 85.2C390.7 85.2 390.3 85.4 390.0 85.7C389.8 85.9 389.6 86.3 389.6 86.7C389.6 87.1 389.8 87.5 390.0 87.8C390.3 88.1 390.7 88.2 391.1 88.2C391.5 88.2 391.9 88.1 392.2 87.8C392.5 87.5 392.6 87.1 392.6 86.7\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M328.0 95.4C328.0 95.0 327.8 94.6 327.6 94.3C327.3 94.0 326.9 93.9 326.5 93.9C326.1 93.9 325.7 94.0 325.4 94.3C325.1 94.6 325.0 95.0 325.0 95.4C325.0 95.8 325.1 96.2 325.4 96.5C325.7 96.7 326.1 96.9 326.5 96.9C326.9 96.9 327.3 96.7 327.6 96.5C327.8 96.2 328.0 95.8 328.0 95.4\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M381.1 84.5C381.1 84.1 381.0 83.7 380.7 83.4C380.4 83.1 380.0 83.0 379.6 83.0C379.2 83.0 378.8 83.1 378.6 83.4C378.3 83.7 378.1 84.1 378.1 84.5C378.1 84.9 378.3 85.3 378.6 85.5C378.8 85.8 379.2 86.0 379.6 86.0C380.0 86.0 380.4 85.8 380.7 85.5C381.0 85.3 381.1 84.9 381.1 84.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M384.7 135.4C384.7 135.0 384.5 134.6 384.2 134.3C383.9 134.1 383.6 133.9 383.2 133.9C382.8 133.9 382.4 134.1 382.1 134.3C381.8 134.6 381.7 135.0 381.7 135.4C381.7 135.8 381.8 136.2 382.1 136.5C382.4 136.7 382.8 136.9 383.2 136.9C383.6 136.9 383.9 136.7 384.2 136.5C384.5 136.2 384.7 135.8 384.7 135.4\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M350.1 105.6C350.1 105.2 349.9 104.8 349.6 104.5C349.3 104.2 349.0 104.1 348.6 104.1C348.2 104.1 347.8 104.2 347.5 104.5C347.2 104.8 347.1 105.2 347.1 105.6C347.1 105.9 347.2 106.3 347.5 106.6C347.8 106.9 348.2 107.1 348.6 107.1C349.0 107.1 349.3 106.9 349.6 106.6C349.9 106.3 350.1 105.9 350.1 105.6\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M377.5 79.7C377.5 79.3 377.4 78.9 377.1 78.6C376.8 78.3 376.4 78.2 376.0 78.2C375.6 78.2 375.3 78.3 375.0 78.6C374.7 78.9 374.5 79.3 374.5 79.7C374.5 80.1 374.7 80.5 375.0 80.7C375.3 81.0 375.6 81.2 376.0 81.2C376.4 81.2 376.8 81.0 377.1 80.7C377.4 80.5 377.5 80.1 377.5 79.7\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M397.8 149.8C397.8 149.4 397.6 149.0 397.3 148.7C397.0 148.4 396.7 148.3 396.3 148.3C395.9 148.3 395.5 148.4 395.2 148.7C394.9 149.0 394.8 149.4 394.8 149.8C394.8 150.2 394.9 150.6 395.2 150.8C395.5 151.1 395.9 151.3 396.3 151.3C396.7 151.3 397.0 151.1 397.3 150.8C397.6 150.6 397.8 150.2 397.8 149.8\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M323.6 61.5C323.6 61.1 323.4 60.8 323.2 60.5C322.9 60.2 322.5 60.0 322.1 60.0C321.7 60.0 321.3 60.2 321.0 60.5C320.8 60.8 320.6 61.1 320.6 61.5C320.6 61.9 320.8 62.3 321.0 62.6C321.3 62.9 321.7 63.0 322.1 63.0C322.5 63.0 322.9 62.9 323.2 62.6C323.4 62.3 323.6 61.9 323.6 61.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M349.6 118.6C349.6 118.2 349.5 117.8 349.2 117.5C348.9 117.2 348.5 117.1 348.1 117.1C347.7 117.1 347.3 117.2 347.1 117.5C346.8 117.8 346.6 118.2 346.6 118.6C346.6 119.0 346.8 119.4 347.1 119.6C347.3 119.9 347.7 120.1 348.1 120.1C348.5 120.1 348.9 119.9 349.2 119.6C349.5 119.4 349.6 119.0 349.6 118.6\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M333.3 142.1C333.3 141.7 333.2 141.3 332.9 141.0C332.6 140.7 332.2 140.6 331.8 140.6C331.4 140.6 331.0 140.7 330.8 141.0C330.5 141.3 330.3 141.7 330.3 142.1C330.3 142.5 330.5 142.8 330.8 143.1C331.0 143.4 331.4 143.6 331.8 143.6C332.2 143.6 332.6 143.4 332.9 143.1C333.2 142.8 333.3 142.5 333.3 142.1\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M359.1 122.5C359.1 122.1 359.0 121.7 358.7 121.4C358.4 121.1 358.0 121.0 357.6 121.0C357.2 121.0 356.8 121.1 356.6 121.4C356.3 121.7 356.1 122.1 356.1 122.5C356.1 122.9 356.3 123.3 356.6 123.6C356.8 123.8 357.2 124.0 357.6 124.0C358.0 124.0 358.4 123.8 358.7 123.6C359.0 123.3 359.1 122.9 359.1 122.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M354.3 136.0C354.3 135.6 354.1 135.2 353.8 134.9C353.6 134.6 353.2 134.5 352.8 134.5C352.4 134.5 352.0 134.6 351.7 134.9C351.4 135.2 351.3 135.6 351.3 136.0C351.3 136.4 351.4 136.7 351.7 137.0C352.0 137.3 352.4 137.5 352.8 137.5C353.2 137.5 353.6 137.3 353.8 137.0C354.1 136.7 354.3 136.4 354.3 136.0\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M391.4 94.6C391.4 94.2 391.3 93.9 391.0 93.6C390.7 93.3 390.3 93.1 389.9 93.1C389.5 93.1 389.1 93.3 388.9 93.6C388.6 93.9 388.4 94.2 388.4 94.6C388.4 95.0 388.6 95.4 388.9 95.7C389.1 96.0 389.5 96.1 389.9 96.1C390.3 96.1 390.7 96.0 391.0 95.7C391.3 95.4 391.4 95.0 391.4 94.6\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M341.9 110.0C341.9 109.6 341.7 109.3 341.4 109.0C341.2 108.7 340.8 108.5 340.4 108.5C340.0 108.5 339.6 108.7 339.3 109.0C339.0 109.3 338.9 109.6 338.9 110.0C338.9 110.4 339.0 110.8 339.3 111.1C339.6 111.4 340.0 111.5 340.4 111.5C340.8 111.5 341.2 111.4 341.4 111.1C341.7 110.8 341.9 110.4 341.9 110.0\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M304.5 105.2C304.5 104.8 304.4 104.4 304.1 104.1C303.8 103.8 303.4 103.6 303.0 103.6C302.6 103.6 302.3 103.8 302.0 104.1C301.7 104.4 301.5 104.8 301.5 105.2C301.5 105.5 301.7 105.9 302.0 106.2C302.3 106.5 302.6 106.7 303.0 106.7C303.4 106.7 303.8 106.5 304.1 106.2C304.4 105.9 304.5 105.5 304.5 105.2\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M389.6 110.9C389.6 110.5 389.5 110.1 389.2 109.9C388.9 109.6 388.5 109.4 388.1 109.4C387.7 109.4 387.4 109.6 387.1 109.9C386.8 110.1 386.6 110.5 386.6 110.9C386.6 111.3 386.8 111.7 387.1 112.0C387.4 112.3 387.7 112.4 388.1 112.4C388.5 112.4 388.9 112.3 389.2 112.0C389.5 111.7 389.6 111.3 389.6 110.9\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M353.9 50.7C353.9 50.3 353.7 50.0 353.4 49.7C353.2 49.4 352.8 49.2 352.4 49.2C352.0 49.2 351.6 49.4 351.3 49.7C351.0 50.0 350.9 50.3 350.9 50.7C350.9 51.1 351.0 51.5 351.3 51.8C351.6 52.1 352.0 52.2 352.4 52.2C352.8 52.2 353.2 52.1 353.4 51.8C353.7 51.5 353.9 51.1 353.9 50.7\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M393.2 81.8C393.2 81.4 393.1 81.1 392.8 80.8C392.5 80.5 392.1 80.3 391.7 80.3C391.3 80.3 391.0 80.5 390.7 80.8C390.4 81.1 390.2 81.4 390.2 81.8C390.2 82.2 390.4 82.6 390.7 82.9C391.0 83.2 391.3 83.3 391.7 83.3C392.1 83.3 392.5 83.2 392.8 82.9C393.1 82.6 393.2 82.2 393.2 81.8\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M381.7 111.0C381.7 110.6 381.6 110.2 381.3 109.9C381.0 109.6 380.6 109.5 380.2 109.5C379.8 109.5 379.4 109.6 379.2 109.9C378.9 110.2 378.7 110.6 378.7 111.0C378.7 111.4 378.9 111.8 379.2 112.0C379.4 112.3 379.8 112.5 380.2 112.5C380.6 112.5 381.0 112.3 381.3 112.0C381.6 111.8 381.7 111.4 381.7 111.0\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M362.3 103.1C362.3 102.7 362.1 102.3 361.8 102.0C361.5 101.7 361.2 101.6 360.8 101.6C360.4 101.6 360.0 101.7 359.7 102.0C359.4 102.3 359.3 102.7 359.3 103.1C359.3 103.5 359.4 103.8 359.7 104.1C360.0 104.4 360.4 104.6 360.8 104.6C361.2 104.6 361.5 104.4 361.8 104.1C362.1 103.8 362.3 103.5 362.3 103.1\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M365.4 128.7C365.4 128.3 365.2 128.0 364.9 127.7C364.7 127.4 364.3 127.2 363.9 127.2C363.5 127.2 363.1 127.4 362.8 127.7C362.5 128.0 362.4 128.3 362.4 128.7C362.4 129.1 362.5 129.5 362.8 129.8C363.1 130.1 363.5 130.2 363.9 130.2C364.3 130.2 364.7 130.1 364.9 129.8C365.2 129.5 365.4 129.1 365.4 128.7\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M409.0 125.7C409.0 125.3 408.8 124.9 408.5 124.7C408.3 124.4 407.9 124.2 407.5 124.2C407.1 124.2 406.7 124.4 406.4 124.7C406.1 124.9 406.0 125.3 406.0 125.7C406.0 126.1 406.1 126.5 406.4 126.8C406.7 127.1 407.1 127.2 407.5 127.2C407.9 127.2 408.3 127.1 408.5 126.8C408.8 126.5 409.0 126.1 409.0 125.7\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M345.9 139.0C345.9 138.6 345.7 138.2 345.4 137.9C345.1 137.6 344.8 137.5 344.4 137.5C344.0 137.5 343.6 137.6 343.3 137.9C343.0 138.2 342.9 138.6 342.9 139.0C342.9 139.4 343.0 139.8 343.3 140.1C343.6 140.3 344.0 140.5 344.4 140.5C344.8 140.5 345.1 140.3 345.4 140.1C345.7 139.8 345.9 139.4 345.9 139.0\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M393.7 125.6C393.7 125.3 393.6 124.9 393.3 124.6C393.0 124.3 392.6 124.1 392.2 124.1C391.8 124.1 391.5 124.3 391.2 124.6C390.9 124.9 390.7 125.3 390.7 125.6C390.7 126.0 390.9 126.4 391.2 126.7C391.5 127.0 391.8 127.1 392.2 127.1C392.6 127.1 393.0 127.0 393.3 126.7C393.6 126.4 393.7 126.0 393.7 125.6\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M362.7 129.8C362.7 129.4 362.6 129.0 362.3 128.8C362.0 128.5 361.6 128.3 361.2 128.3C360.8 128.3 360.4 128.5 360.2 128.8C359.9 129.0 359.7 129.4 359.7 129.8C359.7 130.2 359.9 130.6 360.2 130.9C360.4 131.2 360.8 131.3 361.2 131.3C361.6 131.3 362.0 131.2 362.3 130.9C362.6 130.6 362.7 130.2 362.7 129.8\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M337.1 73.3C337.1 72.9 336.9 72.5 336.7 72.2C336.4 71.9 336.0 71.8 335.6 71.8C335.2 71.8 334.8 71.9 334.5 72.2C334.2 72.5 334.1 72.9 334.1 73.3C334.1 73.7 334.2 74.1 334.5 74.3C334.8 74.6 335.2 74.8 335.6 74.8C336.0 74.8 336.4 74.6 336.7 74.3C336.9 74.1 337.1 73.7 337.1 73.3\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M335.9 45.5C335.9 45.1 335.8 44.7 335.5 44.4C335.2 44.1 334.8 44.0 334.4 44.0C334.0 44.0 333.7 44.1 333.4 44.4C333.1 44.7 332.9 45.1 332.9 45.5C332.9 45.9 333.1 46.3 333.4 46.5C333.7 46.8 334.0 47.0 334.4 47.0C334.8 47.0 335.2 46.8 335.5 46.5C335.8 46.3 335.9 45.9 335.9 45.5\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M387.3 43.3C387.3 42.9 387.1 42.5 386.9 42.2C386.6 41.9 386.2 41.7 385.8 41.7C385.4 41.7 385.0 41.9 384.7 42.2C384.5 42.5 384.3 42.9 384.3 43.3C384.3 43.6 384.5 44.0 384.7 44.3C385.0 44.6 385.4 44.8 385.8 44.8C386.2 44.8 386.6 44.6 386.9 44.3C387.1 44.0 387.3 43.6 387.3 43.3\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M323.9 41.2C323.9 40.8 323.7 40.4 323.4 40.1C323.1 39.8 322.8 39.7 322.4 39.7C322.0 39.7 321.6 39.8 321.3 40.1C321.0 40.4 320.9 40.8 320.9 41.2C320.9 41.6 321.0 42.0 321.3 42.2C321.6 42.5 322.0 42.7 322.4 42.7C322.8 42.7 323.1 42.5 323.4 42.2C323.7 42.0 323.9 41.6 323.9 41.2\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M370.8 54.0C370.8 53.6 370.7 53.2 370.4 52.9C370.1 52.6 369.7 52.5 369.3 52.5C368.9 52.5 368.6 52.6 368.3 52.9C368.0 53.2 367.8 53.6 367.8 54.0C367.8 54.4 368.0 54.7 368.3 55.0C368.6 55.3 368.9 55.5 369.3 55.5C369.7 55.5 370.1 55.3 370.4 55.0C370.7 54.7 370.8 54.4 370.8 54.0\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M350.2 113.2C350.2 112.8 350.0 112.4 349.8 112.1C349.5 111.8 349.1 111.7 348.7 111.7C348.3 111.7 347.9 111.8 347.6 112.1C347.4 112.4 347.2 112.8 347.2 113.2C347.2 113.6 347.4 113.9 347.6 114.2C347.9 114.5 348.3 114.7 348.7 114.7C349.1 114.7 349.5 114.5 349.8 114.2C350.0 113.9 350.2 113.6 350.2 113.2\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M351.8 140.0C351.8 139.6 351.6 139.3 351.3 139.0C351.1 138.7 350.7 138.5 350.3 138.5C349.9 138.5 349.5 138.7 349.2 139.0C348.9 139.3 348.8 139.6 348.8 140.0C348.8 140.4 348.9 140.8 349.2 141.1C349.5 141.4 349.9 141.5 350.3 141.5C350.7 141.5 351.1 141.4 351.3 141.1C351.6 140.8 351.8 140.4 351.8 140.0\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.65\" d=\"M389.5 66.7C389.5 66.3 389.3 65.9 389.0 65.6C388.8 65.3 388.4 65.2 388.0 65.2C387.6 65.2 387.2 65.3 386.9 65.6C386.6 65.9 386.5 66.3 386.5 66.7C386.5 67.1 386.6 67.4 386.9 67.7C387.2 68.0 387.6 68.2 388.0 68.2C388.4 68.2 388.8 68.0 389.0 67.7C389.3 67.4 389.5 67.1 389.5 66.7\"/><path fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.15\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M381.9 97.9C381.9 95.9 381.1 93.9 379.6 92.4C378.2 91.0 376.2 90.1 374.1 90.1C372.0 90.1 370.1 91.0 368.6 92.4C367.1 93.9 366.3 95.9 366.3 97.9C366.3 100.0 367.1 102.0 368.6 103.5C370.1 104.9 372.0 105.8 374.1 105.8C376.2 105.8 378.2 104.9 379.6 103.5C381.1 102.0 381.9 100.0 381.9 97.9\"/><path fill=\"#0f172a\" d=\"M69.6 203.2C68.8 203.2 68.0 203.2 67.2 203.2C67.2 201.1 67.2 199.0 67.2 196.9C67.2 196.2 67.2 195.5 67.3 194.7C67.3 194.7 67.3 194.7 67.2 194.7C67.1 195.3 67.0 195.8 66.9 196.0C66.1 198.4 65.3 200.8 64.5 203.2C63.8 203.2 63.2 203.2 62.5 203.2C61.7 200.8 60.8 198.5 60.0 196.1C59.9 195.9 59.8 195.4 59.7 194.7C59.7 194.7 59.6 194.7 59.6 194.7C59.7 195.7 59.7 196.6 59.7 197.4C59.7 199.3 59.7 201.3 59.7 203.2C59.0 203.2 58.3 203.2 57.6 203.2C57.6 199.7 57.6 196.2 57.6 192.7C58.7 192.7 59.9 192.7 61.0 192.7C61.8 194.8 62.5 196.8 63.2 198.9C63.4 199.4 63.5 199.9 63.6 200.4C63.6 200.4 63.6 200.4 63.6 200.4C63.7 199.8 63.9 199.3 64.0 198.9C64.7 196.8 65.5 194.8 66.2 192.7C67.3 192.7 68.4 192.7 69.6 192.7C69.6 196.2 69.6 199.7 69.6 203.2C69.6 203.2 69.6 203.2 69.6 203.2\"/><path fill=\"#0f172a\" d=\"M75.3 203.4C74.0 203.4 73.1 203.0 72.3 202.3C71.6 201.6 71.3 200.7 71.3 199.5C71.3 198.2 71.6 197.3 72.4 196.6C73.1 195.9 74.1 195.5 75.4 195.5C76.6 195.5 77.6 195.9 78.3 196.6C79.0 197.3 79.4 198.2 79.4 199.3C79.4 200.6 79.0 201.6 78.3 202.3C77.6 203.0 76.6 203.4 75.3 203.4C75.3 203.4 75.3 203.4 75.3 203.4M75.3 197.3C74.8 197.3 74.4 197.5 74.1 197.8C73.8 198.2 73.6 198.7 73.6 199.4C73.6 200.9 74.2 201.6 75.4 201.6C76.5 201.6 77.0 200.9 77.0 199.4C77.0 198.0 76.5 197.3 75.3 197.3C75.3 197.3 75.3 197.3 75.3 197.3M78.0 194.5C77.5 194.5 77.0 194.5 76.5 194.5C76.1 194.0 75.7 193.6 75.3 193.1C74.9 193.6 74.6 194.0 74.2 194.5C73.7 194.5 73.2 194.5 72.7 194.5C73.3 193.7 73.9 192.9 74.4 192.1C75.0 192.1 75.6 192.1 76.2 192.1C76.8 192.9 77.4 193.7 78.0 194.5C78.0 194.5 78.0 194.5 78.0 194.5\"/><path fill=\"#0f172a\" d=\"M92.2 203.2C91.5 203.2 90.7 203.2 89.9 203.2C89.9 201.8 89.9 200.3 89.9 198.9C89.9 197.8 89.5 197.3 88.7 197.3C88.3 197.3 88.0 197.4 87.7 197.7C87.5 198.0 87.3 198.4 87.3 198.9C87.3 200.3 87.3 201.8 87.3 203.2C86.6 203.2 85.8 203.2 85.0 203.2C85.0 199.5 85.0 195.8 85.0 192.1C85.8 192.1 86.6 192.1 87.3 192.1C87.3 193.6 87.3 195.2 87.3 196.8C87.4 196.8 87.4 196.8 87.4 196.8C87.9 195.9 88.7 195.5 89.7 195.5C91.4 195.5 92.2 196.5 92.2 198.6C92.2 200.1 92.2 201.7 92.2 203.2C92.2 203.2 92.2 203.2 92.2 203.2\"/><path fill=\"#0f172a\" d=\"M96.4 203.2C95.6 203.2 94.8 203.2 94.1 203.2C94.1 200.7 94.1 198.2 94.1 195.7C94.8 195.7 95.6 195.7 96.4 195.7C96.4 198.2 96.4 200.7 96.4 203.2C96.4 203.2 96.4 203.2 96.4 203.2M96.9 194.5C96.3 194.5 95.7 194.5 95.2 194.5C94.4 193.7 93.7 192.9 92.9 192.1C93.6 192.1 94.3 192.1 95.0 192.1C95.6 192.9 96.2 193.7 96.9 194.5C96.9 194.5 96.9 194.5 96.9 194.5\"/><path fill=\"#0f172a\" d=\"M105.6 203.2C104.8 203.2 104.0 203.2 103.3 203.2C103.3 201.8 103.3 200.4 103.3 199.0C103.3 197.9 102.9 197.3 102.0 197.3C101.6 197.3 101.3 197.4 101.0 197.7C100.8 198.0 100.7 198.4 100.7 198.9C100.7 200.3 100.7 201.8 100.7 203.2C99.9 203.2 99.1 203.2 98.3 203.2C98.3 200.7 98.3 198.2 98.3 195.7C99.1 195.7 99.9 195.7 100.7 195.7C100.7 196.1 100.7 196.5 100.7 196.9C100.7 196.9 100.7 196.9 100.7 196.9C101.2 196.0 102.0 195.5 103.1 195.5C104.7 195.5 105.6 196.5 105.6 198.6C105.6 200.1 105.6 201.7 105.6 203.2C105.6 203.2 105.6 203.2 105.6 203.2\"/><path fill=\"#0f172a\" d=\"M114.6 203.2C113.9 203.2 113.1 203.2 112.3 203.2C112.3 201.8 112.3 200.3 112.3 198.9C112.3 197.8 111.9 197.3 111.1 197.3C110.7 197.3 110.4 197.4 110.1 197.7C109.9 198.0 109.7 198.4 109.7 198.9C109.7 200.3 109.7 201.8 109.7 203.2C109.0 203.2 108.2 203.2 107.4 203.2C107.4 199.5 107.4 195.8 107.4 192.1C108.2 192.1 109.0 192.1 109.7 192.1C109.7 193.6 109.7 195.2 109.7 196.8C109.7 196.8 109.8 196.8 109.8 196.8C110.3 195.9 111.1 195.5 112.1 195.5C113.8 195.5 114.6 196.5 114.6 198.6C114.6 200.1 114.6 201.7 114.6 203.2C114.6 203.2 114.6 203.2 114.6 203.2\"/><path fill=\"#0f172a\" d=\"M125.0 205.6C124.4 205.6 123.8 205.6 123.2 205.6C121.6 203.8 120.8 201.7 120.8 199.2C120.8 196.7 121.6 194.6 123.2 192.7C123.8 192.7 124.4 192.7 125.0 192.7C123.5 194.6 122.8 196.8 122.8 199.2C122.8 201.5 123.6 203.7 125.0 205.6C125.0 205.6 125.0 205.6 125.0 205.6\"/><path fill=\"#0f172a\" d=\"M131.3 192.4C131.3 196.0 131.3 199.6 131.3 203.2C130.5 203.2 129.7 203.2 129.0 203.2C129.0 200.5 129.0 197.8 129.0 195.1C128.8 195.2 128.7 195.3 128.5 195.4C128.3 195.5 128.1 195.6 128.0 195.7C127.8 195.7 127.6 195.8 127.3 195.9C127.1 195.9 126.9 195.9 126.7 196.0C126.7 195.3 126.7 194.7 126.7 194.0C127.3 193.8 127.9 193.6 128.4 193.4C129.0 193.1 129.4 192.8 129.9 192.4C130.3 192.4 130.8 192.4 131.3 192.4C131.3 192.4 131.3 192.4 131.3 192.4\"/><path fill=\"#0f172a\" d=\"M135.8 205.6C135.2 205.6 134.6 205.6 133.9 205.6C135.4 203.7 136.2 201.5 136.2 199.2C136.2 196.8 135.4 194.7 133.9 192.7C134.6 192.7 135.2 192.7 135.8 192.7C137.4 194.6 138.2 196.7 138.2 199.2C138.2 201.7 137.4 203.8 135.8 205.6C135.8 205.6 135.8 205.6 135.8 205.6\"/><path fill=\"#475569\" d=\"M35.6 219.9C35.1 220.2 34.5 220.3 33.9 220.3C33.0 220.3 32.3 220.0 31.7 219.5C31.2 218.9 30.9 218.1 30.9 217.2C30.9 216.2 31.2 215.3 31.8 214.7C32.4 214.1 33.2 213.8 34.1 213.8C34.7 213.8 35.2 213.9 35.6 214.1C35.6 214.4 35.6 214.8 35.6 215.1C35.1 214.8 34.6 214.6 34.1 214.6C33.5 214.6 32.9 214.9 32.5 215.3C32.1 215.8 31.9 216.4 31.9 217.1C31.9 217.8 32.1 218.4 32.5 218.8C32.9 219.3 33.4 219.5 34.0 219.5C34.6 219.5 35.1 219.3 35.6 218.9C35.6 219.3 35.6 219.6 35.6 219.9C35.6 219.9 35.6 219.9 35.6 219.9\"/><path fill=\"#475569\" d=\"M42.2 220.2C41.8 220.2 41.5 220.2 41.1 220.2C41.1 219.9 41.1 219.5 41.1 219.2C41.1 219.2 41.1 219.2 41.1 219.2C40.7 219.9 40.1 220.3 39.2 220.3C37.7 220.3 37.0 219.4 37.0 217.7C37.0 216.4 37.0 215.2 37.0 213.9C37.3 213.9 37.6 213.9 38.0 213.9C38.0 215.1 38.0 216.3 38.0 217.5C38.0 218.8 38.5 219.5 39.5 219.5C40.0 219.5 40.4 219.3 40.7 218.9C41.0 218.6 41.1 218.1 41.1 217.5C41.1 216.3 41.1 215.1 41.1 213.9C41.5 213.9 41.8 213.9 42.2 213.9C42.2 216.0 42.2 218.1 42.2 220.2C42.2 220.2 42.2 220.2 42.2 220.2M38.9 210.6C39.0 210.6 39.2 210.6 39.4 210.6C39.7 210.6 40.0 210.6 40.3 210.8C40.5 211.0 40.6 211.2 40.6 211.5C40.6 211.8 40.5 212.0 40.4 212.1C40.2 212.3 40.0 212.4 39.8 212.4C39.8 212.5 39.8 212.6 39.8 212.7C39.6 212.7 39.4 212.7 39.1 212.7C39.1 212.5 39.1 212.3 39.1 212.0C39.6 212.0 39.8 211.9 39.8 211.6C39.8 211.3 39.6 211.2 39.2 211.2C39.2 211.2 39.1 211.2 38.9 211.2C38.9 211.0 38.9 210.8 38.9 210.6C38.9 210.6 38.9 210.6 38.9 210.6\"/><path fill=\"#475569\" d=\"M48.6 220.2C48.3 220.2 48.0 220.2 47.7 220.2C47.7 219.9 47.7 219.5 47.7 219.2C47.6 219.2 47.6 219.2 47.6 219.2C47.2 220.0 46.5 220.3 45.7 220.3C45.1 220.3 44.6 220.2 44.2 219.8C43.9 219.5 43.7 219.1 43.7 218.5C43.7 217.4 44.4 216.7 45.8 216.5C46.4 216.4 47.0 216.3 47.7 216.2C47.7 215.1 47.2 214.6 46.4 214.6C45.6 214.6 44.9 214.9 44.3 215.4C44.3 215.1 44.3 214.7 44.3 214.4C44.9 214.0 45.6 213.8 46.4 213.8C47.9 213.8 48.6 214.6 48.6 216.1C48.6 217.5 48.6 218.8 48.6 220.2C48.6 220.2 48.6 220.2 48.6 220.2M47.7 217.0C47.1 217.1 46.6 217.2 46.1 217.2C45.7 217.3 45.3 217.4 45.1 217.6C44.8 217.7 44.7 218.0 44.7 218.4C44.7 218.8 44.8 219.0 45.1 219.2C45.3 219.4 45.6 219.5 45.9 219.5C46.4 219.5 46.8 219.3 47.2 219.0C47.5 218.6 47.7 218.2 47.7 217.6C47.7 217.4 47.7 217.2 47.7 217.0C47.7 217.0 47.7 217.0 47.7 217.0\"/><path fill=\"#475569\" d=\"M59.2 220.2C58.8 220.2 58.5 220.2 58.2 220.2C58.2 219.0 58.2 217.8 58.2 216.6C58.2 215.3 57.7 214.6 56.7 214.6C56.2 214.6 55.8 214.8 55.5 215.2C55.1 215.6 55.0 216.0 55.0 216.6C55.0 217.8 55.0 219.0 55.0 220.2C54.6 220.2 54.3 220.2 54.0 220.2C54.0 218.1 54.0 216.0 54.0 213.9C54.3 213.9 54.6 213.9 55.0 213.9C55.0 214.3 55.0 214.6 55.0 215.0C55.0 215.0 55.0 215.0 55.0 215.0C55.5 214.2 56.2 213.8 57.0 213.8C57.7 213.8 58.3 214.0 58.6 214.4C59.0 214.9 59.2 215.5 59.2 216.4C59.2 217.6 59.2 218.9 59.2 220.2C59.2 220.2 59.2 220.2 59.2 220.2\"/><path fill=\"#475569\" d=\"M66.4 219.7C66.4 222.0 65.3 223.1 63.1 223.1C62.3 223.1 61.6 223.0 61.0 222.7C61.0 222.4 61.0 222.0 61.0 221.7C61.8 222.1 62.4 222.3 63.1 222.3C64.6 222.3 65.4 221.4 65.4 219.8C65.4 219.6 65.4 219.4 65.4 219.1C65.4 219.1 65.4 219.1 65.4 219.1C64.9 219.9 64.2 220.3 63.2 220.3C62.4 220.3 61.8 220.1 61.3 219.5C60.8 218.9 60.6 218.2 60.6 217.3C60.6 216.2 60.9 215.3 61.4 214.7C61.9 214.1 62.6 213.8 63.5 213.8C64.3 213.8 64.9 214.1 65.4 214.8C65.4 214.8 65.4 214.8 65.4 214.8C65.4 214.5 65.4 214.2 65.4 213.9C65.7 213.9 66.0 213.9 66.4 213.9C66.4 215.8 66.4 217.8 66.4 219.7C66.4 219.7 66.4 219.7 66.4 219.7M65.4 217.4C65.4 217.0 65.4 216.7 65.4 216.4C65.4 215.9 65.2 215.5 64.9 215.1C64.5 214.8 64.1 214.6 63.6 214.6C63.0 214.6 62.5 214.8 62.2 215.3C61.8 215.7 61.6 216.4 61.6 217.2C61.6 217.9 61.8 218.4 62.1 218.9C62.5 219.3 62.9 219.5 63.5 219.5C64.0 219.5 64.5 219.3 64.8 218.9C65.2 218.5 65.4 218.0 65.4 217.4C65.4 217.4 65.4 217.4 65.4 217.4\"/><path fill=\"#475569\" d=\"M73.5 220.2C73.1 220.2 72.8 220.2 72.5 220.2C72.5 219.9 72.5 219.5 72.5 219.2C72.5 219.2 72.4 219.2 72.4 219.2C72.0 219.9 71.4 220.3 70.5 220.3C69.0 220.3 68.3 219.4 68.3 217.7C68.3 216.4 68.3 215.2 68.3 213.9C68.6 213.9 68.9 213.9 69.3 213.9C69.3 215.1 69.3 216.3 69.3 217.5C69.3 218.8 69.8 219.5 70.8 219.5C71.3 219.5 71.7 219.3 72.0 218.9C72.3 218.6 72.5 218.1 72.5 217.5C72.5 216.3 72.5 215.1 72.5 213.9C72.8 213.9 73.1 213.9 73.5 213.9C73.5 216.0 73.5 218.1 73.5 220.2C73.5 220.2 73.5 220.2 73.5 220.2\"/><path fill=\"#475569\" d=\"M80.5 213.9C79.5 216.3 78.5 218.8 77.6 221.2C77.1 222.5 76.3 223.1 75.4 223.1C75.2 223.1 74.9 223.1 74.8 223.0C74.8 222.7 74.8 222.4 74.8 222.2C75.0 222.2 75.2 222.3 75.4 222.3C75.9 222.3 76.2 222.0 76.5 221.4C76.7 221.0 76.8 220.6 77.0 220.2C76.2 218.1 75.4 216.0 74.6 213.9C74.9 213.9 75.3 213.9 75.7 213.9C76.2 215.5 76.8 217.1 77.4 218.7C77.4 218.8 77.4 219.0 77.5 219.2C77.5 219.2 77.5 219.2 77.5 219.2C77.5 219.1 77.6 219.0 77.6 218.8C78.2 217.1 78.8 215.5 79.4 213.9C79.8 213.9 80.1 213.9 80.5 213.9C80.5 213.9 80.5 213.9 80.5 213.9\"/><path fill=\"#475569\" d=\"M86.6 217.3C85.1 217.3 83.6 217.3 82.2 217.3C82.2 218.0 82.4 218.5 82.7 218.9C83.1 219.3 83.6 219.5 84.2 219.5C84.9 219.5 85.5 219.3 86.1 218.8C86.1 219.1 86.1 219.4 86.1 219.7C85.6 220.1 84.9 220.3 83.9 220.3C83.1 220.3 82.4 220.0 81.9 219.5C81.4 218.9 81.1 218.1 81.1 217.1C81.1 216.1 81.4 215.3 81.9 214.7C82.5 214.1 83.2 213.8 84.0 213.8C84.8 213.8 85.4 214.0 85.9 214.6C86.3 215.1 86.6 215.8 86.6 216.8C86.6 217.0 86.6 217.1 86.6 217.3C86.6 217.3 86.6 217.3 86.6 217.3M85.5 216.5C85.5 215.9 85.4 215.4 85.1 215.1C84.8 214.8 84.5 214.6 84.0 214.6C83.5 214.6 83.1 214.8 82.8 215.1C82.4 215.5 82.2 215.9 82.2 216.5C83.3 216.5 84.4 216.5 85.5 216.5C85.5 216.5 85.5 216.5 85.5 216.5M85.6 212.7C85.4 212.7 85.2 212.7 84.9 212.7C84.6 212.3 84.2 211.8 83.9 211.3C83.6 211.8 83.2 212.3 82.9 212.7C82.7 212.7 82.4 212.7 82.2 212.7C82.6 212.1 83.1 211.4 83.5 210.7C83.8 210.7 84.1 210.7 84.3 210.7C84.8 211.4 85.2 212.1 85.6 212.7C85.6 212.7 85.6 212.7 85.6 212.7\"/><path fill=\"#475569\" d=\"M93.3 220.2C92.9 220.2 92.6 220.2 92.3 220.2C92.3 219.0 92.3 217.8 92.3 216.6C92.3 215.3 91.8 214.6 90.8 214.6C90.3 214.6 89.9 214.8 89.6 215.2C89.2 215.6 89.1 216.0 89.1 216.6C89.1 217.8 89.1 219.0 89.1 220.2C88.7 220.2 88.4 220.2 88.1 220.2C88.1 218.1 88.1 216.0 88.1 213.9C88.4 213.9 88.7 213.9 89.1 213.9C89.1 214.3 89.1 214.6 89.1 215.0C89.1 215.0 89.1 215.0 89.1 215.0C89.6 214.2 90.3 213.8 91.2 213.8C91.8 213.8 92.4 214.0 92.7 214.4C93.1 214.9 93.3 215.5 93.3 216.4C93.3 217.6 93.3 218.9 93.3 220.2C93.3 220.2 93.3 220.2 93.3 220.2\"/><path fill=\"#475569\" d=\"M101.5 220.1C101.3 220.3 100.9 220.3 100.5 220.3C99.5 220.3 98.9 219.7 98.9 218.5C98.9 217.2 98.9 216.0 98.9 214.8C98.5 214.8 98.2 214.8 97.8 214.8C97.8 214.5 97.8 214.2 97.8 213.9C98.2 213.9 98.5 213.9 98.9 213.9C98.9 213.4 98.9 212.9 98.9 212.4C99.2 212.3 99.6 212.2 99.9 212.1C99.9 212.7 99.9 213.3 99.9 213.9C100.4 213.9 101.0 213.9 101.5 213.9C101.5 214.2 101.5 214.5 101.5 214.8C101.0 214.8 100.4 214.8 99.9 214.8C99.9 216.0 99.9 217.1 99.9 218.3C99.9 218.7 100.0 219.0 100.1 219.2C100.3 219.4 100.5 219.5 100.8 219.5C101.1 219.5 101.3 219.4 101.5 219.3C101.5 219.6 101.5 219.8 101.5 220.1C101.5 220.1 101.5 220.1 101.5 220.1\"/><path fill=\"#475569\" d=\"M107.9 220.2C107.5 220.2 107.2 220.2 106.9 220.2C106.9 219.9 106.9 219.5 106.9 219.2C106.9 219.2 106.9 219.2 106.9 219.2C106.4 219.9 105.8 220.3 104.9 220.3C103.4 220.3 102.7 219.4 102.7 217.7C102.7 216.4 102.7 215.2 102.7 213.9C103.0 213.9 103.4 213.9 103.7 213.9C103.7 215.1 103.7 216.3 103.7 217.5C103.7 218.8 104.2 219.5 105.2 219.5C105.7 219.5 106.1 219.3 106.4 218.9C106.7 218.6 106.9 218.1 106.9 217.5C106.9 216.3 106.9 215.1 106.9 213.9C107.1 213.9 107.4 213.9 107.6 213.9C107.9 213.9 108.1 213.9 108.2 213.7C108.4 213.6 108.5 213.4 108.5 213.2C108.5 212.9 108.4 212.6 108.3 212.4C108.6 212.4 108.9 212.4 109.2 212.4C109.2 212.6 109.3 212.9 109.3 213.2C109.3 214.0 108.8 214.5 107.9 214.6C107.9 216.5 107.9 218.3 107.9 220.2C107.9 220.2 107.9 220.2 107.9 220.2M104.7 210.6C104.8 210.6 105.0 210.6 105.1 210.6C105.5 210.6 105.8 210.6 106.0 210.8C106.3 211.0 106.4 211.2 106.4 211.5C106.4 211.8 106.3 212.0 106.1 212.1C106.0 212.3 105.8 212.4 105.6 212.4C105.6 212.5 105.6 212.6 105.6 212.7C105.3 212.7 105.1 212.7 104.9 212.7C104.9 212.5 104.9 212.3 104.9 212.0C105.4 212.0 105.6 211.9 105.6 211.6C105.6 211.3 105.4 211.2 105.0 211.2C104.9 211.2 104.8 211.2 104.7 211.2C104.7 211.0 104.7 210.8 104.7 210.6C104.7 210.6 104.7 210.6 104.7 210.6\"/><path fill=\"#475569\" d=\"M118.8 220.2C118.5 220.2 118.1 220.2 117.8 220.2C117.8 219.0 117.8 217.8 117.8 216.6C117.8 215.3 117.3 214.6 116.3 214.6C115.9 214.6 115.4 214.8 115.1 215.2C114.8 215.6 114.6 216.1 114.6 216.6C114.6 217.8 114.6 219.0 114.6 220.2C114.3 220.2 113.9 220.2 113.6 220.2C113.6 217.1 113.6 214.0 113.6 210.9C113.9 210.9 114.3 210.9 114.6 210.9C114.6 212.3 114.6 213.6 114.6 215.0C114.6 215.0 114.6 215.0 114.6 215.0C115.1 214.2 115.8 213.8 116.7 213.8C118.1 213.8 118.8 214.6 118.8 216.3C118.8 217.6 118.8 218.9 118.8 220.2C118.8 220.2 118.8 220.2 118.8 220.2\"/><path fill=\"#475569\" d=\"M125.7 213.9C124.7 216.3 123.7 218.8 122.8 221.2C122.3 222.5 121.5 223.1 120.6 223.1C120.4 223.1 120.1 223.1 120.0 223.0C120.0 222.7 120.0 222.4 120.0 222.2C120.2 222.2 120.4 222.3 120.6 222.3C121.1 222.3 121.4 222.0 121.7 221.4C121.9 221.0 122.0 220.6 122.2 220.2C121.4 218.1 120.6 216.0 119.8 213.9C120.1 213.9 120.5 213.9 120.9 213.9C121.4 215.5 122.0 217.1 122.6 218.7C122.6 218.8 122.6 219.0 122.7 219.2C122.7 219.2 122.7 219.2 122.7 219.2C122.7 219.1 122.8 219.0 122.8 218.8C123.4 217.1 124.0 215.5 124.6 213.9C125.0 213.9 125.3 213.9 125.7 213.9C125.7 213.9 125.7 213.9 125.7 213.9\"/><path fill=\"#475569\" d=\"M132.1 220.2C131.7 220.2 131.4 220.2 131.1 220.2C131.1 219.8 131.1 219.5 131.1 219.1C131.1 219.1 131.1 219.1 131.0 219.1C130.6 219.9 129.9 220.3 128.9 220.3C128.1 220.3 127.5 220.1 127.0 219.5C126.5 218.9 126.3 218.2 126.3 217.2C126.3 216.2 126.6 215.3 127.1 214.7C127.6 214.1 128.3 213.8 129.2 213.8C130.0 213.8 130.7 214.1 131.0 214.8C131.1 214.8 131.1 214.8 131.1 214.8C131.1 213.5 131.1 212.2 131.1 210.9C131.4 210.9 131.7 210.9 132.1 210.9C132.1 214.0 132.1 217.1 132.1 220.2C132.1 220.2 132.1 220.2 132.1 220.2M131.1 217.4C131.1 217.0 131.1 216.7 131.1 216.4C131.1 215.9 130.9 215.5 130.6 215.1C130.2 214.8 129.8 214.6 129.3 214.6C128.7 214.6 128.2 214.8 127.9 215.3C127.5 215.7 127.3 216.4 127.3 217.2C127.3 217.9 127.5 218.4 127.8 218.9C128.2 219.3 128.6 219.5 129.2 219.5C129.7 219.5 130.2 219.3 130.6 218.9C130.9 218.5 131.1 218.0 131.1 217.4C131.1 217.4 131.1 217.4 131.1 217.4\"/><path fill=\"#475569\" d=\"M137.4 214.9C137.2 214.8 136.9 214.7 136.6 214.7C136.2 214.7 135.8 214.9 135.5 215.3C135.2 215.7 135.1 216.3 135.1 217.0C135.1 218.1 135.1 219.1 135.1 220.2C134.8 220.2 134.4 220.2 134.1 220.2C134.1 218.1 134.1 216.0 134.1 213.9C134.4 213.9 134.8 213.9 135.1 213.9C135.1 214.4 135.1 214.8 135.1 215.2C135.1 215.2 135.1 215.2 135.1 215.2C135.3 214.8 135.5 214.4 135.8 214.2C136.1 213.9 136.4 213.8 136.8 213.8C137.0 213.8 137.2 213.8 137.4 213.9C137.4 214.3 137.4 214.6 137.4 214.9C137.4 214.9 137.4 214.9 137.4 214.9\"/><path fill=\"#475569\" d=\"M141.1 220.3C140.1 220.3 139.4 220.0 138.9 219.5C138.3 218.9 138.0 218.1 138.0 217.1C138.0 216.1 138.3 215.3 138.9 214.7C139.5 214.1 140.2 213.8 141.2 213.8C142.1 213.8 142.9 214.1 143.4 214.6C143.9 215.2 144.2 216.0 144.2 217.0C144.2 218.0 143.9 218.8 143.3 219.4C142.8 220.0 142.0 220.3 141.1 220.3C141.1 220.3 141.1 220.3 141.1 220.3M141.1 214.6C140.5 214.6 140.0 214.8 139.6 215.3C139.2 215.7 139.0 216.3 139.0 217.1C139.0 217.8 139.2 218.4 139.6 218.8C140.0 219.3 140.5 219.5 141.1 219.5C141.8 219.5 142.3 219.3 142.6 218.9C143.0 218.4 143.1 217.8 143.1 217.1C143.1 216.3 143.0 215.7 142.6 215.3C142.3 214.8 141.8 214.6 141.1 214.6C141.1 214.6 141.1 214.6 141.1 214.6\"/><path fill=\"#475569\" d=\"M151.1 219.7C151.1 222.0 150.0 223.1 147.8 223.1C147.0 223.1 146.4 223.0 145.8 222.7C145.8 222.4 145.8 222.0 145.8 221.7C146.5 222.1 147.2 222.3 147.8 222.3C149.4 222.3 150.1 221.4 150.1 219.8C150.1 219.6 150.1 219.4 150.1 219.1C150.1 219.1 150.1 219.1 150.1 219.1C149.6 219.9 148.9 220.3 147.9 220.3C147.2 220.3 146.5 220.1 146.1 219.5C145.6 218.9 145.4 218.2 145.4 217.3C145.4 216.2 145.6 215.3 146.1 214.7C146.6 214.1 147.3 213.8 148.2 213.8C149.1 213.8 149.7 214.1 150.1 214.8C150.1 214.8 150.1 214.8 150.1 214.8C150.1 214.5 150.1 214.2 150.1 213.9C150.5 213.9 150.8 213.9 151.1 213.9C151.1 215.8 151.1 217.8 151.1 219.7C151.1 219.7 151.1 219.7 151.1 219.7M150.1 217.4C150.1 217.0 150.1 216.7 150.1 216.4C150.1 215.9 150.0 215.5 149.6 215.1C149.3 214.8 148.9 214.6 148.4 214.6C147.7 214.6 147.3 214.8 146.9 215.3C146.5 215.7 146.4 216.4 146.4 217.2C146.4 217.9 146.5 218.4 146.9 218.9C147.2 219.3 147.7 219.5 148.2 219.5C148.8 219.5 149.2 219.3 149.6 218.9C149.9 218.5 150.1 218.0 150.1 217.4C150.1 217.4 150.1 217.4 150.1 217.4\"/><path fill=\"#475569\" d=\"M158.2 217.3C156.7 217.3 155.2 217.3 153.8 217.3C153.8 218.0 154.0 218.5 154.3 218.9C154.7 219.3 155.2 219.5 155.8 219.5C156.5 219.5 157.2 219.3 157.7 218.8C157.7 219.1 157.7 219.4 157.7 219.7C157.2 220.1 156.5 220.3 155.6 220.3C154.7 220.3 154.0 220.0 153.5 219.5C153.0 218.9 152.7 218.1 152.7 217.1C152.7 216.1 153.0 215.3 153.6 214.7C154.1 214.1 154.8 213.8 155.6 213.8C156.4 213.8 157.1 214.0 157.5 214.6C157.9 215.1 158.2 215.8 158.2 216.8C158.2 217.0 158.2 217.1 158.2 217.3C158.2 217.3 158.2 217.3 158.2 217.3M157.2 216.5C157.1 215.9 157.0 215.4 156.7 215.1C156.4 214.8 156.1 214.6 155.6 214.6C155.1 214.6 154.7 214.8 154.4 215.1C154.1 215.5 153.8 215.9 153.8 216.5C154.9 216.5 156.0 216.5 157.2 216.5C157.2 216.5 157.2 216.5 157.2 216.5\"/><path fill=\"#475569\" d=\"M164.9 220.2C164.5 220.2 164.2 220.2 163.9 220.2C163.9 219.0 163.9 217.8 163.9 216.6C163.9 215.3 163.4 214.6 162.4 214.6C161.9 214.6 161.5 214.8 161.2 215.2C160.9 215.6 160.7 216.0 160.7 216.6C160.7 217.8 160.7 219.0 160.7 220.2C160.4 220.2 160.0 220.2 159.7 220.2C159.7 218.1 159.7 216.0 159.7 213.9C160.0 213.9 160.4 213.9 160.7 213.9C160.7 214.3 160.7 214.6 160.7 215.0C160.7 215.0 160.7 215.0 160.7 215.0C161.2 214.2 161.9 213.8 162.8 213.8C163.4 213.8 164.0 214.0 164.3 214.4C164.7 214.9 164.9 215.5 164.9 216.4C164.9 217.6 164.9 218.9 164.9 220.2C164.9 220.2 164.9 220.2 164.9 220.2\"/><path fill=\"#0f172a\" d=\"M345.8 203.2C345.0 203.2 344.2 203.2 343.4 203.2C343.4 201.1 343.4 199.0 343.4 196.9C343.4 196.2 343.5 195.5 343.5 194.7C343.5 194.7 343.5 194.7 343.5 194.7C343.3 195.3 343.2 195.8 343.1 196.0C342.3 198.4 341.5 200.8 340.7 203.2C340.0 203.2 339.4 203.2 338.7 203.2C337.9 200.8 337.1 198.5 336.2 196.1C336.2 195.9 336.1 195.4 335.9 194.7C335.9 194.7 335.9 194.7 335.8 194.7C335.9 195.7 335.9 196.6 335.9 197.4C335.9 199.3 335.9 201.3 335.9 203.2C335.2 203.2 334.5 203.2 333.8 203.2C333.8 199.7 333.8 196.2 333.8 192.7C335.0 192.7 336.1 192.7 337.3 192.7C338.0 194.8 338.7 196.8 339.4 198.9C339.6 199.4 339.7 199.9 339.8 200.4C339.8 200.4 339.8 200.4 339.8 200.4C340.0 199.8 340.1 199.3 340.3 198.9C341.0 196.8 341.7 194.8 342.4 192.7C343.5 192.7 344.7 192.7 345.8 192.7C345.8 196.2 345.8 199.7 345.8 203.2C345.8 203.2 345.8 203.2 345.8 203.2\"/><path fill=\"#0f172a\" d=\"M351.5 203.4C350.3 203.4 349.3 203.0 348.6 202.3C347.9 201.6 347.5 200.7 347.5 199.5C347.5 198.2 347.9 197.3 348.6 196.6C349.4 195.9 350.4 195.5 351.6 195.5C352.9 195.5 353.8 195.9 354.6 196.6C355.3 197.3 355.6 198.2 355.6 199.3C355.6 200.6 355.3 201.6 354.5 202.3C353.8 203.0 352.8 203.4 351.5 203.4C351.5 203.4 351.5 203.4 351.5 203.4M351.6 197.3C351.0 197.3 350.6 197.5 350.3 197.8C350.0 198.2 349.9 198.7 349.9 199.4C349.9 200.9 350.4 201.6 351.6 201.6C352.7 201.6 353.3 200.9 353.3 199.4C353.3 198.0 352.7 197.3 351.6 197.3C351.6 197.3 351.6 197.3 351.6 197.3M354.2 194.5C353.7 194.5 353.2 194.5 352.7 194.5C352.3 194.0 351.9 193.6 351.5 193.1C351.2 193.6 350.8 194.0 350.5 194.5C350.0 194.5 349.4 194.5 348.9 194.5C349.5 193.7 350.1 192.9 350.7 192.1C351.3 192.1 351.9 192.1 352.5 192.1C353.1 192.9 353.6 193.7 354.2 194.5C354.2 194.5 354.2 194.5 354.2 194.5\"/><path fill=\"#0f172a\" d=\"M368.5 203.2C367.7 203.2 366.9 203.2 366.2 203.2C366.2 201.8 366.2 200.3 366.2 198.9C366.2 197.8 365.8 197.3 365.0 197.3C364.5 197.3 364.2 197.4 364.0 197.7C363.7 198.0 363.6 198.4 363.6 198.9C363.6 200.3 363.6 201.8 363.6 203.2C362.8 203.2 362.0 203.2 361.3 203.2C361.3 199.5 361.3 195.8 361.3 192.1C362.0 192.1 362.8 192.1 363.6 192.1C363.6 193.6 363.6 195.2 363.6 196.8C363.6 196.8 363.6 196.8 363.6 196.8C364.2 195.9 364.9 195.5 365.9 195.5C367.6 195.5 368.5 196.5 368.5 198.6C368.5 200.1 368.5 201.7 368.5 203.2C368.5 203.2 368.5 203.2 368.5 203.2\"/><path fill=\"#0f172a\" d=\"M372.6 203.2C371.8 203.2 371.1 203.2 370.3 203.2C370.3 200.7 370.3 198.2 370.3 195.7C371.1 195.7 371.8 195.7 372.6 195.7C372.6 198.2 372.6 200.7 372.6 203.2C372.6 203.2 372.6 203.2 372.6 203.2M373.1 194.5C372.5 194.5 372.0 194.5 371.4 194.5C370.7 193.7 369.9 192.9 369.1 192.1C369.8 192.1 370.5 192.1 371.2 192.1C371.8 192.9 372.5 193.7 373.1 194.5C373.1 194.5 373.1 194.5 373.1 194.5\"/><path fill=\"#0f172a\" d=\"M381.8 203.2C381.0 203.2 380.3 203.2 379.5 203.2C379.5 201.8 379.5 200.4 379.5 199.0C379.5 197.9 379.1 197.3 378.3 197.3C377.9 197.3 377.5 197.4 377.3 197.7C377.0 198.0 376.9 198.4 376.9 198.9C376.9 200.3 376.9 201.8 376.9 203.2C376.1 203.2 375.3 203.2 374.6 203.2C374.6 200.7 374.6 198.2 374.6 195.7C375.3 195.7 376.1 195.7 376.9 195.7C376.9 196.1 376.9 196.5 376.9 196.9C376.9 196.9 376.9 196.9 376.9 196.9C377.5 196.0 378.3 195.5 379.3 195.5C381.0 195.5 381.8 196.5 381.8 198.6C381.8 200.1 381.8 201.7 381.8 203.2C381.8 203.2 381.8 203.2 381.8 203.2\"/><path fill=\"#0f172a\" d=\"M390.9 203.2C390.1 203.2 389.3 203.2 388.6 203.2C388.6 201.8 388.6 200.3 388.6 198.9C388.6 197.8 388.1 197.3 387.3 197.3C386.9 197.3 386.6 197.4 386.3 197.7C386.1 198.0 386.0 198.4 386.0 198.9C386.0 200.3 386.0 201.8 386.0 203.2C385.2 203.2 384.4 203.2 383.6 203.2C383.6 199.5 383.6 195.8 383.6 192.1C384.4 192.1 385.2 192.1 386.0 192.1C386.0 193.6 386.0 195.2 386.0 196.8C386.0 196.8 386.0 196.8 386.0 196.8C386.6 195.9 387.3 195.5 388.3 195.5C390.0 195.5 390.9 196.5 390.9 198.6C390.9 200.1 390.9 201.7 390.9 203.2C390.9 203.2 390.9 203.2 390.9 203.2\"/><path fill=\"#0f172a\" d=\"M401.3 205.6C400.6 205.6 400.0 205.6 399.4 205.6C397.8 203.8 397.0 201.7 397.0 199.2C397.0 196.7 397.8 194.6 399.4 192.7C400.0 192.7 400.6 192.7 401.3 192.7C399.8 194.6 399.0 196.8 399.0 199.2C399.0 201.5 399.8 203.7 401.3 205.6C401.3 205.6 401.3 205.6 401.3 205.6\"/><path fill=\"#0f172a\" d=\"M404.5 201.3C406.0 201.3 407.5 201.3 409.0 201.3C409.0 201.9 409.0 202.6 409.0 203.2C406.7 203.2 404.3 203.2 402.0 203.2C402.0 202.9 402.0 202.7 402.0 202.4C402.0 201.9 402.1 201.4 402.3 201.0C402.5 200.5 402.7 200.1 403.0 199.8C403.2 199.5 403.5 199.2 403.9 198.9C404.2 198.6 404.5 198.4 404.8 198.2C405.1 198.0 405.4 197.8 405.6 197.6C405.8 197.4 406.0 197.2 406.2 197.0C406.3 196.8 406.5 196.6 406.5 196.4C406.6 196.2 406.7 195.9 406.7 195.7C406.7 195.3 406.5 194.9 406.3 194.7C406.0 194.5 405.6 194.3 405.1 194.3C404.2 194.3 403.3 194.7 402.5 195.4C402.5 194.7 402.5 194.1 402.5 193.4C403.4 192.8 404.5 192.5 405.6 192.5C406.1 192.5 406.6 192.6 407.0 192.7C407.5 192.8 407.8 193.0 408.1 193.3C408.4 193.6 408.6 193.9 408.8 194.3C408.9 194.6 409.0 195.0 409.0 195.5C409.0 196.0 408.9 196.4 408.8 196.8C408.6 197.2 408.4 197.5 408.2 197.8C408.0 198.1 407.7 198.4 407.3 198.7C407.0 198.9 406.7 199.2 406.3 199.4C406.1 199.6 405.9 199.7 405.7 199.9C405.4 200.0 405.3 200.2 405.1 200.4C404.9 200.5 404.8 200.7 404.7 200.8C404.6 201.0 404.5 201.1 404.5 201.3C404.5 201.3 404.5 201.3 404.5 201.3\"/><path fill=\"#0f172a\" d=\"M412.0 205.6C411.4 205.6 410.8 205.6 410.2 205.6C411.7 203.7 412.4 201.5 412.4 199.2C412.4 196.8 411.7 194.7 410.2 192.7C410.8 192.7 411.4 192.7 412.1 192.7C413.6 194.6 414.4 196.7 414.4 199.2C414.4 201.7 413.6 203.8 412.0 205.6C412.0 205.6 412.0 205.6 412.0 205.6\"/><path fill=\"#475569\" d=\"M311.8 219.9C311.3 220.2 310.8 220.3 310.1 220.3C309.2 220.3 308.5 220.0 307.9 219.5C307.4 218.9 307.1 218.1 307.1 217.2C307.1 216.2 307.4 215.3 308.0 214.7C308.6 214.1 309.4 213.8 310.4 213.8C310.9 213.8 311.4 213.9 311.8 214.1C311.8 214.4 311.8 214.8 311.8 215.1C311.4 214.8 310.9 214.6 310.3 214.6C309.7 214.6 309.2 214.9 308.8 215.3C308.4 215.8 308.1 216.4 308.1 217.1C308.1 217.8 308.3 218.4 308.7 218.8C309.1 219.3 309.6 219.5 310.3 219.5C310.8 219.5 311.3 219.3 311.8 218.9C311.8 219.3 311.8 219.6 311.8 219.9C311.8 219.9 311.8 219.9 311.8 219.9\"/><path fill=\"#475569\" d=\"M318.4 220.2C318.1 220.2 317.7 220.2 317.4 220.2C317.4 219.9 317.4 219.5 317.4 219.2C317.4 219.2 317.4 219.2 317.4 219.2C316.9 219.9 316.3 220.3 315.4 220.3C313.9 220.3 313.2 219.4 313.2 217.7C313.2 216.4 313.2 215.2 313.2 213.9C313.5 213.9 313.9 213.9 314.2 213.9C314.2 215.1 314.2 216.3 314.2 217.5C314.2 218.8 314.7 219.5 315.7 219.5C316.2 219.5 316.6 219.3 316.9 218.9C317.2 218.6 317.4 218.1 317.4 217.5C317.4 216.3 317.4 215.1 317.4 213.9C317.7 213.9 318.1 213.9 318.4 213.9C318.4 216.0 318.4 218.1 318.4 220.2C318.4 220.2 318.4 220.2 318.4 220.2M315.1 210.6C315.3 210.6 315.4 210.6 315.6 210.6C316.0 210.6 316.3 210.6 316.5 210.8C316.7 211.0 316.8 211.2 316.8 211.5C316.8 211.8 316.8 212.0 316.6 212.1C316.5 212.3 316.3 212.4 316.0 212.4C316.0 212.5 316.0 212.6 316.0 212.7C315.8 212.7 315.6 212.7 315.4 212.7C315.4 212.5 315.4 212.3 315.4 212.0C315.8 212.0 316.1 211.9 316.1 211.6C316.1 211.3 315.9 211.2 315.5 211.2C315.4 211.2 315.3 211.2 315.1 211.2C315.1 211.0 315.1 210.8 315.1 210.6C315.1 210.6 315.1 210.6 315.1 210.6\"/><path fill=\"#475569\" d=\"M324.9 220.2C324.5 220.2 324.2 220.2 323.9 220.2C323.9 219.9 323.9 219.5 323.9 219.2C323.9 219.2 323.9 219.2 323.9 219.2C323.4 220.0 322.8 220.3 321.9 220.3C321.3 220.3 320.8 220.2 320.5 219.8C320.1 219.5 319.9 219.1 319.9 218.5C319.9 217.4 320.6 216.7 322.0 216.5C322.6 216.4 323.3 216.3 323.9 216.2C323.9 215.1 323.5 214.6 322.6 214.6C321.8 214.6 321.2 214.9 320.6 215.4C320.6 215.1 320.6 214.7 320.6 214.4C321.2 214.0 321.9 213.8 322.7 213.8C324.2 213.8 324.9 214.6 324.9 216.1C324.9 217.5 324.9 218.8 324.9 220.2C324.9 220.2 324.9 220.2 324.9 220.2M323.9 217.0C323.4 217.1 322.9 217.2 322.4 217.2C321.9 217.3 321.6 217.4 321.3 217.6C321.1 217.7 321.0 218.0 321.0 218.4C321.0 218.8 321.1 219.0 321.3 219.2C321.5 219.4 321.8 219.5 322.2 219.5C322.7 219.5 323.1 219.3 323.4 219.0C323.7 218.6 323.9 218.2 323.9 217.6C323.9 217.4 323.9 217.2 323.9 217.0C323.9 217.0 323.9 217.0 323.9 217.0\"/><path fill=\"#475569\" d=\"M335.4 220.2C335.1 220.2 334.7 220.2 334.4 220.2C334.4 219.0 334.4 217.8 334.4 216.6C334.4 215.3 333.9 214.6 332.9 214.6C332.4 214.6 332.0 214.8 331.7 215.2C331.4 215.6 331.2 216.0 331.2 216.6C331.2 217.8 331.2 219.0 331.2 220.2C330.9 220.2 330.5 220.2 330.2 220.2C330.2 218.1 330.2 216.0 330.2 213.9C330.5 213.9 330.9 213.9 331.2 213.9C331.2 214.3 331.2 214.6 331.2 215.0C331.2 215.0 331.2 215.0 331.2 215.0C331.7 214.2 332.4 213.8 333.3 213.8C334.0 213.8 334.5 214.0 334.8 214.4C335.2 214.9 335.4 215.5 335.4 216.4C335.4 217.6 335.4 218.9 335.4 220.2C335.4 220.2 335.4 220.2 335.4 220.2\"/><path fill=\"#475569\" d=\"M342.6 219.7C342.6 222.0 341.5 223.1 339.3 223.1C338.5 223.1 337.9 223.0 337.3 222.7C337.3 222.4 337.3 222.0 337.3 221.7C338.0 222.1 338.7 222.3 339.3 222.3C340.8 222.3 341.6 221.4 341.6 219.8C341.6 219.6 341.6 219.4 341.6 219.1C341.6 219.1 341.6 219.1 341.6 219.1C341.1 219.9 340.4 220.3 339.4 220.3C338.7 220.3 338.0 220.1 337.6 219.5C337.1 218.9 336.8 218.2 336.8 217.3C336.8 216.2 337.1 215.3 337.6 214.7C338.1 214.1 338.8 213.8 339.7 213.8C340.6 213.8 341.2 214.1 341.6 214.8C341.6 214.8 341.6 214.8 341.6 214.8C341.6 214.5 341.6 214.2 341.6 213.9C341.9 213.9 342.3 213.9 342.6 213.9C342.6 215.8 342.6 217.8 342.6 219.7C342.6 219.7 342.6 219.7 342.6 219.7M341.6 217.4C341.6 217.0 341.6 216.7 341.6 216.4C341.6 215.9 341.4 215.5 341.1 215.1C340.8 214.8 340.4 214.6 339.9 214.6C339.2 214.6 338.7 214.8 338.4 215.3C338.0 215.7 337.9 216.4 337.9 217.2C337.9 217.9 338.0 218.4 338.4 218.9C338.7 219.3 339.2 219.5 339.7 219.5C340.3 219.5 340.7 219.3 341.1 218.9C341.4 218.5 341.6 218.0 341.6 217.4C341.6 217.4 341.6 217.4 341.6 217.4\"/><path fill=\"#475569\" d=\"M349.7 220.2C349.4 220.2 349.0 220.2 348.7 220.2C348.7 219.9 348.7 219.5 348.7 219.2C348.7 219.2 348.7 219.2 348.7 219.2C348.3 219.9 347.6 220.3 346.7 220.3C345.3 220.3 344.5 219.4 344.5 217.7C344.5 216.4 344.5 215.2 344.5 213.9C344.8 213.9 345.2 213.9 345.5 213.9C345.5 215.1 345.5 216.3 345.5 217.5C345.5 218.8 346.0 219.5 347.0 219.5C347.5 219.5 347.9 219.3 348.2 218.9C348.5 218.6 348.7 218.1 348.7 217.5C348.7 216.3 348.7 215.1 348.7 213.9C349.0 213.9 349.4 213.9 349.7 213.9C349.7 216.0 349.7 218.1 349.7 220.2C349.7 220.2 349.7 220.2 349.7 220.2\"/><path fill=\"#475569\" d=\"M356.7 213.9C355.7 216.3 354.8 218.8 353.8 221.2C353.3 222.5 352.6 223.1 351.7 223.1C351.4 223.1 351.2 223.1 351.0 223.0C351.0 222.7 351.0 222.4 351.0 222.2C351.2 222.2 351.4 222.3 351.6 222.3C352.1 222.3 352.5 222.0 352.7 221.4C352.9 221.0 353.1 220.6 353.2 220.2C352.4 218.1 351.6 216.0 350.8 213.9C351.2 213.9 351.5 213.9 351.9 213.9C352.5 215.5 353.0 217.1 353.6 218.7C353.6 218.8 353.7 219.0 353.7 219.2C353.7 219.2 353.7 219.2 353.8 219.2C353.8 219.1 353.8 219.0 353.9 218.8C354.5 217.1 355.1 215.5 355.7 213.9C356.0 213.9 356.4 213.9 356.7 213.9C356.7 213.9 356.7 213.9 356.7 213.9\"/><path fill=\"#475569\" d=\"M362.8 217.3C361.3 217.3 359.9 217.3 358.4 217.3C358.4 218.0 358.6 218.5 358.9 218.9C359.3 219.3 359.8 219.5 360.4 219.5C361.1 219.5 361.8 219.3 362.4 218.8C362.4 219.1 362.4 219.4 362.4 219.7C361.8 220.1 361.1 220.3 360.2 220.3C359.3 220.3 358.6 220.0 358.1 219.5C357.6 218.9 357.3 218.1 357.3 217.1C357.3 216.1 357.6 215.3 358.2 214.7C358.7 214.1 359.4 213.8 360.2 213.8C361.0 213.8 361.7 214.0 362.1 214.6C362.6 215.1 362.8 215.8 362.8 216.8C362.8 217.0 362.8 217.1 362.8 217.3C362.8 217.3 362.8 217.3 362.8 217.3M361.8 216.5C361.8 215.9 361.6 215.4 361.4 215.1C361.1 214.8 360.7 214.6 360.2 214.6C359.7 214.6 359.3 214.8 359.0 215.1C358.7 215.5 358.5 215.9 358.4 216.5C359.5 216.5 360.7 216.5 361.8 216.5C361.8 216.5 361.8 216.5 361.8 216.5M361.9 212.7C361.6 212.7 361.4 212.7 361.1 212.7C360.8 212.3 360.5 211.8 360.1 211.3C359.8 211.8 359.5 212.3 359.1 212.7C358.9 212.7 358.7 212.7 358.4 212.7C358.9 212.1 359.3 211.4 359.8 210.7C360.0 210.7 360.3 210.7 360.6 210.7C361.0 211.4 361.4 212.1 361.9 212.7C361.9 212.7 361.9 212.7 361.9 212.7\"/><path fill=\"#475569\" d=\"M369.5 220.2C369.2 220.2 368.8 220.2 368.5 220.2C368.5 219.0 368.5 217.8 368.5 216.6C368.5 215.3 368.0 214.6 367.1 214.6C366.5 214.6 366.1 214.8 365.8 215.2C365.5 215.6 365.3 216.0 365.3 216.6C365.3 217.8 365.3 219.0 365.3 220.2C365.0 220.2 364.6 220.2 364.3 220.2C364.3 218.1 364.3 216.0 364.3 213.9C364.6 213.9 365.0 213.9 365.3 213.9C365.3 214.3 365.3 214.6 365.3 215.0C365.3 215.0 365.3 215.0 365.3 215.0C365.8 214.2 366.5 213.8 367.4 213.8C368.1 213.8 368.6 214.0 369.0 214.4C369.3 214.9 369.5 215.5 369.5 216.4C369.5 217.6 369.5 218.9 369.5 220.2C369.5 220.2 369.5 220.2 369.5 220.2\"/><path fill=\"#475569\" d=\"M377.7 220.1C377.5 220.3 377.2 220.3 376.8 220.3C375.7 220.3 375.1 219.7 375.1 218.5C375.1 217.2 375.1 216.0 375.1 214.8C374.8 214.8 374.4 214.8 374.1 214.8C374.1 214.5 374.1 214.2 374.1 213.9C374.4 213.9 374.8 213.9 375.1 213.9C375.1 213.4 375.1 212.9 375.1 212.4C375.5 212.3 375.8 212.2 376.1 212.1C376.1 212.7 376.1 213.3 376.1 213.9C376.7 213.9 377.2 213.9 377.7 213.9C377.7 214.2 377.7 214.5 377.7 214.8C377.2 214.8 376.7 214.8 376.1 214.8C376.1 216.0 376.1 217.1 376.1 218.3C376.1 218.7 376.2 219.0 376.4 219.2C376.5 219.4 376.7 219.5 377.1 219.5C377.3 219.5 377.5 219.4 377.7 219.3C377.7 219.6 377.7 219.8 377.7 220.1C377.7 220.1 377.7 220.1 377.7 220.1\"/><path fill=\"#475569\" d=\"M384.1 220.2C383.8 220.2 383.4 220.2 383.1 220.2C383.1 219.9 383.1 219.5 383.1 219.2C383.1 219.2 383.1 219.2 383.1 219.2C382.7 219.9 382.0 220.3 381.2 220.3C379.7 220.3 378.9 219.4 378.9 217.7C378.9 216.4 378.9 215.2 378.9 213.9C379.3 213.9 379.6 213.9 379.9 213.9C379.9 215.1 379.9 216.3 379.9 217.5C379.9 218.8 380.4 219.5 381.4 219.5C381.9 219.5 382.3 219.3 382.6 218.9C383.0 218.6 383.1 218.1 383.1 217.5C383.1 216.3 383.1 215.1 383.1 213.9C383.4 213.9 383.6 213.9 383.9 213.9C384.1 213.9 384.3 213.9 384.5 213.7C384.6 213.6 384.7 213.4 384.7 213.2C384.7 212.9 384.7 212.6 384.6 212.4C384.9 212.4 385.1 212.4 385.4 212.4C385.5 212.6 385.5 212.9 385.5 213.2C385.5 214.0 385.0 214.5 384.1 214.6C384.1 216.5 384.1 218.3 384.1 220.2C384.1 220.2 384.1 220.2 384.1 220.2M380.9 210.6C381.0 210.6 381.2 210.6 381.4 210.6C381.7 210.6 382.0 210.6 382.3 210.8C382.5 211.0 382.6 211.2 382.6 211.5C382.6 211.8 382.5 212.0 382.4 212.1C382.2 212.3 382.0 212.4 381.8 212.4C381.8 212.5 381.8 212.6 381.8 212.7C381.6 212.7 381.3 212.7 381.1 212.7C381.1 212.5 381.1 212.3 381.1 212.0C381.6 212.0 381.8 211.9 381.8 211.6C381.8 211.3 381.6 211.2 381.2 211.2C381.2 211.2 381.1 211.2 380.9 211.2C380.9 211.0 380.9 210.8 380.9 210.6C380.9 210.6 380.9 210.6 380.9 210.6\"/><path fill=\"#475569\" d=\"M395.0 220.2C394.7 220.2 394.4 220.2 394.0 220.2C394.0 219.0 394.0 217.8 394.0 216.6C394.0 215.3 393.5 214.6 392.6 214.6C392.1 214.6 391.7 214.8 391.3 215.2C391.0 215.6 390.8 216.1 390.8 216.6C390.8 217.8 390.8 219.0 390.8 220.2C390.5 220.2 390.2 220.2 389.8 220.2C389.8 217.1 389.8 214.0 389.8 210.9C390.2 210.9 390.5 210.9 390.8 210.9C390.8 212.3 390.8 213.6 390.8 215.0C390.9 215.0 390.9 215.0 390.9 215.0C391.3 214.2 392.0 213.8 392.9 213.8C394.3 213.8 395.0 214.6 395.0 216.3C395.0 217.6 395.0 218.9 395.0 220.2C395.0 220.2 395.0 220.2 395.0 220.2\"/><path fill=\"#475569\" d=\"M401.9 213.9C400.9 216.3 400.0 218.8 399.0 221.2C398.5 222.5 397.8 223.1 396.9 223.1C396.6 223.1 396.4 223.1 396.2 223.0C396.2 222.7 396.2 222.4 396.2 222.2C396.4 222.2 396.6 222.3 396.8 222.3C397.3 222.3 397.7 222.0 397.9 221.4C398.1 221.0 398.3 220.6 398.4 220.2C397.6 218.1 396.8 216.0 396.0 213.9C396.4 213.9 396.7 213.9 397.1 213.9C397.7 215.5 398.2 217.1 398.8 218.7C398.8 218.8 398.9 219.0 398.9 219.2C398.9 219.2 398.9 219.2 399.0 219.2C399.0 219.1 399.0 219.0 399.1 218.8C399.7 217.1 400.3 215.5 400.9 213.9C401.2 213.9 401.5 213.9 401.9 213.9C401.9 213.9 401.9 213.9 401.9 213.9\"/><path fill=\"#475569\" d=\"M408.3 220.2C408.0 220.2 407.6 220.2 407.3 220.2C407.3 219.8 407.3 219.5 407.3 219.1C407.3 219.1 407.3 219.1 407.3 219.1C406.8 219.9 406.1 220.3 405.1 220.3C404.3 220.3 403.7 220.1 403.2 219.5C402.8 218.9 402.5 218.2 402.5 217.2C402.5 216.2 402.8 215.3 403.3 214.7C403.8 214.1 404.5 213.8 405.4 213.8C406.3 213.8 406.9 214.1 407.3 214.8C407.3 214.8 407.3 214.8 407.3 214.8C407.3 213.5 407.3 212.2 407.3 210.9C407.6 210.9 408.0 210.9 408.3 210.9C408.3 214.0 408.3 217.1 408.3 220.2C408.3 220.2 408.3 220.2 408.3 220.2M407.3 217.4C407.3 217.0 407.3 216.7 407.3 216.4C407.3 215.9 407.1 215.5 406.8 215.1C406.5 214.8 406.0 214.6 405.5 214.6C404.9 214.6 404.4 214.8 404.1 215.3C403.7 215.7 403.6 216.4 403.6 217.2C403.6 217.9 403.7 218.4 404.1 218.9C404.4 219.3 404.9 219.5 405.4 219.5C406.0 219.5 406.4 219.3 406.8 218.9C407.1 218.5 407.3 218.0 407.3 217.4C407.3 217.4 407.3 217.4 407.3 217.4\"/><path fill=\"#475569\" d=\"M413.6 214.9C413.4 214.8 413.2 214.7 412.8 214.7C412.4 214.7 412.1 214.9 411.8 215.3C411.5 215.7 411.3 216.3 411.3 217.0C411.3 218.1 411.3 219.1 411.3 220.2C411.0 220.2 410.7 220.2 410.3 220.2C410.3 218.1 410.3 216.0 410.3 213.9C410.7 213.9 411.0 213.9 411.3 213.9C411.3 214.4 411.3 214.8 411.3 215.2C411.3 215.2 411.4 215.2 411.4 215.2C411.5 214.8 411.7 214.4 412.0 214.2C412.3 213.9 412.6 213.8 413.0 213.8C413.3 213.8 413.5 213.8 413.6 213.9C413.6 214.3 413.6 214.6 413.6 214.9C413.6 214.9 413.6 214.9 413.6 214.9\"/><path fill=\"#475569\" d=\"M417.3 220.3C416.4 220.3 415.6 220.0 415.1 219.5C414.5 218.9 414.3 218.1 414.3 217.1C414.3 216.1 414.5 215.3 415.1 214.7C415.7 214.1 416.5 213.8 417.4 213.8C418.4 213.8 419.1 214.1 419.6 214.6C420.2 215.2 420.4 216.0 420.4 217.0C420.4 218.0 420.1 218.8 419.6 219.4C419.0 220.0 418.2 220.3 417.3 220.3C417.3 220.3 417.3 220.3 417.3 220.3M417.4 214.6C416.7 214.6 416.2 214.8 415.8 215.3C415.5 215.7 415.3 216.3 415.3 217.1C415.3 217.8 415.5 218.4 415.9 218.8C416.2 219.3 416.7 219.5 417.4 219.5C418.0 219.5 418.5 219.3 418.9 218.9C419.2 218.4 419.4 217.8 419.4 217.1C419.4 216.3 419.2 215.7 418.9 215.3C418.5 214.8 418.0 214.6 417.4 214.6C417.4 214.6 417.4 214.6 417.4 214.6\"/><path fill=\"#475569\" d=\"M427.4 219.7C427.4 222.0 426.3 223.1 424.1 223.1C423.3 223.1 422.6 223.0 422.0 222.7C422.0 222.4 422.0 222.0 422.0 221.7C422.7 222.1 423.4 222.3 424.0 222.3C425.6 222.3 426.3 221.4 426.3 219.8C426.3 219.6 426.3 219.4 426.3 219.1C426.3 219.1 426.3 219.1 426.3 219.1C425.9 219.9 425.1 220.3 424.2 220.3C423.4 220.3 422.8 220.1 422.3 219.5C421.8 218.9 421.6 218.2 421.6 217.3C421.6 216.2 421.8 215.3 422.3 214.7C422.9 214.1 423.6 213.8 424.4 213.8C425.3 213.8 425.9 214.1 426.3 214.8C426.3 214.8 426.3 214.8 426.3 214.8C426.3 214.5 426.3 214.2 426.3 213.9C426.7 213.9 427.0 213.9 427.4 213.9C427.4 215.8 427.4 217.8 427.4 219.7C427.4 219.7 427.4 219.7 427.4 219.7M426.3 217.4C426.3 217.0 426.3 216.7 426.3 216.4C426.3 215.9 426.2 215.5 425.8 215.1C425.5 214.8 425.1 214.6 424.6 214.6C424.0 214.6 423.5 214.8 423.1 215.3C422.8 215.7 422.6 216.4 422.6 217.2C422.6 217.9 422.8 218.4 423.1 218.9C423.5 219.3 423.9 219.5 424.4 219.5C425.0 219.5 425.5 219.3 425.8 218.9C426.2 218.5 426.3 218.0 426.3 217.4C426.3 217.4 426.3 217.4 426.3 217.4\"/><path fill=\"#475569\" d=\"M434.4 217.3C432.9 217.3 431.5 217.3 430.0 217.3C430.0 218.0 430.2 218.5 430.5 218.9C430.9 219.3 431.4 219.5 432.0 219.5C432.7 219.5 433.4 219.3 434.0 218.8C434.0 219.1 434.0 219.4 434.0 219.7C433.4 220.1 432.7 220.3 431.8 220.3C430.9 220.3 430.2 220.0 429.7 219.5C429.2 218.9 429.0 218.1 429.0 217.1C429.0 216.1 429.2 215.3 429.8 214.7C430.3 214.1 431.0 213.8 431.8 213.8C432.7 213.8 433.3 214.0 433.7 214.6C434.2 215.1 434.4 215.8 434.4 216.8C434.4 217.0 434.4 217.1 434.4 217.3C434.4 217.3 434.4 217.3 434.4 217.3M433.4 216.5C433.4 215.9 433.2 215.4 433.0 215.1C432.7 214.8 432.3 214.6 431.8 214.6C431.3 214.6 430.9 214.8 430.6 215.1C430.3 215.5 430.1 215.9 430.0 216.5C431.1 216.5 432.3 216.5 433.4 216.5C433.4 216.5 433.4 216.5 433.4 216.5\"/><path fill=\"#475569\" d=\"M441.1 220.2C440.8 220.2 440.4 220.2 440.1 220.2C440.1 219.0 440.1 217.8 440.1 216.6C440.1 215.3 439.6 214.6 438.7 214.6C438.2 214.6 437.7 214.8 437.4 215.2C437.1 215.6 436.9 216.0 436.9 216.6C436.9 217.8 436.9 219.0 436.9 220.2C436.6 220.2 436.3 220.2 435.9 220.2C435.9 218.1 435.9 216.0 435.9 213.9C436.3 213.9 436.6 213.9 436.9 213.9C436.9 214.3 436.9 214.6 436.9 215.0C436.9 215.0 436.9 215.0 436.9 215.0C437.4 214.2 438.1 213.8 439.0 213.8C439.7 213.8 440.2 214.0 440.6 214.4C440.9 214.9 441.1 215.5 441.1 216.4C441.1 217.6 441.1 218.9 441.1 220.2C441.1 220.2 441.1 220.2 441.1 220.2\"/></svg></div>",
+        "stem": "Cho cấu hình electron hoá trị của 3 nguyên tố sau: X ($ns^1$ ), Y ($ns^2$), Z ($ns^2np^5$) (n = 3); độ âm điện của X, Y, Z lần lượt là 0,93; 1,31; 3,16.",
         "items": [
           [
-            "Theo mô hình (1), electron chuyển động trên quỹ đạo xác định xung quanh hạt nhân.",
-            true,
-            "Mô hình (1) là mô hình hành tinh nguyên tử Rutherford–Bohr, giả thuyết electron chuyển động trên quỹ đạo tròn xác định."
-          ],
-          [
-            "Khái niệm về orbital nguyên tử xuất phát từ mô hình hiện đại của nguyên tử.",
-            true,
-            "Mô hình hiện đại mô tả vùng không gian có xác suất tìm thấy electron lớn nhất gọi là orbital nguyên tử."
-          ],
-          [
-            "Với nguyên tử hydrogen, mô hình (1) có 1 hạt electron, mô hình (2) có nhiều hạt electron.",
+            "Phân tử $Z_2$, hai nguyên tử Z liên kết với nhau bằng liên kết đôi.",
             false,
-            "Cả hai mô hình đều biểu diễn nguyên tử hydrogen chỉ có 1 electron; các chấm xanh trong mô hình (2) biểu diễn đám mây xác suất tìm thấy electron đó."
+            "Z là Cl có bảy electron lớp ngoài cùng. Hai nguyên tử chỉ cần góp một cặp electron."
           ],
           [
-            "Với nguyên tử hydrogen, mô hình (1) là mô hình hiện đại, mô hình (2) là mô hình hành tinh nguyên tử.",
-            false,
-            "Ngược lại: mô hình (1) là mô hình hành tinh nguyên tử (Rutherford–Bohr), còn mô hình (2) là mô hình hiện đại."
+            "Do hiệu độ âm điện giữa các nguyên tử lớn hơn 1,7 nên hợp chất tạo thành giữa Z và X là hợp chất ion.",
+            true,
+            "Hiệu độ âm điện là $3{,}16-0{,}93=2{,}23>1{,}7$, phù hợp với liên kết ion."
+          ],
+          [
+            "Nguyên tử Y có xu hướng nhường 2 electron tạo thành ion $Y^{2+}$ .",
+            true,
+            "Y là Mg. Nhường hai electron $3s$ giúp ion đạt cấu hình bền của neon."
+          ],
+          [
+            "Hợp chất tạo thành giữa Z và Y là $YZ_2$, là chất rắn ở điều kiện thường.",
+            true,
+            "Một ion magnesium kết hợp hai ion chloride tạo $\\mathrm{MgCl_2}$, chất rắn ion."
           ]
         ]
       }
     ],
     "short": [
       {
-        "question": "Nguyên tố Lithium được sử dụng để sản xuất pin lithium, pin sạc trong một số thiết bị điện tử như điện thoại, máy tính... Từ mẫu phân tích phổ khối lượng (MS) của lithium ($\\text{Li}$) ở hình dưới đây:<div class=\"exam-figure\"><svg viewBox=\"0 0 445 280\" role=\"img\" aria-label=\"Phổ khối lượng MS của lithium gồm 2 vạch: m/z = 6 chiếm 7,5% và m/z = 7 chiếm 92,5%\"><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.66\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 234.3C190.8 234.3 302.6 234.3 414.5 234.3\"/><path fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.66\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M425.6 234.3C421.9 232.8 418.2 231.3 414.5 229.8C414.5 232.8 414.5 235.8 414.5 238.8C418.2 237.3 421.9 235.8 425.6 234.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.66\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 234.3C79.0 166.4 79.0 98.4 79.0 30.5\"/><path fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.66\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 19.4C77.4 23.1 75.9 26.8 74.4 30.5C77.4 30.5 80.5 30.5 83.5 30.5C82.0 26.8 80.5 23.1 79.0 19.4\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 234.3C75.3 234.3 77.1 234.3 79.0 234.3\"/><path fill=\"#0f172a\" d=\"M66.5 234.3C66.5 233.2 66.4 232.0 65.9 230.9C65.2 229.6 64.0 229.3 63.4 229.3C62.6 229.3 61.5 229.7 60.9 231.0C60.4 232.0 60.4 233.2 60.4 234.3C60.4 235.4 60.4 236.7 61.0 237.8C61.6 239.0 62.7 239.3 63.4 239.3C64.2 239.3 65.3 239.0 65.9 237.6C66.4 236.6 66.5 235.5 66.5 234.3M63.4 239.0C62.8 239.0 62.0 238.6 61.7 237.2C61.6 236.4 61.6 235.0 61.6 234.2C61.6 233.2 61.6 232.3 61.7 231.5C62.0 229.8 63.0 229.6 63.4 229.6C63.9 229.6 64.8 229.9 65.1 231.3C65.3 232.1 65.3 233.3 65.3 234.2C65.3 235.3 65.3 236.2 65.1 237.2C64.9 238.5 64.1 239.0 63.4 239.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 194.5C80.8 194.5 82.6 194.5 84.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M90.0 194.5C91.8 194.5 93.6 194.5 95.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M101.0 194.5C102.8 194.5 104.6 194.5 106.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M112.0 194.5C113.8 194.5 115.6 194.5 117.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M123.0 194.5C124.8 194.5 126.6 194.5 128.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M134.0 194.5C135.8 194.5 137.6 194.5 139.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M145.0 194.5C146.8 194.5 148.6 194.5 150.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M156.0 194.5C157.8 194.5 159.6 194.5 161.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M167.0 194.5C168.8 194.5 170.6 194.5 172.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M178.0 194.5C179.8 194.5 181.6 194.5 183.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.0 194.5C190.8 194.5 192.6 194.5 194.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.0 194.5C201.8 194.5 203.6 194.5 205.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.0 194.5C212.8 194.5 214.6 194.5 216.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.0 194.5C223.8 194.5 225.6 194.5 227.4 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M233.0 194.5C234.8 194.5 236.6 194.5 238.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M244.0 194.5C245.8 194.5 247.7 194.5 249.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M255.1 194.5C256.9 194.5 258.7 194.5 260.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M266.1 194.5C267.9 194.5 269.7 194.5 271.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.1 194.5C278.9 194.5 280.7 194.5 282.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M288.1 194.5C289.9 194.5 291.7 194.5 293.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M299.1 194.5C300.9 194.5 302.7 194.5 304.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M310.1 194.5C311.9 194.5 313.7 194.5 315.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M321.1 194.5C322.9 194.5 324.7 194.5 326.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M332.1 194.5C333.9 194.5 335.7 194.5 337.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M343.1 194.5C344.9 194.5 346.7 194.5 348.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.1 194.5C355.9 194.5 357.7 194.5 359.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M365.1 194.5C366.9 194.5 368.7 194.5 370.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M376.1 194.5C377.9 194.5 379.7 194.5 381.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M387.1 194.5C388.9 194.5 390.7 194.5 392.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M398.1 194.5C399.9 194.5 401.7 194.5 403.5 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M409.1 194.5C410.9 194.5 412.7 194.5 414.6 194.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.1 194.5C422.0 194.5 423.8 194.5 425.6 194.5\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 194.5C75.3 194.5 77.1 194.5 79.0 194.5\"/><path fill=\"#0f172a\" d=\"M54.4 198.1C54.9 197.6 55.4 197.1 55.9 196.6C58.2 194.6 59.1 193.8 59.1 192.3C59.1 190.7 57.8 189.5 56.0 189.5C54.3 189.5 53.3 190.9 53.3 192.1C53.3 193.0 54.0 193.0 54.0 193.0C54.3 193.0 54.8 192.8 54.8 192.2C54.8 191.8 54.5 191.4 54.0 191.4C53.9 191.4 53.9 191.4 53.8 191.5C54.2 190.5 55.0 190.0 55.8 190.0C57.1 190.0 57.7 191.1 57.7 192.3C57.7 193.5 57.0 194.6 56.2 195.5C55.3 196.6 54.4 197.6 53.4 198.6C53.3 198.8 53.3 198.8 53.3 199.2C55.1 199.2 56.9 199.2 58.7 199.2C58.8 198.3 58.9 197.5 59.1 196.7C58.9 196.7 58.8 196.7 58.7 196.7C58.6 197.1 58.5 197.7 58.4 198.0C58.3 198.1 57.3 198.1 57.0 198.1C56.1 198.1 55.3 198.1 54.4 198.1\"/><path fill=\"#0f172a\" d=\"M66.5 194.5C66.5 193.4 66.4 192.2 65.9 191.1C65.2 189.8 64.0 189.5 63.4 189.5C62.6 189.5 61.5 189.9 60.9 191.3C60.4 192.3 60.4 193.4 60.4 194.5C60.4 195.6 60.4 196.9 61.0 198.0C61.6 199.2 62.7 199.5 63.4 199.5C64.2 199.5 65.3 199.2 65.9 197.8C66.4 196.8 66.5 195.7 66.5 194.5M63.4 199.2C62.8 199.2 62.0 198.8 61.7 197.4C61.6 196.6 61.6 195.2 61.6 194.4C61.6 193.4 61.6 192.5 61.7 191.7C62.0 190.0 63.0 189.8 63.4 189.8C63.9 189.8 64.8 190.1 65.1 191.5C65.3 192.4 65.3 193.5 65.3 194.4C65.3 195.5 65.3 196.4 65.1 197.4C64.9 198.7 64.1 199.2 63.4 199.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 154.7C80.8 154.7 82.6 154.7 84.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M90.0 154.7C91.8 154.7 93.6 154.7 95.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M101.0 154.7C102.8 154.7 104.6 154.7 106.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M112.0 154.7C113.8 154.7 115.6 154.7 117.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M123.0 154.7C124.8 154.7 126.6 154.7 128.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M134.0 154.7C135.8 154.7 137.6 154.7 139.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M145.0 154.7C146.8 154.7 148.6 154.7 150.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M156.0 154.7C157.8 154.7 159.6 154.7 161.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M167.0 154.7C168.8 154.7 170.6 154.7 172.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M178.0 154.7C179.8 154.7 181.6 154.7 183.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.0 154.7C190.8 154.7 192.6 154.7 194.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.0 154.7C201.8 154.7 203.6 154.7 205.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.0 154.7C212.8 154.7 214.6 154.7 216.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.0 154.7C223.8 154.7 225.6 154.7 227.4 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M233.0 154.7C234.8 154.7 236.6 154.7 238.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M244.0 154.7C245.8 154.7 247.7 154.7 249.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M255.1 154.7C256.9 154.7 258.7 154.7 260.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M266.1 154.7C267.9 154.7 269.7 154.7 271.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.1 154.7C278.9 154.7 280.7 154.7 282.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M288.1 154.7C289.9 154.7 291.7 154.7 293.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M299.1 154.7C300.9 154.7 302.7 154.7 304.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M310.1 154.7C311.9 154.7 313.7 154.7 315.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M321.1 154.7C322.9 154.7 324.7 154.7 326.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M332.1 154.7C333.9 154.7 335.7 154.7 337.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M343.1 154.7C344.9 154.7 346.7 154.7 348.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.1 154.7C355.9 154.7 357.7 154.7 359.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M365.1 154.7C366.9 154.7 368.7 154.7 370.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M376.1 154.7C377.9 154.7 379.7 154.7 381.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M387.1 154.7C388.9 154.7 390.7 154.7 392.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M398.1 154.7C399.9 154.7 401.7 154.7 403.5 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M409.1 154.7C410.9 154.7 412.7 154.7 414.6 154.7\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.1 154.7C422.0 154.7 423.8 154.7 425.6 154.7\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 154.7C75.3 154.7 77.1 154.7 79.0 154.7\"/><path fill=\"#0f172a\" d=\"M56.8 157.1C56.8 157.5 56.8 157.9 56.8 158.3C56.8 158.9 56.8 159.0 55.7 159.0C55.6 159.0 55.5 159.0 55.4 159.0C55.4 159.2 55.4 159.3 55.4 159.5C56.0 159.4 56.8 159.4 57.4 159.4C58.0 159.4 58.7 159.4 59.3 159.5C59.3 159.3 59.3 159.2 59.3 159.0C59.2 159.0 59.1 159.0 59.0 159.0C58.0 159.0 57.9 158.9 57.9 158.3C57.9 157.9 57.9 157.5 57.9 157.1C58.4 157.1 58.9 157.1 59.4 157.1C59.4 156.9 59.4 156.8 59.4 156.6C58.9 156.6 58.4 156.6 57.9 156.6C57.9 154.4 57.9 152.2 57.9 150.0C57.9 149.7 57.9 149.6 57.7 149.6C57.6 149.6 57.5 149.6 57.4 149.8C55.9 152.1 54.4 154.4 53.0 156.6C53.0 156.8 53.0 156.9 53.0 157.1C54.2 157.1 55.5 157.1 56.8 157.1M56.9 156.6C55.7 156.6 54.5 156.6 53.4 156.6C54.5 154.8 55.7 153.0 56.9 151.2C56.9 153.0 56.9 154.8 56.9 156.6\"/><path fill=\"#0f172a\" d=\"M66.5 154.8C66.5 153.7 66.4 152.5 65.9 151.4C65.2 150.0 64.0 149.8 63.4 149.8C62.6 149.8 61.5 150.2 60.9 151.5C60.4 152.5 60.4 153.7 60.4 154.8C60.4 155.9 60.4 157.2 61.0 158.3C61.6 159.5 62.7 159.8 63.4 159.8C64.2 159.8 65.3 159.5 65.9 158.1C66.4 157.1 66.5 156.0 66.5 154.8M63.4 159.5C62.8 159.5 62.0 159.1 61.7 157.7C61.6 156.8 61.6 155.5 61.6 154.7C61.6 153.7 61.6 152.8 61.7 152.0C62.0 150.3 63.0 150.1 63.4 150.1C63.9 150.1 64.8 150.4 65.1 151.8C65.3 152.6 65.3 153.7 65.3 154.7C65.3 155.7 65.3 156.7 65.1 157.7C64.9 159.0 64.1 159.5 63.4 159.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 114.9C80.8 114.9 82.6 114.9 84.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M90.0 114.9C91.8 114.9 93.6 114.9 95.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M101.0 114.9C102.8 114.9 104.6 114.9 106.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M112.0 114.9C113.8 114.9 115.6 114.9 117.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M123.0 114.9C124.8 114.9 126.6 114.9 128.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M134.0 114.9C135.8 114.9 137.6 114.9 139.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M145.0 114.9C146.8 114.9 148.6 114.9 150.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M156.0 114.9C157.8 114.9 159.6 114.9 161.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M167.0 114.9C168.8 114.9 170.6 114.9 172.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M178.0 114.9C179.8 114.9 181.6 114.9 183.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.0 114.9C190.8 114.9 192.6 114.9 194.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.0 114.9C201.8 114.9 203.6 114.9 205.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.0 114.9C212.8 114.9 214.6 114.9 216.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.0 114.9C223.8 114.9 225.6 114.9 227.4 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M233.0 114.9C234.8 114.9 236.6 114.9 238.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M244.0 114.9C245.8 114.9 247.7 114.9 249.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M255.1 114.9C256.9 114.9 258.7 114.9 260.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M266.1 114.9C267.9 114.9 269.7 114.9 271.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.1 114.9C278.9 114.9 280.7 114.9 282.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M288.1 114.9C289.9 114.9 291.7 114.9 293.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M299.1 114.9C300.9 114.9 302.7 114.9 304.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M310.1 114.9C311.9 114.9 313.7 114.9 315.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M321.1 114.9C322.9 114.9 324.7 114.9 326.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M332.1 114.9C333.9 114.9 335.7 114.9 337.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M343.1 114.9C344.9 114.9 346.7 114.9 348.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.1 114.9C355.9 114.9 357.7 114.9 359.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M365.1 114.9C366.9 114.9 368.7 114.9 370.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M376.1 114.9C377.9 114.9 379.7 114.9 381.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M387.1 114.9C388.9 114.9 390.7 114.9 392.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M398.1 114.9C399.9 114.9 401.7 114.9 403.5 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M409.1 114.9C410.9 114.9 412.7 114.9 414.6 114.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.1 114.9C422.0 114.9 423.8 114.9 425.6 114.9\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 114.9C75.3 114.9 77.1 114.9 79.0 114.9\"/><path fill=\"#0f172a\" d=\"M54.5 114.8C54.5 114.7 54.5 114.6 54.5 114.5C54.5 110.8 56.3 110.3 57.0 110.3C57.3 110.3 58.0 110.4 58.3 110.9C58.1 110.9 57.5 110.9 57.5 111.5C57.5 112.0 57.8 112.2 58.1 112.2C58.4 112.2 58.8 112.1 58.8 111.5C58.8 110.6 58.2 109.9 57.0 109.9C55.1 109.9 53.2 111.8 53.2 115.0C53.2 118.9 54.8 119.9 56.2 119.9C57.8 119.9 59.2 118.5 59.2 116.6C59.2 114.8 57.9 113.4 56.3 113.4C55.3 113.4 54.8 114.1 54.5 114.8M56.2 119.5C55.3 119.5 54.8 118.6 54.8 118.4C54.5 117.7 54.5 116.6 54.5 116.3C54.5 115.2 55.0 113.7 56.3 113.7C56.5 113.7 57.2 113.7 57.6 114.6C57.9 115.2 57.9 115.9 57.9 116.6C57.9 117.3 57.9 118.0 57.6 118.6C57.2 119.4 56.5 119.5 56.2 119.5\"/><path fill=\"#0f172a\" d=\"M66.5 115.0C66.5 113.8 66.4 112.6 65.9 111.6C65.2 110.2 64.0 109.9 63.4 109.9C62.6 109.9 61.5 110.3 60.9 111.7C60.4 112.7 60.4 113.8 60.4 115.0C60.4 116.0 60.4 117.3 61.0 118.4C61.6 119.6 62.7 119.9 63.4 119.9C64.2 119.9 65.3 119.6 65.9 118.2C66.4 117.2 66.5 116.1 66.5 115.0M63.4 119.6C62.8 119.6 62.0 119.2 61.7 117.8C61.6 117.0 61.6 115.6 61.6 114.8C61.6 113.8 61.6 112.9 61.7 112.1C62.0 110.4 63.0 110.3 63.4 110.3C63.9 110.3 64.8 110.5 65.1 111.9C65.3 112.8 65.3 113.9 65.3 114.8C65.3 115.9 65.3 116.8 65.1 117.8C64.9 119.2 64.1 119.6 63.4 119.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 75.1C80.8 75.1 82.6 75.1 84.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M90.0 75.1C91.8 75.1 93.6 75.1 95.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M101.0 75.1C102.8 75.1 104.6 75.1 106.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M112.0 75.1C113.8 75.1 115.6 75.1 117.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M123.0 75.1C124.8 75.1 126.6 75.1 128.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M134.0 75.1C135.8 75.1 137.6 75.1 139.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M145.0 75.1C146.8 75.1 148.6 75.1 150.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M156.0 75.1C157.8 75.1 159.6 75.1 161.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M167.0 75.1C168.8 75.1 170.6 75.1 172.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M178.0 75.1C179.8 75.1 181.6 75.1 183.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.0 75.1C190.8 75.1 192.6 75.1 194.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.0 75.1C201.8 75.1 203.6 75.1 205.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.0 75.1C212.8 75.1 214.6 75.1 216.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.0 75.1C223.8 75.1 225.6 75.1 227.4 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M233.0 75.1C234.8 75.1 236.6 75.1 238.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M244.0 75.1C245.8 75.1 247.7 75.1 249.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M255.1 75.1C256.9 75.1 258.7 75.1 260.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M266.1 75.1C267.9 75.1 269.7 75.1 271.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.1 75.1C278.9 75.1 280.7 75.1 282.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M288.1 75.1C289.9 75.1 291.7 75.1 293.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M299.1 75.1C300.9 75.1 302.7 75.1 304.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M310.1 75.1C311.9 75.1 313.7 75.1 315.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M321.1 75.1C322.9 75.1 324.7 75.1 326.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M332.1 75.1C333.9 75.1 335.7 75.1 337.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M343.1 75.1C344.9 75.1 346.7 75.1 348.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.1 75.1C355.9 75.1 357.7 75.1 359.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M365.1 75.1C366.9 75.1 368.7 75.1 370.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M376.1 75.1C377.9 75.1 379.7 75.1 381.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M387.1 75.1C388.9 75.1 390.7 75.1 392.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M398.1 75.1C399.9 75.1 401.7 75.1 403.5 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M409.1 75.1C410.9 75.1 412.7 75.1 414.6 75.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.1 75.1C422.0 75.1 423.8 75.1 425.6 75.1\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 75.1C75.3 75.1 77.1 75.1 79.0 75.1\"/><path fill=\"#0f172a\" d=\"M54.9 73.2C54.2 72.7 54.2 72.2 54.2 72.0C54.2 71.1 55.1 70.5 56.2 70.5C57.2 70.5 58.1 71.3 58.1 72.3C58.1 73.1 57.6 73.8 56.7 74.3C56.1 73.9 55.5 73.6 54.9 73.2M57.0 74.5C58.1 74.0 58.8 73.3 58.8 72.3C58.8 71.0 57.5 70.1 56.2 70.1C54.7 70.1 53.5 71.2 53.5 72.6C53.5 72.8 53.6 73.5 54.2 74.2C54.3 74.3 54.9 74.7 55.2 74.9C54.4 75.4 53.2 76.2 53.2 77.6C53.2 79.1 54.6 80.1 56.2 80.1C57.8 80.1 59.2 78.9 59.2 77.4C59.2 76.8 59.0 76.2 58.5 75.6C58.2 75.3 58.0 75.1 57.0 74.5M55.6 75.2C56.2 75.5 56.8 75.9 57.4 76.3C57.8 76.6 58.5 77.0 58.5 77.9C58.5 79.0 57.4 79.7 56.2 79.7C54.9 79.7 53.9 78.8 53.9 77.6C53.9 76.8 54.3 75.8 55.6 75.2\"/><path fill=\"#0f172a\" d=\"M66.5 75.2C66.5 74.0 66.4 72.8 65.9 71.8C65.2 70.4 64.0 70.1 63.4 70.1C62.6 70.1 61.5 70.5 60.9 71.9C60.4 72.9 60.4 74.0 60.4 75.2C60.4 76.2 60.4 77.5 61.0 78.6C61.6 79.8 62.7 80.1 63.4 80.1C64.2 80.1 65.3 79.8 65.9 78.4C66.4 77.4 66.5 76.3 66.5 75.2M63.4 79.8C62.8 79.8 62.0 79.4 61.7 78.0C61.6 77.2 61.6 75.8 61.6 75.0C61.6 74.1 61.6 73.1 61.7 72.3C62.0 70.6 63.0 70.5 63.4 70.5C63.9 70.5 64.8 70.7 65.1 72.2C65.3 73.0 65.3 74.1 65.3 75.0C65.3 76.1 65.3 77.1 65.1 78.0C64.9 79.4 64.1 79.8 63.4 79.8\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 35.3C80.8 35.3 82.6 35.3 84.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M90.0 35.3C91.8 35.3 93.6 35.3 95.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M101.0 35.3C102.8 35.3 104.6 35.3 106.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M112.0 35.3C113.8 35.3 115.6 35.3 117.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M123.0 35.3C124.8 35.3 126.6 35.3 128.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M134.0 35.3C135.8 35.3 137.6 35.3 139.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M145.0 35.3C146.8 35.3 148.6 35.3 150.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M156.0 35.3C157.8 35.3 159.6 35.3 161.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M167.0 35.3C168.8 35.3 170.6 35.3 172.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M178.0 35.3C179.8 35.3 181.6 35.3 183.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.0 35.3C190.8 35.3 192.6 35.3 194.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.0 35.3C201.8 35.3 203.6 35.3 205.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.0 35.3C212.8 35.3 214.6 35.3 216.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.0 35.3C223.8 35.3 225.6 35.3 227.4 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M233.0 35.3C234.8 35.3 236.6 35.3 238.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M244.0 35.3C245.8 35.3 247.7 35.3 249.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M255.1 35.3C256.9 35.3 258.7 35.3 260.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M266.1 35.3C267.9 35.3 269.7 35.3 271.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.1 35.3C278.9 35.3 280.7 35.3 282.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M288.1 35.3C289.9 35.3 291.7 35.3 293.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M299.1 35.3C300.9 35.3 302.7 35.3 304.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M310.1 35.3C311.9 35.3 313.7 35.3 315.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M321.1 35.3C322.9 35.3 324.7 35.3 326.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M332.1 35.3C333.9 35.3 335.7 35.3 337.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M343.1 35.3C344.9 35.3 346.7 35.3 348.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.1 35.3C355.9 35.3 357.7 35.3 359.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M365.1 35.3C366.9 35.3 368.7 35.3 370.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M376.1 35.3C377.9 35.3 379.7 35.3 381.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M387.1 35.3C388.9 35.3 390.7 35.3 392.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M398.1 35.3C399.9 35.3 401.7 35.3 403.5 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M409.1 35.3C410.9 35.3 412.7 35.3 414.6 35.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.1 35.3C422.0 35.3 423.8 35.3 425.6 35.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 35.3C75.3 35.3 77.1 35.3 79.0 35.3\"/><path fill=\"#0f172a\" d=\"M49.6 30.7C49.6 30.4 49.6 30.3 49.2 30.3C48.3 31.3 47.1 31.3 46.6 31.3C46.6 31.4 46.6 31.6 46.6 31.7C46.9 31.7 47.7 31.7 48.5 31.3C48.5 33.8 48.5 36.3 48.5 38.9C48.5 39.4 48.4 39.5 47.1 39.5C47.0 39.5 46.8 39.5 46.7 39.5C46.7 39.7 46.7 39.8 46.7 40.0C47.2 40.0 48.4 40.0 49.0 40.0C49.6 40.0 50.9 40.0 51.4 40.0C51.4 39.8 51.4 39.7 51.4 39.5C51.2 39.5 51.1 39.5 50.9 39.5C49.6 39.5 49.6 39.4 49.6 38.9C49.6 36.1 49.6 33.4 49.6 30.7\"/><path fill=\"#0f172a\" d=\"M59.2 35.4C59.2 34.2 59.1 33.0 58.6 32.0C58.0 30.6 56.8 30.3 56.2 30.3C55.3 30.3 54.2 30.7 53.7 32.1C53.2 33.1 53.1 34.2 53.1 35.4C53.1 36.4 53.2 37.8 53.8 38.9C54.4 40.0 55.4 40.3 56.2 40.3C56.9 40.3 58.0 40.0 58.7 38.6C59.1 37.6 59.2 36.5 59.2 35.4M56.2 40.0C55.6 40.0 54.7 39.6 54.5 38.2C54.3 37.4 54.3 36.0 54.3 35.2C54.3 34.3 54.3 33.3 54.4 32.5C54.7 30.8 55.8 30.7 56.2 30.7C56.6 30.7 57.6 30.9 57.9 32.4C58.0 33.2 58.0 34.3 58.0 35.2C58.0 36.3 58.0 37.3 57.9 38.2C57.6 39.6 56.8 40.0 56.2 40.0\"/><path fill=\"#0f172a\" d=\"M66.5 35.4C66.5 34.2 66.4 33.0 65.9 32.0C65.2 30.6 64.0 30.3 63.4 30.3C62.6 30.3 61.5 30.7 60.9 32.1C60.4 33.1 60.4 34.2 60.4 35.4C60.4 36.4 60.4 37.8 61.0 38.9C61.6 40.0 62.7 40.3 63.4 40.3C64.2 40.3 65.3 40.0 65.9 38.6C66.4 37.6 66.5 36.5 66.5 35.4M63.4 40.0C62.8 40.0 62.0 39.6 61.7 38.2C61.6 37.4 61.6 36.0 61.6 35.2C61.6 34.3 61.6 33.3 61.7 32.5C62.0 30.8 63.0 30.7 63.4 30.7C63.9 30.7 64.8 30.9 65.1 32.4C65.3 33.2 65.3 34.3 65.3 35.2C65.3 36.3 65.3 37.3 65.1 38.2C64.9 39.6 64.1 40.0 63.4 40.0\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M182.9 234.3C182.9 236.2 182.9 238.0 182.9 239.9\"/><path fill=\"#0f172a\" d=\"M181.2 251.7C181.2 251.6 181.2 251.5 181.2 251.3C181.2 247.7 183.0 247.2 183.8 247.2C184.1 247.2 184.7 247.2 185.0 247.7C184.8 247.7 184.2 247.7 184.2 248.4C184.2 248.8 184.6 249.0 184.9 249.0C185.1 249.0 185.6 248.9 185.6 248.4C185.6 247.5 184.9 246.8 183.7 246.8C181.9 246.8 179.9 248.7 179.9 251.9C179.9 255.7 181.6 256.8 183.0 256.8C184.6 256.8 185.9 255.4 185.9 253.5C185.9 251.6 184.7 250.3 183.0 250.3C182.1 250.3 181.5 251.0 181.2 251.7M183.0 256.4C182.0 256.4 181.6 255.5 181.5 255.3C181.3 254.6 181.3 253.4 181.3 253.2C181.3 252.0 181.7 250.6 183.0 250.6C183.3 250.6 183.9 250.6 184.4 251.5C184.6 252.0 184.6 252.8 184.6 253.5C184.6 254.2 184.6 254.9 184.4 255.4C184.0 256.3 183.3 256.4 183.0 256.4\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M252.3 234.3C252.3 236.2 252.3 238.0 252.3 239.9\"/><path fill=\"#0f172a\" d=\"M255.2 247.8C255.4 247.6 255.4 247.6 255.4 247.3C254.2 247.3 253.0 247.3 251.8 247.3C250.1 247.3 250.0 247.1 250.0 246.8C249.9 246.8 249.7 246.8 249.6 246.8C249.5 247.8 249.3 248.8 249.1 249.8C249.3 249.8 249.4 249.8 249.5 249.8C249.6 249.5 249.7 248.6 249.9 248.5C250.0 248.4 251.1 248.4 251.3 248.4C252.3 248.4 253.3 248.4 254.3 248.4C254.1 248.6 253.0 250.2 252.7 250.7C251.4 252.6 250.9 254.6 250.9 256.1C250.9 256.3 250.9 256.9 251.6 256.9C252.2 256.9 252.2 256.3 252.2 256.1C252.2 255.9 252.2 255.6 252.2 255.4C252.2 254.6 252.3 253.8 252.4 253.0C252.4 252.7 252.6 251.4 253.3 250.5C253.9 249.6 254.6 248.7 255.2 247.8\"/><path fill=\"#0f172a\" d=\"M27.4 218.7C28.5 218.7 29.7 218.7 30.8 218.7C30.8 219.5 30.8 220.3 30.8 221.0C27.5 221.0 24.1 221.0 20.7 221.0C20.7 219.8 20.7 218.6 20.7 217.4C20.7 214.9 21.8 213.6 23.9 213.6C25.0 213.6 25.8 214.0 26.4 214.7C27.0 215.4 27.4 216.4 27.4 217.6C27.4 218.0 27.4 218.4 27.4 218.7C27.4 218.7 27.4 218.7 27.4 218.7M22.5 218.7C23.5 218.7 24.6 218.7 25.6 218.7C25.6 218.4 25.6 218.1 25.6 217.8C25.6 216.6 25.1 216.0 24.0 216.0C23.0 216.0 22.5 216.6 22.5 217.8C22.5 218.1 22.5 218.4 22.5 218.7C22.5 218.7 22.5 218.7 22.5 218.7\"/><path fill=\"#0f172a\" d=\"M30.8 205.4C30.8 206.2 30.8 206.9 30.8 207.7C29.5 207.7 28.1 207.7 26.7 207.7C25.7 207.7 25.2 208.0 25.2 208.8C25.2 209.2 25.3 209.5 25.6 209.8C25.9 210.0 26.3 210.1 26.7 210.1C28.1 210.1 29.5 210.1 30.8 210.1C30.8 210.9 30.8 211.6 30.8 212.4C27.3 212.4 23.7 212.4 20.1 212.4C20.1 211.6 20.1 210.9 20.1 210.1C21.7 210.1 23.2 210.1 24.7 210.1C24.7 210.1 24.7 210.1 24.7 210.1C23.9 209.6 23.4 208.8 23.4 207.9C23.4 206.2 24.4 205.4 26.4 205.4C27.9 205.4 29.4 205.4 30.8 205.4C30.8 205.4 30.8 205.4 30.8 205.4\"/><path fill=\"#0f172a\" d=\"M30.8 197.7C30.8 198.4 30.8 199.1 30.8 199.8C30.5 199.8 30.1 199.8 29.8 199.8C29.8 199.8 29.8 199.8 29.8 199.8C30.6 200.3 31.0 201.0 31.0 201.9C31.0 202.6 30.8 203.2 30.4 203.6C30.0 204.0 29.5 204.2 28.8 204.2C27.4 204.2 26.6 203.4 26.4 201.7C26.3 201.1 26.2 200.4 26.1 199.8C25.4 199.8 25.0 200.2 25.0 201.0C25.0 201.9 25.2 202.7 25.7 203.5C25.2 203.5 24.6 203.5 24.0 203.5C23.9 203.2 23.7 202.7 23.6 202.2C23.5 201.7 23.4 201.2 23.4 200.7C23.4 198.7 24.5 197.7 26.5 197.7C28.0 197.7 29.4 197.7 30.8 197.7C30.8 197.7 30.8 197.7 30.8 197.7M27.9 199.8C27.7 199.8 27.6 199.8 27.4 199.8C27.5 200.2 27.5 200.6 27.6 201.1C27.7 201.8 28.0 202.2 28.6 202.2C28.8 202.2 29.0 202.1 29.2 201.9C29.3 201.7 29.4 201.5 29.4 201.2C29.4 200.7 29.3 200.4 29.0 200.1C28.7 199.9 28.3 199.8 27.9 199.8C27.9 199.8 27.9 199.8 27.9 199.8M21.2 202.5C21.2 202.9 21.2 203.4 21.2 203.9C20.6 204.5 20.0 205.1 19.4 205.7C19.4 205.1 19.4 204.4 19.4 203.8C20.0 203.3 20.6 202.9 21.2 202.5C21.2 202.5 21.2 202.5 21.2 202.5M22.2 198.2C22.2 198.7 22.2 199.2 22.2 199.6C21.9 200.0 21.6 200.3 21.3 200.6C21.6 201.0 21.9 201.3 22.2 201.7C22.2 202.2 22.2 202.7 22.2 203.1C21.7 202.6 21.1 202.1 20.5 201.5C20.5 201.0 20.5 200.4 20.5 199.8C21.1 199.3 21.7 198.8 22.2 198.2C22.2 198.2 22.2 198.2 22.2 198.2\"/><path fill=\"#0f172a\" d=\"M30.8 188.9C30.8 189.7 30.8 190.4 30.8 191.1C29.5 191.1 28.2 191.1 26.8 191.1C25.7 191.1 25.2 191.5 25.2 192.3C25.2 192.7 25.3 193.0 25.6 193.3C25.9 193.5 26.3 193.7 26.7 193.7C28.1 193.7 29.5 193.7 30.8 193.7C30.8 194.4 30.8 195.2 30.8 195.9C28.4 195.9 26.0 195.9 23.6 195.9C23.6 195.2 23.6 194.4 23.6 193.7C24.0 193.7 24.4 193.7 24.8 193.7C24.8 193.7 24.8 193.6 24.8 193.6C23.9 193.1 23.4 192.3 23.4 191.3C23.4 189.7 24.4 188.9 26.4 188.9C27.9 188.9 29.4 188.9 30.8 188.9C30.8 188.9 30.8 188.9 30.8 188.9\"/><path fill=\"#0f172a\" d=\"M30.8 178.8C30.9 179.1 31.0 179.6 31.0 180.3C31.0 181.9 30.2 182.7 28.6 182.7C27.5 182.7 26.4 182.7 25.3 182.7C25.3 183.0 25.3 183.4 25.3 183.8C24.7 183.8 24.2 183.8 23.6 183.8C23.6 183.4 23.6 183.0 23.6 182.7C23.1 182.7 22.6 182.7 22.1 182.7C21.9 181.9 21.6 181.2 21.4 180.4C22.2 180.4 22.9 180.4 23.6 180.4C23.6 179.9 23.6 179.3 23.6 178.8C24.2 178.8 24.7 178.8 25.3 178.8C25.3 179.3 25.3 179.9 25.3 180.4C26.2 180.4 27.2 180.4 28.2 180.4C28.9 180.4 29.3 180.1 29.3 179.5C29.3 179.3 29.2 179.1 29.1 178.8C29.7 178.8 30.2 178.8 30.8 178.8C30.8 178.8 30.8 178.8 30.8 178.8\"/><path fill=\"#0f172a\" d=\"M25.6 172.9C25.5 173.1 25.4 173.4 25.4 173.8C25.4 174.3 25.6 174.7 25.9 174.9C26.3 175.2 26.8 175.3 27.4 175.3C28.5 175.3 29.7 175.3 30.8 175.3C30.8 176.1 30.8 176.8 30.8 177.6C28.4 177.6 26.0 177.6 23.6 177.6C23.6 176.8 23.6 176.1 23.6 175.3C24.1 175.3 24.5 175.3 25.0 175.3C25.0 175.3 25.0 175.3 25.0 175.3C24.0 174.9 23.5 174.3 23.5 173.4C23.5 173.2 23.5 173.0 23.6 172.9C24.3 172.9 24.9 172.9 25.6 172.9C25.6 172.9 25.6 172.9 25.6 172.9\"/><path fill=\"#0f172a\" d=\"M30.8 165.8C30.8 166.5 30.8 167.2 30.8 167.9C30.5 167.9 30.1 167.9 29.8 167.9C29.8 167.9 29.8 167.9 29.8 167.9C30.6 168.4 31.0 169.1 31.0 170.1C31.0 170.8 30.8 171.3 30.4 171.7C30.0 172.1 29.5 172.3 28.8 172.3C27.4 172.3 26.6 171.5 26.4 169.9C26.3 169.2 26.2 168.6 26.1 167.9C25.4 167.9 25.0 168.3 25.0 169.2C25.0 170.0 25.2 170.9 25.7 171.6C25.2 171.6 24.6 171.6 24.0 171.6C23.9 171.3 23.7 170.9 23.6 170.4C23.5 169.8 23.4 169.3 23.4 168.9C23.4 166.8 24.5 165.8 26.5 165.8C28.0 165.8 29.4 165.8 30.8 165.8C30.8 165.8 30.8 165.8 30.8 165.8M27.9 167.9C27.7 167.9 27.6 167.9 27.4 167.9C27.5 168.3 27.5 168.8 27.6 169.2C27.7 169.9 28.0 170.3 28.6 170.3C28.8 170.3 29.0 170.2 29.2 170.0C29.3 169.9 29.4 169.6 29.4 169.3C29.4 168.9 29.3 168.6 29.0 168.3C28.7 168.0 28.3 167.9 27.9 167.9C27.9 167.9 27.9 167.9 27.9 167.9M20.3 166.3C21.0 166.4 21.5 166.6 21.9 167.1C22.3 167.5 22.5 168.1 22.5 168.7C22.5 169.4 22.3 170.0 21.9 170.4C21.5 170.9 21.0 171.1 20.3 171.1C20.3 170.7 20.3 170.3 20.3 169.8C20.9 169.8 21.3 169.4 21.3 168.7C21.3 168.1 20.9 167.7 20.3 167.6C20.3 167.2 20.3 166.8 20.3 166.3C20.3 166.3 20.3 166.3 20.3 166.3\"/><path fill=\"#0f172a\" d=\"M30.8 152.6C30.8 153.3 30.8 154.1 30.8 154.8C29.5 154.8 28.1 154.8 26.7 154.8C25.7 154.8 25.2 155.2 25.2 155.9C25.2 156.3 25.3 156.6 25.6 156.8C25.9 157.1 26.3 157.2 26.8 157.2C28.1 157.2 29.5 157.2 30.8 157.2C30.8 157.9 30.8 158.7 30.8 159.4C29.5 159.4 28.1 159.4 26.7 159.4C25.7 159.4 25.2 159.8 25.2 160.6C25.2 160.9 25.3 161.2 25.6 161.5C25.9 161.7 26.3 161.8 26.8 161.8C28.2 161.8 29.5 161.8 30.8 161.8C30.8 162.6 30.8 163.3 30.8 164.0C28.4 164.0 26.0 164.0 23.6 164.0C23.6 163.3 23.6 162.6 23.6 161.8C24.0 161.8 24.4 161.8 24.7 161.8C24.7 161.8 24.7 161.8 24.7 161.8C24.4 161.6 24.0 161.2 23.8 160.8C23.6 160.4 23.4 159.9 23.4 159.5C23.4 158.4 23.9 157.7 24.8 157.4C23.9 156.8 23.4 156.0 23.4 154.9C23.4 153.4 24.4 152.6 26.3 152.6C27.8 152.6 29.3 152.6 30.8 152.6C30.8 152.6 30.8 152.6 30.8 152.6\"/><path fill=\"#0f172a\" d=\"M30.6 147.3C30.0 147.3 29.4 147.3 28.8 147.3C29.1 146.9 29.2 146.6 29.3 146.2C29.4 145.8 29.5 145.5 29.5 145.2C29.5 144.8 29.4 144.5 29.3 144.2C29.2 144.0 29.1 143.9 28.8 143.9C28.7 143.9 28.6 144.0 28.5 144.1C28.4 144.2 28.3 144.3 28.2 144.5C28.2 144.6 28.1 144.8 28.0 145.0C28.0 145.2 27.9 145.4 27.9 145.5C27.8 145.8 27.6 146.1 27.5 146.3C27.4 146.5 27.3 146.7 27.1 146.8C26.9 147.0 26.7 147.1 26.5 147.2C26.3 147.3 26.0 147.3 25.7 147.3C25.3 147.3 25.0 147.2 24.7 147.0C24.4 146.9 24.2 146.6 24.0 146.3C23.8 146.0 23.7 145.7 23.6 145.3C23.5 145.0 23.4 144.6 23.4 144.1C23.4 143.8 23.5 143.5 23.5 143.2C23.6 142.8 23.6 142.5 23.7 142.2C24.3 142.2 24.9 142.2 25.4 142.2C25.3 142.5 25.2 142.8 25.1 143.1C25.0 143.4 25.0 143.7 25.0 144.1C25.0 144.2 25.0 144.3 25.0 144.5C25.0 144.6 25.1 144.7 25.1 144.8C25.2 144.9 25.2 145.0 25.3 145.0C25.4 145.1 25.5 145.1 25.6 145.1C25.7 145.1 25.8 145.1 25.9 145.0C26.0 144.9 26.1 144.8 26.1 144.7C26.2 144.5 26.3 144.4 26.3 144.2C26.4 144.0 26.4 143.9 26.5 143.7C26.6 143.4 26.7 143.2 26.8 142.9C27.0 142.7 27.1 142.5 27.3 142.3C27.4 142.1 27.6 142.0 27.8 141.9C28.1 141.8 28.3 141.8 28.6 141.8C29.1 141.8 29.4 141.9 29.7 142.0C30.0 142.2 30.3 142.5 30.5 142.8C30.7 143.1 30.8 143.4 30.9 143.8C31.0 144.2 31.0 144.7 31.0 145.1C31.0 145.9 30.9 146.6 30.6 147.3C30.6 147.3 30.6 147.3 30.6 147.3\"/><path fill=\"#0f172a\" d=\"M31.0 137.0C31.0 138.2 30.7 139.2 30.0 139.9C29.3 140.6 28.4 140.9 27.3 140.9C26.1 140.9 25.1 140.5 24.4 139.8C23.8 139.1 23.4 138.2 23.4 136.9C23.4 135.7 23.8 134.8 24.4 134.1C25.1 133.4 26.0 133.1 27.1 133.1C28.3 133.1 29.3 133.4 30.0 134.1C30.7 134.8 31.0 135.8 31.0 137.0C31.0 137.0 31.0 137.0 31.0 137.0M25.2 137.0C25.2 137.5 25.3 137.9 25.7 138.2C26.1 138.5 26.6 138.6 27.2 138.6C28.6 138.6 29.3 138.1 29.3 137.0C29.3 135.9 28.6 135.4 27.2 135.4C25.8 135.4 25.2 135.9 25.2 137.0C25.2 137.0 25.2 137.0 25.2 137.0M19.4 131.8C20.0 132.4 20.6 133.1 21.2 133.7C21.2 134.1 21.2 134.6 21.2 135.1C20.6 134.6 20.0 134.2 19.4 133.8C19.4 133.1 19.4 132.5 19.4 131.8C19.4 131.8 19.4 131.8 19.4 131.8M22.2 134.4C22.2 134.9 22.2 135.4 22.2 135.8C21.9 136.2 21.6 136.5 21.3 136.9C21.6 137.2 21.9 137.6 22.2 137.9C22.2 138.4 22.2 138.8 22.2 139.3C21.7 138.8 21.1 138.2 20.5 137.7C20.5 137.1 20.5 136.6 20.5 136.0C21.1 135.5 21.7 134.9 22.2 134.4C22.2 134.4 22.2 134.4 22.2 134.4\"/><path fill=\"#0f172a\" d=\"M30.8 120.7C30.8 121.4 30.8 122.2 30.8 122.9C29.5 122.9 28.2 122.9 26.8 122.9C25.7 122.9 25.2 123.3 25.2 124.1C25.2 124.5 25.3 124.8 25.6 125.1C25.9 125.3 26.3 125.4 26.7 125.4C28.1 125.4 29.5 125.4 30.8 125.4C30.8 126.2 30.8 126.9 30.8 127.7C28.4 127.7 26.0 127.7 23.6 127.7C23.6 126.9 23.6 126.2 23.6 125.4C24.0 125.4 24.4 125.4 24.8 125.4C24.8 125.4 24.8 125.4 24.8 125.4C23.9 124.9 23.4 124.1 23.4 123.1C23.4 121.5 24.4 120.7 26.4 120.7C27.9 120.7 29.4 120.7 30.8 120.7C30.8 120.7 30.8 120.7 30.8 120.7\"/><path fill=\"#0f172a\" d=\"M30.0 111.9C31.4 111.9 32.4 112.2 33.1 113.0C33.9 113.8 34.2 114.9 34.2 116.4C34.2 117.4 34.1 118.1 33.8 118.7C33.2 118.7 32.6 118.7 31.9 118.7C32.4 118.0 32.6 117.2 32.6 116.4C32.6 115.7 32.4 115.1 32.0 114.7C31.6 114.3 31.1 114.1 30.4 114.1C30.2 114.1 30.0 114.1 29.8 114.1C29.8 114.1 29.8 114.1 29.8 114.1C30.6 114.6 31.0 115.4 31.0 116.4C31.0 117.3 30.7 118.0 30.0 118.6C29.4 119.1 28.5 119.4 27.4 119.4C26.2 119.4 25.2 119.1 24.5 118.5C23.8 117.8 23.4 117.1 23.4 116.1C23.4 115.2 23.8 114.5 24.5 114.1C24.5 114.1 24.5 114.1 24.5 114.1C24.2 114.1 23.9 114.1 23.6 114.1C23.6 113.3 23.6 112.6 23.6 111.9C25.8 111.9 27.9 111.9 30.0 111.9C30.0 111.9 30.0 111.9 30.0 111.9M27.4 114.0C27.2 114.0 27.0 114.0 26.8 114.0C26.3 114.0 26.0 114.2 25.6 114.5C25.3 114.7 25.2 115.1 25.2 115.5C25.2 116.0 25.3 116.4 25.7 116.7C26.1 117.0 26.7 117.1 27.4 117.1C28.0 117.1 28.4 117.0 28.8 116.7C29.1 116.4 29.3 116.1 29.3 115.6C29.3 115.1 29.1 114.8 28.8 114.5C28.4 114.2 28.0 114.0 27.4 114.0C27.4 114.0 27.4 114.0 27.4 114.0\"/><path fill=\"#0f172a\" d=\"M30.8 103.1C30.8 103.9 30.8 104.6 30.8 105.3C30.5 105.3 30.1 105.3 29.7 105.3C29.7 105.4 29.7 105.4 29.7 105.4C30.6 105.9 31.0 106.7 31.0 107.6C31.0 109.3 30.0 110.1 28.0 110.1C26.5 110.1 25.1 110.1 23.6 110.1C23.6 109.4 23.6 108.6 23.6 107.9C25.0 107.9 26.4 107.9 27.8 107.9C28.8 107.9 29.3 107.5 29.3 106.7C29.3 106.3 29.2 105.9 28.9 105.7C28.6 105.5 28.2 105.3 27.8 105.3C26.4 105.3 25.0 105.3 23.6 105.3C23.6 104.6 23.6 103.9 23.6 103.1C26.0 103.1 28.4 103.1 30.8 103.1C30.8 103.1 30.8 103.1 30.8 103.1\"/><path fill=\"#0f172a\" d=\"M23.6 94.4C26.2 95.4 28.8 96.3 31.4 97.3C33.3 98.0 34.2 99.1 34.2 100.5C34.2 101.0 34.2 101.5 34.0 101.8C33.5 101.8 32.9 101.8 32.3 101.8C32.4 101.5 32.5 101.2 32.5 100.9C32.5 100.3 32.3 99.9 31.7 99.7C31.4 99.5 31.1 99.4 30.8 99.3C28.4 100.3 26.0 101.2 23.6 102.2C23.6 101.4 23.6 100.6 23.6 99.8C25.1 99.3 26.5 98.9 28.0 98.4C28.3 98.3 28.6 98.3 29.0 98.2C29.0 98.2 29.0 98.2 29.0 98.2C28.7 98.1 28.4 98.1 28.0 97.9C26.6 97.5 25.1 97.0 23.6 96.6C23.6 95.8 23.6 95.1 23.6 94.4C23.6 94.4 23.6 94.4 23.6 94.4\"/><path fill=\"#0f172a\" d=\"M27.9 87.1C27.9 88.7 27.9 90.3 27.9 91.8C28.9 91.8 29.4 91.1 29.4 89.9C29.4 89.1 29.2 88.4 28.9 87.8C29.4 87.8 29.9 87.8 30.5 87.8C30.8 88.4 31.0 89.3 31.0 90.4C31.0 91.5 30.7 92.5 30.0 93.1C29.4 93.7 28.5 94.1 27.3 94.1C26.1 94.1 25.2 93.7 24.5 93.0C23.8 92.3 23.4 91.5 23.4 90.4C23.4 89.4 23.8 88.6 24.4 88.0C25.0 87.4 25.9 87.1 26.9 87.1C27.2 87.1 27.5 87.1 27.9 87.1C27.9 87.1 27.9 87.1 27.9 87.1M26.5 89.2C25.5 89.2 24.9 89.6 24.9 90.5C24.9 90.8 25.1 91.1 25.4 91.4C25.7 91.7 26.1 91.8 26.5 91.9C26.5 91.0 26.5 90.1 26.5 89.2C26.5 89.2 26.5 89.2 26.5 89.2M22.5 87.9C22.5 88.4 22.5 88.9 22.5 89.3C22.0 89.7 21.6 90.1 21.1 90.4C21.6 90.8 22.0 91.1 22.5 91.5C22.5 92.0 22.5 92.5 22.5 92.9C21.7 92.4 20.9 91.8 20.2 91.3C20.2 90.7 20.2 90.1 20.2 89.5C20.9 89.0 21.7 88.4 22.5 87.9C22.5 87.9 22.5 87.9 22.5 87.9\"/><path fill=\"#0f172a\" d=\"M30.8 78.8C30.8 79.6 30.8 80.3 30.8 81.1C29.5 81.1 28.2 81.1 26.8 81.1C25.7 81.1 25.2 81.5 25.2 82.3C25.2 82.6 25.3 83.0 25.6 83.2C25.9 83.5 26.3 83.6 26.7 83.6C28.1 83.6 29.5 83.6 30.8 83.6C30.8 84.3 30.8 85.1 30.8 85.8C28.4 85.8 26.0 85.8 23.6 85.8C23.6 85.1 23.6 84.3 23.6 83.6C24.0 83.6 24.4 83.6 24.8 83.6C24.8 83.6 24.8 83.6 24.8 83.6C23.9 83.0 23.4 82.3 23.4 81.2C23.4 79.6 24.4 78.8 26.4 78.8C27.9 78.8 29.4 78.8 30.8 78.8C30.8 78.8 30.8 78.8 30.8 78.8\"/><path fill=\"#0f172a\" d=\"M30.8 68.7C30.9 69.1 31.0 69.6 31.0 70.2C31.0 71.8 30.2 72.6 28.6 72.6C27.5 72.6 26.4 72.6 25.3 72.6C25.3 73.0 25.3 73.4 25.3 73.7C24.7 73.7 24.2 73.7 23.6 73.7C23.6 73.4 23.6 73.0 23.6 72.6C23.1 72.6 22.6 72.6 22.1 72.6C21.9 71.8 21.6 71.1 21.4 70.3C22.2 70.3 22.9 70.3 23.6 70.3C23.6 69.8 23.6 69.3 23.6 68.7C24.2 68.7 24.7 68.7 25.3 68.7C25.3 69.3 25.3 69.8 25.3 70.3C26.2 70.3 27.2 70.3 28.2 70.3C28.9 70.3 29.3 70.1 29.3 69.5C29.3 69.2 29.2 69.0 29.1 68.7C29.7 68.7 30.2 68.7 30.8 68.7C30.8 68.7 30.8 68.7 30.8 68.7\"/><path fill=\"#0f172a\" d=\"M24.6 60.6C26.7 60.6 28.7 60.6 30.8 60.6C30.8 61.4 30.8 62.1 30.8 62.8C30.5 62.8 30.1 62.8 29.7 62.8C29.7 62.8 29.7 62.9 29.7 62.9C30.6 63.4 31.0 64.2 31.0 65.1C31.0 66.7 30.0 67.6 28.0 67.6C26.5 67.6 25.1 67.6 23.6 67.6C23.6 66.8 23.6 66.1 23.6 65.4C25.0 65.4 26.4 65.4 27.8 65.4C28.8 65.4 29.3 65.0 29.3 64.1C29.3 63.8 29.2 63.4 28.9 63.2C28.6 63.0 28.2 62.8 27.8 62.8C26.4 62.8 25.0 62.8 23.6 62.8C23.6 62.2 23.6 61.5 23.6 60.8C23.6 60.2 23.3 59.9 22.6 59.9C22.4 59.9 22.1 60.0 21.8 60.0C21.8 59.6 21.8 59.2 21.8 58.7C22.1 58.7 22.3 58.6 22.7 58.6C23.2 58.6 23.7 58.8 24.0 59.2C24.3 59.5 24.5 60.0 24.6 60.6C24.6 60.6 24.6 60.6 24.6 60.6M21.9 63.9C22.0 63.9 22.1 63.9 22.2 63.9C22.2 64.2 22.2 64.5 22.2 64.9C22.0 64.9 21.7 64.9 21.4 64.9C21.3 64.3 21.2 64.0 20.9 64.0C20.7 64.0 20.5 64.2 20.5 64.6C20.5 64.8 20.5 65.0 20.6 65.2C20.3 65.2 20.1 65.2 19.8 65.2C19.7 64.7 19.7 64.5 19.7 64.3C19.7 63.4 20.1 62.9 20.8 62.9C21.4 62.9 21.8 63.2 21.9 63.9C21.9 63.9 21.9 63.9 21.9 63.9\"/><path fill=\"#0f172a\" d=\"M33.1 49.6C33.1 50.2 33.1 50.8 33.1 51.4C31.5 52.9 29.4 53.7 27.0 53.7C24.6 53.7 22.5 52.9 20.7 51.4C20.7 50.8 20.7 50.2 20.7 49.6C22.6 51.0 24.7 51.7 27.0 51.7C29.2 51.7 31.3 51.0 33.1 49.6C33.1 49.6 33.1 49.6 33.1 49.6\"/><path fill=\"#0f172a\" d=\"M25.9 46.4C25.9 47.1 25.6 47.7 25.2 48.2C24.7 48.6 24.1 48.8 23.3 48.8C22.5 48.8 21.8 48.6 21.3 48.1C20.8 47.7 20.6 47.0 20.6 46.2C20.6 45.5 20.8 44.9 21.3 44.5C21.7 44.1 22.3 43.9 23.1 43.9C24.0 43.9 24.6 44.1 25.1 44.6C25.6 45.0 25.9 45.6 25.9 46.4C25.9 46.4 25.9 46.4 25.9 46.4M21.8 46.3C21.8 47.0 22.3 47.3 23.3 47.3C24.2 47.3 24.6 47.0 24.6 46.3C24.6 45.7 24.1 45.3 23.2 45.3C22.3 45.3 21.8 45.6 21.8 46.3C21.8 46.3 21.8 46.3 21.8 46.3M20.7 39.0C24.1 41.2 27.5 43.4 30.8 45.6C30.8 46.2 30.8 46.8 30.8 47.3C27.5 45.1 24.1 43.0 20.7 40.8C20.7 40.2 20.7 39.6 20.7 39.0C20.7 39.0 20.7 39.0 20.7 39.0M31.0 40.1C31.0 40.8 30.8 41.4 30.3 41.9C29.8 42.3 29.2 42.5 28.5 42.5C27.6 42.5 27.0 42.3 26.5 41.8C26.0 41.4 25.7 40.7 25.7 39.9C25.7 39.2 25.9 38.6 26.4 38.2C26.8 37.8 27.4 37.6 28.3 37.6C29.1 37.6 29.7 37.8 30.2 38.3C30.7 38.7 31.0 39.4 31.0 40.1C31.0 40.1 31.0 40.1 31.0 40.1M27.0 40.0C27.0 40.7 27.4 41.0 28.4 41.0C29.3 41.0 29.7 40.7 29.7 40.0C29.7 39.4 29.3 39.0 28.3 39.0C27.9 39.0 27.5 39.1 27.3 39.3C27.1 39.5 27.0 39.7 27.0 40.0C27.0 40.0 27.0 40.0 27.0 40.0\"/><path fill=\"#0f172a\" d=\"M33.1 35.0C33.1 35.6 33.1 36.2 33.1 36.8C31.3 35.4 29.2 34.6 27.0 34.6C24.7 34.6 22.6 35.4 20.7 36.8C20.7 36.2 20.7 35.6 20.7 35.0C22.5 33.5 24.6 32.7 27.0 32.7C29.4 32.7 31.4 33.5 33.1 35.0C33.1 35.0 33.1 35.0 33.1 35.0\"/><path fill=\"#0f172a\" d=\"M394.5 255.5C394.4 255.7 394.3 256.1 394.3 256.2C394.3 256.5 394.6 256.6 394.8 256.6C395.0 256.6 395.3 256.5 395.4 256.2C395.5 256.1 395.7 255.4 395.8 254.9C395.9 254.4 396.0 253.9 396.1 253.4C396.2 253.1 396.3 252.7 396.4 252.3C396.5 252.1 396.6 251.6 396.6 251.5C396.9 251.0 397.7 249.5 399.3 249.5C400.1 249.5 400.2 250.1 400.2 250.6C400.2 251.1 400.1 251.5 400.0 252.0C399.8 252.7 399.7 253.3 399.5 253.9C399.4 254.4 399.3 254.8 399.2 255.2C399.1 255.5 399.0 256.1 399.0 256.2C399.0 256.5 399.2 256.6 399.4 256.6C400.0 256.6 400.1 256.2 400.2 255.7C400.4 254.8 401.0 252.3 401.2 251.7C401.2 251.5 402.1 249.5 403.9 249.5C404.6 249.5 404.8 250.0 404.8 250.6C404.8 251.6 404.1 253.5 403.8 254.4C403.6 254.8 403.6 254.9 403.6 255.3C403.6 256.0 404.1 256.6 404.9 256.6C406.5 256.6 407.1 254.2 407.1 254.1C407.1 253.9 406.9 253.9 406.9 253.9C406.7 253.9 406.7 254.0 406.6 254.2C406.4 255.1 405.9 256.3 405.0 256.3C404.7 256.3 404.6 256.1 404.6 255.7C404.6 255.3 404.7 254.9 404.9 254.5C405.2 253.7 405.9 251.8 405.9 250.9C405.9 249.8 405.2 249.1 404.0 249.1C402.7 249.1 401.9 249.8 401.3 250.7C401.2 250.5 401.2 249.9 400.7 249.6C400.3 249.2 399.8 249.1 399.4 249.1C397.9 249.1 397.1 250.2 396.8 250.6C396.7 249.6 396.0 249.1 395.3 249.1C394.5 249.1 394.2 249.8 394.0 250.1C393.7 250.6 393.5 251.6 393.5 251.7C393.5 251.8 393.7 251.8 393.7 251.8C393.9 251.8 393.9 251.8 394.0 251.5C394.3 250.3 394.6 249.5 395.2 249.5C395.5 249.5 395.7 249.6 395.7 250.2C395.7 250.6 395.7 250.8 395.5 251.6C395.1 252.9 394.8 254.2 394.5 255.5\"/><path fill=\"#0f172a\" d=\"M414.9 244.6C415.0 244.4 415.0 244.4 415.0 244.3C415.0 244.2 414.8 244.0 414.6 244.0C414.5 244.0 414.4 244.1 414.3 244.2C412.4 249.4 410.5 254.7 408.6 260.0C408.5 260.2 408.5 260.2 408.5 260.3C408.5 260.4 408.7 260.6 408.8 260.6C409.1 260.6 409.1 260.5 409.2 260.2C411.1 255.0 413.0 249.8 414.9 244.6\"/><path fill=\"#0f172a\" d=\"M418.1 255.1C419.0 254.1 419.5 253.7 420.1 253.2C420.1 253.2 421.1 252.3 421.7 251.7C423.3 250.1 423.6 249.4 423.6 249.3C423.6 249.1 423.5 249.1 423.4 249.1C423.3 249.1 423.3 249.2 423.2 249.3C422.7 250.1 422.3 250.4 421.9 250.4C421.5 250.4 421.3 250.1 421.1 249.8C420.8 249.5 420.5 249.1 420.0 249.1C418.7 249.1 418.0 250.7 418.0 251.0C418.0 251.1 418.0 251.2 418.2 251.2C418.3 251.2 418.3 251.1 418.4 251.0C418.7 250.2 419.6 250.2 419.8 250.2C420.1 250.2 420.4 250.3 420.8 250.5C421.5 250.7 421.7 250.7 422.1 250.7C421.5 251.4 420.1 252.6 419.8 252.9C419.3 253.4 418.8 253.8 418.3 254.3C417.2 255.4 416.6 256.3 416.6 256.5C416.6 256.6 416.8 256.6 416.8 256.6C416.9 256.6 417.0 256.6 417.1 256.4C417.4 255.8 417.9 255.4 418.5 255.4C418.8 255.4 419.0 255.5 419.4 256.0C419.7 256.4 420.0 256.6 420.5 256.6C422.1 256.6 423.1 254.5 423.1 254.1C423.1 254.0 423.0 253.9 422.9 253.9C422.7 253.9 422.7 254.0 422.7 254.1C422.3 255.2 421.2 255.5 420.7 255.5C420.3 255.5 420.0 255.4 419.7 255.3C419.1 255.1 418.9 255.0 418.5 255.0C418.5 255.0 418.2 255.0 418.1 255.1\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.92\" stroke=\"#1d4ed8\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M187.8 219.4C184.6 219.4 181.3 219.4 178.1 219.4C178.1 224.4 178.1 229.3 178.1 234.3C181.3 234.3 184.6 234.3 187.8 234.3C187.8 229.3 187.8 224.4 187.8 219.4\"/><path fill=\"#1d4ed8\" d=\"M174.5 199.3C174.7 199.2 174.7 199.1 174.7 198.8C173.5 198.8 172.3 198.8 171.1 198.8C169.4 198.8 169.3 198.6 169.3 198.4C169.2 198.4 169.0 198.4 168.9 198.4C168.8 199.4 168.6 200.4 168.4 201.4C168.6 201.4 168.7 201.4 168.8 201.4C168.9 201.1 169.0 200.2 169.2 200.0C169.3 200.0 170.4 200.0 170.6 200.0C171.6 200.0 172.6 200.0 173.6 200.0C173.4 200.2 172.3 201.8 172.0 202.2C170.7 204.2 170.2 206.2 170.2 207.7C170.2 207.8 170.2 208.5 170.9 208.5C171.5 208.5 171.5 207.8 171.5 207.7C171.5 207.4 171.5 207.2 171.5 207.0C171.5 206.2 171.6 205.4 171.7 204.6C171.7 204.2 171.9 203.0 172.6 202.1C173.2 201.2 173.9 200.3 174.5 199.3\"/><path fill=\"#1d4ed8\" d=\"M177.8 208.2C177.8 207.2 177.5 206.6 176.9 206.6C176.4 206.6 176.1 207.0 176.1 207.4C176.1 207.8 176.4 208.2 176.9 208.2C177.1 208.2 177.3 208.1 177.4 208.0C177.5 208.0 177.5 207.9 177.5 207.9C177.5 207.9 177.5 208.0 177.5 208.2C177.5 209.2 177.0 210.1 176.5 210.6C176.4 210.7 176.4 210.8 176.4 210.8C176.4 210.9 176.4 211.0 176.5 211.0C176.7 211.0 177.8 209.9 177.8 208.2\"/><path fill=\"#1d4ed8\" d=\"M185.4 205.3C185.4 203.5 184.2 202.1 182.7 202.1C182.0 202.1 181.4 202.3 180.8 202.8C180.8 201.9 180.8 200.9 180.8 200.0C181.1 200.1 181.6 200.2 182.1 200.2C183.8 200.2 184.9 198.9 184.9 198.7C184.9 198.6 184.8 198.5 184.7 198.5C184.7 198.5 184.7 198.5 184.6 198.6C184.3 198.7 183.6 199.0 182.6 199.0C182.0 199.0 181.4 198.9 180.7 198.6C180.6 198.5 180.6 198.5 180.5 198.5C180.4 198.5 180.4 198.6 180.4 198.9C180.4 200.3 180.4 201.7 180.4 203.2C180.4 203.4 180.4 203.5 180.6 203.5C180.7 203.5 180.7 203.5 180.8 203.4C180.9 203.2 181.5 202.4 182.6 202.4C183.4 202.4 183.8 203.1 183.9 203.3C184.1 203.9 184.1 204.4 184.1 205.2C184.1 205.7 184.1 206.5 183.8 207.1C183.4 207.7 182.9 208.1 182.2 208.1C181.2 208.1 180.4 207.3 180.1 206.5C180.1 206.5 180.2 206.5 180.4 206.5C180.8 206.5 181.1 206.1 181.1 205.8C181.1 205.4 180.8 205.1 180.4 205.1C180.1 205.1 179.6 205.2 179.6 205.8C179.6 207.1 180.6 208.5 182.3 208.5C183.9 208.5 185.4 207.1 185.4 205.3\"/><path fill=\"#1d4ed8\" d=\"M196.1 197.8C196.2 197.7 196.2 197.7 196.2 197.6C196.2 197.4 196.1 197.3 195.9 197.3C195.8 197.3 195.7 197.4 195.6 197.5C194.9 198.5 193.9 198.9 192.9 198.9C191.9 198.9 191.0 198.5 190.2 197.8C189.9 197.5 189.6 197.3 189.1 197.3C188.0 197.3 187.0 198.5 187.0 200.2C187.0 202.0 188.0 203.1 189.1 203.1C190.2 203.1 191.0 201.9 191.0 200.2C191.0 200.0 191.0 199.3 190.7 198.6C191.6 199.1 192.4 199.2 192.9 199.2C194.0 199.2 194.7 198.7 194.8 198.7C194.8 198.7 194.8 198.7 194.8 198.7C192.7 201.9 190.5 205.2 188.3 208.4C188.2 208.6 188.2 208.7 188.2 208.7C188.2 208.9 188.3 209.0 188.5 209.0C188.6 209.0 188.6 208.9 188.8 208.8C191.2 205.1 193.7 201.5 196.1 197.8M189.1 202.8C188.8 202.8 187.9 202.6 187.9 200.2C187.9 197.8 188.8 197.6 189.1 197.6C189.9 197.6 190.6 198.7 190.6 200.2C190.6 201.8 189.9 202.8 189.1 202.8M195.5 208.7C195.3 208.7 194.3 208.5 194.3 206.1C194.3 203.6 195.2 203.5 195.5 203.5C196.3 203.5 197.1 204.5 197.1 206.1C197.1 207.6 196.3 208.7 195.5 208.7M197.4 206.1C197.4 204.4 196.6 203.1 195.5 203.1C194.4 203.1 193.4 204.4 193.4 206.1C193.4 207.8 194.4 209.0 195.5 209.0C196.6 209.0 197.4 207.7 197.4 206.1\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.92\" stroke=\"#1d4ed8\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M257.1 50.3C253.9 50.3 250.6 50.3 247.4 50.3C247.4 111.6 247.4 173.0 247.4 234.3C250.6 234.3 253.9 234.3 257.1 234.3C257.1 173.0 257.1 111.6 257.1 50.3\"/><path fill=\"#1d4ed8\" d=\"M238.8 34.4C238.8 34.6 238.8 34.7 238.8 34.9C238.8 38.3 237.2 39.0 236.4 39.0C236.2 39.0 235.4 38.9 235.0 38.4C235.6 38.4 235.7 38.0 235.7 37.8C235.7 37.3 235.4 37.1 235.1 37.1C234.8 37.1 234.4 37.2 234.4 37.8C234.4 38.8 235.2 39.4 236.4 39.4C238.3 39.4 240.1 37.4 240.1 34.3C240.1 30.4 238.4 29.4 237.1 29.4C236.3 29.4 235.6 29.6 235.0 30.3C234.4 30.9 234.0 31.6 234.0 32.6C234.0 34.5 235.3 35.9 236.9 35.9C237.8 35.9 238.4 35.3 238.8 34.4M237.0 35.5C236.7 35.5 236.1 35.5 235.6 34.6C235.3 34.1 235.3 33.4 235.3 32.7C235.3 31.9 235.3 31.2 235.7 30.7C236.0 29.9 236.6 29.7 237.1 29.7C237.8 29.7 238.2 30.2 238.5 30.9C238.7 31.4 238.7 32.3 238.7 32.9C238.7 34.1 238.2 35.5 237.0 35.5\"/><path fill=\"#1d4ed8\" d=\"M242.5 37.9C243.0 37.4 243.6 36.9 244.1 36.4C246.3 34.4 247.2 33.6 247.2 32.2C247.2 30.5 245.9 29.4 244.1 29.4C242.5 29.4 241.4 30.7 241.4 32.0C241.4 32.8 242.1 32.8 242.2 32.8C242.4 32.8 242.9 32.6 242.9 32.0C242.9 31.7 242.7 31.3 242.2 31.3C242.0 31.3 242.0 31.3 242.0 31.3C242.3 30.4 243.1 29.8 243.9 29.8C245.3 29.8 245.9 31.0 245.9 32.2C245.9 33.4 245.2 34.5 244.4 35.4C243.4 36.4 242.5 37.5 241.6 38.5C241.4 38.7 241.4 38.7 241.4 39.0C243.2 39.0 245.0 39.0 246.8 39.0C246.9 38.2 247.1 37.4 247.2 36.5C247.1 36.5 247.0 36.5 246.8 36.5C246.8 37.0 246.7 37.6 246.5 37.8C246.4 37.9 245.5 37.9 245.1 37.9C244.3 37.9 243.4 37.9 242.5 37.9\"/><path fill=\"#1d4ed8\" d=\"M250.9 39.0C250.9 38.1 250.5 37.5 250.0 37.5C249.5 37.5 249.2 37.9 249.2 38.3C249.2 38.7 249.5 39.0 250.0 39.0C250.1 39.0 250.3 39.0 250.5 38.9C250.5 38.8 250.5 38.8 250.5 38.8C250.5 38.8 250.6 38.8 250.6 39.0C250.6 40.1 250.1 41.0 249.6 41.4C249.4 41.6 249.4 41.6 249.4 41.7C249.4 41.8 249.5 41.8 249.6 41.8C249.7 41.8 250.9 40.7 250.9 39.0\"/><path fill=\"#1d4ed8\" d=\"M258.5 36.1C258.5 34.4 257.3 32.9 255.7 32.9C255.0 32.9 254.4 33.2 253.9 33.7C253.9 32.7 253.9 31.8 253.9 30.9C254.2 30.9 254.6 31.0 255.1 31.0C256.9 31.0 257.9 29.7 257.9 29.5C257.9 29.5 257.9 29.4 257.8 29.4C257.8 29.4 257.7 29.4 257.6 29.4C257.4 29.6 256.6 29.8 255.7 29.8C255.1 29.8 254.4 29.7 253.7 29.4C253.6 29.4 253.6 29.4 253.6 29.4C253.4 29.4 253.4 29.5 253.4 29.7C253.4 31.2 253.4 32.6 253.4 34.0C253.4 34.3 253.4 34.4 253.6 34.4C253.7 34.4 253.8 34.4 253.8 34.3C254.0 34.1 254.5 33.3 255.7 33.3C256.4 33.3 256.8 33.9 256.9 34.2C257.2 34.7 257.2 35.3 257.2 36.0C257.2 36.5 257.2 37.4 256.8 38.0C256.5 38.6 256.0 39.0 255.3 39.0C254.2 39.0 253.4 38.2 253.2 37.3C253.2 37.3 253.2 37.4 253.4 37.4C253.9 37.4 254.1 37.0 254.1 36.6C254.1 36.3 253.9 35.9 253.4 35.9C253.2 35.9 252.7 36.0 252.7 36.7C252.7 38.0 253.7 39.4 255.3 39.4C257.0 39.4 258.5 38.0 258.5 36.1\"/><path fill=\"#1d4ed8\" d=\"M269.2 28.7C269.2 28.6 269.3 28.5 269.3 28.5C269.3 28.3 269.1 28.2 269.0 28.2C268.8 28.2 268.8 28.3 268.7 28.4C267.9 29.4 267.0 29.7 265.9 29.7C264.9 29.7 264.0 29.4 263.2 28.6C262.9 28.4 262.6 28.2 262.2 28.2C261.1 28.2 260.0 29.4 260.0 31.1C260.0 32.8 261.1 34.0 262.2 34.0C263.2 34.0 264.0 32.7 264.0 31.1C264.0 30.9 264.0 30.2 263.7 29.5C264.7 30.0 265.4 30.1 265.9 30.1C267.0 30.1 267.8 29.6 267.9 29.6C267.9 29.6 267.9 29.6 267.9 29.6C265.7 32.8 263.5 36.0 261.4 39.3C261.2 39.5 261.2 39.5 261.2 39.6C261.2 39.7 261.4 39.9 261.5 39.9C261.7 39.9 261.7 39.8 261.8 39.6C264.3 36.0 266.7 32.4 269.2 28.7M262.2 33.7C261.9 33.7 260.9 33.5 260.9 31.1C260.9 28.7 261.9 28.5 262.2 28.5C262.9 28.5 263.7 29.6 263.7 31.1C263.7 32.6 262.9 33.7 262.2 33.7M268.6 39.5C268.3 39.5 267.4 39.3 267.4 36.9C267.4 34.5 268.3 34.3 268.6 34.3C269.4 34.3 270.1 35.4 270.1 36.9C270.1 38.5 269.4 39.5 268.6 39.5M270.5 36.9C270.5 35.3 269.6 34.0 268.6 34.0C267.5 34.0 266.5 35.2 266.5 36.9C266.5 38.7 267.5 39.9 268.6 39.9C269.6 39.9 270.5 38.6 270.5 36.9\"/><path fill=\"#0f172a\" d=\"M286.6 80.5C286.6 81.6 286.6 82.8 286.6 84.0C285.8 84.0 285.1 84.0 284.3 84.0C284.3 80.6 284.3 77.2 284.3 73.9C285.5 73.9 286.7 73.9 287.9 73.9C290.4 73.9 291.7 74.9 291.7 77.1C291.7 78.1 291.3 78.9 290.6 79.5C289.9 80.2 288.9 80.5 287.7 80.5C287.3 80.5 286.9 80.5 286.6 80.5C286.6 80.5 286.6 80.5 286.6 80.5M286.6 75.6C286.6 76.7 286.6 77.7 286.6 78.8C286.9 78.8 287.2 78.8 287.5 78.8C288.7 78.8 289.3 78.2 289.3 77.2C289.3 76.1 288.7 75.6 287.5 75.6C287.2 75.6 286.9 75.6 286.6 75.6C286.6 75.6 286.6 75.6 286.6 75.6\"/><path fill=\"#0f172a\" d=\"M299.9 84.0C299.1 84.0 298.4 84.0 297.7 84.0C297.7 82.6 297.7 81.2 297.7 79.9C297.7 78.8 297.3 78.3 296.5 78.3C296.1 78.3 295.8 78.4 295.5 78.7C295.3 79.0 295.2 79.4 295.2 79.9C295.2 81.2 295.2 82.6 295.2 84.0C294.4 84.0 293.7 84.0 292.9 84.0C292.9 80.4 292.9 76.8 292.9 73.3C293.7 73.3 294.4 73.3 295.2 73.3C295.2 74.8 295.2 76.3 295.2 77.8C295.2 77.8 295.2 77.8 295.2 77.8C295.8 77.0 296.5 76.6 297.4 76.6C299.1 76.6 299.9 77.6 299.9 79.5C299.9 81.0 299.9 82.5 299.9 84.0C299.9 84.0 299.9 84.0 299.9 84.0\"/><path fill=\"#0f172a\" d=\"M305.1 84.1C303.9 84.1 302.9 83.8 302.3 83.1C301.6 82.5 301.2 81.5 301.2 80.4C301.2 79.2 301.6 78.3 302.3 77.6C303.0 76.9 304.0 76.6 305.2 76.6C306.4 76.6 307.3 76.9 308.0 77.6C308.7 78.3 309.0 79.1 309.0 80.3C309.0 81.5 308.7 82.4 308.0 83.1C307.3 83.8 306.3 84.1 305.1 84.1C305.1 84.1 305.1 84.1 305.1 84.1M305.1 78.3C304.6 78.3 304.2 78.5 303.9 78.8C303.6 79.2 303.5 79.7 303.5 80.4C303.5 81.7 304.0 82.4 305.2 82.4C306.2 82.4 306.8 81.7 306.8 80.3C306.8 79.0 306.2 78.3 305.1 78.3C305.1 78.3 305.1 78.3 305.1 78.3M308.2 74.0C308.2 74.1 308.2 74.2 308.2 74.3C307.8 74.3 307.5 74.3 307.2 74.3C307.2 74.0 307.2 73.7 307.2 73.4C307.7 73.4 308.0 73.2 308.0 73.0C308.0 72.7 307.8 72.6 307.4 72.6C307.3 72.6 307.1 72.6 306.9 72.7C306.9 72.4 306.9 72.1 306.9 71.8C307.3 71.8 307.6 71.8 307.7 71.8C308.7 71.8 309.2 72.2 309.2 72.9C309.2 73.5 308.8 73.8 308.2 74.0C308.2 74.0 308.2 74.0 308.2 74.0M307.6 75.4C307.1 75.4 306.7 75.4 306.2 75.4C305.8 75.1 305.5 74.7 305.1 74.4C304.8 74.7 304.5 75.1 304.1 75.4C303.6 75.4 303.2 75.4 302.7 75.4C303.2 74.8 303.8 74.2 304.3 73.6C304.9 73.6 305.4 73.6 306.0 73.6C306.5 74.2 307.1 74.8 307.6 75.4C307.6 75.4 307.6 75.4 307.6 75.4\"/><path fill=\"#0f172a\" d=\"M321.7 84.0C320.8 84.0 319.9 84.0 319.0 84.0C318.2 82.8 317.5 81.6 316.7 80.4C316.7 80.4 316.7 80.4 316.7 80.4C316.7 81.6 316.7 82.8 316.7 84.0C315.9 84.0 315.2 84.0 314.5 84.0C314.5 80.4 314.5 76.8 314.5 73.3C315.2 73.3 315.9 73.3 316.7 73.3C316.7 75.5 316.7 77.8 316.7 80.1C316.7 80.1 316.7 80.1 316.7 80.1C317.4 79.0 318.1 77.9 318.9 76.8C319.7 76.8 320.6 76.8 321.5 76.8C320.6 77.9 319.8 79.0 318.9 80.1C319.8 81.4 320.8 82.7 321.7 84.0C321.7 84.0 321.7 84.0 321.7 84.0\"/><path fill=\"#0f172a\" d=\"M329.5 84.0C328.7 84.0 328.0 84.0 327.2 84.0C327.2 82.6 327.2 81.2 327.2 79.9C327.2 78.8 326.9 78.3 326.1 78.3C325.7 78.3 325.4 78.4 325.1 78.7C324.9 79.0 324.8 79.4 324.8 79.9C324.8 81.2 324.8 82.6 324.8 84.0C324.0 84.0 323.3 84.0 322.5 84.0C322.5 80.4 322.5 76.8 322.5 73.3C323.3 73.3 324.0 73.3 324.8 73.3C324.8 74.8 324.8 76.3 324.8 77.8C324.8 77.8 324.8 77.8 324.8 77.8C325.3 77.0 326.1 76.6 327.0 76.6C328.6 76.6 329.5 77.6 329.5 79.5C329.5 81.0 329.5 82.5 329.5 84.0C329.5 84.0 329.5 84.0 329.5 84.0\"/><path fill=\"#0f172a\" d=\"M334.7 84.1C333.5 84.1 332.5 83.8 331.8 83.1C331.1 82.5 330.8 81.5 330.8 80.4C330.8 79.2 331.2 78.3 331.9 77.6C332.6 76.9 333.5 76.6 334.8 76.6C336.0 76.6 336.9 76.9 337.6 77.6C338.3 78.3 338.6 79.1 338.6 80.3C338.6 81.5 338.3 82.4 337.6 83.1C336.9 83.8 335.9 84.1 334.7 84.1C334.7 84.1 334.7 84.1 334.7 84.1M334.7 78.3C334.2 78.3 333.8 78.5 333.5 78.8C333.2 79.2 333.1 79.7 333.1 80.4C333.1 81.7 333.6 82.4 334.7 82.4C335.8 82.4 336.3 81.7 336.3 80.3C336.3 79.0 335.8 78.3 334.7 78.3C334.7 78.3 334.7 78.3 334.7 78.3M339.9 72.6C339.3 73.1 338.6 73.7 338.0 74.3C337.6 74.3 337.1 74.3 336.6 74.3C337.1 73.7 337.5 73.1 337.9 72.6C338.6 72.6 339.2 72.6 339.9 72.6C339.9 72.6 339.9 72.6 339.9 72.6M337.3 75.4C336.8 75.4 336.3 75.4 335.9 75.4C335.5 75.1 335.2 74.7 334.8 74.4C334.5 74.7 334.1 75.1 333.8 75.4C333.3 75.4 332.9 75.4 332.4 75.4C332.9 74.8 333.5 74.2 334.0 73.6C334.6 73.6 335.1 73.6 335.7 73.6C336.2 74.2 336.8 74.8 337.3 75.4C337.3 75.4 337.3 75.4 337.3 75.4\"/><path fill=\"#0f172a\" d=\"M341.2 75.6C340.8 75.6 340.5 75.5 340.2 75.3C340.0 75.0 339.9 74.8 339.9 74.5C339.9 74.1 340.0 73.8 340.2 73.6C340.5 73.4 340.8 73.3 341.2 73.3C341.6 73.3 341.9 73.4 342.1 73.6C342.3 73.8 342.5 74.1 342.5 74.5C342.5 74.8 342.3 75.1 342.1 75.3C341.9 75.5 341.6 75.6 341.2 75.6C341.2 75.6 341.2 75.6 341.2 75.6M342.3 84.0C341.5 84.0 340.8 84.0 340.0 84.0C340.0 81.6 340.0 79.2 340.0 76.8C340.8 76.8 341.5 76.8 342.3 76.8C342.3 79.2 342.3 81.6 342.3 84.0C342.3 84.0 342.3 84.0 342.3 84.0\"/><path fill=\"#0f172a\" d=\"M350.4 84.0C349.6 84.0 348.9 84.0 348.1 84.0C348.1 80.4 348.1 76.8 348.1 73.3C348.9 73.3 349.6 73.3 350.4 73.3C350.4 76.8 350.4 80.4 350.4 84.0C350.4 84.0 350.4 84.0 350.4 84.0\"/><path fill=\"#0f172a\" d=\"M359.1 77.7C359.1 79.8 359.1 81.9 359.1 84.0C358.4 84.0 357.6 84.0 356.9 84.0C356.9 83.6 356.9 83.2 356.9 82.9C356.9 82.9 356.9 82.9 356.8 82.9C356.3 83.7 355.6 84.1 354.6 84.1C353.0 84.1 352.1 83.1 352.1 81.1C352.1 79.7 352.1 78.2 352.1 76.8C352.9 76.8 353.6 76.8 354.3 76.8C354.3 78.1 354.3 79.5 354.3 80.9C354.3 81.9 354.8 82.4 355.6 82.4C356.0 82.4 356.3 82.3 356.5 82.0C356.8 81.7 356.9 81.4 356.9 80.9C356.9 79.5 356.9 78.1 356.9 76.8C357.6 76.8 358.2 76.8 358.9 76.8C359.5 76.8 359.8 76.4 359.8 75.7C359.8 75.5 359.7 75.3 359.7 75.0C360.1 75.0 360.5 75.0 361.0 75.0C361.0 75.2 361.1 75.5 361.1 75.8C361.1 76.3 360.9 76.8 360.6 77.1C360.2 77.5 359.7 77.7 359.1 77.7C359.1 77.7 359.1 77.7 359.1 77.7\"/><path fill=\"#0f172a\" d=\"M368.3 77.6C368.9 78.3 369.3 79.2 369.3 80.3C369.3 81.5 368.9 82.4 368.2 83.1C367.5 83.8 366.6 84.1 365.3 84.1C364.1 84.1 363.2 83.8 362.5 83.1C361.8 82.5 361.4 81.5 361.4 80.4C361.4 79.2 361.8 78.3 362.5 77.6C363.2 76.9 364.2 76.6 365.4 76.6C365.7 76.6 366.1 76.6 366.5 76.7C366.8 76.7 367.0 76.8 367.3 76.8C368.1 76.8 368.5 76.4 368.5 75.8C368.5 75.5 368.5 75.3 368.4 75.0C368.9 75.0 369.3 75.0 369.8 75.0C369.9 75.3 369.9 75.6 369.9 75.9C369.9 77.0 369.4 77.5 368.3 77.6C368.3 77.6 368.3 77.6 368.3 77.6M365.4 78.3C364.9 78.3 364.5 78.5 364.2 78.8C363.9 79.2 363.7 79.7 363.7 80.4C363.7 81.7 364.3 82.4 365.4 82.4C366.5 82.4 367.0 81.7 367.0 80.3C367.0 79.0 366.5 78.3 365.4 78.3C365.4 78.3 365.4 78.3 365.4 78.3M365.3 86.7C365.0 86.7 364.7 86.6 364.5 86.4C364.3 86.3 364.2 86.0 364.2 85.8C364.2 85.5 364.3 85.3 364.5 85.1C364.8 84.9 365.0 84.8 365.3 84.8C365.6 84.8 365.9 84.9 366.1 85.1C366.3 85.3 366.4 85.5 366.4 85.8C366.4 86.0 366.3 86.3 366.1 86.4C365.9 86.6 365.6 86.7 365.3 86.7C365.3 86.7 365.3 86.7 365.3 86.7\"/><path fill=\"#0f172a\" d=\"M377.9 84.0C377.2 84.0 376.5 84.0 375.7 84.0C375.7 82.6 375.7 81.3 375.7 80.0C375.7 78.8 375.3 78.3 374.5 78.3C374.1 78.3 373.8 78.4 373.6 78.7C373.3 79.0 373.2 79.4 373.2 79.9C373.2 81.2 373.2 82.6 373.2 84.0C372.5 84.0 371.7 84.0 371.0 84.0C371.0 81.6 371.0 79.2 371.0 76.8C371.7 76.8 372.5 76.8 373.2 76.8C373.2 77.1 373.2 77.5 373.2 77.9C373.2 77.9 373.2 77.9 373.2 77.9C373.8 77.0 374.5 76.6 375.6 76.6C377.2 76.6 377.9 77.6 377.9 79.5C377.9 81.0 377.9 82.5 377.9 84.0C377.9 84.0 377.9 84.0 377.9 84.0\"/><path fill=\"#0f172a\" d=\"M386.8 83.1C386.8 84.5 386.4 85.5 385.6 86.3C384.9 87.0 383.7 87.4 382.3 87.4C381.3 87.4 380.5 87.2 379.9 86.9C379.9 86.3 379.9 85.7 379.9 85.1C380.7 85.5 381.4 85.7 382.2 85.7C382.9 85.7 383.5 85.5 384.0 85.1C384.4 84.7 384.6 84.2 384.6 83.5C384.6 83.3 384.6 83.1 384.6 82.9C384.6 82.9 384.6 82.9 384.5 82.9C384.0 83.7 383.3 84.1 382.3 84.1C381.4 84.1 380.6 83.8 380.1 83.2C379.6 82.5 379.3 81.7 379.3 80.6C379.3 79.3 379.6 78.4 380.2 77.6C380.8 76.9 381.6 76.6 382.6 76.6C383.5 76.6 384.1 76.9 384.5 77.6C384.6 77.6 384.6 77.6 384.6 77.6C384.6 77.3 384.6 77.0 384.6 76.8C385.3 76.8 386.1 76.8 386.8 76.8C386.8 78.9 386.8 81.0 386.8 83.1C386.8 83.1 386.8 83.1 386.8 83.1M384.6 80.5C384.6 80.3 384.6 80.1 384.6 79.9C384.6 79.5 384.5 79.1 384.2 78.8C383.9 78.4 383.6 78.3 383.1 78.3C382.6 78.3 382.3 78.5 382.0 78.9C381.7 79.2 381.6 79.8 381.6 80.5C381.6 81.1 381.7 81.6 381.9 81.9C382.2 82.3 382.6 82.4 383.1 82.4C383.5 82.4 383.9 82.3 384.2 81.9C384.5 81.5 384.6 81.1 384.6 80.5C384.6 80.5 384.6 80.5 384.6 80.5\"/><path fill=\"#0f172a\" d=\"M398.1 83.7C397.6 84.0 396.9 84.1 395.9 84.1C394.8 84.1 393.9 83.8 393.2 83.1C392.6 82.5 392.2 81.6 392.2 80.5C392.2 79.3 392.6 78.3 393.3 77.6C394.0 76.9 395.0 76.6 396.3 76.6C397.1 76.6 397.7 76.7 398.1 76.9C398.1 77.5 398.1 78.2 398.1 78.8C397.6 78.5 397.1 78.3 396.5 78.3C395.9 78.3 395.4 78.5 395.0 78.8C394.7 79.2 394.5 79.7 394.5 80.4C394.5 81.0 394.7 81.5 395.0 81.9C395.4 82.3 395.9 82.4 396.5 82.4C397.0 82.4 397.6 82.3 398.1 81.9C398.1 82.5 398.1 83.1 398.1 83.7C398.1 83.7 398.1 83.7 398.1 83.7\"/><path fill=\"#0f172a\" d=\"M406.4 84.0C405.7 84.0 405.0 84.0 404.2 84.0C404.2 83.6 404.2 83.2 404.2 82.9C404.2 82.9 404.2 82.9 404.2 82.9C403.6 83.7 402.9 84.1 402.0 84.1C400.3 84.1 399.5 83.1 399.5 81.1C399.5 79.7 399.5 78.2 399.5 76.8C400.2 76.8 400.9 76.8 401.7 76.8C401.7 78.1 401.7 79.5 401.7 80.9C401.7 81.9 402.1 82.4 402.9 82.4C403.3 82.4 403.6 82.3 403.8 82.0C404.1 81.7 404.2 81.4 404.2 80.9C404.2 79.5 404.2 78.1 404.2 76.8C405.0 76.8 405.7 76.8 406.4 76.8C406.4 79.2 406.4 81.6 406.4 84.0C406.4 84.0 406.4 84.0 406.4 84.0M403.2 75.0C403.2 75.1 403.2 75.3 403.2 75.4C402.9 75.4 402.5 75.4 402.2 75.4C402.2 75.1 402.2 74.8 402.2 74.5C402.8 74.5 403.0 74.3 403.0 74.0C403.0 73.8 402.8 73.7 402.5 73.7C402.3 73.7 402.1 73.7 401.9 73.7C401.9 73.5 401.9 73.2 401.9 72.9C402.3 72.9 402.6 72.9 402.7 72.9C403.7 72.9 404.2 73.2 404.2 74.0C404.2 74.6 403.9 74.9 403.2 75.0C403.2 75.0 403.2 75.0 403.2 75.0\"/><path fill=\"#0f172a\" d=\"M414.3 84.0C413.6 84.0 412.9 84.0 412.2 84.0C412.2 83.6 412.2 83.3 412.2 82.9C412.2 82.9 412.2 82.9 412.2 82.9C411.7 83.7 411.0 84.1 410.0 84.1C409.3 84.1 408.8 83.9 408.4 83.5C408.0 83.2 407.8 82.6 407.8 82.0C407.8 80.6 408.6 79.7 410.3 79.5C410.9 79.4 411.6 79.4 412.2 79.3C412.2 78.5 411.8 78.1 410.9 78.1C410.1 78.1 409.3 78.3 408.5 78.9C408.5 78.3 408.5 77.7 408.5 77.2C408.8 77.0 409.2 76.9 409.8 76.8C410.3 76.6 410.8 76.6 411.2 76.6C413.3 76.6 414.3 77.6 414.3 79.6C414.3 81.1 414.3 82.5 414.3 84.0C414.3 84.0 414.3 84.0 414.3 84.0M412.2 81.0C412.2 80.9 412.2 80.7 412.2 80.5C411.8 80.6 411.3 80.7 410.9 80.7C410.2 80.8 409.8 81.1 409.8 81.7C409.8 82.0 409.9 82.2 410.1 82.3C410.3 82.5 410.5 82.6 410.8 82.6C411.2 82.6 411.6 82.4 411.8 82.1C412.1 81.8 412.2 81.5 412.2 81.0C412.2 81.0 412.2 81.0 412.2 81.0\"/><path fill=\"#0f172a\" d=\"M328.1 105.6C327.4 105.6 326.6 105.6 325.9 105.6C325.9 102.1 325.9 98.5 325.9 94.9C326.6 94.9 327.4 94.9 328.1 94.9C328.1 98.5 328.1 102.1 328.1 105.6C328.1 105.6 328.1 105.6 328.1 105.6\"/><path fill=\"#0f172a\" d=\"M331.1 97.3C330.8 97.3 330.4 97.2 330.2 96.9C330.0 96.7 329.8 96.4 329.8 96.1C329.8 95.8 330.0 95.5 330.2 95.3C330.4 95.1 330.8 95.0 331.1 95.0C331.5 95.0 331.8 95.1 332.1 95.3C332.3 95.5 332.4 95.8 332.4 96.1C332.4 96.5 332.3 96.7 332.1 96.9C331.8 97.2 331.5 97.3 331.1 97.3C331.1 97.3 331.1 97.3 331.1 97.3M332.2 105.6C331.5 105.6 330.7 105.6 330.0 105.6C330.0 103.2 330.0 100.8 330.0 98.4C330.7 98.4 331.5 98.4 332.2 98.4C332.2 100.8 332.2 103.2 332.2 105.6C332.2 105.6 332.2 105.6 332.2 105.6\"/><path fill=\"#0f172a\" d=\"M338.5 105.6C338.1 105.7 337.6 105.8 337.0 105.8C335.4 105.8 334.6 105.0 334.6 103.4C334.6 102.3 334.6 101.2 334.6 100.1C334.2 100.1 333.8 100.1 333.5 100.1C333.5 99.5 333.5 99.0 333.5 98.4C333.8 98.4 334.2 98.4 334.6 98.4C334.6 97.9 334.6 97.4 334.6 96.9C335.4 96.7 336.1 96.4 336.8 96.2C336.8 97.0 336.8 97.7 336.8 98.4C337.4 98.4 337.9 98.4 338.5 98.4C338.5 99.0 338.5 99.5 338.5 100.1C337.9 100.1 337.4 100.1 336.8 100.1C336.8 101.0 336.8 102.0 336.8 103.0C336.8 103.7 337.1 104.1 337.7 104.1C338.0 104.1 338.2 104.0 338.5 103.9C338.5 104.5 338.5 105.0 338.5 105.6C338.5 105.6 338.5 105.6 338.5 105.6\"/><path fill=\"#0f172a\" d=\"M346.7 105.6C345.9 105.6 345.2 105.6 344.4 105.6C344.4 104.3 344.4 102.9 344.4 101.5C344.4 100.5 344.1 100.0 343.3 100.0C342.9 100.0 342.6 100.1 342.3 100.4C342.1 100.7 342.0 101.1 342.0 101.5C342.0 102.9 342.0 104.3 342.0 105.6C341.2 105.6 340.5 105.6 339.7 105.6C339.7 102.1 339.7 98.5 339.7 94.9C340.5 94.9 341.2 94.9 342.0 94.9C342.0 96.5 342.0 98.0 342.0 99.5C342.0 99.5 342.0 99.5 342.0 99.5C342.5 98.7 343.3 98.2 344.2 98.2C345.8 98.2 346.7 99.2 346.7 101.2C346.7 102.7 346.7 104.2 346.7 105.6C346.7 105.6 346.7 105.6 346.7 105.6\"/><path fill=\"#0f172a\" d=\"M349.5 97.3C349.2 97.3 348.9 97.2 348.6 96.9C348.4 96.7 348.3 96.4 348.3 96.1C348.3 95.8 348.4 95.5 348.6 95.3C348.9 95.1 349.2 95.0 349.5 95.0C349.9 95.0 350.2 95.1 350.5 95.3C350.7 95.5 350.8 95.8 350.8 96.1C350.8 96.5 350.7 96.7 350.5 96.9C350.2 97.2 349.9 97.3 349.5 97.3C349.5 97.3 349.5 97.3 349.5 97.3M350.6 105.6C349.9 105.6 349.2 105.6 348.4 105.6C348.4 103.2 348.4 100.8 348.4 98.4C349.2 98.4 349.9 98.4 350.6 98.4C350.6 100.8 350.6 103.2 350.6 105.6C350.6 105.6 350.6 105.6 350.6 105.6\"/><path fill=\"#0f172a\" d=\"M359.4 105.6C358.6 105.6 357.9 105.6 357.2 105.6C357.2 105.3 357.2 104.9 357.2 104.5C357.1 104.5 357.1 104.5 357.1 104.5C356.6 105.4 355.8 105.8 354.9 105.8C353.2 105.8 352.4 104.8 352.4 102.8C352.4 101.3 352.4 99.9 352.4 98.4C353.1 98.4 353.9 98.4 354.6 98.4C354.6 99.8 354.6 101.2 354.6 102.6C354.6 103.6 355.0 104.1 355.8 104.1C356.2 104.1 356.6 104.0 356.8 103.7C357.0 103.4 357.2 103.0 357.2 102.6C357.2 101.2 357.2 99.8 357.2 98.4C357.9 98.4 358.6 98.4 359.4 98.4C359.4 100.8 359.4 103.2 359.4 105.6C359.4 105.6 359.4 105.6 359.4 105.6\"/><path fill=\"#0f172a\" d=\"M372.7 105.6C372.0 105.6 371.2 105.6 370.5 105.6C370.5 104.3 370.5 102.9 370.5 101.5C370.5 100.5 370.1 100.0 369.3 100.0C369.0 100.0 368.7 100.1 368.5 100.4C368.2 100.7 368.1 101.1 368.1 101.6C368.1 102.9 368.1 104.3 368.1 105.6C367.4 105.6 366.6 105.6 365.9 105.6C365.9 104.3 365.9 102.9 365.9 101.5C365.9 100.5 365.5 100.0 364.7 100.0C364.4 100.0 364.1 100.1 363.8 100.4C363.6 100.7 363.5 101.1 363.5 101.6C363.5 103.0 363.5 104.3 363.5 105.6C362.7 105.6 362.0 105.6 361.3 105.6C361.3 103.2 361.3 100.8 361.3 98.4C362.0 98.4 362.7 98.4 363.5 98.4C363.5 98.8 363.5 99.2 363.5 99.5C363.5 99.5 363.5 99.5 363.5 99.5C363.7 99.2 364.1 98.8 364.5 98.6C364.9 98.4 365.4 98.2 365.8 98.2C366.9 98.2 367.6 98.7 367.9 99.6C368.5 98.7 369.3 98.2 370.4 98.2C371.9 98.2 372.7 99.2 372.7 101.1C372.7 102.6 372.7 104.1 372.7 105.6C372.7 105.6 372.7 105.6 372.7 105.6\"/></svg></div>Hãy cho biết giá trị nguyên tử khối trung bình của lithium là bao nhiêu? Biết $z = 1$. (Làm tròn kết quả đến hàng phần trăm)",
-        "answer": "6.93",
-        "explain": "Từ phổ MS: $^{6}\\text{Li}$ chiếm $7{,}5\\%$ và $^{7}\\text{Li}$ chiếm $92{,}5\\%$. Nguyên tử khối trung bình: $\\overline{A}_{\\text{Li}} = \\frac{6 \\times 7{,}5 + 7 \\times 92{,}5}{100} = 6{,}925 \\approx 6{,}93$."
+        "question": "Cho biết nguyên tử Chlorine ở chu kì 3, nhóm VIIA của bảng hệ thống tuần hoàn, số hiệu nguyên tử của Chlorine là bao nhiêu?",
+        "answer": "17",
+        "explain": "Ba lớp có số electron lần lượt là 2, 8 và 7. Nguyên tử trung hòa có $Z=2+8+7=17$."
       },
       {
-        "question": "Nguyên tố X là thành phần chính trong quá trình khử trùng nước uống và nước hồ bơi. Biết rằng nguyên tử X có tổng điện tích dương là $2{,}7234 \\times 10^{-18}\\text{ C}$. Xác định tổng số hạt mang điện trong nguyên tử X (cho biết điện tích của 1 hạt electron là $-1{,}602 \\times 10^{-19}\\text{ C}$).",
-        "answer": "34",
-        "explain": "Số hạt proton của X là $Z = \\frac{2{,}7234 \\times 10^{-18}}{1{,}602 \\times 10^{-19}} = 17$. Tổng số hạt mang điện trong nguyên tử X là $2Z = 2 \\times 17 = 34$."
+        "question": "Cho nguyên tử của các nguyên tố sau: Li (Z = 3), O (Z = 8), F (Z = 9), P (Z = 15), $\\mathrm{Mg}$ (Z = 12), K (Z = 19). Có bao nhiêu nguyên tử trong các nguyên tử trên có xu hướng nhường electron để tạo ion?",
+        "answer": "3",
+        "explain": "Li, Mg và K là kim loại, có xu hướng mất lần lượt một, hai và một electron để tạo cation."
       },
       {
-        "question": "Ở $25^{\\circ}\\text{C}$, nguyên tử $\\text{Zn}$ có bán kính nguyên tử và khối lượng mol nguyên tử lần lượt là $0{,}138\\text{ nm}$ và $65\\text{ gam/mol}$. Biết thể tích của $\\text{Zn}$ chỉ chiếm $72{,}55\\%$ thể tích tinh thể, phần còn lại là khe rỗng giữa các nguyên tử. Tính khối lượng riêng của tinh thể $\\text{Zn}$ theo đơn vị $\\text{gam/cm}^3$ (Số Avogadro $N = 6{,}023 \\times 10^{23}$; $\\pi = 3{,}14$, $1\\text{ nm} = 10^{-9}\\text{ m}$). (Kết quả làm tròn đến hàng phần trăm và chỉ làm tròn ở bước cuối cùng).",
-        "answer": "7.12",
-        "unit": "g/cm³",
-        "explain": "Đổi $r = 0{,}138\\text{ nm} = 1{,}38 \\times 10^{-8}\\text{ cm}$. Thể tích 1 nguyên tử $\\text{Zn}$: $V_1 = \\frac{4}{3}\\pi r^3 = \\frac{4}{3} \\times 3{,}14 \\times (1{,}38 \\times 10^{-8})^3 \\approx 1{,}1003 \\times 10^{-23}\\text{ cm}^3$. Khối lượng 1 nguyên tử $\\text{Zn}$: $m_1 = \\frac{65}{6{,}023 \\times 10^{23}} \\approx 1{,}0792 \\times 10^{-22}\\text{ g}$. Khối lượng riêng tinh thể: $D = \\frac{m_1}{V_1} \\times 0{,}7255 \\approx 7{,}12\\text{ g/cm}^3$."
+        "question": "Nguyên tố R thuộc nhóm IIIA, trong công thức oxide cao nhất của nó, oxygen chiếm 47,06% về khối lượng. Xác định nguyên tử khối của R (làm tròn đến hàng đơn vị). Biết $M_O=16$.",
+        "answer": "27",
+        "explain": "Oxide cao nhất là $\\mathrm{R_2O_3}$. Giải $48/(2M+48)=0{,}4706$ được $M\\approx27$."
       },
       {
-        "question": "Phi kim có ứng dụng quan trọng trong nhiều lĩnh vực như iodine dùng trong sát trùng, silicon trong chế tạo chất bán dẫn... Cho các cấu hình electron của một số nguyên tử nguyên tố như sau:<br>(1) $1s^2 2s^1$ &emsp; (2) $1s^2 2s^2 2p^6 3s^2$ &emsp; (3) $1s^2 2s^2 2p^6 3s^2 3p^6 3d^6 4s^2$<br>(4) $1s^2 2s^2 2p^6 3s^2 3p^4$ &emsp; (5) $1s^2 2s^2 2p^6 3s^1$ &emsp; (6) $1s^2 2s^2 2p^6 3s^2 3p^5$<br>Liệt kê các nguyên tử là phi kim theo thứ tự từ nhỏ đến lớn (Ví dụ: 1234, 345...).",
-        "answer": "46",
-        "explain": "Các nguyên tử có 5, 6, 7 electron lớp ngoài cùng là phi kim: (4) $3s^2 3p^4$ (6e, $\\text{S}$) và (6) $3s^2 3p^5$ (7e, $\\text{Cl}$). Các cấu hình (1), (2), (3), (5) có 1 hoặc 2 electron lớp ngoài cùng là kim loại. Vậy kết quả là 46."
+        "question": "Dựa vào bảng giá trị độ âm điện, cho biết trong các phân tử: $\\mathrm{H_2S}$; $\\mathrm{CH_4}$; $\\mathrm{K_2O}$; $\\mathrm{F_2O}$; $\\mathrm{NaBr}$; $\\mathrm{H_2O}$; $\\mathrm{HBr}$; $\\mathrm{Na_2O}$ có bao nhiêu hợp chất chứa liên kết ion? <table class=\"source-exam-table\"><tr><td>Nguyên tố</td><td>Độ âm điện</td></tr><tr><td>H</td><td>2,20</td></tr><tr><td>C</td><td>2,55</td></tr><tr><td>O</td><td>3,44</td></tr><tr><td>F</td><td>3,98</td></tr><tr><td>$\\mathrm{Na}$</td><td>0,93</td></tr><tr><td>S</td><td>2,58</td></tr><tr><td>K</td><td>0,82</td></tr><tr><td>Br</td><td>2,96</td></tr></table>",
+        "answer": "3",
+        "explain": "Hiệu độ âm điện K–O, Na–Br và Na–O lần lượt là 2,62, 2,03 và 2,51, đều vượt 1,7. Năm liên kết còn lại có hiệu nhỏ hơn 1,7."
       }
     ],
     "essay": [
       {
         "title": "Câu 1",
         "points": 1,
-        "question": "Nguyên tử nguyên tố X có tổng số hạt cơ bản là 46. Trong đó số hạt mang điện tích dương ít hơn số hạt không mang điện là 1 hạt.<br>a) Tính số hạt mỗi loại trong nguyên tử nguyên tố X.<br>b) Viết kí hiệu nguyên tử X.",
-        "solution": "a) Gọi số proton là $Z$, số neutron là $N$. Ta có $2Z + N = 46$ và $N - Z = 1$.<br>Giải hệ thu được $Z = 15$ (proton $= 15$, electron $= 15$) và $N = 16$ (neutron $= 16$).<br>b) Số khối $A = Z + N = 31$. Nguyên tố có $Z = 15$ là phosphorus ($\\text{P}$), nên kí hiệu nguyên tử là $^{31}_{15}\\text{P}$."
+        "question": "Nitrogen (số hiệu nguyên tử là 7) chiếm khoảng 78% thể tích khí quyển Trái Đất và là thành phần thiết yếu trong phân bón urea để thúc đẩy sự phát triển của cây trồng. Hãy cho biết tính chất cơ bản của nguyên tố Nitrogen: a) Cấu hình electron của nitrogen. Nitrogen là kim loại hay phi kim? Giải thích. b) Cho biết công thức hydroxide tương ứng với oxide cao nhất của nitrogen. Cho biết hydroxide trên có tính acid hay base?",
+        "solution": "a) Bảy electron phân bố $1s^22s^22p^3$. Nitrogen có năm electron ngoài cùng và tính phi kim, có xu hướng nhận thêm hoặc góp chung electron để đạt octet.<br>b) Oxide cao nhất $\\mathrm{N_2O_5}$ ứng với nitric acid $\\mathrm{HNO_3}$ có tính acid."
       },
       {
         "title": "Câu 2",
         "points": 1,
-        "question": "Nguyên tố Sulfur ($\\text{S}$) có $Z = 16$.<br>a) Viết cấu hình electron của $\\text{S}$.<br>b) Biểu diễn cấu hình electron lớp ngoài cùng trên AO, xác định số electron độc thân của $\\text{S}$ ở trạng thái cơ bản.",
-        "solution": "a) Cấu hình electron của $\\text{S}$ ($Z = 16$): $1s^2 2s^2 2p^6 3s^2 3p^4$.<br>b) Lớp ngoài cùng $3s^2 3p^4$ biểu diễn trên ô orbital: phân lớp $3s$ có 1 ô ($\\uparrow\\downarrow$); phân lớp $3p$ có 3 ô ($\\uparrow\\downarrow$, $\\uparrow$, $\\uparrow$).<br>Ở trạng thái cơ bản, nguyên tử $\\text{S}$ có 2 electron độc thân."
+        "question": "a) Mô tả sự hình thành liên kết ion của hợp chất $\\mathrm{CaCl_2}$ . b) Viết công thức electron, công thức Lewis và công thức cấu tạo của hợp chất $\\mathrm{H_2S}$. biết H (Z = 1); S (Z = 16), Ca (Z= 20), $\\mathrm{Cl}$ (Z = 17).",
+        "solution": "a) $\\mathrm{Ca\\to Ca^{2+}}+2e$ và $\\mathrm{2Cl}+2e\\to2\\mathrm{Cl^-}$. Lực hút tĩnh điện gắn các ion theo tỉ lệ 1:2 thành $\\mathrm{CaCl_2}$.<br>b) S chia sẻ một cặp electron với mỗi H và giữ hai cặp riêng. Công thức electron $\\mathrm{H{:}\\overset{..}{\\underset{..}{S}}{:}H}$, Lewis $\\mathrm{H{-}\\overset{..}{\\underset{..}{S}}{-}H}$, cấu tạo $\\mathrm{H{-}S{-}H}$."
       },
       {
         "title": "Câu 3",
         "points": 1,
-        "question": "Nguyên tố Boron ($\\text{B}$) có hai đồng vị: $^{10}_{5}\\text{B}$ ($19\\%$) và $^{A_2}_{5}\\text{B}$. Nguyên tử khối trung bình của $\\text{B}$ là $10{,}81$.<br>a) Tìm số khối $A_2$?<br>b) Tính khối lượng của $\\text{H}_3\\text{BO}_3$ có chứa $5{,}4 \\times 10^{22}$ nguyên tử $^{10}\\text{B}$? (cho $\\text{H} = 1$, $\\text{O} = 16$, số Avogadro $= 6 \\times 10^{23}$)",
-        "solution": "a) Phần trăm của đồng vị $^{A_2}_{5}\\text{B}$ là $100\\% - 19\\% = 81\\%$.<br>Ta có $\\frac{10 \\times 19 + A_2 \\times 81}{100} = 10{,}81 \\Rightarrow 81 A_2 = 1081 - 190 = 891 \\Rightarrow A_2 = 11$.<br>b) Số mol nguyên tử $^{10}\\text{B}$ là $n_{^{10}\\text{B}} = \\frac{5{,}4 \\times 10^{22}}{6 \\times 10^{23}} = 0{,}09\\text{ mol}$.<br>Số mol $\\text{B}$ (cũng bằng số mol $\\text{H}_3\\text{BO}_3$) là $n_{\\text{H}_3\\text{BO}_3} = \\frac{0{,}09}{0{,}19} = \\frac{9}{19}\\text{ mol}$.<br>Phân tử khối $M_{\\text{H}_3\\text{BO}_3} = 3 \\times 1 + 10{,}81 + 3 \\times 16 = 61{,}81\\text{ g/mol}$.<br>Khối lượng $\\text{H}_3\\text{BO}_3$ là $m = \\frac{9}{19} \\times 61{,}81 \\approx 29{,}28\\text{ g}$."
+        "question": "Bác sĩ khuyên: \"Vitamin C cần uống hàng ngày vì cơ thể đào thải rất nhanh. Ngược lại, Vitamin A không nên uống quá liều vì nó tích tụ trong gan và mô mỡ, có thể gây ngộ độc.\" Cho biết công thức cấu tạo thu gọn: Vitamin C (Ascorbic acid): $\\mathrm{C_6H_8O_6}$ (có 4 nhóm -OH trên mạch vòng 5 cạnh và nhánh). Vitamin A: $\\mathrm{C_{20}H_{30}O}$ (một chuỗi dài Carbon và chỉ có 1 nhóm –OH ở cuối). a) Dựa vào cấu trúc, hãy giải thích tại sao Vitamin C tan trong nước còn Vitamin A tan trong dầu ? b) Tại sao việc chế biến cà rốt (giàu β-carotene là tiền chất của Vitamin A) bằng cách luộc (nước sôi) không hiệu quả bằng việc xào (với dầu mỡ)?",
+        "solution": "a) Bốn nhóm hydroxyl của vitamin C tạo được nhiều liên kết hydrogen với nước. Ở vitamin A, mạch hydrocarbon dài chi phối tính tan nên phân tử tan tốt hơn trong dầu.<br>b) Beta-carotene ít phân cực, dễ hòa tan trong chất béo hơn trong nước. Chất béo trong bữa ăn hỗ trợ quá trình hấp thu chất này."
       }
     ]
   },
   {
-    "id": "hoahoc-10-de-07",
-    "title": "Hóa học 10 - Đề giữa kì I - THPT Edison (2025–2026)",
+    "school": "THPT số 1 Lê Hồng Phong",
+    "year": "2025–2026",
+    "province": "Đắk Lắk",
+    "id": "hoahoc-10-de-04",
+    "title": "Hóa học 10 · Cuối học kì I · THPT số 1 Lê Hồng Phong (2025–2026)",
     "subject": "chemistry",
     "minutes": 45,
-    "mcUnit": 0.25,
-    "shortUnit": 1,
-    "essayPoints": 4,
-    "school": "Trường THPT Edison",
-    "province": "Thái Nguyên",
-    "year": "2025–2026",
-    "description": "Đề kiểm tra giữa học kì I môn Hóa học 10 năm học 2025–2026, Trường THPT Edison (Thái Nguyên), mã đề 125. Gồm 8 câu trắc nghiệm nhiều lựa chọn, 2 câu đúng/sai, 2 câu trả lời ngắn và 2 câu tự luận (có phổ khối lượng MS của magnesium).",
+    "mcUnit": 0.2,
+    "shortUnit": 0.5,
+    "essayPoints": 0,
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2025–2026, THPT số 1 Lê Hồng Phong.",
     "source": {
-      "school": "Trường THPT Edison",
-      "province": "Thái Nguyên",
+      "school": "THPT số 1 Lê Hồng Phong",
       "year": "2025–2026",
-      "url": "https://vndethi.com/de-giua-ky-1-hoa-hoc-10-nam-2025-2026-truong-thpt-edison-thai-nguyen/",
-      "note": "Đề chính thức giữa HK I năm 2025–2026, Mã đề 125, đã đối chiếu hướng dẫn chấm và hiệu đính chuẩn hóa học."
+      "province": "Đắk Lắk",
+      "url": "https://vndethi.com/de-cuoi-hoc-ki-1-hoa-hoc-10-nam-2025-2026-truong-thpt-so-1-le-hong-phong-dak-lak/",
+      "note": "Đề cuối học kì I và hướng dẫn chấm. Mã đề 0101. PDF không ghi trọng số. Quy đổi 15 câu chọn đáp án thành 3 điểm, 4 câu đúng sai thành 4 điểm và 6 câu ngắn thành 3 điểm."
     },
     "questions": [
       [
-        "Hầu hết các nguyên tử được cấu tạo từ những loại hạt cơ bản nào?",
+        "Hai nguyên tố A và B ở 2 nhóm A liên tiếp nhau trong một chu kì, biết A đứng trước B trong bảng tuần hoàn. Tổng điện tích hạt nhân của A và B là 23. Cấu hình e của B là",
         [
-          "electron và proton.",
-          "proton và neutron.",
-          "neutron và electron.",
-          "electron, proton và neutron."
+          "$[Ne]3s^{1}$.",
+          "$[Ne]3s^{2}$.",
+          "$[Ne]3s^{2}3p^{5}$.",
+          "$[Ne]3s^{2}3p^{2}$."
+        ],
+        1,
+        "Ở chu kì đầu phù hợp, hai số hiệu liên tiếp có tổng 23 là 11 và 12. Nguyên tố B là Mg có cấu hình $[Ne]3s^2$."
+      ],
+      [
+        "Trong phân tử nào chỉ tồn tại liên kết đơn?",
+        [
+          "$\\mathrm{N_2}$.",
+          "$\\mathrm{CO_2}$.",
+          "$\\mathrm{F_2}$.",
+          "$\\mathrm{O_2}$."
+        ],
+        2,
+        "Mỗi nguyên tử F cần thêm một electron nên chỉ góp chung một cặp. Nitrogen có liên kết ba, hai phân tử còn lại có liên kết đôi."
+      ],
+      [
+        "Theo dữ liệu về năng lượng liên kết (năng lượng giải phóng hoặc hấp thụ để hình thành hoặc phá vỡ 1 mol liên kết hóa học) được liệt kê trong bảng dưới đây, hãy xác định phân tử bền nhất trong số các phân tử sau? <table class=\"source-exam-table\"><tr><th>Liên kết hoá học</th><th>H–H</th><th>H–$\\mathrm{Cl}$</th><th>$\\mathrm{Cl}^-$$\\mathrm{Cl}$</th><th>Br–Br</th></tr><tr><td>NL chính kJ</td><td>436</td><td>431</td><td>247</td><td>193</td></tr></table>Bảng 3.23. Năng lượng liên kết của một số liên kết",
+        [
+          "$\\mathrm{HBr}$.",
+          "$\\mathrm{HCl}$.",
+          "$\\mathrm{H_2}$.",
+          "$\\mathrm{Br_2}$."
+        ],
+        2,
+        "H–H có năng lượng liên kết 436 kJ/mol, cao nhất trong bảng và cũng lớn hơn H–Br. Phá vỡ liên kết này cần nhiều năng lượng nhất."
+      ],
+      [
+        "Cho các nguyên tố và độ âm điện như sau: <table class=\"source-exam-table\"><tr><th>Nguyên tố</th><th>H</th><th>C</th><th>N</th><th>$\\mathrm{Cl}$</th><th>O</th></tr><tr><td>Độ âm điện</td><td>2,20</td><td>2,55</td><td>3,04</td><td>3,16</td><td>3,44</td></tr></table> Các chất: $\\mathrm{C_2H_2}$, $\\mathrm{H_2O}$, $\\mathrm{Cl_2}$, $\\mathrm{HCl}$, $\\mathrm{NH_3}$. Số chất có liên kết cộng hóa trị phân cực là",
+        [
+          "4.",
+          "3.",
+          "1.",
+          "2."
+        ],
+        1,
+        "Các liên kết O–H, H–Cl, N–H có hiệu độ âm điện lần lượt là 1,24, 0,96 và 0,84. C–H chỉ có hiệu 0,35, còn Cl–Cl bằng 0."
+      ],
+      [
+        "Cho các nguyên tố: $_8X, {}_{11}R, {}_6Y$. Bán kính nguyên tử của các nguyên tố tăng dần theo thứ tự",
+        [
+          "Y < X< R.",
+          "R < X< Y.",
+          "R < Y< X.",
+          "X < Y < R."
         ],
         3,
-        "Hầu hết các nguyên tử được cấu tạo từ 3 loại hạt cơ bản là electron, proton và neutron."
+        "X là O, Y là C cùng chu kì 2 nên O nhỏ hơn C. R là Na ở đầu chu kì 3 nên lớn nhất."
       ],
       [
-        "Nguyên tử sodium ($\\text{Na}$) có điện tích hạt nhân là $+11$. Số proton và số electron trong $\\text{Na}$ lần lượt là",
+        "Cho sơ đồ liên kết giữa các phân tử $\\mathrm{NH_3}$: Trong sơ đồ trên, đường nét đứt( …) đại diện cho:<div class=\"exam-figure\"><svg viewBox=\"0 0 354 124\" role=\"img\" aria-label=\"Sơ đồ tương tác giữa ba phân tử ammonia\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(70,60)\"><path d=\"M-70 0H-46 M10 0H40\" stroke=\"#d65395\" stroke-width=\"3\" stroke-dasharray=\"3 6\"/><path d=\"M-30 0H-8M-4 -9L-16 -32M-4 9L-16 32\" stroke=\"currentColor\"/><text y=\"5\">N</text><text x=\"-38\" y=\"5\">H</text><text x=\"-20\" y=\"-36\">H</text><text x=\"-20\" y=\"46\">H</text><g font-size=\"11\"><text x=\"8\" y=\"-12\">δ⁻</text><text x=\"-26\" y=\"-10\">δ⁺</text><text x=\"-5\" y=\"-45\">δ⁺</text><text x=\"-5\" y=\"39\">δ⁺</text></g></g><g transform=\"translate(178,60)\"><path d=\"M-70 0H-46 M10 0H40\" stroke=\"#d65395\" stroke-width=\"3\" stroke-dasharray=\"3 6\"/><path d=\"M-30 0H-8M-4 -9L-16 -32M-4 9L-16 32\" stroke=\"currentColor\"/><text y=\"5\">N</text><text x=\"-38\" y=\"5\">H</text><text x=\"-20\" y=\"-36\">H</text><text x=\"-20\" y=\"46\">H</text><g font-size=\"11\"><text x=\"8\" y=\"-12\">δ⁻</text><text x=\"-26\" y=\"-10\">δ⁺</text><text x=\"-5\" y=\"-45\">δ⁺</text><text x=\"-5\" y=\"39\">δ⁺</text></g></g><g transform=\"translate(286,60)\"><path d=\"M-70 0H-46 M10 0H40\" stroke=\"#d65395\" stroke-width=\"3\" stroke-dasharray=\"3 6\"/><path d=\"M-30 0H-8M-4 -9L-16 -32M-4 9L-16 32\" stroke=\"currentColor\"/><text y=\"5\">N</text><text x=\"-38\" y=\"5\">H</text><text x=\"-20\" y=\"-36\">H</text><text x=\"-20\" y=\"46\">H</text><g font-size=\"11\"><text x=\"8\" y=\"-12\">δ⁻</text><text x=\"-26\" y=\"-10\">δ⁺</text><text x=\"-5\" y=\"-45\">δ⁺</text><text x=\"-5\" y=\"39\">δ⁺</text></g></g></svg></div>",
         [
-          "11 và 11.",
-          "11 và 12.",
-          "11 và 22.",
-          "11 và 23."
-        ],
-        0,
-        "Điện tích hạt nhân $+11$ cho biết số proton $Z = 11$; nguyên tử trung hòa nên số electron cũng bằng 11."
-      ],
-      [
-        "Nguyên tử chlorine có số hiệu nguyên tử là 17, số khối là 35. Số neutron của nguyên tử chlorine là",
-        [
-          "17.",
-          "35.",
-          "18.",
-          "52."
-        ],
-        2,
-        "Số neutron $N = A - Z = 35 - 17 = 18$."
-      ],
-      [
-        "Nguyên tử của nguyên tố $\\text{Na}$ có 11 electron, trong hạt nhân có 12 neutron. Kí hiệu của nguyên tử nguyên tố $\\text{Na}$ là",
-        [
-          "$^{23}_{11}\\text{Na}$.",
-          "$^{22}_{11}\\text{Na}$.",
-          "$^{24}_{11}\\text{Na}$.",
-          "$^{22}_{12}\\text{Na}$."
-        ],
-        0,
-        "Ta có $Z = E = 11$ và $A = Z + N = 11 + 12 = 23$, nên kí hiệu nguyên tử là $^{23}_{11}\\text{Na}$."
-      ],
-      [
-        "Tổng số hạt proton, neutron và electron có trong nguyên tử $^{19}_{9}\\text{F}$ là",
-        [
-          "19.",
-          "28.",
-          "30.",
-          "32."
+          "liên kết cho – nhận.",
+          "liên kết hydrogen.",
+          "liên kết ion.",
+          "liên kết cộng hóa trị có cực."
         ],
         1,
-        "Tổng số hạt cơ bản là $A + Z = 19 + 9 = 28$ (gồm 9 proton, 9 electron và 10 neutron)."
+        "Đường đứt nối H mang điện tích riêng phần dương với N của phân tử khác, đặc trưng cho liên kết hydrogen."
       ],
       [
-        "Orbital $s$ có dạng",
+        "Dãy chứa các phân tử được sắp xếp theo thứ tự giảm dần từ trái sang phải mức độ phân cực của liên kết hoá học trong các phân tử HX là (Biết độ âm điện của các nguyên tố như sau: H (2,2); $\\mathrm{Cl}$ (3,16); Br (2,96) và I (2,66)).",
         [
-          "hình tròn.",
-          "hình số 8 nổi.",
-          "hình cầu.",
-          "hình bầu dục."
+          "$\\mathrm{HBr}$, $\\mathrm{HI}$, $\\mathrm{HCl}$.",
+          "$\\mathrm{HI}$, $\\mathrm{HBr}$, $\\mathrm{HCl}$.",
+          "$\\mathrm{HI}$, $\\mathrm{HCl}$, $\\mathrm{HBr}$",
+          "$\\mathrm{HCl}$, $\\mathrm{HBr}$, $\\mathrm{HI}$."
         ],
-        2,
-        "Orbital $s$ có dạng hình cầu đối xứng quanh tâm hạt nhân."
+        3,
+        "Hiệu độ âm điện lần lượt là 0,96, 0,76 và 0,46 cho HCl, HBr và HI nên độ phân cực giảm theo thứ tự đó."
       ],
       [
-        "Vị trí của nguyên tố có $Z = 15$ trong bảng tuần hoàn là",
+        "Bảng tuần hoàn gồm có",
         [
-          "chu kì 4, nhóm VI.",
-          "chu kì 3, nhóm VA.",
-          "chu kì 4, nhóm IIA.",
-          "chu kì 3, nhóm IIA."
-        ],
-        1,
-        "Cấu hình electron với $Z = 15$ là $1s^2 2s^2 2p^6 3s^2 3p^3$, có 3 lớp electron (chu kì 3) và 5 electron hóa trị ở phân lớp $s, p$ (nhóm VA)."
-      ],
-      [
-        "Trong mỗi chu kì, theo chiều tăng của điện tích hạt nhân, tính kim loại của các nguyên tố",
-        [
-          "giảm dần.",
-          "tăng dần.",
-          "không thay đổi.",
-          "biến đổi không theo quy luật."
+          "7 chu kì có 3 chu kì nhỏ và 4 chu kì lớn.",
+          "8 chu kì có 4 chu kì nhỏ và 4 chu kì lớn.",
+          "18 chu kì có 8 chu kì nhỏ và 10 chu kì lớn.",
+          "7 chu kì có 4 chu kì nhỏ và 3 chu kì lớn."
         ],
         0,
-        "Trong một chu kì, khi điện tích hạt nhân tăng dần thì bán kính nguyên tử giảm, khả năng nhường electron giảm nên tính kim loại giảm dần."
+        "Ba chu kì đầu là chu kì nhỏ, bốn chu kì còn lại từ 4 đến 7 là chu kì lớn."
+      ],
+      [
+        "Trong nguyên tử, loại hạt có khối lượng không đáng kể so với các hạt còn lại là",
+        [
+          "neutron.",
+          "proton.",
+          "electron.",
+          "neutron và electron."
+        ],
+        2,
+        "Khối lượng electron chỉ khoảng $1/1836$ khối lượng proton, còn neutron gần bằng proton."
+      ],
+      [
+        "Hãy cho biết trong các phân tử sau đây, phân tử nào có độ phân cực của liên kết cao nhất: $\\mathrm{CaO}$; $\\mathrm{MgO}$; $\\mathrm{AlCl_3}$; $\\mathrm{BCl_3}$. Cho biết độ âm điện: O (3,44); Ca (1,0); $\\mathrm{Mg}$ (1,2); $\\mathrm{Cl}$ (3,16) ; Al (1,61) và B (2,84).",
+        [
+          "$\\mathrm{BCl_3}$.",
+          "$\\mathrm{CaO}$.",
+          "$\\mathrm{AlCl_3}$.",
+          "$\\mathrm{MgO}$."
+        ],
+        1,
+        "Hiệu độ âm điện của Ca và O là $3{,}44-1=2{,}44$, lớn hơn Mg–O và hai liên kết với chlorine theo số liệu đề."
+      ],
+      [
+        "Nguyên tử N có 7 proton, nguyên tử H có 1 proton. Số lượng hạt proton và electron trong ion $\\mathrm{NH_4^+}$ là:",
+        [
+          "11 proton và 10 electron.",
+          "10 proton và 10 electron.",
+          "11 proton và 11 electron.",
+          "10 proton và 11 electron."
+        ],
+        0,
+        "Có $7+4=11$ proton. Điện tích dương một đơn vị cho thấy số electron bằng $11-1=10$."
+      ],
+      [
+        "Trong tự nhiên, oxygen có 3 đồng vị $^{16}_8O$ (99,757%), $^{17}_8O$ (0,039%) và $^{18}_8O$ . Tính nguyên tử khối trung bình của oxygen?",
+        [
+          "15,75.",
+          "16,09.",
+          "14,72.",
+          "16,00."
+        ],
+        3,
+        "Đồng vị 18 chiếm 0,204%. Trung bình bằng $16+0{,}00039+2\\times0{,}00204=16{,}00447$, làm tròn thành 16,00."
+      ],
+      [
+        "Cặp nguyên tử nào sau đây có cùng số neutron?",
+        [
+          "$^{14}_7N$ và $^{16}_8O$.",
+          "$^7_3\\mathrm{Li}$ và $^9_4\\mathrm{Be}$.",
+          "$^{11}_5B$ và $^{12}_6C$.",
+          "$^{24}_{12}\\mathrm{Mg}$ và $^{24}_{18}\\mathrm{Si}$."
+        ],
+        2,
+        "Lấy số khối trừ số proton. Hai nguyên tử ở C có $11-5=12-6=6$ neutron. Kí hiệu Si ở D in sai số hiệu nguyên tử, Si có 14 proton."
+      ],
+      [
+        "Chu kì là dãy các nguyên tố mà nguyên tử của chúng có cùng",
+        [
+          "số e lớp ngoài cùng.",
+          "số lớp electron.",
+          "số electron.",
+          "số electron hóa trị."
+        ],
+        1,
+        "Số thứ tự chu kì bằng số lớp electron đang có electron ở trạng thái cơ bản."
+      ],
+      [
+        "Lớp electron thứ 3 có bao nhiêu phân lớp",
+        [
+          "4.",
+          "1.",
+          "3.",
+          "2."
+        ],
+        2,
+        "Với $n=3$ có ba phân lớp là $3s,3p,3d$."
       ]
     ],
     "tf": [
       {
-        "stem": "Chlorine là chất có nhiều ứng dụng như khử trùng nước sinh hoạt, sản xuất các chất tẩy rửa, nguyên tố này có $Z = 17$ và có số khối bằng 35.",
+        "stem": "Sodium ( $_{11}\\mathrm{Na}$); Magiesium ($_{12}\\mathrm{Mg}$) và chlorine ($_{17}\\mathrm{Cl}$) đều thuộc chu kì 3 trong bảng tuần hoàn và có độ âm điện lần lược là 0,92; 1,2; 3,16.",
         "items": [
           [
-            "Nguyên tử chlorine có 17 electron.",
-            true,
-            "Nguyên tử trung hòa có số electron bằng số proton: $E = Z = 17$."
-          ],
-          [
-            "Trong hạt nhân nguyên tử chlorine có 17 hạt không mang điện.",
+            "$\\mathrm{Na}$ và $\\mathrm{Mg}$ đều có 3 electron hóa trị.",
             false,
-            "Số neutron (hạt không mang điện) là $N = A - Z = 35 - 17 = 18$, không phải 17."
+            "Na có một electron hóa trị, Mg có hai."
           ],
           [
-            "Nguyên tử chlorine có 3 lớp electron.",
+            "Khi phản ứng với $\\mathrm{Cl_2}$, $\\mathrm{Na}$ và $\\mathrm{Mg}$ đều tạo ra hợp chất ion.",
             true,
-            "Cấu hình electron của $\\text{Cl}$ là $1s^2 2s^2 2p^6 3s^2 3p^5$, gồm 3 lớp electron."
+            "Na và Mg nhường electron cho chlorine tạo các ion trái dấu."
           ],
           [
-            "Chlorine có 7 electron trên phân lớp $p$.",
+            "Tính kim loại của sodium yếu hơn tính kim loại của magiesium.",
             false,
-            "Tổng số electron trên các phân lớp $p$ ($2p^6$ và $3p^5$) là $6 + 5 = 11$ electron (7 là tổng số electron lớp ngoài cùng)."
+            "Na đứng trước Mg trong chu kì 3 nên tính kim loại mạnh hơn."
+          ],
+          [
+            "Tính base của sodium hydroxide mạnh hơn tính base của magnesium hydroxide.",
+            true,
+            "Tính base hydroxide giảm từ Na đến Mg trong cùng chu kì."
           ]
         ]
       },
       {
-        "stem": "Magnesium ($\\text{Mg}$) có số hiệu nguyên tử là 12 được sử dụng để làm cho hợp kim bền nhẹ, đặc biệt được ứng dụng cho ngành công nghiệp hàng không.",
+        "stem": "Chlorine (Z = 17) là một trong những phi kim điển hình thuộc vào nhóm halogen. Với tính chất oxi hóa mạnh, Chlorine được dùng trong khử trùng nước sinh hoạt, tẩy trắng sợi vải. Bên cạnh đó, là chất khí độc, Chlorine cũng đã từng được sử dụng làm bom vũ khí hóa học. Cho các khẳng định sau về Chlorine.",
         "items": [
           [
-            "Nguyên tử $\\text{Mg}$ có 1 electron lớp ngoài cùng.",
-            false,
-            "Cấu hình electron của $\\text{Mg}$ ($Z = 12$) là $1s^2 2s^2 2p^6 3s^2$, có 2 electron ở lớp ngoài cùng."
-          ],
-          [
-            "$\\text{Mg}$ thuộc vào ô số 12, chu kì 2, nhóm IIA.",
-            false,
-            "$\\text{Mg}$ có 3 lớp electron ($1s^2 2s^2 2p^6 3s^2$) nên thuộc chu kì 3, nhóm IIA, ô số 12 (không phải chu kì 2)."
-          ],
-          [
-            "Ở trạng thái cơ bản, $\\text{Mg}$ không có electron độc thân.",
+            "Chlorine có 11 electron trên phân lớp p.",
             true,
-            "Tất cả các phân lớp $1s^2, 2s^2, 2p^6, 3s^2$ đều bão hòa nên $\\text{Mg}$ có 0 electron độc thân."
+            "Hai phân lớp $2p^6,3p^5$ có tổng 11 electron."
           ],
           [
-            "$\\text{Mg}$ là nguyên tố $s$.",
+            "Công thức oxide cao nhất của Chlorine có dạng $\\mathrm{Cl_2O_5}$.",
+            false,
+            "Chlorine có hóa trị cao nhất VII nên oxide là $\\mathrm{Cl_2O_7}$."
+          ],
+          [
+            "Chlorine có 5 electron lớp ngoài cùng.",
+            false,
+            "Cộng cả hai electron $3s$ với năm electron $3p$ được bảy."
+          ],
+          [
+            "Công thức hydroxide cao nhất của Chlorine là $\\mathrm{HClO_4}$ và có tính acid mạnh.",
             true,
-            "Electron cuối cùng của $\\text{Mg}$ được điền vào phân lớp $3s$ nên $\\text{Mg}$ là nguyên tố $s$."
+            "Perchloric acid ứng với hóa trị VII và là acid mạnh."
+          ]
+        ]
+      },
+      {
+        "stem": "Cấu hình electron của: - Nguyên tử X: $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}4s^{1}$ - Nguyên tử Y: $1s^{2}2s^{2}2p^{6}3s^{2}3p^{4}$",
+        "items": [
+          [
+            "Trong nguyên tử X lớp electron ở mức năng lượng cao nhất là lớp M (n=3).",
+            false,
+            "Electron cuối ở $4s$ thuộc lớp N, ứng với $n=4$."
+          ],
+          [
+            "Nguyên tử X chứa 19 electron.",
+            true,
+            "Tổng số electron là $2+2+6+2+6+1=19$."
+          ],
+          [
+            "Số electron độc thân trong nguyên tử Y bằng 2.",
+            true,
+            "Bốn electron ở ba orbital p gồm một cặp và hai electron riêng lẻ."
+          ],
+          [
+            "Số hiệu nguyên tử của Y là ZY = 16.",
+            true,
+            "Nguyên tử Y có $2+2+6+2+4=16$ electron và 16 proton."
+          ]
+        ]
+      },
+      {
+        "stem": "Cho sơ đồ biểu diễn sự hình thành liên kết trong phân tử khí carbon dioxide ($\\mathrm{CO_2}$).<div class=\"exam-figure\"><svg viewBox=\"0 0 500 110\" role=\"img\" aria-label=\"Hai nguyên tử oxygen chia sẻ electron với một nguyên tử carbon\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(40,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+8</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"17.0\" cy=\"29.4\" r=\"3\"/><circle cx=\"-17.0\" cy=\"29.4\" r=\"3\"/><circle cx=\"-34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"-17.0\" cy=\"-29.4\" r=\"3\"/><circle cx=\"17.0\" cy=\"-29.4\" r=\"3\"/></g><g transform=\"translate(125,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+6</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"0.0\" cy=\"34.0\" r=\"3\"/><circle cx=\"-34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"-0.0\" cy=\"-34.0\" r=\"3\"/></g><g transform=\"translate(210,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+8</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"17.0\" cy=\"29.4\" r=\"3\"/><circle cx=\"-17.0\" cy=\"29.4\" r=\"3\"/><circle cx=\"-34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"-17.0\" cy=\"-29.4\" r=\"3\"/><circle cx=\"17.0\" cy=\"-29.4\" r=\"3\"/></g><g transform=\"translate(339,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+8</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"0.0\" cy=\"34.0\" r=\"3\"/><circle cx=\"-29.4\" cy=\"17.0\" r=\"3\"/><circle cx=\"-29.4\" cy=\"-17.0\" r=\"3\"/><circle cx=\"-0.0\" cy=\"-34.0\" r=\"3\"/></g><g transform=\"translate(397,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+6</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/></g><g transform=\"translate(455,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+8</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"0.0\" cy=\"-34.0\" r=\"3\"/><circle cx=\"29.4\" cy=\"-17.0\" r=\"3\"/><circle cx=\"29.4\" cy=\"17.0\" r=\"3\"/><circle cx=\"0.0\" cy=\"34.0\" r=\"3\"/></g><circle cx=\"364\" cy=\"40\" r=\"3\" fill=\"#589be4\"/><circle cx=\"372\" cy=\"40\" r=\"3\" fill=\"#589be4\"/><circle cx=\"364\" cy=\"50\" r=\"3\" fill=\"#589be4\"/><circle cx=\"372\" cy=\"50\" r=\"3\" fill=\"#589be4\"/><circle cx=\"422\" cy=\"40\" r=\"3\" fill=\"#589be4\"/><circle cx=\"430\" cy=\"40\" r=\"3\" fill=\"#589be4\"/><circle cx=\"422\" cy=\"50\" r=\"3\" fill=\"#589be4\"/><circle cx=\"430\" cy=\"50\" r=\"3\" fill=\"#589be4\"/><text x=\"83\" y=\"49\">+</text><text x=\"167\" y=\"49\">+</text><text x=\"275\" y=\"50\" font-size=\"28\">→</text><text x=\"40\" y=\"102\">O</text><text x=\"125\" y=\"102\">C</text><text x=\"210\" y=\"102\">O</text><text x=\"397\" y=\"102\">O=C=O</text></svg></div>",
+        "items": [
+          [
+            "Liên kết giữa nguyên tử oxygen và carbon là liên kết không phân cực.",
+            false,
+            "O hút cặp electron chung mạnh hơn C nên liên kết phân cực."
+          ],
+          [
+            "Phân tử carbon dioxide số liên kết σ và liên kết π lần lượt là 2 và 2.",
+            true,
+            "Mỗi liên kết đôi có một liên kết sigma và một liên kết pi."
+          ],
+          [
+            "Phân tử $\\mathrm{CO_2}$ không phân cực do tổng momen lưỡng cực trong phân tử bằng không.",
+            true,
+            "Phân tử thẳng và đối xứng nên hai moment liên kết triệt tiêu."
+          ],
+          [
+            "Giữa nguyên tử C với mỗi nguyên tử O có 4 cặp electron chung.",
+            false,
+            "Mỗi liên kết đôi có hai cặp electron chung. Bốn cặp là tổng của cả phân tử."
           ]
         ]
       }
     ],
     "short": [
       {
-        "question": "Cho các nguyên tố: X ($Z = 2$); Y ($Z = 9$); T ($Z = 12$); M ($Z = 13$); A ($Z = 14$). Có bao nhiêu nguyên tố thuộc cùng một chu kì?",
-        "answer": "3",
-        "explain": "X ($Z = 2$) thuộc chu kì 1; Y ($Z = 9$) thuộc chu kì 2; còn T ($Z = 12$), M ($Z = 13$) và A ($Z = 14$) đều có 3 lớp electron nên cùng thuộc chu kì 3. Vậy có 3 nguyên tố thuộc cùng một chu kì."
+        "question": "Nguyên tử của nguyên tố X có cấu hình electron lớp ngoài cùng là $ns^2np^4$. Trong hợp chất khí của nguyên tố X với hiđro, X chiếm 94,12% khối lượng. Tính phần trăm khối lượng của nguyên tố X trong ion $XO_3^{2-}$ (cho biết $M_O = 16$).",
+        "answer": "40",
+        "explain": "Hợp chất khí là $H_2X$. Từ $M/(M+2)=0{,}9412$ suy ra $M\\approx32$. Trong ion, phần trăm khối lượng là $32/(32+48)\\times100=40$."
       },
       {
-        "question": "Khí carbon dioxide ($\\text{CO}_2$) là nguyên nhân chính gây nên hiệu ứng nhà kính. Từ 3 đồng vị $^{12}_{6}\\text{C},\\; ^{13}_{6}\\text{C},\\; ^{14}_{6}\\text{C}$ và 3 đồng vị $^{16}_{8}\\text{O},\\; ^{17}_{8}\\text{O},\\; ^{18}_{8}\\text{O}$ có thể tạo thành bao nhiêu loại phân tử $\\text{CO}_2$?",
-        "answer": "18",
-        "explain": "Chọn 1 trong 3 đồng vị $\\text{C}$ có 3 cách; chọn 2 nguyên tử $\\text{O}$ (không phân biệt thứ tự vì $\\text{O}=\\text{C}=\\text{O}$ đối xứng) từ 3 đồng vị có $3 + \\binom{3}{2} = 6$ cách. Tổng số loại phân tử $\\text{CO}_2$ là $3 \\times 6 = 18$."
+        "question": "Nguyên tử của nguyên tố potassium có 19 electron. Ở trạng thái cơ bản, potassium có bao nhiêu số orbital chứa electron?",
+        "answer": "10",
+        "explain": "Các phân lớp $1s,2s,2p,3s,3p,4s$ lần lượt có 1, 1, 3, 1, 3, 1 orbital chứa electron, tổng bằng 10."
+      },
+      {
+        "question": "Cho 6 nguyên tố có số hiệu nguyên tử lần lượt là 9, 11, 17, 18, 19 và 20. Trong số các nguyên tố trên có bao nhiêu nguyên tố phi kim?",
+        "answer": "2",
+        "explain": "F và Cl là hai phi kim. Ar thuộc nhóm khí hiếm, còn Na, K và Ca là kim loại."
+      },
+      {
+        "question": "R thuộc chu kì 3 nhóm VA của bảng tuần hoàn. Cho biết cấu hình electron của R có bao nhiêu electron p?",
+        "answer": "9",
+        "explain": "R là P có các phân lớp $2p^6$ và $3p^3$ chứa tổng cộng chín electron."
+      },
+      {
+        "question": "Cho dãy các ion: $\\mathrm{K^+, S^{2-}, Al^{3+}, SO_4^{2-}, NH_4^+, CO_3^{2-}, Na^+, NO_3^-, Cl^-, Cu^{2+}, Fe^{3+}}$. Hỏi có bao nhiêu cation trong dãy trên?",
+        "answer": "6",
+        "explain": "Các ion dương là $\\mathrm{K^+,Al^{3+},NH_4^+,Na^+,Cu^{2+},Fe^{3+}}$, đếm được sáu."
+      },
+      {
+        "question": "Cho các nguyên tố: $\\mathrm{Mg}$ (Z =12); Al (Z= 13); Si (Z= 14); P (Z =15); Ca (Z = 20). Số nguyên tố thuộc cùng một chu kì?",
+        "answer": "4",
+        "explain": "Mg, Al, Si, P cùng có ba lớp electron. Ca thuộc chu kì 4."
+      }
+    ],
+    "essay": []
+  },
+  {
+    "school": "THPT Gio Linh",
+    "year": "2024–2025",
+    "province": "Quảng Trị",
+    "id": "hoahoc-10-de-05",
+    "title": "Hóa học 10 · Cuối học kì I · THPT Gio Linh (2024–2025)",
+    "subject": "chemistry",
+    "minutes": 45,
+    "mcUnit": 0.25,
+    "shortUnit": 0.25,
+    "essayPoints": 3,
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2024–2025, THPT Gio Linh.",
+    "source": {
+      "school": "THPT Gio Linh",
+      "year": "2024–2025",
+      "province": "Quảng Trị",
+      "url": "https://vndethi.com/de-cuoi-ki-1-hoa-hoc-10-nam-2024-2025-truong-thpt-gio-linh-quang-tri/",
+      "note": "Đề cuối học kì I và hướng dẫn chấm. Mã đề 001"
+    },
+    "questions": [
+      [
+        "Dãy nào sau đây gồm các đồng vị của cùng một nguyên tố hóa học?",
+        [
+          "$^{14}_6X, ^{14}_7Y, ^{14}_8Z$.",
+          "$^{19}_9X, ^{19}_{10}Y, ^{20}_{10}Z$.",
+          "$^{28}_{14}X, ^{29}_{14}Y, ^{30}_{14}Z$.",
+          "$^{40}_{18}X, ^{40}_{19}Y, ^{40}_{20}Z$."
+        ],
+        2,
+        "Ba kí hiệu ở C đều có $Z=14$ nhưng số khối lần lượt là 28, 29 và 30, phù hợp định nghĩa đồng vị."
+      ],
+      [
+        "Số thứ tự của chu kì được xác định bằng",
+        [
+          "số electron.",
+          "số lớp electron.",
+          "số electron hóa trị.",
+          "số electron lớp ngoài cùng."
+        ],
+        1,
+        "Số lớp electron đang có electron trong trạng thái cơ bản chính là số thứ tự chu kì."
+      ],
+      [
+        "Nguyên tố có Z=11 thuộc loại nguyên tố",
+        [
+          "s.",
+          "p.",
+          "d.",
+          "f."
+        ],
+        0,
+        "Nguyên tử sodium có electron cuối ở $3s^1$, thuộc khối s."
+      ],
+      [
+        "Cho các nguyên tố cùng chu kỳ: $_{11}\\mathrm{Na}$, $_{12}\\mathrm{Mg}$, $_{13}\\mathrm{Al}$ và $_{14}\\mathrm{Si}$. Dãy các nguyên tố được sắp xếp theo chiều giảm dần tính kim loại từ trái sang phải là",
+        [
+          "$\\mathrm{Na}$, Si, $\\mathrm{Mg}$, Al.",
+          "$\\mathrm{Na}$, $\\mathrm{Mg}$, Al, Si.",
+          "Si, Al, $\\mathrm{Mg}$, $\\mathrm{Na}$.",
+          "Si, $\\mathrm{Na}$, Al, $\\mathrm{Mg}$."
+        ],
+        1,
+        "Bốn nguyên tố đều ở chu kì 3. Từ trái sang phải, điện tích hạt nhân tăng và khả năng nhường electron giảm."
+      ],
+      [
+        "Biết potassium có Z =19, trong phân tử $\\mathrm{K_2O}$, mỗi ion $K^+$ có số electron là",
+        [
+          "18.",
+          "19.",
+          "20.",
+          "10."
+        ],
+        0,
+        "Nguyên tử K có 19 electron. Nhường một electron tạo cation còn 18 electron."
+      ],
+      [
+        "Cấu hình electron nào sau đây là của phi kim?",
+        [
+          "$1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}$.",
+          "$1s^{2}2s^{2}2p^{6}3s^{2}3p^{5}$.",
+          "$1s^{2}2s^{2}2p^{6}3s^{2}$.",
+          "$1s^{2}2s^{2}2p^{6}3s^{2}3p^{1}$."
+        ],
+        1,
+        "Cấu hình kết thúc $3p^5$ ứng với Cl là phi kim. Các cấu hình còn lại lần lượt là Ar, Mg, Al."
+      ],
+      [
+        "Cho các nguyên tố: $_{6}\\mathrm{C}$, $_{9}\\mathrm{F}$, $_{8}\\mathrm{O}$. Thứ tự tính phi kim tăng dần từ trái sang phải của các nguyên tố là",
+        [
+          "C, O, F.",
+          "C, F, O.",
+          "O, C, F.",
+          "F, C, O."
+        ],
+        0,
+        "Trong chu kì 2, tính phi kim tăng khi điện tích hạt nhân tăng. Thứ tự số proton là $6<8<9$."
+      ],
+      [
+        "Cặp nguyên tử có cấu hình electron nào sau đây có thể tạo liên kết ion?",
+        [
+          "$1s^{2}2s^{2}2p^{3}$ và $1s^{2}2s^{2}2p^{5}$.",
+          "$1s^{2}2s^{2}2p^{6}3s^{1}$ và $1s^{2}2s^{2}2p^{5}$.",
+          "$1s^{2}2s^{2}2p^{3}$ và $1s^{2}2s^{2}2p^{4}$.",
+          "$1s^{2}$ và $1s^{2}2s^{2}2p^{4}$."
+        ],
+        1,
+        "Na có một electron ngoài cùng, F có bảy. Na nhường một electron cho F tạo các ion trái dấu."
+      ],
+      [
+        "Nhóm B của bảng tuần hoàn gồm các nguyên tố",
+        [
+          "s.",
+          "s và p.",
+          "d.",
+          "d và f."
+        ],
+        3,
+        "Theo cách chia nhóm A và B trong đề, nhóm B gồm các nguyên tố chuyển tiếp khối d và f."
+      ],
+      [
+        "Ba nguyên tố với số hiệu nguyên tử lần lượt là 11, 12, 13 có hydroxide tương ứng là X, Y, T. Chiều tăng dần tính base của hydroxide này là",
+        [
+          "X, Y, T.",
+          "X, T, Y.",
+          "T, X, Y.",
+          "T, Y, X."
+        ],
+        3,
+        "Tính base giảm từ hydroxide của Na đến Mg rồi Al. Thứ tự tăng là T, Y, X."
+      ],
+      [
+        "Phosphorus ở nhóm VA trong bảng tuần hoàn. Phát biểu nào sau đây về phosphorus không đúng?",
+        [
+          "Có 5 electron hóa trị.",
+          "Là nguyên tố phi kim.",
+          "Hóa trị cao nhất với oxygen là V.",
+          "Oxide cao nhất có tính base."
+        ],
+        3,
+        "Phosphorus tạo oxide cao nhất $\\mathrm{P_2O_5}$ là oxide acid, tương ứng với phosphoric acid."
+      ],
+      [
+        "Cho các nguyên tố sau: $_{3}\\mathrm{Li}$, $_{37}\\mathrm{Cs}$, $_{19}\\mathrm{K}$, $_{11}\\mathrm{Na}$. Nguyên tố có độ âm điện bé nhất là",
+        [
+          "Li.",
+          "Cs.",
+          "K.",
+          "$\\mathrm{Na}$."
+        ],
+        1,
+        "Độ âm điện giảm dần từ trên xuống trong nhóm IA nên Cs nhỏ nhất. Đề in nhầm số hiệu của Cs là 37, giá trị đúng là 55."
+      ],
+      [
+        "Khi hình thành liên kết hóa học, nguyên tử $\\mathrm{Na}$ (Z = 11) có xu hướng nhường electron tạo thành ion",
+        [
+          "$\\mathrm{Na^+}$.",
+          "$\\mathrm{Na^{2+}}$.",
+          "$\\mathrm{Na^-}$.",
+          "$\\mathrm{Na^{2-}}$."
+        ],
+        0,
+        "Na có cấu hình $[Ne]3s^1$, nhường một electron tạo cation đơn dương có cấu hình neon."
+      ],
+      [
+        "Các ion trong tinh thể được sắp xếp như thế nào?",
+        [
+          "Sắp xếp theo hình vuông.",
+          "Sắp xếp hỗn độn không có trật tự nhất định.",
+          "Sắp xếp theo hình cầu.",
+          "Theo một trật tự nhất định trong không gian theo kiểu mạng lưới."
+        ],
+        3,
+        "Lực hút và lực đẩy tĩnh điện khiến ion phân bố theo cấu trúc mạng tinh thể có trật tự."
+      ],
+      [
+        "Ion nào sau đây thuộc loại ion đa nguyên tử?",
+        [
+          "$\\mathrm{NH_4^+}$.",
+          "$\\mathrm{Na^+}$.",
+          "$\\mathrm{Ca^{2+}}$.",
+          "$\\mathrm{Cl^-}$."
+        ],
+        0,
+        "Ion ammonium gồm một nguyên tử nitrogen và bốn nguyên tử hydrogen. Các ion khác chỉ gồm một nguyên tử."
+      ],
+      [
+        "Vị trí của nguyên tố có Z=14 trong bảng tuần hoàn là",
+        [
+          "chu kì 2, nhóm IIA.",
+          "chu kì 2, nhóm IVA.",
+          "chu kì 3, nhóm IVA.",
+          "chu kì 2, nhóm VIIA."
+        ],
+        2,
+        "Cấu hình $[Ne]3s^23p^2$ có ba lớp electron, bốn electron ngoài cùng, thuộc chu kì 3 nhóm IVA."
+      ],
+      [
+        "Để thỏa mãn quy tắc octet, nguyên tử chlorine (Z=17) có xu hướng",
+        [
+          "nhường 1 electron.",
+          "nhận 1 electron.",
+          "nhường 3 electron.",
+          "nhận 3 electron."
+        ],
+        1,
+        "Chlorine có bảy electron ngoài cùng. Nhận thêm một electron giúp đạt cấu hình bền của argon."
+      ],
+      [
+        "X thuộc nhóm IVA. Công thức oxide cao nhất của X là",
+        [
+          "$\\mathrm{XO_2}$.",
+          "XO.",
+          "$\\mathrm{XO_3}$.",
+          "$\\mathrm{X_2O_5}$."
+        ],
+        0,
+        "Hóa trị cao nhất của X là IV, oxygen là II nên tỉ lệ X và O bằng 1:2."
+      ],
+      [
+        "Tính chất nào sau đây là tính chất của hợp chất ion?",
+        [
+          "Nhiệt độ nóng chảy thấp.",
+          "Tan nhiều trong nước.",
+          "Dễ bay hơi.",
+          "Nhiệt độ sôi thấp."
+        ],
+        1,
+        "Nhiều muối ion tan tốt trong nước do ion được các phân tử nước phân cực bao quanh. Tính chất này không đúng với mọi muối."
+      ],
+      [
+        "Cho Si (Z=14), P (Z=15), S (Z=16), $\\mathrm{Cl}$ (Z=17). Dãy sắp xếp các hydroxide theo chiều tính acid tăng dần từ trái sang phải là",
+        [
+          "$\\mathrm{H_2SiO_3}$, $\\mathrm{H_3PO_4}$, $\\mathrm{H_2SO_4}$, $\\mathrm{HClO_4}$.",
+          "$\\mathrm{H_2SO_4}$, $\\mathrm{H_3PO_4}$, $\\mathrm{HClO_4}$, $\\mathrm{H_2SiO_3}$.",
+          "$\\mathrm{HClO_4}$, $\\mathrm{H_2SO_4}$, $\\mathrm{H_3PO_4}$, $\\mathrm{H_2SiO_3}$.",
+          "$\\mathrm{H_3PO_4}$, $\\mathrm{HClO_4}$, $\\mathrm{H_2SiO_3}$, $\\mathrm{H_2SO_4}$."
+        ],
+        0,
+        "Trong chu kì 3, tính phi kim tăng từ Si đến Cl nên tính acid của các hydroxide ứng với hóa trị cao nhất tăng theo."
+      ]
+    ],
+    "tf": [
+      {
+        "stem": "Nguyên tử nguyên tố R có cấu hình electron phân lớp cuối cùng là $3p^{4}$. Cho nguyên tử khối của R là 32.",
+        "items": [
+          [
+            "Công thức hydroxide cao nhất của R là $\\mathrm{HRO_4}$.",
+            false,
+            "R là sulfur nên hydroxide cao nhất có dạng $\\mathrm{H_2RO_4}$."
+          ],
+          [
+            "R có tính phi kim mạnh hơn P (Z = 15).",
+            true,
+            "S đứng sau P trong chu kì 3 nên có tính phi kim mạnh hơn."
+          ],
+          [
+            "Nguyên tử R có 6 electron ở lớp ngoài cùng.",
+            true,
+            "Lớp ngoài cùng $3s^23p^4$ có tổng cộng sáu electron."
+          ],
+          [
+            "Công thức oxide cao nhất là $\\mathrm{RO_2}$ .",
+            false,
+            "Hóa trị cao nhất bằng VI cho công thức $\\mathrm{RO_3}$."
+          ]
+        ]
+      },
+      {
+        "stem": "Hợp chất ion potassium sulfide có công thức hóa học $\\mathrm{K_2S}$. Cho số hiệu nguyên tử của K, S lần lượt là 19 và 16.",
+        "items": [
+          [
+            "Trong phân tử $\\mathrm{K_2S}$, các ion potassium $K^+$ và ion sulfide $S^{2-}$ đều đạt cấu hình electron bền vững của khí hiếm Ar (Z = 18).",
+            true,
+            "K mất một electron, S nhận hai electron. Cả hai ion đều có 18 electron."
+          ],
+          [
+            "Phân tử $\\mathrm{K_2S}$ tạo bởi lực hút tĩnh điện giữa 1 ion $K^+$ và 2 ion $S^{2-}$.",
+            false,
+            "Phải có hai ion potassium cho mỗi ion sulfide để tổng điện tích bằng không."
+          ],
+          [
+            "Phân tử $\\mathrm{K_2S}$ tan tốt trong nước và dung môi không phân cực như hexane, benzene,…",
+            false,
+            "Dung môi không phân cực không ổn định tốt các ion nên muối khó tan trong đó."
+          ],
+          [
+            "Khi hòa tan $\\mathrm{K_2S}$ vào nước thu được dung dịch có khả năng dẫn điện.",
+            true,
+            "Dung dịch có các ion chuyển động tự do nên dẫn được điện."
+          ]
+        ]
+      }
+    ],
+    "short": [],
+    "essay": [
+      {
+        "title": "Câu 1",
+        "points": 1.5,
+        "question": "Hợp kim chứa nguyên tố X nhẹ và bền, dùng chế tạo vỏ máy bay, tên lửa. Nguyên tố X còn được sử dụng trong xây dựng, ngành điện và đồ gia dụng. Nguyên tử của nguyên tố X có tổng số hạt là 40, trong đó tổng số hạt mang điện nhiều hơn tổng số hạt không mang điện là 12. a) Tìm số proton, neutron, electron và số khối của X. b) Viết cấu hình electron nguyên tử của nguyên tố X và xác định vị trí của nó trong bảng tuần hoàn.",
+        "solution": "a) Đặt số proton và electron cùng bằng $Z$, số neutron bằng $N$. Từ $2Z+N=40$ và $2Z-N=12$ suy ra $4Z=52$. Vậy có 13 proton, 13 electron và 14 neutron. Số khối bằng $13+14=27$.<br>b) Cấu hình $1s^22s^22p^63s^23p^1$ cho ô 13, chu kì 3, nhóm IIIA."
+      },
+      {
+        "title": "Câu 2",
+        "points": 1.5,
+        "question": "a) X, Y là hai nguyên tố thuộc cùng một nhóm A ở hai chu kì liên tiếp trong bảng tuần hoàn và tổng số proton của hai nguyên tử thuộc hai nguyên tố là 32. - Hãy xác định vị trí của X, Y trong bảng tuần hoàn. - Viết công thức của oxide, hydroxide ứng với hóa trị cao nhất của các nguyên tố X, Y? b) Trong đời sống, muối ăn ($\\mathrm{NaCl}$) và các gia vị, phụ gia ($\\mathrm{C_5H_8NO_4Na}$: bột ngọt; $\\mathrm{C_7H_5O_2Na}$: chất bảo quản thực phẩm) đều có chứa ion sodium. Hiệp hội Tim mạch Hoa Kỳ khuyến cáo các cá nhân nên hạn chế lượng sodium xuống dưới 2 300 mg mỗi ngày vì nếu tiêu thụ nhiều hơn sẽ ảnh hưởng đến tim mạch và thận. Nếu trung bình mỗi ngày, một người dùng tổng cộng 5,0 gam muối ăn; 0,5 gam bột ngọt và 0,05 gam chất bảo quản thì lượng sodium tiêu thụ có vượt mức giới hạn cho phép nói trên không?",
+        "solution": "a) Với tổng số proton 32, xét hai nguyên tố cùng nhóm A cách nhau 8 ô được $Z_1=12,Z_2=20$. Nếu cách 18 ô sẽ được 7 và 25, không cùng nhóm A. Mg thuộc ô 12 chu kì 3, Ca thuộc ô 20 chu kì 4, đều nhóm IIA. Oxide và hydroxide là $\\mathrm{MgO,CaO,Mg(OH)_2,Ca(OH)_2}$.<br>b) Khối lượng mol lần lượt bằng 58,5, 169 và 144 g/mol. Mỗi mol chất chứa 23 g sodium. Tổng là $23(5/58{,}5+0{,}5/169+0{,}05/144)\\approx2{,}042$ g, tức 2042 mg, thấp hơn mốc 2300 mg nêu trong đề."
+      }
+    ]
+  },
+  {
+    "school": "THPT Hồ Nghinh",
+    "year": "2024–2025",
+    "province": "Quảng Nam",
+    "id": "hoahoc-10-de-06",
+    "title": "Hóa học 10 · Cuối học kì I · THPT Hồ Nghinh (2024–2025)",
+    "subject": "chemistry",
+    "minutes": 45,
+    "mcUnit": 0.25,
+    "shortUnit": 0.25,
+    "essayPoints": 3,
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2024–2025, THPT Hồ Nghinh.",
+    "source": {
+      "school": "THPT Hồ Nghinh",
+      "year": "2024–2025",
+      "province": "Quảng Nam",
+      "url": "https://vndethi.com/de-cuoi-hoc-ky-1-hoa-hoc-10-nam-2024-2025-truong-thpt-ho-nghinh-quang-nam/",
+      "note": "Đề cuối học kì I và hướng dẫn chấm. Mã đề Gốc 1"
+    },
+    "questions": [
+      [
+        "Liên kết ion là liên kết",
+        [
+          "được tạo nên giữa 2 nguyên tử bằng một hay nhiều cặp electron dùng chung.",
+          "được hình thành bởi lực hút tĩnh điện giữa các ion mang điện tích trái dấu.",
+          "được hình thành bởi lực hút tĩnh điện giữa các ion mang điện tích cùng dấu.",
+          "được hình thành do sự dùng chung electron của 2 nguyên tử khác nhau."
+        ],
+        1,
+        "Khi electron chuyển giữa các nguyên tử, cation và anion sinh ra hút nhau bằng lực tĩnh điện."
+      ],
+      [
+        "Năng lượng liên kết (Eb – Energy bond) là năng lượng cần thiết để phá vỡ một liên kết hóa học trong phân tử ở trạng thái?",
+        [
+          "Khí.",
+          "Rắn.",
+          "Lỏng.",
+          "Tinh thể."
+        ],
+        0,
+        "Năng lượng liên kết được xét ở pha khí để tách ảnh hưởng của tương tác giữa các phân tử."
+      ],
+      [
+        "Hạt mang điện trong nguyên tử là",
+        [
+          "neutron.",
+          "proton và neutron.",
+          "proton và electron.",
+          "proton."
+        ],
+        2,
+        "Proton mang điện dương, electron mang điện âm, còn neutron trung hòa."
+      ],
+      [
+        "Tính chất nào sau đây không phải là tính chất của hợp chất ion?",
+        [
+          "Chúng thường tạo thành mạng tinh thể.",
+          "Chúng thường là chất rắn mềm.",
+          "Chúng có điểm nóng chảy cao.",
+          "Chúng dẫn điện khi nóng chảy hoặc hòa tan trong nước."
+        ],
+        1,
+        "Mạng tinh thể ion có lực hút mạnh nên thường cứng và giòn, không phải chất rắn mềm."
+      ],
+      [
+        "Cho dãy các ion sau: $\\mathrm{Na^+,CO_3^{2-},NH_4^+,Fe^{2+},OH^-,S^{2-}}$. Số ion đa nguyên tử là",
+        [
+          "2.",
+          "5.",
+          "4.",
+          "3."
+        ],
+        3,
+        "Ba ion gồm nhiều nguyên tử là carbonate, ammonium và hydroxide."
+      ],
+      [
+        "Trong một chu kì, theo chiều tăng dần điện tích hạt nhân thì",
+        [
+          "bán kính nguyên tử và độ âm điện đều tăng.",
+          "bán kính nguyên tử tăng, độ âm điện giảm.",
+          "bán kính nguyên tử và độ âm điện đều giảm.",
+          "bán kính nguyên tử giảm, độ âm điện tăng."
+        ],
+        3,
+        "Trong cùng một chu kì số lớp electron không đổi. Điện tích hạt nhân tăng làm bán kính giảm và lực hút electron tăng."
+      ],
+      [
+        "Hợp chất nào sau đây chứa cả liên kết cộng hóa trị và liên kết ion trong phân tử?",
+        [
+          "$\\mathrm{KOH}$.",
+          "$\\mathrm{CH_3OH}$.",
+          "$\\mathrm{CH_4}$.",
+          "$\\mathrm{Na_2O}$."
+        ],
+        0,
+        "Có liên kết ion giữa $\\mathrm{K^+}$ và $\\mathrm{OH^-}$, trong ion hydroxide có liên kết cộng hóa trị O–H."
+      ],
+      [
+        "Trong cùng một nhóm A (trừ nhóm VIIIA), theo chiều tăng của điện tích nhân, tính phi kim của các nguyên tố",
+        [
+          "tăng dần.",
+          "không thay đổi.",
+          "giảm dần.",
+          "biến đổi không theo quy luật."
+        ],
+        2,
+        "Đi xuống nhóm A, số lớp electron tăng, khả năng hút thêm electron giảm nên tính phi kim giảm."
+      ],
+      [
+        "Để đạt được cấu hình bền vững thỏa mãn quy tắt octet, nguyên tử bromine thường có xu hướng nhường hay nhận bao nhiêu electron?",
+        [
+          "Nhường 1 electron.",
+          "Nhận 1 electron.",
+          "Nhường 2 electron.",
+          "Nhận 3 electron."
+        ],
+        1,
+        "Bromine ở nhóm VIIA có bảy electron ngoài cùng. Nhận một electron tạo lớp ngoài cùng bão hòa."
+      ],
+      [
+        "Nguyên tử $^{65}_{29}\\mathrm{Cu}$ có số neutron là",
+        [
+          "29.",
+          "65.",
+          "36.",
+          "94."
+        ],
+        2,
+        "Số neutron bằng số khối trừ số proton, tức $65-29=36$."
+      ],
+      [
+        "Hình ảnh sau đây là của orbital nào?<div class=\"exam-figure\"><svg viewBox=\"0 0 202 182\" role=\"img\" aria-label=\"Orbital trên các trục tọa độ\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><path d=\"M20 88H178M92 164V15M37 143L152 28\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M179 88l-10 -4v8zM92 14l-4 10h8zM153 27l-11 4 7 7z\"/><circle fill=\"#498ed8\" fill-opacity=\".76\" r=\"24\" cx=\"92\" cy=\"88\"/><circle cx=\"84\" cy=\"80\" r=\"10\" fill=\"white\" opacity=\".26\"/><text x=\"189\" y=\"93\">x</text><text x=\"165\" y=\"28\">y</text><text x=\"106\" y=\"17\">z</text></svg></div>",
+        [
+          "Orbital f.",
+          "Orbital d.",
+          "Orbital p",
+          "Orbital s."
+        ],
+        3,
+        "Orbital có dạng hình cầu, đối xứng theo mọi hướng qua hạt nhân. Đây là dạng orbital s."
+      ],
+      [
+        "Nguyên tử của nguyên tố X có cấu hình electron là $1s^{2}2s^{2}2p^{6}3s^{2}$. Vị trí của X trong bảng tuần hoàn là",
+        [
+          "nhóm IIA, chu kì 2.",
+          "nhóm IIIA, chu kì 3.",
+          "nhóm IIIA, chu kì 2.",
+          "nhóm IIA, chu kì 3."
+        ],
+        3,
+        "Có ba lớp electron và phân lớp ngoài cùng $3s^2$, ứng với chu kì 3, nhóm IIA."
+      ],
+      [
+        "Trong phân tử oxygen ($\\mathrm{O_2}$), các nguyên tử liên kết với nhau bằng liên kết",
+        [
+          "cộng hóa trị không phân cực.",
+          "ion.",
+          "hydrogen.",
+          "cộng hóa trị phân cực."
+        ],
+        0,
+        "Hai nguyên tử oxygen giống nhau nên cặp electron chung không lệch về bên nào."
+      ],
+      [
+        "Độ âm điện của một nguyên tử đặc trưng cho khả năng",
+        [
+          "nhường proton của nguyên tử này cho nguyên tử khác.",
+          "hút electron của nguyên tử đó khi hình thành liên kết hoá học.",
+          "nhường electron của nguyên tử này cho nguyên tử khác.",
+          "tham gia phản ứng mạnh hay yếu."
+        ],
+        1,
+        "Độ âm điện đo khả năng hút electron dùng chung của nguyên tử trong liên kết hóa học."
+      ],
+      [
+        "Nội dung nào dưới đây thuộc đối tượng nghiên cứu của Hóa học?",
+        [
+          "Cấu tạo của chất và sự biến đổi của chất.",
+          "Quá trình phát triển của loài người.",
+          "Sự hình thành hệ Mặt Trời.",
+          "Tốc độ của ánh sáng trong chân không."
+        ],
+        0,
+        "Hóa học tìm hiểu thành phần, cấu tạo, tính chất, sự biến đổi và ứng dụng của các chất."
+      ],
+      [
+        "Tính chất của các nguyên tố và đơn chất, cũng như thành phần và tính chất của các hợp chất tạo nên từ các nguyên tố biến đổi tuần hoàn như thế nào?",
+        [
+          "Theo chiều tăng của số khối.",
+          "Theo chiều tăng của số lớp electron.",
+          "Theo chiều tăng của điện tích hạt nhân.",
+          "Theo chiều tăng của khối lượng nguyên tử."
+        ],
+        2,
+        "Điện tích hạt nhân tăng khiến cấu hình electron hóa trị lặp lại có quy luật, tạo tính tuần hoàn."
+      ]
+    ],
+    "tf": [
+      {
+        "stem": "X được dùng làm chất bán dẫn trong kĩ thuật vô tuyến điện, chế tạo pin mặt trời. Nguyên tố X có số hiệu nguyên tử là 14.",
+        "items": [
+          [
+            "Lớp ngoài cùng của X có 4 electron.",
+            true,
+            "Nguyên tử có 14 electron với cấu hình ngoài cùng $3s^23p^2$ nên có bốn electron ngoài cùng."
+          ],
+          [
+            "Nguyên tử X có 3 lớp electron.",
+            true,
+            "Các lớp K, L, M chứa lần lượt 2, 8, 4 electron."
+          ],
+          [
+            "Cấu hình electron của X là $1s^{2}2s^{2}2p^{6}3s^{2}3p^{2}$.",
+            true,
+            "Điền đủ 14 electron theo mức năng lượng tăng thu được cấu hình như đã cho."
+          ],
+          [
+            "Tổng số electron độc thân trong nguyên tử X là 4.",
+            false,
+            "Chỉ có hai electron độc thân ở hai orbital riêng của phân lớp $3p$."
+          ]
+        ]
+      },
+      {
+        "stem": "Methane ($\\mathrm{CH_4}$) là thành phần chính của khí thiên nhiên, trong tự nhiên có ở ao hồ, đầm lầy.",
+        "items": [
+          [
+            "Công thức electron của $\\mathrm{CH_4}$ là<div class=\"exam-figure\"><svg viewBox=\"0 0 130 110\" role=\"img\" aria-label=\"Công thức electron của methane\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g font-size=\"20\"><text x=\"65\" y=\"61\">C</text><text x=\"65\" y=\"23\">H</text><text x=\"65\" y=\"100\">H</text><text x=\"26\" y=\"61\">H</text><text x=\"104\" y=\"61\">H</text></g><circle cx=\"62\" cy=\"34\" r=\"2\"/><circle cx=\"68\" cy=\"34\" r=\"2\"/><circle cx=\"62\" cy=\"74\" r=\"2\"/><circle cx=\"68\" cy=\"74\" r=\"2\"/><circle cx=\"45\" cy=\"51\" r=\"2\"/><circle cx=\"45\" cy=\"57\" r=\"2\"/><circle cx=\"85\" cy=\"51\" r=\"2\"/><circle cx=\"85\" cy=\"57\" r=\"2\"/></svg></div>",
+            true,
+            "Carbon góp một electron với mỗi H và nhận chung một electron từ mỗi H để tạo bốn cặp."
+          ],
+          [
+            "Phân tử $\\mathrm{CH_4}$ chỉ chứa liên kết xích ma (σ).",
+            true,
+            "Cả bốn liên kết đều là liên kết đơn, mỗi liên kết đơn là một liên kết sigma."
+          ],
+          [
+            "Trong phân tử $\\mathrm{CH_4}$ có 4 cặp electron chung tham gia liên kết.",
+            true,
+            "Mỗi liên kết C–H ứng với một cặp electron chung. Có bốn liên kết nên có bốn cặp."
+          ],
+          [
+            "Sự xen phủ giữa các orbital trong phân tử $\\mathrm{CH_4}$ là xen phủ trục.",
+            true,
+            "Xen phủ theo trục nối hai hạt nhân tạo các liên kết sigma C–H."
+          ]
+        ]
+      }
+    ],
+    "short": [
+      {
+        "question": "Quan sát hình sau: Ba quả cầu được đánh số 1, 2, 3 tượng trưng cho nguyên tử các nguyên tố trong số các chất sau: helium, krypton và radon. Quả cầu radon là số mấy?<div class=\"exam-figure\"><svg viewBox=\"0 0 280 108\" role=\"img\" aria-label=\"Ba quả cầu kích thước khác nhau\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><circle cx=\"52\" cy=\"43\" r=\"35\" stroke=\"currentColor\" fill=\"#999\" fill-opacity=\".5\"/><text x=\"52\" y=\"99\">1</text><circle cx=\"153\" cy=\"43\" r=\"22\" stroke=\"currentColor\" fill=\"#999\" fill-opacity=\".5\"/><text x=\"153\" y=\"99\">2</text><circle cx=\"240\" cy=\"43\" r=\"12\" stroke=\"currentColor\" fill=\"#999\" fill-opacity=\".5\"/><text x=\"240\" y=\"99\">3</text></svg></div>",
+        "answer": "1",
+        "explain": "Ba nguyên tố cùng nhóm khí hiếm. Radon có nhiều lớp electron nhất nên bán kính lớn nhất, tương ứng quả cầu số 1."
+      },
+      {
+        "question": "Theo quy tắc octet, nguyên tử aluminium (Z = 13) có xu hướng nhường bao nhiêu electron để đạt cấu hình bền vững của khí hiếm gần nhất?",
+        "answer": "3",
+        "explain": "Cấu hình ngoài cùng $3s^23p^1$ có ba electron. Nhường cả ba giúp Al đạt cấu hình neon."
+      },
+      {
+        "question": "Cho các chất sau: $\\mathrm{H_2O}$, $\\mathrm{K_2O}$, $\\mathrm{BaCl_2}$, $\\mathrm{CaF_2}$, $\\mathrm{HCl}$, $\\mathrm{O_2}$. Số phân tử có liên kết ion là bao nhiêu?",
+        "answer": "3",
+        "explain": "Các chất ion là $\\mathrm{K_2O,BaCl_2,CaF_2}$ do được tạo từ kim loại và phi kim điển hình."
+      },
+      {
+        "question": "Số cặp electron hóa trị riêng của phân tử $\\mathrm{HCl}$ là bao nhiêu?",
+        "answer": "3",
+        "explain": "Cl có bảy electron hóa trị, dùng một electron góp chung với H. Sáu electron còn lại thành ba cặp riêng."
       }
     ],
     "essay": [
       {
         "title": "Câu 1",
-        "points": 2.5,
-        "question": "Nguyên tử của nguyên tố X có tổng số hạt proton, neutron, electron là 40. Số hạt mang điện trong hạt nhân nguyên tử X kém số hạt không mang điện là 1 hạt.<br>a) Xác định số hạt proton, electron, neutron trong nguyên tử của nguyên tố X.<br>b) Xác định vị trí của X trong bảng tuần hoàn (ô, chu kì, nhóm). Giải thích.",
-        "solution": "a) Gọi số proton là $Z$, số neutron là $N$. Ta có:<br>• $2Z + N = 40$<br>• $N - Z = 1$<br>Giải hệ thu được $Z = 13$ và $N = 14$. Vậy nguyên tử X có 13 proton, 13 electron và 14 neutron.<br>b) Cấu hình electron của X ($Z = 13$, $\\text{Al}$): $1s^2 2s^2 2p^6 3s^2 3p^1$.<br>• Ô số 13 (vì $Z = 13$).<br>• Chu kì 3 (vì nguyên tử có 3 lớp electron).<br>• Nhóm IIIA (vì là nguyên tố $p$ có 3 electron hóa trị ở lớp ngoài cùng)."
+        "points": 2,
+        "question": "Nguyên tố R là một phi kim, có cấu hình electron ở lớp ngoài cùng là $ns^2np^3$. Trong công thức oxide cao nhất của R, có chứa 56,338% oxygen về khối lượng. a) Xác định kí hiệu hóa học của nguyên tố R?(Cho nguyên tử khối: C=12, N=14, O=16, F=19, Si=28, P=31, S=32, $\\mathrm{Cl}$=35,5) b) So sánh tính phi kim của R với các nguyên tố X (Z=7) và Y (Z=14). Giải thích?",
+        "solution": "a) Có năm electron lớp ngoài cùng, oxide cao nhất là $\\mathrm{R_2O_5}$. Giải $80/(2M+80)=0{,}56338$ được $M\\approx31$, nên R là P.<br>b) Y là Si, X là N. Trong chu kì 3, P đứng sau Si nên tính phi kim mạnh hơn. Trong nhóm VA, P ở dưới N nên yếu hơn N. Vậy $Y\\lt P<X$."
       },
       {
         "title": "Câu 2",
-        "points": 1.5,
-        "question": "Magnesium ($\\text{Mg}$) là một trong những nguyên tố vi lượng đóng vai trò quan trọng của cơ thể, giúp xương chắc khỏe, tim khỏe mạnh và lượng đường trong máu bình thường. Tỉ lệ phần trăm số nguyên tử các đồng vị của magnesium được xác định theo phổ khối lượng như hình dưới đây.<div class=\"exam-figure\"><svg viewBox=\"0 0 445 280\" role=\"img\" aria-label=\"Phổ khối lượng MS của magnesium: 24Mg (78,99%) tại m/z=12, 25Mg (10%) tại m/z=12,5 và 26Mg (11,01%) tại m/z=13\"><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.66\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 234.3C190.8 234.3 302.6 234.3 414.5 234.3\"/><path fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.66\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M425.6 234.3C421.9 232.8 418.2 231.3 414.5 229.8C414.5 232.8 414.5 235.8 414.5 238.8C418.2 237.3 421.9 235.8 425.6 234.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.66\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 234.3C79.0 166.4 79.0 98.4 79.0 30.5\"/><path fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.66\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 19.4C77.4 23.1 75.9 26.8 74.4 30.5C77.4 30.5 80.5 30.5 83.5 30.5C82.0 26.8 80.5 23.1 79.0 19.4\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 234.3C75.3 234.3 77.1 234.3 79.0 234.3\"/><path fill=\"#0f172a\" d=\"M66.5 234.3C66.5 233.2 66.4 232.0 65.9 230.9C65.2 229.6 64.0 229.3 63.4 229.3C62.6 229.3 61.5 229.7 60.9 231.0C60.4 232.0 60.4 233.2 60.4 234.3C60.4 235.4 60.4 236.7 61.0 237.8C61.6 239.0 62.7 239.3 63.4 239.3C64.2 239.3 65.3 239.0 65.9 237.6C66.4 236.6 66.5 235.5 66.5 234.3M63.4 239.0C62.8 239.0 62.0 238.6 61.7 237.2C61.6 236.4 61.6 235.0 61.6 234.2C61.6 233.2 61.6 232.3 61.7 231.5C62.0 229.8 63.0 229.6 63.4 229.6C63.9 229.6 64.8 229.9 65.1 231.3C65.3 232.1 65.3 233.3 65.3 234.2C65.3 235.3 65.3 236.2 65.1 237.2C64.9 238.5 64.1 239.0 63.4 239.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 187.6C80.8 187.6 82.6 187.6 84.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M90.0 187.6C91.8 187.6 93.6 187.6 95.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M101.0 187.6C102.8 187.6 104.6 187.6 106.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M112.0 187.6C113.8 187.6 115.6 187.6 117.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M123.0 187.6C124.8 187.6 126.6 187.6 128.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M134.0 187.6C135.8 187.6 137.6 187.6 139.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M145.0 187.6C146.8 187.6 148.6 187.6 150.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M156.0 187.6C157.8 187.6 159.6 187.6 161.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M167.0 187.6C168.8 187.6 170.6 187.6 172.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M178.0 187.6C179.8 187.6 181.6 187.6 183.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.0 187.6C190.8 187.6 192.6 187.6 194.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.0 187.6C201.8 187.6 203.6 187.6 205.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.0 187.6C212.8 187.6 214.6 187.6 216.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.0 187.6C223.8 187.6 225.6 187.6 227.4 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M233.0 187.6C234.8 187.6 236.6 187.6 238.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M244.0 187.6C245.8 187.6 247.7 187.6 249.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M255.1 187.6C256.9 187.6 258.7 187.6 260.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M266.1 187.6C267.9 187.6 269.7 187.6 271.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.1 187.6C278.9 187.6 280.7 187.6 282.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M288.1 187.6C289.9 187.6 291.7 187.6 293.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M299.1 187.6C300.9 187.6 302.7 187.6 304.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M310.1 187.6C311.9 187.6 313.7 187.6 315.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M321.1 187.6C322.9 187.6 324.7 187.6 326.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M332.1 187.6C333.9 187.6 335.7 187.6 337.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M343.1 187.6C344.9 187.6 346.7 187.6 348.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.1 187.6C355.9 187.6 357.7 187.6 359.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M365.1 187.6C366.9 187.6 368.7 187.6 370.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M376.1 187.6C377.9 187.6 379.7 187.6 381.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M387.1 187.6C388.9 187.6 390.7 187.6 392.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M398.1 187.6C399.9 187.6 401.7 187.6 403.5 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M409.1 187.6C410.9 187.6 412.7 187.6 414.6 187.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.1 187.6C422.0 187.6 423.8 187.6 425.6 187.6\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 187.6C75.3 187.6 77.1 187.6 79.0 187.6\"/><path fill=\"#0f172a\" d=\"M54.4 191.1C54.9 190.6 55.4 190.1 55.9 189.7C58.2 187.7 59.1 186.9 59.1 185.4C59.1 183.8 57.8 182.6 56.0 182.6C54.3 182.6 53.3 183.9 53.3 185.2C53.3 186.0 54.0 186.0 54.0 186.0C54.3 186.0 54.8 185.9 54.8 185.3C54.8 184.9 54.5 184.5 54.0 184.5C53.9 184.5 53.9 184.5 53.8 184.5C54.2 183.6 55.0 183.1 55.8 183.1C57.1 183.1 57.7 184.2 57.7 185.4C57.7 186.6 57.0 187.7 56.2 188.6C55.3 189.7 54.4 190.7 53.4 191.7C53.3 191.9 53.3 191.9 53.3 192.3C55.1 192.3 56.9 192.3 58.7 192.3C58.8 191.4 58.9 190.6 59.1 189.7C58.9 189.7 58.8 189.7 58.7 189.7C58.6 190.2 58.5 190.8 58.4 191.0C58.3 191.1 57.3 191.1 57.0 191.1C56.1 191.1 55.3 191.1 54.4 191.1\"/><path fill=\"#0f172a\" d=\"M66.5 187.6C66.5 186.5 66.4 185.3 65.9 184.2C65.2 182.8 64.0 182.6 63.4 182.6C62.6 182.6 61.5 183.0 60.9 184.3C60.4 185.3 60.4 186.5 60.4 187.6C60.4 188.7 60.4 190.0 61.0 191.1C61.6 192.3 62.7 192.6 63.4 192.6C64.2 192.6 65.3 192.3 65.9 190.9C66.4 189.9 66.5 188.8 66.5 187.6M63.4 192.3C62.8 192.3 62.0 191.9 61.7 190.5C61.6 189.6 61.6 188.3 61.6 187.4C61.6 186.5 61.6 185.6 61.7 184.8C62.0 183.1 63.0 182.9 63.4 182.9C63.9 182.9 64.8 183.2 65.1 184.6C65.3 185.4 65.3 186.5 65.3 187.4C65.3 188.5 65.3 189.5 65.1 190.4C64.9 191.8 64.1 192.3 63.4 192.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 140.9C80.8 140.9 82.6 140.9 84.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M90.0 140.9C91.8 140.9 93.6 140.9 95.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M101.0 140.9C102.8 140.9 104.6 140.9 106.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M112.0 140.9C113.8 140.9 115.6 140.9 117.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M123.0 140.9C124.8 140.9 126.6 140.9 128.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M134.0 140.9C135.8 140.9 137.6 140.9 139.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M145.0 140.9C146.8 140.9 148.6 140.9 150.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M156.0 140.9C157.8 140.9 159.6 140.9 161.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M167.0 140.9C168.8 140.9 170.6 140.9 172.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M178.0 140.9C179.8 140.9 181.6 140.9 183.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.0 140.9C190.8 140.9 192.6 140.9 194.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.0 140.9C201.8 140.9 203.6 140.9 205.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.0 140.9C212.8 140.9 214.6 140.9 216.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.0 140.9C223.8 140.9 225.6 140.9 227.4 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M233.0 140.9C234.8 140.9 236.6 140.9 238.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M244.0 140.9C245.8 140.9 247.7 140.9 249.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M255.1 140.9C256.9 140.9 258.7 140.9 260.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M266.1 140.9C267.9 140.9 269.7 140.9 271.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.1 140.9C278.9 140.9 280.7 140.9 282.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M288.1 140.9C289.9 140.9 291.7 140.9 293.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M299.1 140.9C300.9 140.9 302.7 140.9 304.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M310.1 140.9C311.9 140.9 313.7 140.9 315.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M321.1 140.9C322.9 140.9 324.7 140.9 326.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M332.1 140.9C333.9 140.9 335.7 140.9 337.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M343.1 140.9C344.9 140.9 346.7 140.9 348.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.1 140.9C355.9 140.9 357.7 140.9 359.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M365.1 140.9C366.9 140.9 368.7 140.9 370.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M376.1 140.9C377.9 140.9 379.7 140.9 381.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M387.1 140.9C388.9 140.9 390.7 140.9 392.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M398.1 140.9C399.9 140.9 401.7 140.9 403.5 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M409.1 140.9C410.9 140.9 412.7 140.9 414.6 140.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.1 140.9C422.0 140.9 423.8 140.9 425.6 140.9\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 140.9C75.3 140.9 77.1 140.9 79.0 140.9\"/><path fill=\"#0f172a\" d=\"M56.8 143.2C56.8 143.7 56.8 144.1 56.8 144.5C56.8 145.0 56.8 145.2 55.7 145.2C55.6 145.2 55.5 145.2 55.4 145.2C55.4 145.3 55.4 145.5 55.4 145.6C56.0 145.6 56.8 145.6 57.4 145.6C58.0 145.6 58.7 145.6 59.3 145.6C59.3 145.5 59.3 145.3 59.3 145.2C59.2 145.2 59.1 145.2 59.0 145.2C58.0 145.2 57.9 145.0 57.9 144.5C57.9 144.1 57.9 143.7 57.9 143.2C58.4 143.2 58.9 143.2 59.4 143.2C59.4 143.1 59.4 142.9 59.4 142.8C58.9 142.8 58.4 142.8 57.9 142.8C57.9 140.6 57.9 138.4 57.9 136.2C57.9 135.9 57.9 135.8 57.7 135.8C57.6 135.8 57.5 135.8 57.4 136.0C55.9 138.2 54.4 140.5 53.0 142.8C53.0 142.9 53.0 143.1 53.0 143.2C54.2 143.2 55.5 143.2 56.8 143.2M56.9 142.8C55.7 142.8 54.5 142.8 53.4 142.8C54.5 141.0 55.7 139.2 56.9 137.4C56.9 139.2 56.9 141.0 56.9 142.8\"/><path fill=\"#0f172a\" d=\"M66.5 141.0C66.5 139.8 66.4 138.7 65.9 137.6C65.2 136.2 64.0 136.0 63.4 136.0C62.6 136.0 61.5 136.3 60.9 137.7C60.4 138.7 60.4 139.8 60.4 141.0C60.4 142.1 60.4 143.4 61.0 144.5C61.6 145.7 62.7 145.9 63.4 145.9C64.2 145.9 65.3 145.6 65.9 144.3C66.4 143.3 66.5 142.1 66.5 141.0M63.4 145.6C62.8 145.6 62.0 145.3 61.7 143.9C61.6 143.0 61.6 141.7 61.6 140.8C61.6 139.9 61.6 138.9 61.7 138.1C62.0 136.4 63.0 136.3 63.4 136.3C63.9 136.3 64.8 136.5 65.1 138.0C65.3 138.8 65.3 139.9 65.3 140.8C65.3 141.9 65.3 142.9 65.1 143.8C64.9 145.2 64.1 145.6 63.4 145.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 94.2C80.8 94.2 82.6 94.2 84.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M90.0 94.2C91.8 94.2 93.6 94.2 95.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M101.0 94.2C102.8 94.2 104.6 94.2 106.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M112.0 94.2C113.8 94.2 115.6 94.2 117.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M123.0 94.2C124.8 94.2 126.6 94.2 128.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M134.0 94.2C135.8 94.2 137.6 94.2 139.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M145.0 94.2C146.8 94.2 148.6 94.2 150.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M156.0 94.2C157.8 94.2 159.6 94.2 161.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M167.0 94.2C168.8 94.2 170.6 94.2 172.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M178.0 94.2C179.8 94.2 181.6 94.2 183.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.0 94.2C190.8 94.2 192.6 94.2 194.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.0 94.2C201.8 94.2 203.6 94.2 205.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.0 94.2C212.8 94.2 214.6 94.2 216.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.0 94.2C223.8 94.2 225.6 94.2 227.4 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M233.0 94.2C234.8 94.2 236.6 94.2 238.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M244.0 94.2C245.8 94.2 247.7 94.2 249.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M255.1 94.2C256.9 94.2 258.7 94.2 260.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M266.1 94.2C267.9 94.2 269.7 94.2 271.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.1 94.2C278.9 94.2 280.7 94.2 282.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M288.1 94.2C289.9 94.2 291.7 94.2 293.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M299.1 94.2C300.9 94.2 302.7 94.2 304.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M310.1 94.2C311.9 94.2 313.7 94.2 315.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M321.1 94.2C322.9 94.2 324.7 94.2 326.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M332.1 94.2C333.9 94.2 335.7 94.2 337.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M343.1 94.2C344.9 94.2 346.7 94.2 348.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.1 94.2C355.9 94.2 357.7 94.2 359.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M365.1 94.2C366.9 94.2 368.7 94.2 370.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M376.1 94.2C377.9 94.2 379.7 94.2 381.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M387.1 94.2C388.9 94.2 390.7 94.2 392.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M398.1 94.2C399.9 94.2 401.7 94.2 403.5 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M409.1 94.2C410.9 94.2 412.7 94.2 414.6 94.2\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.1 94.2C422.0 94.2 423.8 94.2 425.6 94.2\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 94.2C75.3 94.2 77.1 94.2 79.0 94.2\"/><path fill=\"#0f172a\" d=\"M54.5 94.1C54.5 94.0 54.5 93.8 54.5 93.7C54.5 90.1 56.3 89.5 57.0 89.5C57.3 89.5 58.0 89.6 58.3 90.1C58.1 90.1 57.5 90.1 57.5 90.8C57.5 91.2 57.8 91.4 58.1 91.4C58.4 91.4 58.8 91.3 58.8 90.7C58.8 89.9 58.2 89.2 57.0 89.2C55.1 89.2 53.2 91.0 53.2 94.2C53.2 98.1 54.8 99.1 56.2 99.1C57.8 99.1 59.2 97.8 59.2 95.9C59.2 94.0 57.9 92.6 56.3 92.6C55.3 92.6 54.8 93.4 54.5 94.1M56.2 98.7C55.3 98.7 54.8 97.9 54.8 97.7C54.5 97.0 54.5 95.8 54.5 95.6C54.5 94.4 55.0 93.0 56.3 93.0C56.5 93.0 57.2 93.0 57.6 93.9C57.9 94.4 57.9 95.1 57.9 95.9C57.9 96.6 57.9 97.3 57.6 97.8C57.2 98.7 56.5 98.7 56.2 98.7\"/><path fill=\"#0f172a\" d=\"M66.5 94.2C66.5 93.0 66.4 91.9 65.9 90.8C65.2 89.4 64.0 89.2 63.4 89.2C62.6 89.2 61.5 89.5 60.9 90.9C60.4 91.9 60.4 93.0 60.4 94.2C60.4 95.3 60.4 96.6 61.0 97.7C61.6 98.9 62.7 99.1 63.4 99.1C64.2 99.1 65.3 98.8 65.9 97.5C66.4 96.5 66.5 95.3 66.5 94.2M63.4 98.8C62.8 98.8 62.0 98.5 61.7 97.1C61.6 96.2 61.6 94.9 61.6 94.0C61.6 93.1 61.6 92.1 61.7 91.3C62.0 89.6 63.0 89.5 63.4 89.5C63.9 89.5 64.8 89.7 65.1 91.2C65.3 92.0 65.3 93.1 65.3 94.0C65.3 95.1 65.3 96.1 65.1 97.0C64.9 98.4 64.1 98.8 63.4 98.8\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M79.0 47.4C80.8 47.4 82.6 47.4 84.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M90.0 47.4C91.8 47.4 93.6 47.4 95.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M101.0 47.4C102.8 47.4 104.6 47.4 106.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M112.0 47.4C113.8 47.4 115.6 47.4 117.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M123.0 47.4C124.8 47.4 126.6 47.4 128.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M134.0 47.4C135.8 47.4 137.6 47.4 139.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M145.0 47.4C146.8 47.4 148.6 47.4 150.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M156.0 47.4C157.8 47.4 159.6 47.4 161.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M167.0 47.4C168.8 47.4 170.6 47.4 172.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M178.0 47.4C179.8 47.4 181.6 47.4 183.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M189.0 47.4C190.8 47.4 192.6 47.4 194.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M200.0 47.4C201.8 47.4 203.6 47.4 205.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.0 47.4C212.8 47.4 214.6 47.4 216.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.0 47.4C223.8 47.4 225.6 47.4 227.4 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M233.0 47.4C234.8 47.4 236.6 47.4 238.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M244.0 47.4C245.8 47.4 247.7 47.4 249.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M255.1 47.4C256.9 47.4 258.7 47.4 260.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M266.1 47.4C267.9 47.4 269.7 47.4 271.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.1 47.4C278.9 47.4 280.7 47.4 282.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M288.1 47.4C289.9 47.4 291.7 47.4 293.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M299.1 47.4C300.9 47.4 302.7 47.4 304.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M310.1 47.4C311.9 47.4 313.7 47.4 315.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M321.1 47.4C322.9 47.4 324.7 47.4 326.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M332.1 47.4C333.9 47.4 335.7 47.4 337.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M343.1 47.4C344.9 47.4 346.7 47.4 348.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.1 47.4C355.9 47.4 357.7 47.4 359.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M365.1 47.4C366.9 47.4 368.7 47.4 370.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M376.1 47.4C377.9 47.4 379.7 47.4 381.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M387.1 47.4C388.9 47.4 390.7 47.4 392.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M398.1 47.4C399.9 47.4 401.7 47.4 403.5 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M409.1 47.4C410.9 47.4 412.7 47.4 414.6 47.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M420.1 47.4C422.0 47.4 423.8 47.4 425.6 47.4\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M73.4 47.4C75.3 47.4 77.1 47.4 79.0 47.4\"/><path fill=\"#0f172a\" d=\"M54.9 45.5C54.2 45.0 54.2 44.6 54.2 44.3C54.2 43.4 55.1 42.8 56.2 42.8C57.2 42.8 58.1 43.6 58.1 44.6C58.1 45.4 57.6 46.1 56.7 46.6C56.1 46.3 55.5 45.9 54.9 45.5M57.0 46.9C58.1 46.3 58.8 45.6 58.8 44.6C58.8 43.3 57.5 42.5 56.2 42.5C54.7 42.5 53.5 43.5 53.5 44.9C53.5 45.1 53.6 45.8 54.2 46.5C54.3 46.6 54.9 47.0 55.2 47.3C54.4 47.7 53.2 48.5 53.2 49.9C53.2 51.5 54.6 52.4 56.2 52.4C57.8 52.4 59.2 51.2 59.2 49.7C59.2 49.2 59.0 48.5 58.5 47.9C58.2 47.6 58.0 47.4 57.0 46.9M55.6 47.5C56.2 47.8 56.8 48.2 57.4 48.6C57.8 48.9 58.5 49.3 58.5 50.2C58.5 51.3 57.4 52.0 56.2 52.0C54.9 52.0 53.9 51.1 53.9 49.9C53.9 49.1 54.3 48.2 55.6 47.5\"/><path fill=\"#0f172a\" d=\"M66.5 47.5C66.5 46.3 66.4 45.1 65.9 44.1C65.2 42.7 64.0 42.5 63.4 42.5C62.6 42.5 61.5 42.8 60.9 44.2C60.4 45.2 60.4 46.3 60.4 47.5C60.4 48.6 60.4 49.9 61.0 51.0C61.6 52.1 62.7 52.4 63.4 52.4C64.2 52.4 65.3 52.1 65.9 50.7C66.4 49.7 66.5 48.6 66.5 47.5M63.4 52.1C62.8 52.1 62.0 51.7 61.7 50.4C61.6 49.5 61.6 48.2 61.6 47.3C61.6 46.4 61.6 45.4 61.7 44.6C62.0 42.9 63.0 42.8 63.4 42.8C63.9 42.8 64.8 43.0 65.1 44.5C65.3 45.3 65.3 46.4 65.3 47.3C65.3 48.4 65.3 49.4 65.1 50.3C64.9 51.7 64.1 52.1 63.4 52.1\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M190.4 234.3C190.4 236.2 190.4 238.0 190.4 239.9\"/><path fill=\"#0f172a\" d=\"M187.1 247.2C187.1 246.8 187.1 246.8 186.8 246.8C185.9 247.7 184.6 247.7 184.1 247.7C184.1 247.9 184.1 248.0 184.1 248.2C184.4 248.2 185.3 248.2 186.0 247.8C186.0 250.3 186.0 252.8 186.0 255.3C186.0 255.8 186.0 256.0 184.7 256.0C184.5 256.0 184.4 256.0 184.2 256.0C184.2 256.1 184.2 256.3 184.2 256.4C184.7 256.4 186.0 256.4 186.6 256.4C187.1 256.4 188.4 256.4 188.9 256.4C188.9 256.3 188.9 256.1 188.9 256.0C188.8 256.0 188.6 256.0 188.4 256.0C187.1 256.0 187.1 255.8 187.1 255.3C187.1 252.6 187.1 249.9 187.1 247.2\"/><path fill=\"#0f172a\" d=\"M191.9 255.3C192.4 254.8 193.0 254.3 193.5 253.8C195.7 251.8 196.6 251.1 196.6 249.6C196.6 247.9 195.3 246.8 193.5 246.8C191.9 246.8 190.8 248.1 190.8 249.4C190.8 250.2 191.5 250.2 191.6 250.2C191.8 250.2 192.3 250.1 192.3 249.5C192.3 249.1 192.1 248.7 191.6 248.7C191.4 248.7 191.4 248.7 191.4 248.7C191.7 247.8 192.5 247.2 193.3 247.2C194.7 247.2 195.3 248.4 195.3 249.6C195.3 250.8 194.6 251.9 193.8 252.8C192.8 253.8 191.9 254.9 191.0 255.9C190.8 256.1 190.8 256.1 190.8 256.4C192.6 256.4 194.4 256.4 196.2 256.4C196.3 255.6 196.5 254.8 196.6 253.9C196.5 253.9 196.4 253.9 196.2 253.9C196.2 254.4 196.1 255.0 195.9 255.2C195.8 255.3 194.9 255.3 194.5 255.3C193.7 255.3 192.8 255.3 191.9 255.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M252.3 234.3C252.3 236.2 252.3 238.0 252.3 239.9\"/><path fill=\"#0f172a\" d=\"M243.4 247.2C243.4 246.8 243.4 246.8 243.0 246.8C242.1 247.7 240.8 247.7 240.4 247.7C240.4 247.9 240.4 248.0 240.4 248.2C240.7 248.2 241.5 248.2 242.3 247.8C242.3 250.3 242.3 252.8 242.3 255.3C242.3 255.8 242.2 256.0 240.9 256.0C240.8 256.0 240.6 256.0 240.5 256.0C240.5 256.1 240.5 256.3 240.5 256.4C241.0 256.4 242.2 256.4 242.8 256.4C243.4 256.4 244.7 256.4 245.2 256.4C245.2 256.3 245.2 256.1 245.2 256.0C245.0 256.0 244.9 256.0 244.7 256.0C243.4 256.0 243.4 255.8 243.4 255.3C243.4 252.6 243.4 249.9 243.4 247.2\"/><path fill=\"#0f172a\" d=\"M248.2 255.3C248.7 254.8 249.2 254.3 249.7 253.8C252.0 251.8 252.9 251.1 252.9 249.6C252.9 247.9 251.5 246.8 249.8 246.8C248.1 246.8 247.1 248.1 247.1 249.4C247.1 250.2 247.8 250.2 247.8 250.2C248.1 250.2 248.6 250.1 248.6 249.5C248.6 249.1 248.3 248.7 247.8 248.7C247.7 248.7 247.7 248.7 247.6 248.7C248.0 247.8 248.7 247.2 249.6 247.2C250.9 247.2 251.5 248.4 251.5 249.6C251.5 250.8 250.8 251.9 250.0 252.8C249.1 253.8 248.2 254.9 247.2 255.9C247.1 256.1 247.1 256.1 247.1 256.4C248.9 256.4 250.7 256.4 252.4 256.4C252.6 255.6 252.7 254.8 252.9 253.9C252.7 253.9 252.6 253.9 252.5 253.9C252.4 254.4 252.3 255.0 252.2 255.2C252.1 255.3 251.1 255.3 250.8 255.3C249.9 255.3 249.1 255.3 248.2 255.3\"/><path fill=\"#0f172a\" d=\"M256.5 256.4C256.5 255.5 256.2 254.9 255.6 254.9C255.1 254.9 254.8 255.3 254.8 255.7C254.8 256.1 255.1 256.4 255.6 256.4C255.8 256.4 256.0 256.4 256.1 256.3C256.2 256.2 256.2 256.2 256.2 256.2C256.2 256.2 256.2 256.2 256.2 256.4C256.2 257.5 255.7 258.4 255.2 258.9C255.1 259.0 255.1 259.0 255.1 259.1C255.1 259.2 255.1 259.2 255.2 259.2C255.4 259.2 256.5 258.1 256.5 256.4\"/><path fill=\"#0f172a\" d=\"M264.1 253.5C264.1 251.8 262.9 250.4 261.4 250.4C260.7 250.4 260.1 250.6 259.5 251.1C259.5 250.2 259.5 249.2 259.5 248.3C259.8 248.4 260.3 248.5 260.8 248.5C262.6 248.5 263.6 247.1 263.6 246.9C263.6 246.9 263.5 246.8 263.4 246.8C263.4 246.8 263.4 246.8 263.3 246.8C263.0 247.0 262.3 247.3 261.3 247.3C260.8 247.3 260.1 247.2 259.4 246.8C259.3 246.8 259.3 246.8 259.2 246.8C259.1 246.8 259.1 246.9 259.1 247.2C259.1 248.6 259.1 250.0 259.1 251.4C259.1 251.7 259.1 251.8 259.3 251.8C259.4 251.8 259.4 251.8 259.5 251.7C259.6 251.5 260.2 250.7 261.3 250.7C262.1 250.7 262.5 251.3 262.6 251.6C262.8 252.1 262.8 252.7 262.8 253.4C262.8 253.9 262.8 254.8 262.5 255.4C262.1 256.0 261.6 256.4 260.9 256.4C259.9 256.4 259.1 255.6 258.8 254.7C258.9 254.7 258.9 254.8 259.1 254.8C259.5 254.8 259.8 254.4 259.8 254.1C259.8 253.7 259.5 253.3 259.1 253.3C258.9 253.3 258.3 253.4 258.3 254.1C258.3 255.4 259.3 256.8 261.0 256.8C262.7 256.8 264.1 255.4 264.1 253.5\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M314.2 234.3C314.2 236.2 314.2 238.0 314.2 239.9\"/><path fill=\"#0f172a\" d=\"M310.8 247.2C310.8 246.8 310.8 246.8 310.5 246.8C309.6 247.7 308.3 247.7 307.9 247.7C307.9 247.9 307.9 248.0 307.9 248.2C308.1 248.2 309.0 248.2 309.8 247.8C309.8 250.3 309.8 252.8 309.8 255.3C309.8 255.8 309.7 256.0 308.4 256.0C308.3 256.0 308.1 256.0 307.9 256.0C307.9 256.1 307.9 256.3 307.9 256.4C308.5 256.4 309.7 256.4 310.3 256.4C310.9 256.4 312.1 256.4 312.6 256.4C312.6 256.3 312.6 256.1 312.6 256.0C312.5 256.0 312.3 256.0 312.2 256.0C310.9 256.0 310.8 255.8 310.8 255.3C310.8 252.6 310.8 249.9 310.8 247.2\"/><path fill=\"#0f172a\" d=\"M318.0 251.3C319.2 250.9 320.1 249.9 320.1 248.8C320.1 247.6 318.8 246.8 317.4 246.8C315.9 246.8 314.8 247.7 314.8 248.8C314.8 249.2 315.1 249.5 315.6 249.5C316.0 249.5 316.3 249.2 316.3 248.8C316.3 248.0 315.6 248.0 315.4 248.0C315.8 247.3 316.8 247.2 317.3 247.2C317.9 247.2 318.7 247.5 318.7 248.8C318.7 248.9 318.7 249.8 318.3 250.4C317.9 251.1 317.4 251.2 317.0 251.2C316.9 251.2 316.6 251.2 316.5 251.2C316.3 251.2 316.2 251.3 316.2 251.4C316.2 251.6 316.3 251.6 316.6 251.6C316.8 251.6 317.0 251.6 317.2 251.6C318.4 251.6 319.0 252.5 319.0 254.0C319.0 255.9 318.0 256.4 317.3 256.4C316.7 256.4 315.6 256.1 315.1 255.3C315.6 255.3 316.1 255.0 316.1 254.5C316.1 253.9 315.7 253.6 315.2 253.6C314.9 253.6 314.4 253.9 314.4 254.5C314.4 255.8 315.8 256.8 317.4 256.8C319.1 256.8 320.4 255.4 320.4 254.0C320.4 252.8 319.5 251.6 318.0 251.3\"/><path fill=\"#0f172a\" d=\"M22.6 187.8C22.6 188.7 22.6 189.7 22.6 190.6C25.3 190.6 28.1 190.6 30.8 190.6C30.8 191.4 30.8 192.2 30.8 192.9C28.1 192.9 25.3 192.9 22.6 192.9C22.6 193.9 22.6 194.8 22.6 195.8C22.0 195.8 21.3 195.8 20.7 195.8C20.7 193.1 20.7 190.4 20.7 187.8C21.3 187.8 22.0 187.8 22.6 187.8C22.6 187.8 22.6 187.8 22.6 187.8\"/><path fill=\"#0f172a\" d=\"M30.8 184.4C30.8 185.1 30.8 185.9 30.8 186.6C28.4 186.6 26.0 186.6 23.6 186.6C23.6 185.9 23.6 185.1 23.6 184.4C26.0 184.4 28.4 184.4 30.8 184.4C30.8 184.4 30.8 184.4 30.8 184.4M21.9 185.2C22.0 185.2 22.1 185.2 22.2 185.2C22.2 185.5 22.2 185.9 22.2 186.2C22.0 186.2 21.7 186.2 21.4 186.2C21.3 185.6 21.2 185.4 20.9 185.4C20.7 185.4 20.5 185.6 20.5 185.9C20.5 186.1 20.5 186.3 20.6 186.5C20.3 186.5 20.1 186.5 19.8 186.5C19.7 186.1 19.7 185.8 19.7 185.7C19.7 184.7 20.1 184.2 20.8 184.2C21.4 184.2 21.8 184.5 21.9 185.2C21.9 185.2 21.9 185.2 21.9 185.2\"/><path fill=\"#0f172a\" d=\"M30.8 176.3C30.8 177.0 30.8 177.8 30.8 178.5C27.3 178.5 23.7 178.5 20.1 178.5C20.1 177.8 20.1 177.0 20.1 176.3C23.7 176.3 27.3 176.3 30.8 176.3C30.8 176.3 30.8 176.3 30.8 176.3\"/><path fill=\"#0f172a\" d=\"M27.9 167.9C27.9 169.5 27.9 171.1 27.9 172.6C28.9 172.6 29.4 171.9 29.4 170.7C29.4 169.9 29.2 169.2 28.9 168.6C29.4 168.6 29.9 168.6 30.5 168.6C30.8 169.2 31.0 170.1 31.0 171.2C31.0 172.3 30.7 173.2 30.0 173.9C29.4 174.5 28.5 174.9 27.3 174.9C26.1 174.9 25.2 174.5 24.5 173.8C23.8 173.1 23.4 172.3 23.4 171.2C23.4 170.2 23.8 169.4 24.4 168.8C25.0 168.2 25.9 167.9 26.9 167.9C27.2 167.9 27.5 167.9 27.9 167.9C27.9 167.9 27.9 167.9 27.9 167.9M26.5 170.0C25.5 170.0 24.9 170.4 24.9 171.3C24.9 171.6 25.1 171.9 25.4 172.2C25.7 172.4 26.1 172.6 26.5 172.7C26.5 171.8 26.5 170.9 26.5 170.0C26.5 170.0 26.5 170.0 26.5 170.0M22.5 168.7C22.5 169.2 22.5 169.7 22.5 170.1C22.0 170.5 21.6 170.9 21.1 171.3C21.6 171.6 22.0 172.0 22.5 172.3C22.5 172.8 22.5 173.3 22.5 173.8C21.7 173.2 20.9 172.7 20.2 172.1C20.2 171.5 20.2 170.9 20.2 170.3C20.9 169.8 21.7 169.2 22.5 168.7C22.5 168.7 22.5 168.7 22.5 168.7M33.6 171.1C33.6 171.4 33.5 171.7 33.3 171.9C33.1 172.1 32.9 172.2 32.6 172.2C32.3 172.2 32.1 172.1 31.9 171.9C31.8 171.7 31.7 171.4 31.7 171.1C31.7 170.8 31.8 170.5 31.9 170.3C32.1 170.1 32.4 170.0 32.6 170.0C32.9 170.0 33.1 170.1 33.3 170.3C33.5 170.5 33.6 170.8 33.6 171.1C33.6 171.1 33.6 171.1 33.6 171.1\"/><path fill=\"#0f172a\" d=\"M25.9 160.5C25.9 161.2 25.6 161.8 25.2 162.3C24.7 162.7 24.1 162.9 23.3 162.9C22.5 162.9 21.8 162.7 21.3 162.2C20.8 161.8 20.6 161.1 20.6 160.4C20.6 159.6 20.8 159.0 21.3 158.6C21.7 158.2 22.3 158.0 23.1 158.0C24.0 158.0 24.6 158.2 25.1 158.7C25.6 159.1 25.9 159.8 25.9 160.5C25.9 160.5 25.9 160.5 25.9 160.5M21.8 160.4C21.8 161.1 22.3 161.4 23.3 161.4C24.2 161.4 24.6 161.1 24.6 160.4C24.6 159.8 24.1 159.4 23.2 159.4C22.3 159.4 21.8 159.8 21.8 160.4C21.8 160.4 21.8 160.4 21.8 160.4M20.7 153.2C24.1 155.3 27.5 157.5 30.8 159.7C30.8 160.3 30.8 160.9 30.8 161.4C27.5 159.3 24.1 157.1 20.7 154.9C20.7 154.3 20.7 153.7 20.7 153.2C20.7 153.2 20.7 153.2 20.7 153.2M31.0 154.2C31.0 155.0 30.8 155.5 30.3 156.0C29.8 156.4 29.2 156.6 28.5 156.6C27.6 156.6 27.0 156.4 26.5 155.9C26.0 155.5 25.7 154.8 25.7 154.1C25.7 153.3 25.9 152.7 26.4 152.3C26.8 151.9 27.4 151.7 28.3 151.7C29.1 151.7 29.7 151.9 30.2 152.4C30.7 152.8 31.0 153.5 31.0 154.2C31.0 154.2 31.0 154.2 31.0 154.2M27.0 154.1C27.0 154.8 27.4 155.1 28.4 155.1C29.3 155.1 29.7 154.8 29.7 154.2C29.7 153.5 29.3 153.2 28.3 153.2C27.9 153.2 27.5 153.2 27.3 153.4C27.1 153.6 27.0 153.8 27.0 154.1C27.0 154.1 27.0 154.1 27.0 154.1\"/><path fill=\"#0f172a\" d=\"M30.6 146.6C30.0 146.6 29.4 146.6 28.8 146.6C29.1 146.2 29.2 145.9 29.3 145.5C29.4 145.1 29.5 144.8 29.5 144.5C29.5 144.1 29.4 143.8 29.3 143.5C29.2 143.3 29.1 143.2 28.8 143.2C28.7 143.2 28.6 143.2 28.5 143.3C28.4 143.4 28.3 143.6 28.2 143.7C28.2 143.9 28.1 144.1 28.0 144.3C28.0 144.5 27.9 144.6 27.9 144.8C27.8 145.1 27.6 145.4 27.5 145.6C27.4 145.8 27.3 146.0 27.1 146.1C26.9 146.3 26.7 146.4 26.5 146.5C26.3 146.6 26.0 146.6 25.7 146.6C25.3 146.6 25.0 146.5 24.7 146.3C24.4 146.2 24.2 145.9 24.0 145.6C23.8 145.3 23.7 145.0 23.6 144.6C23.5 144.2 23.4 143.8 23.4 143.4C23.4 143.1 23.5 142.8 23.5 142.5C23.6 142.1 23.6 141.8 23.7 141.5C24.3 141.5 24.9 141.5 25.4 141.5C25.3 141.8 25.2 142.1 25.1 142.4C25.0 142.7 25.0 143.0 25.0 143.3C25.0 143.5 25.0 143.6 25.0 143.8C25.0 143.9 25.1 144.0 25.1 144.1C25.2 144.2 25.2 144.3 25.3 144.3C25.4 144.4 25.5 144.4 25.6 144.4C25.7 144.4 25.8 144.4 25.9 144.3C26.0 144.2 26.1 144.1 26.1 144.0C26.2 143.8 26.3 143.7 26.3 143.5C26.4 143.3 26.4 143.2 26.5 143.0C26.6 142.7 26.7 142.4 26.8 142.2C27.0 142.0 27.1 141.7 27.3 141.6C27.4 141.4 27.6 141.3 27.8 141.2C28.1 141.1 28.3 141.0 28.6 141.0C29.1 141.0 29.4 141.1 29.7 141.3C30.0 141.5 30.3 141.8 30.5 142.1C30.7 142.4 30.8 142.7 30.9 143.1C31.0 143.5 31.0 144.0 31.0 144.4C31.0 145.2 30.9 145.9 30.6 146.6C30.6 146.6 30.6 146.6 30.6 146.6\"/><path fill=\"#0f172a\" d=\"M31.0 136.3C31.0 137.5 30.7 138.5 30.0 139.2C29.3 139.9 28.4 140.2 27.3 140.2C26.1 140.2 25.1 139.8 24.4 139.1C23.8 138.4 23.4 137.4 23.4 136.2C23.4 135.0 23.8 134.1 24.4 133.4C25.1 132.7 26.0 132.4 27.1 132.4C28.3 132.4 29.3 132.7 30.0 133.4C30.7 134.1 31.0 135.1 31.0 136.3C31.0 136.3 31.0 136.3 31.0 136.3M25.2 136.3C25.2 136.8 25.3 137.2 25.7 137.5C26.1 137.8 26.6 137.9 27.2 137.9C28.6 137.9 29.3 137.4 29.3 136.2C29.3 135.2 28.6 134.7 27.2 134.7C25.8 134.7 25.2 135.2 25.2 136.3C25.2 136.3 25.2 136.3 25.2 136.3M19.4 131.1C20.0 131.7 20.6 132.4 21.2 133.0C21.2 133.4 21.2 133.9 21.2 134.4C20.6 133.9 20.0 133.5 19.4 133.1C19.4 132.4 19.4 131.8 19.4 131.1C19.4 131.1 19.4 131.1 19.4 131.1M22.2 133.7C22.2 134.2 22.2 134.7 22.2 135.1C21.9 135.5 21.6 135.8 21.3 136.2C21.6 136.5 21.9 136.8 22.2 137.2C22.2 137.7 22.2 138.1 22.2 138.6C21.7 138.1 21.1 137.5 20.5 137.0C20.5 136.4 20.5 135.9 20.5 135.3C21.1 134.8 21.7 134.2 22.2 133.7C22.2 133.7 22.2 133.7 22.2 133.7\"/><path fill=\"#0f172a\" d=\"M30.8 120.0C30.8 120.7 30.8 121.5 30.8 122.2C29.5 122.2 28.2 122.2 26.8 122.2C25.7 122.2 25.2 122.6 25.2 123.4C25.2 123.8 25.3 124.1 25.6 124.4C25.9 124.6 26.3 124.7 26.7 124.7C28.1 124.7 29.5 124.7 30.8 124.7C30.8 125.5 30.8 126.2 30.8 127.0C28.4 127.0 26.0 127.0 23.6 127.0C23.6 126.2 23.6 125.5 23.6 124.7C24.0 124.7 24.4 124.7 24.8 124.7C24.8 124.7 24.8 124.7 24.8 124.7C23.9 124.2 23.4 123.4 23.4 122.4C23.4 120.8 24.4 120.0 26.4 120.0C27.9 120.0 29.4 120.0 30.8 120.0C30.8 120.0 30.8 120.0 30.8 120.0\"/><path fill=\"#0f172a\" d=\"M30.0 111.1C31.4 111.1 32.4 111.5 33.1 112.3C33.9 113.1 34.2 114.2 34.2 115.7C34.2 116.7 34.1 117.4 33.8 118.0C33.2 118.0 32.6 118.0 31.9 118.0C32.4 117.2 32.6 116.5 32.6 115.7C32.6 115.0 32.4 114.4 32.0 114.0C31.6 113.6 31.1 113.4 30.4 113.4C30.2 113.4 30.0 113.4 29.8 113.4C29.8 113.4 29.8 113.4 29.8 113.4C30.6 113.9 31.0 114.6 31.0 115.6C31.0 116.6 30.7 117.3 30.0 117.8C29.4 118.4 28.5 118.7 27.4 118.7C26.2 118.7 25.2 118.3 24.5 117.7C23.8 117.1 23.4 116.4 23.4 115.4C23.4 114.5 23.8 113.8 24.5 113.4C24.5 113.4 24.5 113.4 24.5 113.4C24.2 113.4 23.9 113.4 23.6 113.4C23.6 112.6 23.6 111.9 23.6 111.1C25.8 111.1 27.9 111.1 30.0 111.1C30.0 111.1 30.0 111.1 30.0 111.1M27.4 113.3C27.2 113.3 27.0 113.3 26.8 113.3C26.3 113.3 26.0 113.5 25.6 113.7C25.3 114.0 25.2 114.4 25.2 114.8C25.2 115.3 25.3 115.7 25.7 116.0C26.1 116.2 26.7 116.4 27.4 116.4C28.0 116.4 28.4 116.2 28.8 116.0C29.1 115.7 29.3 115.4 29.3 114.9C29.3 114.4 29.1 114.1 28.8 113.8C28.4 113.5 28.0 113.3 27.4 113.3C27.4 113.3 27.4 113.3 27.4 113.3\"/><path fill=\"#0f172a\" d=\"M30.8 102.4C30.8 103.2 30.8 103.9 30.8 104.6C30.5 104.6 30.1 104.6 29.7 104.6C29.7 104.7 29.7 104.7 29.7 104.7C30.6 105.2 31.0 106.0 31.0 106.9C31.0 108.6 30.0 109.4 28.0 109.4C26.5 109.4 25.1 109.4 23.6 109.4C23.6 108.7 23.6 107.9 23.6 107.2C25.0 107.2 26.4 107.2 27.8 107.2C28.8 107.2 29.3 106.8 29.3 106.0C29.3 105.6 29.2 105.2 28.9 105.0C28.6 104.8 28.2 104.6 27.8 104.6C26.4 104.6 25.0 104.6 23.6 104.6C23.6 103.9 23.6 103.2 23.6 102.4C26.0 102.4 28.4 102.4 30.8 102.4C30.8 102.4 30.8 102.4 30.8 102.4\"/><path fill=\"#0f172a\" d=\"M23.6 93.7C26.2 94.6 28.8 95.6 31.4 96.6C33.3 97.3 34.2 98.4 34.2 99.8C34.2 100.3 34.2 100.8 34.0 101.1C33.5 101.1 32.9 101.1 32.3 101.1C32.4 100.8 32.5 100.5 32.5 100.2C32.5 99.6 32.3 99.2 31.7 99.0C31.4 98.8 31.1 98.7 30.8 98.6C28.4 99.5 26.0 100.5 23.6 101.5C23.6 100.7 23.6 99.9 23.6 99.0C25.1 98.6 26.5 98.1 28.0 97.7C28.3 97.6 28.6 97.5 29.0 97.5C29.0 97.5 29.0 97.5 29.0 97.5C28.7 97.4 28.4 97.4 28.0 97.2C26.6 96.8 25.1 96.3 23.6 95.9C23.6 95.1 23.6 94.4 23.6 93.7C23.6 93.7 23.6 93.7 23.6 93.7\"/><path fill=\"#0f172a\" d=\"M27.9 86.4C27.9 88.0 27.9 89.6 27.9 91.1C28.9 91.1 29.4 90.4 29.4 89.2C29.4 88.4 29.2 87.7 28.9 87.1C29.4 87.1 29.9 87.1 30.5 87.1C30.8 87.7 31.0 88.6 31.0 89.7C31.0 90.8 30.7 91.7 30.0 92.4C29.4 93.0 28.5 93.4 27.3 93.4C26.1 93.4 25.2 93.0 24.5 92.3C23.8 91.6 23.4 90.8 23.4 89.7C23.4 88.7 23.8 87.9 24.4 87.3C25.0 86.7 25.9 86.4 26.9 86.4C27.2 86.4 27.5 86.4 27.9 86.4C27.9 86.4 27.9 86.4 27.9 86.4M26.5 88.5C25.5 88.5 24.9 88.9 24.9 89.8C24.9 90.1 25.1 90.4 25.4 90.7C25.7 90.9 26.1 91.1 26.5 91.2C26.5 90.3 26.5 89.4 26.5 88.5C26.5 88.5 26.5 88.5 26.5 88.5M22.5 87.2C22.5 87.7 22.5 88.1 22.5 88.6C22.0 89.0 21.6 89.4 21.1 89.7C21.6 90.1 22.0 90.4 22.5 90.8C22.5 91.3 22.5 91.7 22.5 92.2C21.7 91.7 20.9 91.1 20.2 90.6C20.2 90.0 20.2 89.4 20.2 88.8C20.9 88.3 21.7 87.7 22.5 87.2C22.5 87.2 22.5 87.2 22.5 87.2\"/><path fill=\"#0f172a\" d=\"M30.8 78.1C30.8 78.9 30.8 79.6 30.8 80.4C29.5 80.4 28.2 80.4 26.8 80.4C25.7 80.4 25.2 80.7 25.2 81.5C25.2 81.9 25.3 82.3 25.6 82.5C25.9 82.8 26.3 82.9 26.7 82.9C28.1 82.9 29.5 82.9 30.8 82.9C30.8 83.6 30.8 84.4 30.8 85.1C28.4 85.1 26.0 85.1 23.6 85.1C23.6 84.4 23.6 83.6 23.6 82.9C24.0 82.9 24.4 82.9 24.8 82.9C24.8 82.9 24.8 82.9 24.8 82.8C23.9 82.3 23.4 81.5 23.4 80.5C23.4 78.9 24.4 78.1 26.4 78.1C27.9 78.1 29.4 78.1 30.8 78.1C30.8 78.1 30.8 78.1 30.8 78.1\"/><path fill=\"#0f172a\" d=\"M30.8 68.0C30.9 68.4 31.0 68.8 31.0 69.5C31.0 71.1 30.2 71.9 28.6 71.9C27.5 71.9 26.4 71.9 25.3 71.9C25.3 72.3 25.3 72.6 25.3 73.0C24.7 73.0 24.2 73.0 23.6 73.0C23.6 72.6 23.6 72.3 23.6 71.9C23.1 71.9 22.6 71.9 22.1 71.9C21.9 71.1 21.6 70.4 21.4 69.6C22.2 69.6 22.9 69.6 23.6 69.6C23.6 69.1 23.6 68.6 23.6 68.0C24.2 68.0 24.7 68.0 25.3 68.0C25.3 68.6 25.3 69.1 25.3 69.6C26.2 69.6 27.2 69.6 28.2 69.6C28.9 69.6 29.3 69.3 29.3 68.7C29.3 68.5 29.2 68.3 29.1 68.0C29.7 68.0 30.2 68.0 30.8 68.0C30.8 68.0 30.8 68.0 30.8 68.0\"/><path fill=\"#0f172a\" d=\"M24.6 59.9C26.7 59.9 28.7 59.9 30.8 59.9C30.8 60.6 30.8 61.4 30.8 62.1C30.5 62.1 30.1 62.1 29.7 62.1C29.7 62.1 29.7 62.2 29.7 62.2C30.6 62.7 31.0 63.5 31.0 64.4C31.0 66.0 30.0 66.9 28.0 66.9C26.5 66.9 25.1 66.9 23.6 66.9C23.6 66.1 23.6 65.4 23.6 64.7C25.0 64.7 26.4 64.7 27.8 64.7C28.8 64.7 29.3 64.2 29.3 63.4C29.3 63.0 29.2 62.7 28.9 62.5C28.6 62.2 28.2 62.1 27.8 62.1C26.4 62.1 25.0 62.1 23.6 62.1C23.6 61.4 23.6 60.8 23.6 60.1C23.6 59.5 23.3 59.2 22.6 59.2C22.4 59.2 22.1 59.3 21.8 59.3C21.8 58.9 21.8 58.5 21.8 58.0C22.1 58.0 22.3 57.9 22.7 57.9C23.2 57.9 23.7 58.1 24.0 58.4C24.3 58.8 24.5 59.3 24.6 59.9C24.6 59.9 24.6 59.9 24.6 59.9M21.9 63.2C22.0 63.2 22.1 63.2 22.2 63.2C22.2 63.5 22.2 63.8 22.2 64.2C22.0 64.2 21.7 64.2 21.4 64.2C21.3 63.6 21.2 63.3 20.9 63.3C20.7 63.3 20.5 63.5 20.5 63.9C20.5 64.1 20.5 64.2 20.6 64.4C20.3 64.4 20.1 64.4 19.8 64.4C19.7 64.0 19.7 63.7 19.7 63.6C19.7 62.7 20.1 62.2 20.8 62.2C21.4 62.2 21.8 62.5 21.9 63.2C21.9 63.2 21.9 63.2 21.9 63.2\"/><path fill=\"#0f172a\" d=\"M394.5 255.5C394.4 255.7 394.3 256.1 394.3 256.2C394.3 256.5 394.6 256.6 394.8 256.6C395.0 256.6 395.3 256.5 395.4 256.2C395.5 256.1 395.7 255.4 395.8 254.9C395.9 254.4 396.0 253.9 396.1 253.4C396.2 253.1 396.3 252.7 396.4 252.3C396.5 252.1 396.6 251.6 396.6 251.5C396.9 251.0 397.7 249.5 399.3 249.5C400.1 249.5 400.2 250.1 400.2 250.6C400.2 251.1 400.1 251.5 400.0 252.0C399.8 252.7 399.7 253.3 399.5 253.9C399.4 254.4 399.3 254.8 399.2 255.2C399.1 255.5 399.0 256.1 399.0 256.2C399.0 256.5 399.2 256.6 399.4 256.6C400.0 256.6 400.1 256.2 400.2 255.7C400.4 254.8 401.0 252.3 401.2 251.7C401.2 251.5 402.1 249.5 403.9 249.5C404.6 249.5 404.8 250.0 404.8 250.6C404.8 251.6 404.1 253.5 403.8 254.4C403.6 254.8 403.6 254.9 403.6 255.3C403.6 256.0 404.1 256.6 404.9 256.6C406.5 256.6 407.1 254.2 407.1 254.1C407.1 253.9 406.9 253.9 406.9 253.9C406.7 253.9 406.7 254.0 406.6 254.2C406.4 255.1 405.9 256.3 405.0 256.3C404.7 256.3 404.6 256.1 404.6 255.7C404.6 255.3 404.7 254.9 404.9 254.5C405.2 253.7 405.9 251.8 405.9 250.9C405.9 249.8 405.2 249.1 404.0 249.1C402.7 249.1 401.9 249.8 401.3 250.7C401.2 250.5 401.2 249.9 400.7 249.6C400.3 249.2 399.8 249.1 399.4 249.1C397.9 249.1 397.1 250.2 396.8 250.6C396.7 249.6 396.0 249.1 395.3 249.1C394.5 249.1 394.2 249.8 394.0 250.1C393.7 250.6 393.5 251.6 393.5 251.7C393.5 251.8 393.7 251.8 393.7 251.8C393.9 251.8 393.9 251.8 394.0 251.5C394.3 250.3 394.6 249.5 395.2 249.5C395.5 249.5 395.7 249.6 395.7 250.2C395.7 250.6 395.7 250.8 395.5 251.6C395.1 252.9 394.8 254.2 394.5 255.5\"/><path fill=\"#0f172a\" d=\"M414.9 244.6C415.0 244.4 415.0 244.4 415.0 244.3C415.0 244.2 414.8 244.0 414.6 244.0C414.5 244.0 414.4 244.1 414.3 244.2C412.4 249.4 410.5 254.7 408.6 260.0C408.5 260.2 408.5 260.2 408.5 260.3C408.5 260.4 408.7 260.6 408.8 260.6C409.1 260.6 409.1 260.5 409.2 260.2C411.1 255.0 413.0 249.8 414.9 244.6\"/><path fill=\"#0f172a\" d=\"M418.1 255.1C419.0 254.1 419.5 253.7 420.1 253.2C420.1 253.2 421.1 252.3 421.7 251.7C423.3 250.1 423.6 249.4 423.6 249.3C423.6 249.1 423.5 249.1 423.4 249.1C423.3 249.1 423.3 249.2 423.2 249.3C422.7 250.1 422.3 250.4 421.9 250.4C421.5 250.4 421.3 250.1 421.1 249.8C420.8 249.5 420.5 249.1 420.0 249.1C418.7 249.1 418.0 250.7 418.0 251.0C418.0 251.1 418.0 251.2 418.2 251.2C418.3 251.2 418.3 251.1 418.4 251.0C418.7 250.2 419.6 250.2 419.8 250.2C420.1 250.2 420.4 250.3 420.8 250.5C421.5 250.7 421.7 250.7 422.1 250.7C421.5 251.4 420.1 252.6 419.8 252.9C419.3 253.4 418.8 253.8 418.3 254.3C417.2 255.4 416.6 256.3 416.6 256.5C416.6 256.6 416.8 256.6 416.8 256.6C416.9 256.6 417.0 256.6 417.1 256.4C417.4 255.8 417.9 255.4 418.5 255.4C418.8 255.4 419.0 255.5 419.4 256.0C419.7 256.4 420.0 256.6 420.5 256.6C422.1 256.6 423.1 254.5 423.1 254.1C423.1 254.0 423.0 253.9 422.9 253.9C422.7 253.9 422.7 254.0 422.7 254.1C422.3 255.2 421.2 255.5 420.7 255.5C420.3 255.5 420.0 255.4 419.7 255.3C419.1 255.1 418.9 255.0 418.5 255.0C418.5 255.0 418.2 255.0 418.1 255.1\"/><path fill=\"#dc2626\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M195.2 49.8C192.0 49.8 188.7 49.8 185.5 49.8C185.5 111.3 185.5 172.8 185.5 234.3C188.7 234.3 192.0 234.3 195.2 234.3C195.2 172.8 195.2 111.3 195.2 49.8\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"0.92\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M190.4 47.7C196.1 47.0 201.9 46.3 207.7 45.6\"/><path fill=\"#dc2626\" d=\"M166.6 31.3C166.5 31.3 166.4 31.3 166.2 31.3C166.2 31.5 166.1 32.1 166.0 32.2C165.9 32.3 165.1 32.3 165.0 32.3C164.4 32.3 163.7 32.3 163.1 32.3C164.2 31.4 164.5 31.1 165.1 30.6C165.9 30.0 166.6 29.4 166.6 28.4C166.6 27.2 165.5 26.4 164.2 26.4C163.0 26.4 162.1 27.3 162.1 28.2C162.1 28.8 162.5 28.8 162.6 28.8C162.9 28.8 163.2 28.6 163.2 28.3C163.2 28.1 163.1 27.7 162.6 27.7C162.9 27.0 163.6 26.8 164.1 26.8C165.1 26.8 165.6 27.6 165.6 28.4C165.6 29.3 165.0 30.0 164.7 30.4C163.8 31.2 163.0 32.0 162.2 32.8C162.1 32.9 162.1 32.9 162.1 33.2C163.5 33.2 164.9 33.2 166.3 33.2C166.4 32.5 166.5 31.9 166.6 31.3\"/><path fill=\"#dc2626\" d=\"M172.6 31.5C172.6 31.4 172.6 31.3 172.6 31.1C172.2 31.1 171.9 31.1 171.5 31.1C171.5 29.6 171.5 28.1 171.5 26.6C171.5 26.4 171.5 26.3 171.3 26.3C171.1 26.3 171.1 26.3 171.0 26.5C169.9 28.0 168.8 29.6 167.6 31.1C167.6 31.3 167.6 31.4 167.6 31.5C168.6 31.5 169.6 31.5 170.6 31.5C170.6 31.8 170.6 32.1 170.6 32.3C170.6 32.7 170.6 32.8 169.8 32.8C169.7 32.8 169.6 32.8 169.5 32.8C169.5 32.9 169.5 33.0 169.5 33.2C170.0 33.1 170.7 33.1 171.1 33.1C171.4 33.1 172.1 33.1 172.6 33.2C172.6 33.0 172.6 32.9 172.6 32.8C172.5 32.8 172.4 32.8 172.3 32.8C171.5 32.8 171.5 32.7 171.5 32.3C171.5 32.1 171.5 31.8 171.5 31.5C171.9 31.5 172.2 31.5 172.6 31.5M170.7 27.4C170.7 28.7 170.7 29.9 170.7 31.1C169.8 31.1 168.9 31.1 168.0 31.1C168.9 29.9 169.8 28.7 170.7 27.4\"/><path fill=\"#dc2626\" d=\"M177.2 29.6C177.1 29.2 177.1 29.2 176.7 29.2C175.9 29.2 175.1 29.2 174.3 29.2C174.3 29.4 174.3 29.5 174.3 29.7C174.4 29.7 174.5 29.7 174.6 29.7C175.8 29.7 175.8 29.9 175.8 30.4C175.8 32.8 175.8 35.2 175.8 37.6C175.8 38.0 175.8 38.7 174.3 38.7C174.3 38.9 174.3 39.0 174.3 39.2C174.8 39.1 175.5 39.1 176.0 39.1C176.5 39.1 177.2 39.1 177.7 39.2C177.7 39.0 177.7 38.9 177.7 38.7C176.2 38.7 176.2 38.0 176.2 37.6C176.2 35.0 176.2 32.4 176.2 29.8C176.2 29.8 176.2 29.8 176.2 29.8C177.4 32.8 178.5 35.8 179.7 38.8C179.8 39.0 179.8 39.2 180.0 39.2C180.1 39.2 180.2 39.0 180.2 38.9C181.4 35.8 182.6 32.8 183.8 29.7C183.8 29.7 183.8 29.7 183.8 29.7C183.8 32.5 183.8 35.2 183.8 38.0C183.8 38.5 183.8 38.7 182.7 38.7C182.6 38.7 182.5 38.7 182.3 38.7C182.3 38.9 182.3 39.0 182.3 39.2C182.9 39.1 183.9 39.1 184.4 39.1C185.0 39.1 186.0 39.1 186.5 39.2C186.5 39.0 186.5 38.9 186.5 38.7C186.4 38.7 186.3 38.7 186.2 38.7C185.0 38.7 185.0 38.5 185.0 38.0C185.0 35.5 185.0 32.9 185.0 30.4C185.0 29.9 185.0 29.7 186.2 29.7C186.3 29.7 186.4 29.7 186.5 29.7C186.5 29.5 186.5 29.4 186.5 29.2C185.7 29.2 184.9 29.2 184.0 29.2C183.7 29.2 183.7 29.3 183.6 29.5C182.5 32.2 181.5 35.0 180.4 37.7C179.3 35.0 178.3 32.3 177.2 29.6\"/><path fill=\"#dc2626\" d=\"M190.3 36.7C189.0 36.7 189.0 35.2 189.0 34.9C189.0 34.5 189.0 34.0 189.2 33.7C189.4 33.5 189.7 33.1 190.3 33.1C191.5 33.1 191.5 34.5 191.5 34.9C191.5 35.3 191.5 35.7 191.3 36.1C191.2 36.3 190.8 36.7 190.3 36.7M188.6 37.2C188.6 37.2 188.6 36.8 188.8 36.5C189.4 36.9 190.0 37.0 190.3 37.0C191.6 37.0 192.6 36.0 192.6 34.9C192.6 34.3 192.4 33.8 192.0 33.5C192.5 33.0 193.1 32.9 193.3 32.9C193.4 32.9 193.4 32.9 193.5 32.9C193.3 33.0 193.2 33.1 193.2 33.3C193.2 33.6 193.4 33.7 193.7 33.7C193.8 33.7 194.1 33.6 194.1 33.3C194.1 33.0 193.9 32.6 193.3 32.6C193.1 32.6 192.4 32.7 191.8 33.3C191.2 32.8 190.6 32.7 190.3 32.7C188.9 32.7 187.9 33.7 187.9 34.9C187.9 35.5 188.2 36.0 188.6 36.4C188.4 36.6 188.1 37.0 188.1 37.6C188.1 38.0 188.3 38.6 188.8 38.8C187.9 39.1 187.5 39.7 187.5 40.3C187.5 41.3 188.9 42.1 190.7 42.1C192.4 42.1 193.9 41.4 193.9 40.3C193.9 39.8 193.7 39.0 192.9 38.6C192.2 38.2 191.3 38.2 190.4 38.2C190.1 38.2 189.5 38.2 189.4 38.2C188.9 38.1 188.6 37.7 188.6 37.2M190.7 41.8C189.2 41.8 188.2 41.1 188.2 40.3C188.2 39.6 188.8 39.1 189.4 39.0C189.7 39.0 190.0 39.0 190.3 39.0C191.5 39.0 193.1 39.0 193.1 40.3C193.1 41.1 192.1 41.8 190.7 41.8\"/><path fill=\"#dc2626\" d=\"M203.1 42.6C203.1 42.6 203.1 42.6 202.9 42.3C201.1 40.5 200.6 37.7 200.6 35.5C200.6 33.0 201.2 30.5 202.9 28.7C203.1 28.5 203.1 28.5 203.1 28.4C203.1 28.3 203.1 28.3 203.0 28.3C202.8 28.3 201.5 29.3 200.7 31.1C199.9 32.7 199.8 34.3 199.8 35.5C199.8 36.7 199.9 38.4 200.7 40.1C201.6 41.8 202.8 42.8 203.0 42.8C203.1 42.8 203.1 42.7 203.1 42.6\"/><path fill=\"#dc2626\" d=\"M210.9 30.3C211.0 30.1 211.0 30.1 211.0 29.8C209.8 29.8 208.7 29.8 207.5 29.8C205.7 29.8 205.7 29.6 205.6 29.3C205.5 29.3 205.4 29.3 205.3 29.3C205.1 30.3 204.9 31.3 204.8 32.3C204.9 32.3 205.0 32.3 205.1 32.3C205.2 32.1 205.3 31.2 205.5 31.0C205.6 30.9 206.7 30.9 206.9 30.9C207.9 30.9 208.9 30.9 209.9 30.9C209.8 31.2 208.6 32.7 208.3 33.2C207.0 35.2 206.5 37.2 206.5 38.7C206.5 38.8 206.5 39.5 207.2 39.5C207.9 39.5 207.9 38.8 207.9 38.7C207.9 38.4 207.9 38.2 207.9 37.9C207.9 37.1 207.9 36.3 208.0 35.6C208.1 35.2 208.3 34.0 208.9 33.1C209.6 32.2 210.2 31.2 210.9 30.3\"/><path fill=\"#dc2626\" d=\"M213.6 32.5C212.9 32.1 212.9 31.6 212.9 31.3C212.9 30.5 213.8 29.9 214.8 29.9C215.9 29.9 216.8 30.6 216.8 31.7C216.8 32.5 216.3 33.2 215.4 33.7C214.8 33.3 214.2 32.9 213.6 32.5M215.7 33.9C216.7 33.4 217.5 32.6 217.5 31.7C217.5 30.3 216.2 29.5 214.8 29.5C213.4 29.5 212.2 30.6 212.2 31.9C212.2 32.2 212.2 32.8 212.9 33.5C213.0 33.7 213.6 34.0 213.9 34.3C213.1 34.7 211.8 35.5 211.8 37.0C211.8 38.5 213.3 39.5 214.8 39.5C216.5 39.5 217.8 38.3 217.8 36.7C217.8 36.2 217.7 35.5 217.1 34.9C216.9 34.6 216.6 34.5 215.7 33.9M214.2 34.5C214.8 34.9 215.4 35.3 216.0 35.6C216.4 35.9 217.1 36.4 217.1 37.2C217.1 38.3 216.0 39.1 214.8 39.1C213.6 39.1 212.6 38.2 212.6 37.0C212.6 36.1 213.0 35.2 214.2 34.5\"/><path fill=\"#dc2626\" d=\"M221.4 39.1C221.4 38.2 221.1 37.6 220.5 37.6C220.0 37.6 219.7 38.0 219.7 38.4C219.7 38.8 220.0 39.2 220.5 39.2C220.7 39.2 220.8 39.1 221.0 39.0C221.0 38.9 221.1 38.9 221.1 38.9C221.1 38.9 221.1 38.9 221.1 39.1C221.1 40.2 220.6 41.1 220.1 41.6C219.9 41.7 219.9 41.7 219.9 41.8C219.9 41.9 220.0 42.0 220.1 42.0C220.3 42.0 221.4 40.8 221.4 39.1\"/><path fill=\"#dc2626\" d=\"M227.8 34.5C227.8 34.7 227.8 34.8 227.8 35.0C227.8 38.4 226.3 39.1 225.5 39.1C225.2 39.1 224.4 39.0 224.1 38.5C224.7 38.5 224.8 38.1 224.8 37.9C224.8 37.4 224.5 37.2 224.1 37.2C223.9 37.2 223.5 37.3 223.5 37.9C223.5 38.9 224.3 39.5 225.5 39.5C227.4 39.5 229.1 37.5 229.1 34.4C229.1 30.5 227.5 29.5 226.2 29.5C225.4 29.5 224.7 29.8 224.0 30.4C223.4 31.1 223.1 31.7 223.1 32.8C223.1 34.6 224.4 36.0 226.0 36.0C226.9 36.0 227.5 35.4 227.8 34.5M226.0 35.7C225.8 35.7 225.1 35.7 224.7 34.7C224.4 34.2 224.4 33.5 224.4 32.8C224.4 32.0 224.4 31.3 224.7 30.8C225.1 30.0 225.7 29.9 226.2 29.9C226.8 29.9 227.3 30.3 227.6 31.0C227.7 31.5 227.8 32.4 227.8 33.0C227.8 34.2 227.3 35.7 226.0 35.7\"/><path fill=\"#dc2626\" d=\"M235.1 34.5C235.1 34.7 235.1 34.8 235.1 35.0C235.1 38.4 233.6 39.1 232.7 39.1C232.5 39.1 231.7 39.0 231.3 38.5C231.9 38.5 232.1 38.1 232.1 37.9C232.1 37.4 231.7 37.2 231.4 37.2C231.2 37.2 230.7 37.3 230.7 37.9C230.7 38.9 231.5 39.5 232.7 39.5C234.6 39.5 236.4 37.5 236.4 34.4C236.4 30.5 234.7 29.5 233.4 29.5C232.6 29.5 231.9 29.8 231.3 30.4C230.7 31.1 230.4 31.7 230.4 32.8C230.4 34.6 231.6 36.0 233.3 36.0C234.1 36.0 234.7 35.4 235.1 34.5M233.3 35.7C233.0 35.7 232.4 35.7 231.9 34.7C231.7 34.2 231.7 33.5 231.7 32.8C231.7 32.0 231.7 31.3 232.0 30.8C232.4 30.0 232.9 29.9 233.4 29.9C234.1 29.9 234.6 30.3 234.8 31.0C235.0 31.5 235.0 32.4 235.0 33.0C235.0 34.2 234.6 35.7 233.3 35.7\"/><path fill=\"#dc2626\" d=\"M246.9 28.8C247.0 28.7 247.1 28.7 247.1 28.6C247.1 28.4 246.9 28.3 246.8 28.3C246.6 28.3 246.5 28.4 246.5 28.5C245.7 29.5 244.8 29.9 243.7 29.9C242.7 29.9 241.8 29.5 241.0 28.7C240.7 28.5 240.4 28.3 239.9 28.3C238.8 28.3 237.8 29.5 237.8 31.2C237.8 32.9 238.9 34.1 239.9 34.1C241.0 34.1 241.8 32.8 241.8 31.2C241.8 31.0 241.8 30.3 241.5 29.6C242.5 30.1 243.2 30.2 243.7 30.2C244.8 30.2 245.6 29.7 245.6 29.7C245.7 29.7 245.7 29.7 245.7 29.7C243.5 32.9 241.3 36.1 239.1 39.4C239.0 39.6 239.0 39.6 239.0 39.7C239.0 39.8 239.2 40.0 239.3 40.0C239.5 40.0 239.5 39.9 239.6 39.7C242.0 36.1 244.5 32.5 246.9 28.8M240.0 33.8C239.7 33.8 238.7 33.6 238.7 31.2C238.7 28.8 239.7 28.6 240.0 28.6C240.7 28.6 241.5 29.7 241.5 31.2C241.5 32.8 240.7 33.8 240.0 33.8M246.4 39.6C246.1 39.6 245.1 39.5 245.1 37.0C245.1 34.6 246.1 34.4 246.4 34.4C247.2 34.4 247.9 35.5 247.9 37.0C247.9 38.6 247.1 39.6 246.4 39.6M248.3 37.0C248.3 35.4 247.4 34.1 246.4 34.1C245.3 34.1 244.2 35.3 244.2 37.0C244.2 38.8 245.3 40.0 246.4 40.0C247.4 40.0 248.3 38.7 248.3 37.0\"/><path fill=\"#dc2626\" d=\"M253.3 35.5C253.3 34.4 253.1 32.6 252.3 31.0C251.5 29.2 250.2 28.3 250.1 28.3C250.0 28.3 249.9 28.3 249.9 28.4C249.9 28.5 249.9 28.5 250.2 28.8C251.6 30.2 252.4 32.5 252.4 35.5C252.4 38.0 251.9 40.6 250.1 42.4C249.9 42.6 249.9 42.6 249.9 42.6C249.9 42.7 250.0 42.8 250.1 42.8C250.2 42.8 251.5 41.8 252.4 39.9C253.1 38.4 253.3 36.7 253.3 35.5\"/><path fill=\"#dc2626\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M257.1 211.0C253.9 211.0 250.6 211.0 247.4 211.0C247.4 218.7 247.4 226.5 247.4 234.3C250.6 234.3 253.9 234.3 257.1 234.3C257.1 226.5 257.1 218.7 257.1 211.0\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"0.92\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M252.3 208.9C251.1 198.4 249.9 188.0 248.8 177.5\"/><path fill=\"#dc2626\" d=\"M217.0 163.3C216.8 163.3 216.7 163.3 216.6 163.3C216.6 163.5 216.5 164.1 216.3 164.2C216.3 164.3 215.5 164.3 215.3 164.3C214.7 164.3 214.1 164.3 213.5 164.3C214.5 163.3 214.9 163.1 215.5 162.6C216.3 162.0 217.0 161.4 217.0 160.4C217.0 159.2 215.9 158.4 214.6 158.4C213.3 158.4 212.5 159.3 212.5 160.2C212.5 160.7 212.9 160.8 213.0 160.8C213.2 160.8 213.5 160.6 213.5 160.3C213.5 160.1 213.5 159.7 212.9 159.7C213.3 159.0 213.9 158.8 214.4 158.8C215.4 158.8 216.0 159.6 216.0 160.4C216.0 161.3 215.3 162.0 215.0 162.3C214.2 163.1 213.4 163.9 212.6 164.8C212.5 164.8 212.5 164.9 212.5 165.1C213.9 165.1 215.3 165.1 216.7 165.1C216.8 164.5 216.9 163.9 217.0 163.3\"/><path fill=\"#dc2626\" d=\"M219.2 159.5C219.7 159.6 220.0 159.6 220.2 159.6C221.5 159.6 222.3 158.7 222.3 158.5C222.3 158.4 222.2 158.4 222.2 158.4C222.2 158.4 222.1 158.4 222.1 158.4C221.9 158.5 221.3 158.7 220.6 158.7C220.3 158.7 219.7 158.7 219.1 158.5C219.0 158.4 219.0 158.4 218.9 158.4C218.8 158.4 218.8 158.5 218.8 158.7C218.8 159.7 218.8 160.7 218.8 161.7C218.8 161.8 218.8 162.0 219.0 162.0C219.1 162.0 219.1 162.0 219.2 161.8C219.6 161.3 220.2 161.2 220.6 161.2C221.2 161.2 221.5 161.7 221.5 161.8C221.7 162.1 221.8 162.5 221.8 163.1C221.8 163.4 221.8 164.0 221.5 164.4C221.2 164.8 220.8 165.0 220.3 165.0C219.6 165.0 218.9 164.7 218.7 164.0C219.1 164.0 219.3 163.8 219.3 163.5C219.3 163.1 218.9 163.0 218.8 163.0C218.7 163.0 218.2 163.0 218.2 163.5C218.2 164.4 219.1 165.4 220.3 165.4C221.6 165.4 222.7 164.4 222.7 163.1C222.7 162.0 221.9 160.9 220.6 160.9C220.2 160.9 219.6 161.0 219.2 161.4C219.2 160.8 219.2 160.1 219.2 159.5\"/><path fill=\"#dc2626\" d=\"M227.6 161.5C227.5 161.2 227.4 161.2 227.1 161.2C226.3 161.2 225.5 161.2 224.7 161.2C224.7 161.4 224.7 161.5 224.7 161.7C224.8 161.7 224.9 161.7 225.0 161.7C226.1 161.7 226.1 161.8 226.1 162.4C226.1 164.8 226.1 167.2 226.1 169.6C226.1 170.0 226.1 170.7 224.7 170.7C224.7 170.8 224.7 171.0 224.7 171.1C225.2 171.1 225.9 171.1 226.3 171.1C226.8 171.1 227.5 171.1 228.0 171.1C228.0 171.0 228.0 170.8 228.0 170.7C226.6 170.7 226.6 170.0 226.6 169.6C226.6 167.0 226.6 164.4 226.6 161.8C226.6 161.8 226.6 161.8 226.6 161.8C227.7 164.8 228.9 167.8 230.1 170.8C230.1 171.0 230.2 171.1 230.4 171.1C230.5 171.1 230.6 171.0 230.6 170.9C231.8 167.8 233.0 164.7 234.2 161.7C234.2 161.7 234.2 161.7 234.2 161.7C234.2 164.5 234.2 167.2 234.2 170.0C234.2 170.5 234.2 170.7 233.0 170.7C232.9 170.7 232.8 170.7 232.7 170.7C232.7 170.8 232.7 171.0 232.7 171.1C233.2 171.1 234.2 171.1 234.8 171.1C235.4 171.1 236.3 171.1 236.9 171.1C236.9 171.0 236.9 170.8 236.9 170.7C236.7 170.7 236.6 170.7 236.5 170.7C235.4 170.7 235.4 170.5 235.4 170.0C235.4 167.5 235.4 164.9 235.4 162.4C235.4 161.8 235.4 161.7 236.5 161.7C236.6 161.7 236.7 161.7 236.9 161.7C236.9 161.5 236.9 161.4 236.9 161.2C236.0 161.2 235.2 161.2 234.4 161.2C234.0 161.2 234.0 161.2 233.9 161.5C232.9 164.2 231.8 166.9 230.8 169.7C229.7 167.0 228.7 164.3 227.6 161.5\"/><path fill=\"#dc2626\" d=\"M240.6 168.6C239.4 168.6 239.4 167.2 239.4 166.9C239.4 166.5 239.4 166.0 239.6 165.6C239.7 165.5 240.0 165.1 240.6 165.1C241.9 165.1 241.9 166.5 241.9 166.8C241.9 167.2 241.9 167.7 241.7 168.1C241.5 168.2 241.2 168.6 240.6 168.6M238.9 169.2C238.9 169.1 238.9 168.8 239.2 168.5C239.8 168.9 240.4 169.0 240.6 169.0C242.0 169.0 243.0 168.0 243.0 166.9C243.0 166.3 242.7 165.8 242.4 165.5C242.9 165.0 243.4 164.9 243.7 164.9C243.7 164.9 243.8 164.9 243.8 164.9C243.7 165.0 243.6 165.1 243.6 165.3C243.6 165.5 243.8 165.7 244.0 165.7C244.2 165.7 244.4 165.6 244.4 165.3C244.4 165.0 244.3 164.6 243.7 164.6C243.4 164.6 242.8 164.7 242.2 165.2C241.6 164.8 240.9 164.7 240.6 164.7C239.3 164.7 238.3 165.7 238.3 166.8C238.3 167.5 238.6 168.0 239.0 168.3C238.8 168.6 238.5 169.0 238.5 169.5C238.5 170.0 238.7 170.5 239.2 170.8C238.3 171.1 237.8 171.7 237.8 172.3C237.8 173.3 239.3 174.1 241.0 174.1C242.7 174.1 244.2 173.4 244.2 172.3C244.2 171.7 244.0 171.0 243.3 170.6C242.5 170.2 241.7 170.2 240.8 170.2C240.4 170.2 239.8 170.2 239.7 170.2C239.3 170.1 238.9 169.7 238.9 169.2M241.0 173.8C239.6 173.8 238.6 173.1 238.6 172.3C238.6 171.6 239.1 171.1 239.8 171.0C240.0 171.0 240.3 171.0 240.6 171.0C241.9 171.0 243.5 171.0 243.5 172.3C243.5 173.1 242.5 173.8 241.0 173.8\"/><path fill=\"#dc2626\" d=\"M253.5 174.6C253.5 174.6 253.5 174.5 253.2 174.3C251.4 172.5 251.0 169.7 251.0 167.5C251.0 165.0 251.5 162.5 253.3 160.7C253.5 160.5 253.5 160.4 253.5 160.4C253.5 160.3 253.4 160.3 253.3 160.3C253.2 160.3 251.9 161.2 251.0 163.1C250.3 164.7 250.1 166.3 250.1 167.5C250.1 168.6 250.3 170.4 251.1 172.0C252.0 173.8 253.2 174.8 253.3 174.8C253.4 174.8 253.5 174.7 253.5 174.6\"/><path fill=\"#dc2626\" d=\"M258.6 161.9C258.6 161.5 258.6 161.5 258.3 161.5C257.4 162.4 256.1 162.4 255.6 162.4C255.6 162.6 255.6 162.7 255.6 162.9C255.9 162.9 256.8 162.9 257.5 162.5C257.5 165.0 257.5 167.5 257.5 170.0C257.5 170.5 257.5 170.7 256.2 170.7C256.0 170.7 255.9 170.7 255.7 170.7C255.7 170.8 255.7 171.0 255.7 171.1C256.2 171.1 257.5 171.1 258.1 171.1C258.6 171.1 259.9 171.1 260.4 171.1C260.4 171.0 260.4 170.8 260.4 170.7C260.3 170.7 260.1 170.7 259.9 170.7C258.6 170.7 258.6 170.5 258.6 170.0C258.6 167.3 258.6 164.6 258.6 161.9\"/><path fill=\"#dc2626\" d=\"M268.3 166.5C268.3 165.3 268.2 164.2 267.7 163.1C267.0 161.7 265.8 161.5 265.2 161.5C264.3 161.5 263.3 161.9 262.7 163.2C262.2 164.2 262.1 165.3 262.1 166.5C262.1 167.6 262.2 168.9 262.8 170.0C263.4 171.2 264.5 171.5 265.2 171.5C266.0 171.5 267.1 171.2 267.7 169.8C268.2 168.8 268.3 167.6 268.3 166.5M265.2 171.1C264.6 171.1 263.8 170.8 263.5 169.4C263.4 168.5 263.4 167.2 263.4 166.3C263.4 165.4 263.4 164.4 263.5 163.7C263.7 161.9 264.8 161.8 265.2 161.8C265.7 161.8 266.6 162.1 266.9 163.5C267.1 164.3 267.1 165.4 267.1 166.3C267.1 167.4 267.1 168.4 266.9 169.3C266.7 170.7 265.8 171.1 265.2 171.1\"/><path fill=\"#dc2626\" d=\"M278.8 160.8C278.9 160.7 278.9 160.6 278.9 160.5C278.9 160.4 278.8 160.3 278.6 160.3C278.4 160.3 278.4 160.4 278.3 160.5C277.6 161.4 276.6 161.8 275.5 161.8C274.5 161.8 273.6 161.5 272.8 160.7C272.5 160.5 272.2 160.3 271.8 160.3C270.7 160.3 269.6 161.5 269.6 163.2C269.6 164.9 270.7 166.1 271.8 166.1C272.8 166.1 273.7 164.8 273.7 163.2C273.7 163.0 273.7 162.3 273.4 161.5C274.3 162.1 275.0 162.2 275.5 162.2C276.7 162.2 277.4 161.7 277.5 161.7C277.5 161.7 277.5 161.7 277.5 161.7C275.3 164.9 273.2 168.1 271.0 171.4C270.9 171.6 270.9 171.6 270.9 171.7C270.9 171.8 271.0 171.9 271.1 171.9C271.3 171.9 271.3 171.9 271.4 171.7C273.9 168.1 276.3 164.5 278.8 160.8M271.8 165.8C271.5 165.8 270.5 165.6 270.5 163.2C270.5 160.8 271.5 160.6 271.8 160.6C272.6 160.6 273.3 161.7 273.3 163.2C273.3 164.7 272.5 165.8 271.8 165.8M278.2 171.6C277.9 171.6 277.0 171.4 277.0 169.0C277.0 166.6 277.9 166.4 278.2 166.4C279.0 166.4 279.7 167.5 279.7 169.0C279.7 170.6 279.0 171.6 278.2 171.6M280.1 169.0C280.1 167.4 279.2 166.1 278.2 166.1C277.1 166.1 276.1 167.3 276.1 169.0C276.1 170.8 277.1 171.9 278.2 171.9C279.3 171.9 280.1 170.7 280.1 169.0\"/><path fill=\"#dc2626\" d=\"M285.1 167.5C285.1 166.4 285.0 164.6 284.2 163.0C283.3 161.2 282.0 160.3 281.9 160.3C281.8 160.3 281.7 160.3 281.7 160.4C281.7 160.4 281.7 160.5 282.0 160.7C283.4 162.2 284.3 164.5 284.3 167.5C284.3 170.0 283.7 172.5 281.9 174.4C281.7 174.5 281.7 174.6 281.7 174.6C281.7 174.7 281.8 174.8 281.9 174.8C282.0 174.8 283.3 173.8 284.2 171.9C284.9 170.3 285.1 168.7 285.1 167.5\"/><path fill=\"#dc2626\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M319.0 208.6C315.8 208.6 312.5 208.6 309.3 208.6C309.3 217.2 309.3 225.7 309.3 234.3C312.5 234.3 315.8 234.3 319.0 234.3C319.0 225.7 319.0 217.2 319.0 208.6\"/><path fill=\"none\" stroke=\"#475569\" stroke-width=\"0.92\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M314.2 206.5C322.2 205.3 330.3 204.1 338.4 202.9\"/><path fill=\"#dc2626\" d=\"M297.3 188.7C297.2 188.7 297.1 188.7 297.0 188.7C296.9 188.9 296.8 189.5 296.7 189.6C296.6 189.7 295.8 189.7 295.7 189.7C295.1 189.7 294.5 189.7 293.8 189.7C294.9 188.7 295.3 188.4 295.9 187.9C296.6 187.4 297.3 186.7 297.3 185.8C297.3 184.5 296.2 183.8 294.9 183.8C293.7 183.8 292.8 184.7 292.8 185.6C292.8 186.1 293.3 186.2 293.4 186.2C293.6 186.2 293.9 186.0 293.9 185.6C293.9 185.4 293.8 185.1 293.3 185.1C293.6 184.4 294.3 184.1 294.8 184.1C295.8 184.1 296.3 184.9 296.3 185.8C296.3 186.6 295.7 187.3 295.4 187.7C294.6 188.5 293.7 189.3 292.9 190.1C292.8 190.2 292.8 190.2 292.8 190.5C294.2 190.5 295.6 190.5 297.0 190.5C297.1 189.9 297.2 189.3 297.3 188.7\"/><path fill=\"#dc2626\" d=\"M299.5 187.2C299.5 186.4 299.6 185.6 299.9 185.0C300.3 184.4 300.8 184.1 301.5 184.1C301.8 184.1 302.2 184.2 302.4 184.4C302.1 184.4 301.9 184.6 301.9 184.9C301.9 185.2 302.1 185.4 302.4 185.4C302.7 185.4 302.9 185.2 302.9 184.9C302.9 184.3 302.5 183.8 301.5 183.8C300.0 183.8 298.5 185.1 298.5 187.3C298.5 189.9 299.8 190.7 300.9 190.7C302.1 190.7 303.2 189.8 303.2 188.4C303.2 187.2 302.2 186.2 301.0 186.2C300.2 186.2 299.7 186.7 299.5 187.2M300.9 190.4C300.4 190.4 300.0 190.1 299.8 189.7C299.6 189.4 299.5 188.8 299.5 188.2C299.5 187.2 300.1 186.5 300.9 186.5C301.4 186.5 301.7 186.7 302.0 187.0C302.2 187.4 302.2 187.9 302.2 188.4C302.2 189.0 302.2 189.5 301.9 189.8C301.7 190.2 301.4 190.4 300.9 190.4\"/><path fill=\"#dc2626\" d=\"M308.0 186.9C307.8 186.6 307.8 186.6 307.5 186.6C306.6 186.6 305.8 186.6 305.0 186.6C305.0 186.8 305.0 186.9 305.0 187.0C305.1 187.0 305.2 187.0 305.4 187.0C306.5 187.0 306.5 187.2 306.5 187.7C306.5 190.1 306.5 192.6 306.5 195.0C306.5 195.4 306.5 196.1 305.0 196.1C305.0 196.2 305.0 196.4 305.0 196.5C305.5 196.5 306.2 196.5 306.7 196.5C307.2 196.5 307.9 196.5 308.4 196.5C308.4 196.4 308.4 196.2 308.4 196.1C306.9 196.1 306.9 195.4 306.9 195.0C306.9 192.4 306.9 189.8 306.9 187.2C306.9 187.2 306.9 187.2 306.9 187.2C308.1 190.2 309.3 193.2 310.4 196.2C310.5 196.4 310.6 196.5 310.7 196.5C310.9 196.5 310.9 196.4 311.0 196.2C312.2 193.2 313.3 190.1 314.5 187.0C314.5 187.0 314.5 187.0 314.6 187.0C314.6 189.8 314.6 192.6 314.6 195.4C314.6 195.9 314.5 196.1 313.4 196.1C313.3 196.1 313.2 196.1 313.1 196.1C313.1 196.2 313.1 196.4 313.1 196.5C313.6 196.5 314.6 196.5 315.1 196.5C315.7 196.5 316.7 196.5 317.2 196.5C317.2 196.4 317.2 196.2 317.2 196.1C317.1 196.1 317.0 196.1 316.9 196.1C315.8 196.1 315.7 195.9 315.7 195.4C315.7 192.8 315.7 190.3 315.7 187.7C315.7 187.2 315.8 187.0 316.9 187.0C317.0 187.0 317.1 187.0 317.2 187.0C317.2 186.9 317.2 186.8 317.2 186.6C316.4 186.6 315.6 186.6 314.8 186.6C314.4 186.6 314.4 186.6 314.3 186.9C313.2 189.6 312.2 192.3 311.1 195.0C310.1 192.3 309.0 189.6 308.0 186.9\"/><path fill=\"#dc2626\" d=\"M321.0 194.0C319.7 194.0 319.7 192.6 319.7 192.2C319.7 191.8 319.7 191.4 320.0 191.0C320.1 190.8 320.4 190.4 321.0 190.4C322.2 190.4 322.2 191.9 322.2 192.2C322.2 192.6 322.2 193.1 322.0 193.4C321.9 193.6 321.6 194.0 321.0 194.0M319.3 194.6C319.3 194.5 319.3 194.2 319.6 193.9C320.1 194.3 320.7 194.3 321.0 194.3C322.3 194.3 323.3 193.3 323.3 192.2C323.3 191.7 323.1 191.2 322.7 190.8C323.3 190.3 323.8 190.3 324.0 190.3C324.1 190.3 324.1 190.3 324.2 190.3C324.0 190.3 324.0 190.5 324.0 190.7C324.0 190.9 324.1 191.1 324.4 191.1C324.5 191.1 324.8 191.0 324.8 190.6C324.8 190.4 324.6 189.9 324.1 189.9C323.8 189.9 323.1 190.0 322.5 190.6C321.9 190.1 321.3 190.1 321.0 190.1C319.6 190.1 318.6 191.1 318.6 192.2C318.6 192.9 319.0 193.4 319.3 193.7C319.1 193.9 318.9 194.4 318.9 194.9C318.9 195.4 319.1 195.9 319.5 196.2C318.6 196.4 318.2 197.1 318.2 197.7C318.2 198.7 319.6 199.5 321.4 199.5C323.1 199.5 324.6 198.8 324.6 197.6C324.6 197.1 324.4 196.4 323.7 196.0C322.9 195.6 322.0 195.6 321.2 195.6C320.8 195.6 320.2 195.6 320.1 195.5C319.6 195.5 319.3 195.0 319.3 194.6M321.4 199.2C319.9 199.2 318.9 198.4 318.9 197.7C318.9 197.0 319.5 196.4 320.1 196.4C320.4 196.4 320.7 196.4 321.0 196.4C322.2 196.4 323.8 196.4 323.8 197.7C323.8 198.4 322.8 199.2 321.4 199.2\"/><path fill=\"#dc2626\" d=\"M333.8 200.0C333.8 199.9 333.8 199.9 333.6 199.7C331.8 197.8 331.3 195.1 331.3 192.9C331.3 190.4 331.9 187.8 333.7 186.0C333.8 185.8 333.8 185.8 333.8 185.8C333.8 185.7 333.8 185.6 333.7 185.6C333.6 185.6 332.3 186.6 331.4 188.5C330.7 190.1 330.5 191.7 330.5 192.9C330.5 194.0 330.6 195.8 331.4 197.4C332.3 199.2 333.6 200.1 333.7 200.1C333.8 200.1 333.8 200.1 333.8 200.0\"/><path fill=\"#dc2626\" d=\"M339.0 187.2C339.0 186.9 339.0 186.8 338.6 186.8C337.7 187.8 336.4 187.8 336.0 187.8C336.0 187.9 336.0 188.1 336.0 188.2C336.3 188.2 337.1 188.2 337.9 187.8C337.9 190.4 337.9 192.9 337.9 195.4C337.9 195.9 337.8 196.1 336.5 196.1C336.4 196.1 336.2 196.1 336.1 196.1C336.1 196.2 336.1 196.4 336.1 196.5C336.6 196.5 337.8 196.5 338.4 196.5C339.0 196.5 340.3 196.5 340.8 196.5C340.8 196.4 340.8 196.2 340.8 196.1C340.6 196.1 340.5 196.1 340.3 196.1C339.0 196.1 339.0 195.9 339.0 195.4C339.0 192.6 339.0 189.9 339.0 187.2\"/><path fill=\"#dc2626\" d=\"M346.2 187.2C346.2 186.9 346.2 186.8 345.9 186.8C345.0 187.8 343.7 187.8 343.2 187.8C343.2 187.9 343.2 188.1 343.2 188.2C343.5 188.2 344.4 188.2 345.1 187.8C345.1 190.4 345.1 192.9 345.1 195.4C345.1 195.9 345.1 196.1 343.8 196.1C343.6 196.1 343.5 196.1 343.3 196.1C343.3 196.2 343.3 196.4 343.3 196.5C343.8 196.5 345.1 196.5 345.7 196.5C346.2 196.5 347.5 196.5 348.0 196.5C348.0 196.4 348.0 196.2 348.0 196.1C347.9 196.1 347.7 196.1 347.6 196.1C346.2 196.1 346.2 195.9 346.2 195.4C346.2 192.6 346.2 189.9 346.2 187.2\"/><path fill=\"#dc2626\" d=\"M352.1 196.5C352.1 195.5 351.8 195.0 351.2 195.0C350.7 195.0 350.4 195.3 350.4 195.7C350.4 196.1 350.7 196.5 351.2 196.5C351.4 196.5 351.6 196.4 351.7 196.3C351.8 196.3 351.8 196.3 351.8 196.3C351.8 196.3 351.8 196.3 351.8 196.5C351.8 197.6 351.3 198.4 350.8 198.9C350.7 199.1 350.7 199.1 350.7 199.1C350.7 199.2 350.7 199.3 350.8 199.3C351.0 199.3 352.1 198.2 352.1 196.5\"/><path fill=\"#dc2626\" d=\"M359.9 191.9C359.9 190.7 359.8 189.5 359.3 188.5C358.6 187.1 357.5 186.8 356.8 186.8C356.0 186.8 354.9 187.2 354.3 188.6C353.9 189.6 353.8 190.7 353.8 191.9C353.8 193.0 353.8 194.3 354.4 195.4C355.1 196.5 356.1 196.8 356.8 196.8C357.6 196.8 358.7 196.5 359.4 195.1C359.8 194.1 359.9 193.0 359.9 191.9M356.8 196.5C356.3 196.5 355.4 196.1 355.1 194.8C355.0 193.9 355.0 192.5 355.0 191.7C355.0 190.8 355.0 189.8 355.1 189.0C355.4 187.3 356.5 187.2 356.8 187.2C357.3 187.2 358.3 187.4 358.5 188.9C358.7 189.7 358.7 190.8 358.7 191.7C358.7 192.8 358.7 193.8 358.5 194.7C358.3 196.1 357.5 196.5 356.8 196.5\"/><path fill=\"#dc2626\" d=\"M364.7 187.2C364.7 186.9 364.7 186.8 364.4 186.8C363.5 187.8 362.2 187.8 361.8 187.8C361.8 187.9 361.8 188.1 361.8 188.2C362.1 188.2 362.9 188.2 363.7 187.8C363.7 190.4 363.7 192.9 363.7 195.4C363.7 195.9 363.6 196.1 362.3 196.1C362.2 196.1 362.0 196.1 361.9 196.1C361.9 196.2 361.9 196.4 361.9 196.5C362.4 196.5 363.6 196.5 364.2 196.5C364.8 196.5 366.0 196.5 366.5 196.5C366.5 196.4 366.5 196.2 366.5 196.1C366.4 196.1 366.2 196.1 366.1 196.1C364.8 196.1 364.7 195.9 364.7 195.4C364.7 192.6 364.7 189.9 364.7 187.2\"/><path fill=\"#dc2626\" d=\"M377.7 186.2C377.7 186.0 377.8 186.0 377.8 185.9C377.8 185.8 377.6 185.6 377.5 185.6C377.3 185.6 377.3 185.7 377.2 185.8C376.5 186.8 375.5 187.2 374.4 187.2C373.4 187.2 372.5 186.8 371.7 186.1C371.4 185.8 371.1 185.6 370.7 185.6C369.6 185.6 368.5 186.8 368.5 188.5C368.5 190.3 369.6 191.5 370.7 191.5C371.7 191.5 372.6 190.2 372.6 188.6C372.6 188.4 372.6 187.7 372.2 186.9C373.2 187.5 373.9 187.5 374.4 187.5C375.5 187.5 376.3 187.1 376.4 187.0C376.4 187.0 376.4 187.0 376.4 187.0C374.2 190.3 372.0 193.5 369.9 196.7C369.7 196.9 369.7 197.0 369.7 197.0C369.7 197.2 369.9 197.3 370.0 197.3C370.2 197.3 370.2 197.3 370.3 197.1C372.8 193.5 375.2 189.8 377.7 186.2M370.7 191.2C370.4 191.2 369.4 191.0 369.4 188.6C369.4 186.1 370.4 185.9 370.7 185.9C371.5 185.9 372.2 187.0 372.2 188.5C372.2 190.1 371.4 191.2 370.7 191.2M377.1 197.0C376.8 197.0 375.9 196.8 375.9 194.4C375.9 192.0 376.8 191.8 377.1 191.8C377.9 191.8 378.6 192.9 378.6 194.4C378.6 196.0 377.9 197.0 377.1 197.0M379.0 194.4C379.0 192.7 378.1 191.5 377.1 191.5C376.0 191.5 375.0 192.7 375.0 194.4C375.0 196.1 376.0 197.3 377.1 197.3C378.2 197.3 379.0 196.0 379.0 194.4\"/><path fill=\"#dc2626\" d=\"M384.0 192.9C384.0 191.7 383.8 190.0 383.0 188.4C382.2 186.6 380.9 185.6 380.8 185.6C380.7 185.6 380.6 185.7 380.6 185.8C380.6 185.8 380.6 185.8 380.9 186.1C382.3 187.5 383.2 189.8 383.2 192.9C383.2 195.4 382.6 197.9 380.8 199.7C380.6 199.9 380.6 199.9 380.6 200.0C380.6 200.1 380.7 200.1 380.8 200.1C380.9 200.1 382.2 199.1 383.1 197.3C383.8 195.7 384.0 194.1 384.0 192.9\"/></svg></div>Nguyên tử khối trung bình của magnesium là bao nhiêu? (làm tròn kết quả đến phần chục).",
-        "solution": "Từ phổ khối lượng, magnesium gồm 3 đồng vị: $^{24}\\text{Mg}$ chiếm $78{,}99\\%$, $^{25}\\text{Mg}$ chiếm $10\\%$ và $^{26}\\text{Mg}$ chiếm $11{,}01\\%$.<br>Nguyên tử khối trung bình của magnesium là:<br>$\\overline{A}_{\\text{Mg}} = \\frac{24 \\times 78{,}99 + 25 \\times 10 + 26 \\times 11{,}01}{100} = 24{,}3202 \\approx 24{,}3$."
+        "points": 1,
+        "question": "X, Y là các hợp chất ion thuộc trong số các chất sau: LiF và $\\mathrm{NaCl}$. Nhiệt độ nóng chảy của các hợp chất X, Y được thể hiện qua biểu đồ: Xác định các chất tương ứng với X, Y. Giải thích ngắn gọn?<div class=\"exam-figure\"><svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Nhiệt độ nóng chảy của X và Y\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><text x=\"180\" y=\"20\">Nhiệt độ nóng chảy (°C)</text><path d=\"M54 190H340\" stroke=\"currentColor\" opacity=\".4\"/><text x=\"26\" y=\"195\">0</text><path d=\"M54 160H340\" stroke=\"currentColor\" opacity=\".4\"/><text x=\"26\" y=\"165\">200</text><path d=\"M54 130H340\" stroke=\"currentColor\" opacity=\".4\"/><text x=\"26\" y=\"135\">400</text><path d=\"M54 100H340\" stroke=\"currentColor\" opacity=\".4\"/><text x=\"26\" y=\"105\">600</text><path d=\"M54 70H340\" stroke=\"currentColor\" opacity=\".4\"/><text x=\"26\" y=\"75\">800</text><path d=\"M54 40H340\" stroke=\"currentColor\" opacity=\".4\"/><text x=\"26\" y=\"45\">1000</text><rect x=\"100\" y=\"70\" width=\"78\" height=\"120\" fill=\"#4774bf\"/><rect x=\"210\" y=\"55\" width=\"78\" height=\"135\" fill=\"#e78438\"/><text x=\"139\" y=\"213\">X</text><text x=\"249\" y=\"213\">Y</text></svg></div>",
+        "solution": "X là $\\mathrm{NaCl}$, Y là $\\mathrm{LiF}$. Hai tinh thể gồm các ion có độ lớn điện tích bằng nhau, nhưng ion lithium và fluoride nhỏ hơn ion sodium và chloride tương ứng. Khoảng cách ngắn hơn khiến lực hút mạnh hơn nên LiF có nhiệt độ nóng chảy cao hơn."
+      }
+    ]
+  },
+  {
+    "school": "THPT Lê Trọng Tấn",
+    "year": "2025–2026",
+    "province": "TP.HCM",
+    "id": "hoahoc-10-de-07",
+    "title": "Hóa học 10 · Cuối học kì I · THPT Lê Trọng Tấn (2025–2026)",
+    "subject": "chemistry",
+    "minutes": 45,
+    "mcUnit": 0.25,
+    "shortUnit": 0.25,
+    "essayPoints": 3,
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2025–2026, THPT Lê Trọng Tấn.",
+    "source": {
+      "school": "THPT Lê Trọng Tấn",
+      "year": "2025–2026",
+      "province": "TP.HCM",
+      "url": "https://vndethi.com/de-cuoi-ky-1-hoa-hoc-10-nam-2025-2026-truong-thpt-le-trong-tan-tp-hcm/",
+      "note": "Đề cuối học kì I và hướng dẫn chấm. Mã đề 123"
+    },
+    "questions": [
+      [
+        "Nguyên tố X thuộc chu kì 4, nhóm IIA trong bảng tuần hoàn các nguyên tố hóa học. X là nguyên tố",
+        [
+          "$\\mathrm{Mg}$ (Z = 12).",
+          "Si (Z = 14).",
+          "Ca (Z = 20).",
+          "Be (Z = 4)."
+        ],
+        2,
+        "Calcium có cấu hình ngoài cùng $4s^2$. Bốn lớp electron và hai electron ở lớp ngoài cùng ứng với chu kì 4, nhóm IIA."
+      ],
+      [
+        "Chu kì là",
+        [
+          "dãy các nguyên tố mà nguyên tử của chúng có số lớp electron tăng dần.",
+          "dãy các nguyên tố mà nguyên tử của chúng có số lớp electron giảm dần.",
+          "dãy các nguyên tố mà nguyên tử của chúng có cùng số lớp electron, được xếp theo chiều điện tích hạt nhân nguyên tử tăng dần.",
+          "dãy các nguyên tố mà nguyên tử của chúng có cùng số lớp electron, được xếp theo chiều số neutron tăng dần."
+        ],
+        2,
+        "Các nguyên tử trong một chu kì có cùng số lớp electron. Số proton tăng khi đi từ trái sang phải."
+      ],
+      [
+        "Nguyên tử của một nguyên tố R có tổng số các loại hạt bằng 82, trong đó số hạt mang điện nhiều hơn số hạt không mang điện là 22 hạt. Số hạt proton của R là",
+        [
+          "26.",
+          "24.",
+          "25.",
+          "27."
+        ],
+        0,
+        "Cộng $2p+n=82$ và $2p-n=22$ thu được $4p=104$, suy ra $p=26$."
+      ],
+      [
+        "Nguyên tử A có 19 hạt proton và nguyên tử B có 9 hạt electron. Hợp chất hình thành giữa hai nguyên tố này có công thức và loại liên kết tương ứng là",
+        [
+          "$\\mathrm{AB_2}$, liên kết cộng hóa trị.",
+          "AB, liên kết cộng hóa trị.",
+          "AB, liên kết ion.",
+          "$\\mathrm{A_2B}$, liên kết ion."
+        ],
+        2,
+        "A là potassium, B là fluorine. A nhường một electron cho B nên các ion kết hợp theo tỉ lệ 1:1."
+      ],
+      [
+        "Liên kết π được hình thành do",
+        [
+          "sự xen phủ trục của hai orbital.",
+          "sự xen phủ bên của hai orbital.",
+          "cặp electron dùng chung.",
+          "lực hút tĩnh điện giữa hai ion."
+        ],
+        1,
+        "Xen phủ bên tạo vùng mật độ electron ở hai phía của trục nối hai hạt nhân, đặc trưng của liên kết pi."
+      ],
+      [
+        "Quá trình hình thành ion nào sau đây là đúng?",
+        [
+          "$\\mathrm{O}+2e\\to\\mathrm{O^{2+}}$.",
+          "$\\mathrm{Mg\\to Mg^{2+}}+2e$.",
+          "$\\mathrm{Cl}+1e\\to\\mathrm{Cl^{2-}}$.",
+          "$\\mathrm{Al\\to Al^{3-}}+3e$."
+        ],
+        1,
+        "Mg nhường hai electron nên có điện tích dương hai đơn vị. Chỉ phương trình này bảo toàn điện tích."
+      ],
+      [
+        "Nguyên tử của nguyên tố nào sau đây có xu hướng đạt cấu hình electron bền vững của khí hiếm Neon (Z =10) khi tham gia hình thành liên kết hoá học?",
+        [
+          "Hydrogen (Z = 1).",
+          "Fluorine (Z = 9).",
+          "Chlorine (Z = 17).",
+          "Potassium (Z = 19)."
+        ],
+        1,
+        "Fluorine có chín electron, chỉ cần nhận một electron là có mười electron như neon."
+      ],
+      [
+        "Cấu hình electron của nguyên tử $\\mathrm{Mg}$ (Z = 12) là",
+        [
+          "$1s^{2}2s^{2}2p^{5}3s^{2}3p^{1}$.",
+          "$1s^{2}2s^{2}2p^{6}3s^{1}3p^{1}$.",
+          "$1s^{2}2s^{2}2p^{6}3s^{2}$.",
+          "$1s^{2}2s^{2}2p^{4}3s^{2}3p^{2}$."
+        ],
+        2,
+        "Phân bố 12 electron vào các phân lớp theo thứ tự mức năng lượng thu được $1s^22s^22p^63s^2$."
+      ],
+      [
+        "Độ âm điện của nguyên tử một số nguyên tố được cho trong bảng sau: <table class=\"source-exam-table\"><tr><th>$\\mathrm{Na}$</th><th>Ca</th><th>$\\mathrm{Cl}$</th><th>F</th><th>H</th><th>N</th><th>C</th></tr><tr><td>0,93</td><td>1,00</td><td>3,16</td><td>3,98</td><td>2,20</td><td>3,04</td><td>2,55</td></tr></table> Chất có liên kết cộng hóa trị phân cực là",
+        [
+          "$\\mathrm{CH_4}$.",
+          "$\\mathrm{CaF_2}$.",
+          "$\\mathrm{NaCl}$.",
+          "$\\mathrm{NH_3}$."
+        ],
+        3,
+        "Hiệu độ âm điện N–H là $3{,}04-2{,}20=0{,}84$, thuộc khoảng liên kết cộng hóa trị phân cực."
+      ],
+      [
+        "Nguyên tử khối trung bình của nguyên tố X là 79,91. Biết X có hai đồng vị bền, trong đó đồng vị $^{79}X$ chiếm 54,5% số nguyên tử. Số khối của đồng vị còn lại là",
+        [
+          "83.",
+          "81.",
+          "82.",
+          "80."
+        ],
+        1,
+        "Đồng vị còn lại chiếm 45,5%. Giải $79(0{,}545)+A(0{,}455)=79{,}91$ được $A=81$."
+      ],
+      [
+        "Phát biểu nào sau đây đúng về định luật tuần hoàn?",
+        [
+          "Tính chất của các nguyên tố và đơn chất, cũng như thành phần và tính chất của hợp chất tạo nên từ các nguyên tố đó biến đổi tuần hoàn theo chiều tăng của điện tích hạt nhân nguyên tử.",
+          "Tính chất của các nguyên tố và đơn chất, cũng như thành phần và tính chất của hợp chất tạo nên từ các nguyên tố đó biến đổi tuần hoàn theo chiều tăng của số lớp electron.",
+          "Tính chất của các nguyên tố và đơn chất biến đổi tuần hoàn theo chiều tăng của điện tích hạt nhân nguyên tử.",
+          "Tính chất của các nguyên tố biến đổi tuần hoàn theo chiều tăng của điện tích hạt nhân nguyên tử."
+        ],
+        0,
+        "Định luật bao gồm cả nguyên tố, đơn chất và hợp chất, với biến số là điện tích hạt nhân tăng dần."
+      ],
+      [
+        "Cho các nguyên tố: $_{11}\\mathrm{Na}$, $_{13}\\mathrm{Al}$ và $_{12}\\mathrm{Mg}$. Chiều giảm dần tính kim loại của nguyên tử các nguyên tố là",
+        [
+          "$\\mathrm{Na}$ > $\\mathrm{Mg}$ > Al.",
+          "$\\mathrm{Mg}$ > Al > $\\mathrm{Na}$.",
+          "Al > $\\mathrm{Mg}$ > $\\mathrm{Na}$.",
+          "$\\mathrm{Mg}$ > $\\mathrm{Na}$ > Al."
+        ],
+        0,
+        "Na, Mg và Al nằm liên tiếp trong chu kì 3. Khả năng nhường electron giảm dần từ Na đến Al."
+      ],
+      [
+        "Có bao nhiêu cặp electron không tham gia liên kết trong phân tử $\\mathrm{PH_3}$?",
+        [
+          "3.",
+          "2.",
+          "4.",
+          "1"
+        ],
+        3,
+        "P có năm electron hóa trị, dùng ba electron tạo ba liên kết đơn với H. Hai electron còn lại tạo một cặp riêng."
+      ],
+      [
+        "Nguyên tử nguyên tố X, Y có cấu hình electron lớp ngoài cùng lần lượt là $3s^{2}3p^{4}$ và $2s^{2}2p^{6}$. Nguyên tố X và Y lần lượt là",
+        [
+          "phi kim và khí hiếm.",
+          "kim loại và khí hiếm.",
+          "phi kim và kim loại.",
+          "kim loại và phi kim."
+        ],
+        0,
+        "X có sáu electron lớp ngoài cùng, là sulfur. Y có lớp thứ hai bão hòa nên là neon."
+      ],
+      [
+        "Cho hình vẽ mô phỏng nguyên tử của một nguyên tố như sau: Kí hiệu của nguyên tử trên có thể là<div class=\"exam-figure\"><svg viewBox=\"0 0 210 195\" role=\"img\" aria-label=\"Mô hình nguyên tử hai lớp electron\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><circle cx=\"105\" cy=\"96\" r=\"23\" fill=\"#ce343e\"/><text x=\"105\" y=\"102\" fill=\"white\" font-size=\"20\">+7</text><circle cx=\"105\" cy=\"96\" r=\"44\" stroke=\"#4d76ec\" fill=\"none\"/><circle cx=\"134.4\" cy=\"63.2\" r=\"8\" fill=\"#476bff\"/><circle cx=\"75.6\" cy=\"128.8\" r=\"8\" fill=\"#476bff\"/><circle cx=\"105\" cy=\"96\" r=\"81\" stroke=\"#4d76ec\" fill=\"none\"/><circle cx=\"159.1\" cy=\"35.7\" r=\"8\" fill=\"#476bff\"/><circle cx=\"179.1\" cy=\"128.8\" r=\"8\" fill=\"#476bff\"/><circle cx=\"96.7\" cy=\"176.6\" r=\"8\" fill=\"#476bff\"/><circle cx=\"25.8\" cy=\"113.0\" r=\"8\" fill=\"#476bff\"/><circle cx=\"64.3\" cy=\"25.9\" r=\"8\" fill=\"#476bff\"/></svg></div>",
+        [
+          "$^{19}_9F$.",
+          "$^{14}_6C$.",
+          "$^{14}_7N$.",
+          "$^{16}_8O$."
+        ],
+        2,
+        "Hạt nhân mang bảy điện tích dương nên số hiệu nguyên tử là 7, ứng với nitrogen."
+      ],
+      [
+        "Xét hai phân tử $\\mathrm{NH_3}$ và phân tử $\\mathrm{CH_4}$, phát biểu không đúng là",
+        [
+          "cả hai phân tử đều chứa liên kết sigma trong phân tử.",
+          "$\\mathrm{NH_3}$ tan nhiều trong nước hơn so với $\\mathrm{CH_4}$.",
+          "phân tử $\\mathrm{NH_3}$ và phân tử $\\mathrm{CH_4}$ đều có khả năng tạo được liên kết hydrogen giữa các phân tử.",
+          "nhiệt độ sôi của $\\mathrm{NH_3}$ cao hơn $\\mathrm{CH_4}$."
+        ],
+        2,
+        "Methane không có H gắn trực tiếp với N, O hoặc F nên không tạo liên kết hydrogen giữa các phân tử methane."
+      ],
+      [
+        "Hầu hết các hợp chất ion",
+        [
+          "ở trạng thái nóng chảy không dẫn điện.",
+          "có nhiệt độ nóng chảy và nhiệt độ sôi cao.",
+          "dễ hòa tan trong các dung môi hữu cơ.",
+          "tan trong nước thành dung dịch không điện li."
+        ],
+        1,
+        "Cần cung cấp nhiều năng lượng để thắng lực hút tĩnh điện mạnh giữa các ion trong mạng tinh thể."
+      ],
+      [
+        "Sơ đồ nào sau đây thể hiện đúng liên kết hydrogen giữa hai phân tử hydrogen fluoride ($\\mathrm{HF}$)?",
+        [
+          "$\\mathrm{H}^{\\delta +}{-}\\mathrm{F}^{\\delta -}\\cdots\\mathrm{H}^{\\delta +}{-}\\mathrm{F}^{\\delta -}$.",
+          "$\\mathrm{H}^{\\delta -}{-}\\mathrm{F}^{\\delta +}\\cdots\\mathrm{H}^{\\delta -}{-}\\mathrm{F}^{\\delta +}$.",
+          "$\\mathrm{H}^{\\delta +}{-}\\mathrm{F}^{\\delta -}\\cdots\\mathrm{H}^{\\delta -}{-}\\mathrm{F}^{\\delta +}$.",
+          "$\\mathrm{H}^{\\delta +}{-}\\mathrm{F}^{\\delta +}\\cdots\\mathrm{H}^{\\delta -}{-}\\mathrm{F}^{\\delta -}$."
+        ],
+        0,
+        "Fluorine hút electron mạnh hơn hydrogen. Do đó H mang điện tích riêng phần dương, F âm và hai đầu trái dấu hút nhau."
+      ],
+      [
+        "Công thức phân tử của hợp chất khí tạo bởi nguyên tố R và hydrogen là $\\mathrm{RH_3}$. Trong oxide mà R có hoá trị cao nhất thì oxygen chiếm 74,07% về khối lượng. Nguyên tố R là",
+        [
+          "P.",
+          "S.",
+          "N.",
+          "As."
+        ],
+        2,
+        "Hydride có ba H nên R thuộc nhóm VA, oxide cao nhất là $\\mathrm{R_2O_5}$. Từ $80/(2M+80)=0{,}7407$ suy ra $M\\approx14$, ứng với N."
+      ],
+      [
+        "Cho cấu hình electron nguyên tử các nguyên tố: Li: $1s^{2}2s^{1}$ O: $1s^{2}2s^{2}2p^{4}$ K: $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}4s^{1}$ P: $1s^{2}2s^{2}2p^{6}3s^{2}3p^{3}$ Ar: $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}$ Cu: $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}3d^{10}4s^{1}$ Dãy chứa các nguyên tố thuộc khối nguyên tố p là?",
+        [
+          "Li, O, P.",
+          "K, Li, Cu.",
+          "P, Ar, Cu.",
+          "O, P, Ar."
+        ],
+        3,
+        "Các cấu hình của O, P và Ar kết thúc ở phân lớp p. Li và K thuộc khối s, Cu thuộc khối d."
+      ]
+    ],
+    "tf": [
+      {
+        "stem": "Mỗi ô nguyên tố chứa các thông tin quan trọng về nguyên tố đó. Tùy theo loại bảng, các thông tin này có thể là số hiệu nguyên tử, kí hiệu nguyên tố, tên nguyên tố, nguyên tử khối trung bình,...Hình ảnh về ô nguyên tố sulfur (lưu huỳnh) như sau:<div class=\"exam-figure\"><svg viewBox=\"0 0 170 164\" role=\"img\" aria-label=\"Ô nguyên tố Sulfur\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><rect x=\"12\" y=\"5\" rx=\"18\" width=\"146\" height=\"152\" fill=\"#589edd\" fill-opacity=\".1\" stroke=\"currentColor\"/><text x=\"85\" y=\"32\" font-size=\"20\">16</text><text x=\"85\" y=\"82\" font-size=\"44\">S</text><text x=\"85\" y=\"111\" font-size=\"19\">Sulfur</text><text x=\"85\" y=\"140\" font-size=\"20\">32.06</text></svg></div>",
+        "items": [
+          [
+            "Nguyên tố sulfur thuộc chu kì 3, nhóm VA trong bảng tuần hoàn các nguyên tố hóa học.",
+            false,
+            "Sulfur có sáu electron lớp ngoài cùng nên thuộc nhóm VIA, chu kì 3."
+          ],
+          [
+            "Sulfur thuộc khối nguyên tố p.",
+            true,
+            "Phân lớp nhận electron cuối cùng là $3p^4$ nên sulfur thuộc khối p."
+          ],
+          [
+            "Oxide ứng với hóa trị cao nhất của sulfur dạng $\\mathrm{SO_2}$ và là một basic oxide.",
+            false,
+            "Oxide cao nhất là $\\mathrm{SO_3}$, một oxide acid."
+          ],
+          [
+            "Tính phi kim của sulfur mạnh hơn so với phosphorus (Z = 15).",
+            true,
+            "S đứng sau P trong chu kì 3 nên có tính phi kim mạnh hơn."
+          ]
+        ]
+      },
+      {
+        "stem": "Nguyên tử Fe có kí hiệu là $^{56}_{26}\\mathrm{Fe}$.",
+        "items": [
+          [
+            "Nguyên tử Fe có 30 neutron trong hạt nhân.",
+            true,
+            "Số neutron bằng $56-26=30$."
+          ],
+          [
+            "Nguyên tử Fe có nguyên tử khối là 26.",
+            false,
+            "26 là số proton. Nguyên tử khối của đồng vị này xấp xỉ 56."
+          ],
+          [
+            "Nguyên tử Fe có 8 electron ở lớp ngoài cùng.",
+            false,
+            "Cấu hình $[Ar]3d^64s^2$ cho hai electron ở lớp ngoài cùng."
+          ],
+          [
+            "Fe là một phi kim.",
+            false,
+            "Fe là kim loại chuyển tiếp thuộc khối d."
+          ]
+        ]
+      }
+    ],
+    "short": [],
+    "essay": [
+      {
+        "title": "Câu 1",
+        "points": 1,
+        "question": "Chlorine là nguyên tố hóa học có trong thành phần của chất có tác dụng oxi hóa và sát khuẩn cực mạnh, thường được sử dụng với mục đích khử trùng và tẩy trắng trong lĩnh vực thủy sản, dệt nhuộm, xử lí nước cấp, nước thải, nước bể bơi. Chlorine có số hiệu nguyên tử là 17. a. Viết cấu hình electron nguyên tử của nguyên tố chlorine. b. Xác định tính chất hóa học cơ bản (kim loại hay phi kim) của nguyên tố chlorine. c. Xác định vị trí (chu kì và nhóm) của chlorine trong bảng tuần hoàn các nguyên tố hóa học.",
+        "solution": "a) Phân bố 17 electron thu được $1s^22s^22p^63s^23p^5$.<br>b) Lớp ngoài có bảy electron nên Cl dễ nhận thêm một electron và là phi kim.<br>c) Ba lớp electron, bảy electron lớp ngoài cùng ứng với chu kì 3, nhóm VIIA."
+      },
+      {
+        "title": "Câu 2",
+        "points": 1,
+        "question": "Cho các nguyên tố: H (Z = 1), C (Z=6), O (Z = 8), $\\mathrm{Na}$ (Z = 11), $\\mathrm{Cl}$ (Z = 17). a. Mô tả sự hình thành liên kết ion trong phân tử $\\mathrm{Na_2O}$. b. Viết công thức Lewis của các phân tử: $\\mathrm{HCl}$, $\\mathrm{CO_2}$.",
+        "solution": "a) Hai Na nhường hai electron, $\\mathrm{2Na\\to2Na^+}+2e$. O nhận hai electron, $\\mathrm{O}+2e\\to\\mathrm{O^{2-}}$. Lực hút giữa hai cation và một anion tạo $\\mathrm{Na_2O}$.<br>b) Công thức Lewis là $\\mathrm{H{-}\\overset{..}{\\underset{..}{Cl}}{:}}$ và $\\mathrm{\\overset{..}{\\underset{..}{O}}{=}C{=}\\overset{..}{\\underset{..}{O}}}$."
+      },
+      {
+        "title": "Câu 3",
+        "points": 1,
+        "question": "a. Nguyên tử X có tổng số hạt proton, neutron, electron là 92, số hạt mang điện dương ít hơn số hạt không mang điện 5 hạt. Xác định số hạt proton, neutron, electron có trong nguyên tử X. b. Boron (B) trong tự nhiên có hai đồng vị bền là $^{10}B$ và $^{11}B$. Nguyên tử khối trung bình của B là 10,81. Khi có 760 nguyên tử $^{10}B$ thì có bao nhiêu nguyên tử $^{11}B$?",
+        "solution": "a) Gọi số proton bằng số electron là $p$, khi đó số neutron bằng $p+5$. Từ $3p+5=92$ được 29 proton, 29 electron và 34 neutron.<br>b) Gọi tỉ lệ đồng vị 11 là $x$. Theo $10(1-x)+11x=10{,}81$, ta có $x=0{,}81$. Số nguyên tử đồng vị 11 là $760\\times81/19=3240$."
       }
     ]
   },
@@ -1852,7 +2042,7 @@ const examsChemistry10 = [
         "Trong một nhóm A đi từ trên xuống dưới (điện tích hạt nhân tăng), số lớp electron tăng nên bán kính nguyên tử tăng dần, tính kim loại tăng dần, độ âm điện và tính phi kim giảm dần."
       ],
       [
-        "Trong hạt nhân nguyên tử, loại hạt mang điện là",
+        "Hạt mang điện trong hạt nhân nguyên tử là",
         [
           "proton và electron.",
           "neutron.",
@@ -1874,7 +2064,7 @@ const examsChemistry10 = [
         "Trong tinh thể ion, các cation và anion hút nhau bằng lực hút tĩnh điện rất mạnh và sắp xếp chặt chẽ nên hợp chất ion thường là chất rắn khó nóng chảy ở điều kiện thường."
       ],
       [
-        "Các nguyên tử đồng vị của cùng một nguyên tố hoá học có sự khác nhau về",
+        "Các nguyên tử của cùng một nguyên tố hoá học là đồng vị của nhau có sự khác nhau về",
         [
           "số electron.",
           "số proton.",
@@ -2125,311 +2315,320 @@ const examsChemistry10 = [
     ]
   },
   {
+    "school": "Sở GD&ĐT Nam Định",
+    "year": "2024–2025",
+    "province": "Nam Định",
     "id": "hoahoc-10-de-09",
-    "title": "Hóa học 10 - Đề giữa kì I - THPT Gio Linh (2024–2025)",
+    "title": "Hóa học 10 · Cuối học kì I · Sở GD&ĐT Nam Định (2024–2025)",
     "subject": "chemistry",
-    "minutes": 45,
+    "minutes": 50,
     "mcUnit": 0.25,
     "shortUnit": 0.25,
-    "essayPoints": 3,
-    "school": "Trường THPT Gio Linh",
-    "province": "Quảng Trị",
-    "year": "2024–2025",
-    "description": "Đề kiểm tra giữa học kì I môn Hóa học 10 năm học 2024–2025, Trường THPT Gio Linh (Quảng Trị), mã đề 001. Gồm 20 câu trắc nghiệm nhiều lựa chọn (có phổ khối lượng MS của neon), 2 câu đúng/sai và 2 câu tự luận.",
+    "essayPoints": 2,
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2024–2025, Sở GD&ĐT Nam Định.",
     "source": {
-      "school": "Trường THPT Gio Linh",
-      "province": "Quảng Trị",
+      "school": "Sở GD&ĐT Nam Định",
       "year": "2024–2025",
-      "url": "https://vndethi.com/de-giua-ki-1-hoa-hoc-10-nam-2024-2025-truong-thpt-gio-linh-quang-tri/",
-      "note": "Đề chính thức giữa HK I năm 2024–2025 (khóa ngày 02/11/2024), Mã đề 001, đối chiếu đáp án và hướng dẫn giải chính thức."
+      "province": "Nam Định",
+      "url": "https://vndethi.com/de-hoc-ky-1-hoa-hoc-10-nam-hoc-2024-2025-so-gddt-nam-dinh/",
+      "note": "Đề thi khảo sát chất lượng học kỳ I, mã đề 202, có bảng đáp án và hướng dẫn chấm."
     },
     "questions": [
       [
-        "Hạt nhân của hầu hết các nguyên tử được cấu tạo từ các hạt",
+        "Ở trạng thái cơ bản, nguyên tử nào sau đây có electron độc thân?",
         [
-          "electron và proton.",
-          "proton và neutron.",
-          "neutron và electron.",
-          "electron, proton và neutron."
-        ],
-        1,
-        "Hạt nhân của hầu hết các nguyên tử (trừ đồng vị $^{1}_{1}\\text{H}$) được cấu tạo từ proton và neutron."
-      ],
-      [
-        "Nguyên tử sodium ($\\text{Na}$) có điện tích hạt nhân là $+11$. Số proton và số electron trong nguyên tử này lần lượt là",
-        [
-          "11 và 11.",
-          "11 và 12.",
-          "11 và 22.",
-          "11 và 23."
-        ],
-        0,
-        "Điện tích hạt nhân $+11$ cho biết số proton $Z = 11$; nguyên tử trung hòa điện nên số electron bằng số proton và bằng 11."
-      ],
-      [
-        "Trong nguyên tử, hạt mang điện là",
-        [
-          "electron, neutron.",
-          "proton, electron.",
-          "proton, neutron.",
-          "electron."
-        ],
-        1,
-        "Trong nguyên tử, proton mang điện tích dương và electron mang điện tích âm; còn neutron không mang điện."
-      ],
-      [
-        "Nguyên tử X có chứa 13 hạt electron và 14 hạt neutron. Kí hiệu của nguyên tử X là",
-        [
-          "$^{14}_{13}\\text{X}$.",
-          "$^{13}_{27}\\text{X}$.",
-          "$^{27}_{13}\\text{X}$.",
-          "$^{27}_{14}\\text{X}$."
-        ],
-        2,
-        "Số hiệu nguyên tử $Z = E = 13$ và số khối $A = Z + N = 13 + 14 = 27$, nên kí hiệu nguyên tử là $^{27}_{13}\\text{X}$."
-      ],
-      [
-        "Trong số các lớp dưới đây, lớp liên kết kém chặt chẽ với hạt nhân nhất là lớp",
-        [
-          "K.",
-          "L.",
-          "M.",
-          "N."
+          "$_{2}\\mathrm{He}$.",
+          "$_{4}\\mathrm{Be}$.",
+          "$_{12}\\mathrm{Mg}$.",
+          "$_{16}\\mathrm{S}$."
         ],
         3,
-        "Các lớp electron theo thứ tự xa dần hạt nhân là K ($n = 1$), L ($n = 2$), M ($n = 3$), N ($n = 4$). Lớp N ở xa hạt nhân nhất nên liên kết kém chặt chẽ nhất."
+        "Sulfur có phân lớp $3p^4$ với hai electron độc thân. He, Be và Mg đều có các phân lớp đã bão hòa."
       ],
       [
-        "Số orbital trên phân lớp $p$ là",
+        "Cho sơ đồ hình thành ion $\\mathrm{H_3O^+}$ từ phần tử $\\mathrm{H_2O}$ và ion $H^+$ như sau: Biết rằng số hiệu nguyên tử $_{1}\\mathrm{H}$; $_{8}\\mathrm{O}$. Nhận xét nào sau đây không đúng?<div class=\"exam-figure\"><svg viewBox=\"0 0 326 128\" role=\"img\" aria-label=\"Sự hình thành ion hydronium\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><text x=\"52\" y=\"65\">O</text><text x=\"20\" y=\"87\">H</text><text x=\"84\" y=\"87\">H</text><text x=\"114\" y=\"67\">+</text><text x=\"146\" y=\"67\">H⁺</text><text x=\"249\" y=\"65\">O⁺</text><text x=\"216\" y=\"87\">H</text><text x=\"281\" y=\"87\">H</text><text x=\"249\" y=\"19\">H</text><path d=\"M28 77L44 66M60 66L76 77M169 61H203l-7 -4m7 4l-7 4M224 77L240 66M257 66L273 77M249 49V26l-4 6m4 -6l4 6\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"41.00\" cy=\"45.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"47.00\" cy=\"45.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"57.00\" cy=\"45.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"63.00\" cy=\"45.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"246.00\" cy=\"81.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"252.00\" cy=\"81.00\" r=\"2\" fill=\"currentColor\"/></svg></div>",
+        [
+          "Trong ion $\\mathrm{H_3O^+}$ có liên kết cho nhận.",
+          "Trong ion $\\mathrm{H_3O^+}$ có ba liên kết sigma ($\\sigma$).",
+          "Nguyên tử oxygen trong ion $\\mathrm{H_3O^+}$ có hai cặp electron riêng.",
+          "Ion $\\mathrm{H_3O^+}$ có tổng số electron là 10."
+        ],
+        2,
+        "O trong hydronium có ba liên kết với H và còn một cặp riêng do đã dùng một cặp cho proton."
+      ],
+      [
+        "Hình ảnh nào sau đây mô tả hình dạng của orbital nguyên tử s (AOs)?<div class=\"exam-figure\"><svg viewBox=\"0 0 546 144\" role=\"img\" aria-label=\"Bốn orbital trên các trục x y z\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(68,64)\"><path d=\"M-53 0H52l-6 -3m6 3l-6 3M0 45V-48l-3 5m3 -5l3 5M32 -32L-40 40l7 -1m-7 1l1 -7\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"0.00\" cy=\"0.00\" r=\"16\" fill=\"#6696cc\"/><text x=\"60\" y=\"5\">y</text><text x=\"10\" y=\"-46\">z</text><text x=\"-29\" y=\"46\">x</text><text x=\"0\" y=\"70\">Hình 1</text></g><g transform=\"translate(203,64)\"><path d=\"M-53 0H52l-6 -3m6 3l-6 3M0 45V-48l-3 5m3 -5l3 5M32 -32L-40 40l7 -1m-7 1l1 -7\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><g transform=\"rotate(0)\"><path d=\"M0 0C50 -35 50 35 0 0\" fill=\"#6696cc\"/><path d=\"M0 0C-50 -35 -50 35 0 0\" fill=\"none\" stroke=\"currentColor\"/></g><text x=\"60\" y=\"5\">y</text><text x=\"10\" y=\"-46\">z</text><text x=\"-29\" y=\"46\">x</text><text x=\"0\" y=\"70\">Hình 2</text></g><g transform=\"translate(338,64)\"><path d=\"M-53 0H52l-6 -3m6 3l-6 3M0 45V-48l-3 5m3 -5l3 5M32 -32L-40 40l7 -1m-7 1l1 -7\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><g transform=\"rotate(-45)\"><path d=\"M0 0C50 -35 50 35 0 0\" fill=\"#6696cc\"/><path d=\"M0 0C-50 -35 -50 35 0 0\" fill=\"none\" stroke=\"currentColor\"/></g><text x=\"60\" y=\"5\">y</text><text x=\"10\" y=\"-46\">z</text><text x=\"-29\" y=\"46\">x</text><text x=\"0\" y=\"70\">Hình 3</text></g><g transform=\"translate(473,64)\"><path d=\"M-53 0H52l-6 -3m6 3l-6 3M0 45V-48l-3 5m3 -5l3 5M32 -32L-40 40l7 -1m-7 1l1 -7\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><g transform=\"rotate(-90)\"><path d=\"M0 0C50 -35 50 35 0 0\" fill=\"#6696cc\"/><path d=\"M0 0C-50 -35 -50 35 0 0\" fill=\"none\" stroke=\"currentColor\"/></g><text x=\"60\" y=\"5\">y</text><text x=\"10\" y=\"-46\">z</text><text x=\"-29\" y=\"46\">x</text><text x=\"0\" y=\"70\">Hình 4</text></g></svg></div>",
+        [
+          "Hình 3.",
+          "Hình 1.",
+          "Hình 2.",
+          "Hình 4."
+        ],
+        1,
+        "Orbital s đối xứng cầu, còn ba orbital p có hai thùy dọc theo ba trục tọa độ."
+      ],
+      [
+        "Cho công thức electron của các phân tử sau: Phân tử nào trong dãy trên có chứa nguyên tử không thỏa mãn quy tắc octet?<div class=\"exam-figure\"><svg viewBox=\"0 0 550 174\" role=\"img\" aria-label=\"Công thức electron HCl, nitrogen, carbon dioxide và phosphorus pentachloride\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><path d=\"M1 34H549M96 0V170M212 0V170M370 0V170\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"48\" y=\"24\">HCl</text><text x=\"158\" y=\"24\">N₂</text><text x=\"280\" y=\"24\">CO₂</text><text x=\"459\" y=\"24\">PCl₅</text><text x=\"28\" y=\"106\">H</text><text x=\"67\" y=\"106\">Cl</text><text x=\"137\" y=\"106\">N</text><text x=\"179\" y=\"106\">N</text><text x=\"240\" y=\"106\">O</text><text x=\"280\" y=\"106\">C</text><text x=\"320\" y=\"106\">O</text><text x=\"459\" y=\"106\">P</text><circle cx=\"45.00\" cy=\"97.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"45.00\" cy=\"103.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"81.73\" cy=\"97.17\" r=\"2\" fill=\"currentColor\"/><circle cx=\"81.73\" cy=\"102.83\" r=\"2\" fill=\"currentColor\"/><circle cx=\"69.84\" cy=\"114.73\" r=\"2\" fill=\"currentColor\"/><circle cx=\"64.18\" cy=\"114.73\" r=\"2\" fill=\"currentColor\"/><circle cx=\"64.18\" cy=\"85.27\" r=\"2\" fill=\"currentColor\"/><circle cx=\"69.84\" cy=\"85.27\" r=\"2\" fill=\"currentColor\"/><circle cx=\"120.00\" cy=\"97.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"120.00\" cy=\"103.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"196.00\" cy=\"97.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"196.00\" cy=\"103.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"151.00\" cy=\"97.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"151.00\" cy=\"103.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"158.00\" cy=\"97.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"158.00\" cy=\"103.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"165.00\" cy=\"97.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"165.00\" cy=\"103.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"237.00\" cy=\"85.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"243.00\" cy=\"85.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"237.00\" cy=\"115.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"243.00\" cy=\"115.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"257.00\" cy=\"95.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"263.00\" cy=\"95.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"257.00\" cy=\"105.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"263.00\" cy=\"105.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"317.00\" cy=\"85.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"323.00\" cy=\"85.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"317.00\" cy=\"115.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"323.00\" cy=\"115.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"297.00\" cy=\"95.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"303.00\" cy=\"95.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"297.00\" cy=\"105.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"303.00\" cy=\"105.00\" r=\"2\" fill=\"currentColor\"/><text x=\"459.0\" y=\"58.0\">Cl</text><circle cx=\"454.85\" cy=\"78.40\" r=\"2\" fill=\"currentColor\"/><circle cx=\"463.15\" cy=\"78.40\" r=\"2\" fill=\"currentColor\"/><circle cx=\"456.17\" cy=\"38.27\" r=\"2\" fill=\"currentColor\"/><circle cx=\"461.83\" cy=\"38.27\" r=\"2\" fill=\"currentColor\"/><circle cx=\"473.73\" cy=\"50.16\" r=\"2\" fill=\"currentColor\"/><circle cx=\"473.73\" cy=\"55.82\" r=\"2\" fill=\"currentColor\"/><circle cx=\"444.27\" cy=\"55.82\" r=\"2\" fill=\"currentColor\"/><circle cx=\"444.27\" cy=\"50.16\" r=\"2\" fill=\"currentColor\"/><text x=\"503.7\" y=\"90.5\">Cl</text><circle cx=\"478.26\" cy=\"89.37\" r=\"2\" fill=\"currentColor\"/><circle cx=\"480.83\" cy=\"97.28\" r=\"2\" fill=\"currentColor\"/><circle cx=\"516.83\" cy=\"78.23\" r=\"2\" fill=\"currentColor\"/><circle cx=\"518.58\" cy=\"83.62\" r=\"2\" fill=\"currentColor\"/><circle cx=\"510.96\" cy=\"98.60\" r=\"2\" fill=\"currentColor\"/><circle cx=\"505.57\" cy=\"100.36\" r=\"2\" fill=\"currentColor\"/><circle cx=\"496.46\" cy=\"72.34\" r=\"2\" fill=\"currentColor\"/><circle cx=\"501.85\" cy=\"70.59\" r=\"2\" fill=\"currentColor\"/><text x=\"486.6\" y=\"143.0\">Cl</text><circle cx=\"475.06\" cy=\"115.04\" r=\"2\" fill=\"currentColor\"/><circle cx=\"468.34\" cy=\"119.92\" r=\"2\" fill=\"currentColor\"/><circle cx=\"497.58\" cy=\"148.28\" r=\"2\" fill=\"currentColor\"/><circle cx=\"492.99\" cy=\"151.61\" r=\"2\" fill=\"currentColor\"/><circle cx=\"476.38\" cy=\"148.98\" r=\"2\" fill=\"currentColor\"/><circle cx=\"473.05\" cy=\"144.40\" r=\"2\" fill=\"currentColor\"/><circle cx=\"496.89\" cy=\"127.08\" r=\"2\" fill=\"currentColor\"/><circle cx=\"500.21\" cy=\"131.67\" r=\"2\" fill=\"currentColor\"/><text x=\"431.4\" y=\"143.0\">Cl</text><circle cx=\"449.66\" cy=\"119.92\" r=\"2\" fill=\"currentColor\"/><circle cx=\"442.94\" cy=\"115.04\" r=\"2\" fill=\"currentColor\"/><circle cx=\"425.01\" cy=\"151.61\" r=\"2\" fill=\"currentColor\"/><circle cx=\"420.42\" cy=\"148.28\" r=\"2\" fill=\"currentColor\"/><circle cx=\"417.79\" cy=\"131.67\" r=\"2\" fill=\"currentColor\"/><circle cx=\"421.11\" cy=\"127.08\" r=\"2\" fill=\"currentColor\"/><circle cx=\"444.95\" cy=\"144.40\" r=\"2\" fill=\"currentColor\"/><circle cx=\"441.62\" cy=\"148.98\" r=\"2\" fill=\"currentColor\"/><text x=\"414.3\" y=\"90.5\">Cl</text><circle cx=\"437.17\" cy=\"97.28\" r=\"2\" fill=\"currentColor\"/><circle cx=\"439.74\" cy=\"89.37\" r=\"2\" fill=\"currentColor\"/><circle cx=\"399.42\" cy=\"83.62\" r=\"2\" fill=\"currentColor\"/><circle cx=\"401.17\" cy=\"78.23\" r=\"2\" fill=\"currentColor\"/><circle cx=\"416.15\" cy=\"70.59\" r=\"2\" fill=\"currentColor\"/><circle cx=\"421.54\" cy=\"72.34\" r=\"2\" fill=\"currentColor\"/><circle cx=\"412.43\" cy=\"100.36\" r=\"2\" fill=\"currentColor\"/><circle cx=\"407.04\" cy=\"98.60\" r=\"2\" fill=\"currentColor\"/></svg></div>",
+        [
+          "$\\mathrm{N_2}$.",
+          "$\\mathrm{CO_2}$.",
+          "$\\mathrm{HCl}$.",
+          "$\\mathrm{PCl_5}$."
+        ],
+        3,
+        "P tạo năm liên kết đơn với Cl nên có mười electron xung quanh, vượt tám electron."
+      ],
+      [
+        "Trong bảng tuần hoàn, nguyên tử của các nguyên tố thuộc cùng một chu kì có",
+        [
+          "cùng số electron hóa trị.",
+          "cùng số lớp electron.",
+          "cùng số hiệu nguyên tử.",
+          "cùng số electron độc thân."
+        ],
+        1,
+        "Số lớp electron có electron ở trạng thái cơ bản bằng số thứ tự chu kì."
+      ],
+      [
+        "Calcium oxalate là hợp chất ion được tạo thành từ ion $\\mathrm{Ca^{2+}}$ và ion $\\mathrm{C_2O_4^{2-}}$ . Hợp chất calcium oxalate có công thức hóa học là",
+        [
+          "$\\mathrm{Ca_2C_2O_4}$.",
+          "$\\mathrm{CaC_2O_4}$.",
+          "$\\mathrm{Ca_3(C_2O_4)_2}$.",
+          "$\\mathrm{Ca(C_2O_4)_2}$."
+        ],
+        1,
+        "Hai ion có điện tích bằng nhau về độ lớn và trái dấu nên kết hợp theo tỉ lệ 1:1."
+      ],
+      [
+        "Liên kết đơn trong phân tử $\\mathrm{H_2}$ ($_{1}\\mathrm{H}$) được hình thành do",
+        [
+          "sự xen phủ trục s-p.",
+          "sự xen phủ trục p-p.",
+          "sự xen phủ trục s-s.",
+          "sự xen phủ bên p-p."
+        ],
+        2,
+        "Mỗi nguyên tử hydrogen có một electron ở orbital $1s$. Hai orbital này xen phủ trục tạo liên kết đơn."
+      ],
+      [
+        "Phân lớp p có bao nhiêu orbital nguyên tử (AO)?",
         [
           "1.",
+          "4.",
+          "2.",
+          "3."
+        ],
+        3,
+        "Phân lớp p gồm ba orbital định hướng theo các trục $x,y,z$."
+      ],
+      [
+        "Ở trạng thái cơ bản, nguyên tử phosphorus ($_{15}\\mathrm{P}$) có số electron ở lớp ngoài cùng là",
+        [
           "3.",
-          "5.",
-          "7."
-        ],
-        1,
-        "Phân lớp $p$ gồm 3 orbital nguyên tử ($p_x, p_y, p_z$)."
-      ],
-      [
-        "Fluorine và hợp chất của nó được sử dụng làm chất chống sâu răng, chất cách điện, chất làm lạnh, vật liệu chống dính,... Nguyên tử fluorine chứa 9 electron và có số khối là 19. Tổng số hạt proton, electron và neutron trong nguyên tử fluorine là",
-        [
-          "19.",
-          "28.",
-          "30.",
-          "32."
-        ],
-        1,
-        "Ta có $Z = E = 9$ và $A = Z + N = 19$, nên tổng số hạt $p + n + e = A + Z = 19 + 9 = 28$."
-      ],
-      [
-        "Nhóm A bao gồm các nguyên tố:",
-        [
-          "Nguyên tố $s$.",
-          "Nguyên tố $p$.",
-          "Nguyên tố $d$ và nguyên tố $f$.",
-          "Nguyên tố $s$ và nguyên tố $p$."
+          "2.",
+          "4.",
+          "5."
         ],
         3,
-        "Các nguyên tố nhóm A trong bảng tuần hoàn bao gồm các nguyên tố $s$ và nguyên tố $p$."
+        "Cấu hình ngoài cùng $3s^23p^3$ có tổng cộng năm electron."
       ],
       [
-        "X là nguyên tố cần thiết cho sự chuyển hóa của calcium, phosphorus, sodium, potassium, vitamin C và các vitamin nhóm B. Ở trạng thái cơ bản, cấu hình electron lớp ngoài cùng của nguyên tử X là $3s^2$. Số hiệu nguyên tử của nguyên tố X là",
+        "X là nguyên tố nhóm A trong bảng tuần hoàn. Nguyên tố X có thể tạo được các oxide có công thức như sau: $\\mathrm{X_2O}$, $\\mathrm{X_2O_3}$, $\\mathrm{X_2O_5}$, $\\mathrm{X_2O_7}$. Nguyên tố X thuộc nhóm",
         [
-          "12.",
-          "13.",
-          "14.",
-          "11."
+          "VIIA.",
+          "VA.",
+          "IVA.",
+          "VIA."
         ],
         0,
-        "Cấu hình electron đầy đủ của X là $1s^2 2s^2 2p^6 3s^2$, suy ra $Z = 12$ ($\\text{Mg}$)."
+        "Trong $\\mathrm{X_2O_7}$, X có hóa trị VII. Nguyên tố nhóm A này thuộc nhóm VIIA."
       ],
       [
-        "Trong nguyên tử, hạt không mang điện có tên gọi là",
+        "Trong các thành phần của nguyên tử, loại hạt nào sau đây không mang điện tích?",
         [
-          "electron.",
-          "proton và electron.",
-          "neutron.",
-          "proton."
-        ],
-        2,
-        "Trong nguyên tử, neutron là loại hạt không mang điện."
-      ],
-      [
-        "Số chu kì trong bảng hệ thống tuần hoàn là",
-        [
-          "8.",
-          "18.",
-          "7.",
-          "16."
-        ],
-        2,
-        "Bảng tuần hoàn các nguyên tố hóa học có 7 chu kì."
-      ],
-      [
-        "Số hiệu nguyên tử của nguyên tố hóa học bằng",
-        [
-          "số thứ tự của ô nguyên tố.",
-          "số thứ tự của chu kì.",
-          "số thứ tự của nhóm.",
-          "số electron lớp ngoài cùng của nguyên tử."
-        ],
-        0,
-        "Trong bảng tuần hoàn, số thứ tự của ô nguyên tố đúng bằng số hiệu nguyên tử $Z$ của nguyên tố đó."
-      ],
-      [
-        "Những nguyên tử thuộc cùng một nguyên tố hóa học luôn có cùng",
-        [
-          "số khối.",
-          "số electron.",
-          "tổng số proton và neutron.",
-          "điện tích hạt nhân."
-        ],
-        3,
-        "Nguyên tố hóa học là tập hợp những nguyên tử có cùng điện tích hạt nhân (cùng số proton)."
-      ],
-      [
-        "Hạt nào sau đây có khối lượng xấp xỉ $9{,}1 \\times 10^{-31}\\text{ kg}$?",
-        [
-          "Proton.",
-          "Neutron.",
           "Electron.",
-          "Proton và neutron."
-        ],
-        2,
-        "Khối lượng của một hạt electron là $m_e \\approx 9{,}109 \\times 10^{-31}\\text{ kg}$."
-      ],
-      [
-        "Cho các phân lớp sau: $2p, 3s, 3d, 4s$. Phân lớp nào sau đây có mức năng lượng cao nhất?",
-        [
-          "$2p$.",
-          "$3s$.",
-          "$3d$.",
-          "$4s$."
-        ],
-        2,
-        "Thứ tự mức năng lượng tăng dần của các phân lớp đã cho là $2p < 3s < 4s < 3d$, nên $3d$ có mức năng lượng cao nhất."
-      ],
-      [
-        "Theo mô hình hiện đại, orbital nguyên tử được định nghĩa là",
-        [
-          "đám mây chứa electron có dạng hình cầu.",
-          "đám mây chứa electron có dạng hình số tám nổi.",
-          "vùng không gian xung quanh hạt nhân mà ở đó xác suất có mặt electron là lớn nhất.",
-          "quỹ đạo chuyển động của electron quanh hạt nhân có kích thước và năng lượng xác định."
-        ],
-        2,
-        "Orbital nguyên tử (AO) là khu vực không gian xung quanh hạt nhân mà tại đó xác suất tìm thấy electron là lớn nhất (khoảng 90%)."
-      ],
-      [
-        "Trong bảng tuần hoàn hiện nay, nguyên tắc sắp xếp nào sau đây không được sử dụng?",
-        [
-          "Mỗi nguyên tố hóa học được xếp vào một ô trong bảng tuần hoàn.",
-          "Các nguyên tố có cùng số lớp electron trên nguyên tử được xếp thành một hàng.",
-          "Các nguyên tố có cùng số electron hóa trị trong nguyên tử được xếp thành một cột.",
-          "Các nguyên tố được sắp xếp theo chiều tăng dần khối lượng nguyên tử."
+          "Proton.",
+          "Hạt nhân nguyên tử.",
+          "Neutron."
         ],
         3,
-        "Bảng tuần hoàn hiện nay sắp xếp theo chiều tăng dần của điện tích hạt nhân, không phải theo chiều tăng dần khối lượng nguyên tử."
+        "Neutron trung hòa điện, proton và hạt nhân mang điện dương, electron mang điện âm."
       ],
       [
-        "Số electron tối đa chứa trong mỗi orbital nguyên tử là",
+        "Ở trạng thái cơ bản, cấu hình electron của nguyên tử X là $1s^{2}2s^{2}2p^{6}3s^{2}3p^{2}$. Trong bảng tuần hoàn, nguyên tố X thuộc",
         [
-          "1 electron.",
-          "4 electron.",
-          "3 electron.",
-          "2 electron."
+          "chu kì 2, nhóm IIA.",
+          "chu kì 2, nhóm IVA.",
+          "chu kì 3, nhóm IIA.",
+          "chu kì 3, nhóm IVA."
         ],
         3,
-        "Theo nguyên lí Pauli, mỗi orbital nguyên tử chỉ chứa tối đa 2 electron có chiều tự quay ngược nhau."
+        "Cấu hình ngoài cùng $3s^23p^2$ ứng với ba lớp và bốn electron hóa trị, tức chu kì 3 nhóm IVA."
       ],
       [
-        "Neon là một trong những khí hiếm được sử dụng phổ biến để tạo ra các bảng hiệu quảng cáo rực rỡ. Ánh sáng màu đỏ đặc trưng của neon rất thu hút sự chú ý và có thể nhìn thấy từ xa. Neon được sử dụng trong các đèn huỳnh quang để tạo ra ánh sáng màu đỏ. Số đồng vị bền của nguyên tố neon được suy ra từ phổ khối lượng ở hình bên là<div class=\"exam-figure\"><svg viewBox=\"0 0 385 280\" role=\"img\" aria-label=\"Phổ khối lượng của neon gồm 3 đỉnh tại m/z = 20 (90,9%), m/z = 21 (0,3%) và m/z = 22 (8,8%)\"><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.44\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M68.3 215.3C165.1 215.3 261.8 215.3 358.6 215.3\"/><path fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.44\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M368.2 215.3C365.0 214.0 361.8 212.7 358.6 211.4C358.6 214.0 358.6 216.6 358.6 219.2C361.8 217.9 365.0 216.6 368.2 215.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.44\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M68.3 215.3C68.3 156.5 68.3 97.7 68.3 38.9\"/><path fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.44\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M68.3 29.3C67.0 32.5 65.7 35.7 64.4 38.9C67.0 38.9 69.6 38.9 72.2 38.9C70.9 35.7 69.6 32.5 68.3 29.3\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M63.5 215.3C65.1 215.3 66.7 215.3 68.3 215.3\"/><path fill=\"#0f172a\" d=\"M57.5 215.3C57.5 214.3 57.4 213.3 57.0 212.4C56.4 211.2 55.4 211.0 54.9 211.0C54.1 211.0 53.2 211.3 52.7 212.5C52.3 213.3 52.2 214.3 52.2 215.3C52.2 216.3 52.3 217.4 52.8 218.3C53.3 219.4 54.2 219.6 54.8 219.6C55.5 219.6 56.5 219.3 57.0 218.1C57.4 217.3 57.5 216.3 57.5 215.3M54.8 219.3C54.4 219.3 53.6 219.0 53.4 217.8C53.3 217.1 53.3 215.9 53.3 215.2C53.3 214.4 53.3 213.5 53.4 212.9C53.6 211.4 54.5 211.2 54.8 211.2C55.3 211.2 56.1 211.5 56.3 212.7C56.5 213.4 56.5 214.4 56.5 215.2C56.5 216.1 56.5 217.0 56.3 217.8C56.1 219.0 55.4 219.3 54.8 219.3\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M68.3 180.9C69.9 180.9 71.4 180.9 73.0 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M77.8 180.9C79.4 180.9 80.9 180.9 82.5 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M87.3 180.9C88.9 180.9 90.5 180.9 92.0 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M96.9 180.9C98.4 180.9 100.0 180.9 101.5 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M106.4 180.9C107.9 180.9 109.5 180.9 111.1 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M115.9 180.9C117.5 180.9 119.0 180.9 120.6 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M125.4 180.9C127.0 180.9 128.6 180.9 130.1 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M135.0 180.9C136.5 180.9 138.1 180.9 139.6 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M144.5 180.9C146.0 180.9 147.6 180.9 149.2 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M154.0 180.9C155.6 180.9 157.1 180.9 158.7 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M163.5 180.9C165.1 180.9 166.6 180.9 168.2 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M173.0 180.9C174.6 180.9 176.2 180.9 177.7 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M182.6 180.9C184.1 180.9 185.7 180.9 187.3 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M192.1 180.9C193.7 180.9 195.2 180.9 196.8 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M201.6 180.9C203.2 180.9 204.7 180.9 206.3 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.1 180.9C212.7 180.9 214.3 180.9 215.8 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M220.7 180.9C222.2 180.9 223.8 180.9 225.4 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M230.2 180.9C231.8 180.9 233.3 180.9 234.9 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M239.7 180.9C241.3 180.9 242.8 180.9 244.4 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M249.2 180.9C250.8 180.9 252.4 180.9 253.9 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M258.8 180.9C260.3 180.9 261.9 180.9 263.4 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M268.3 180.9C269.8 180.9 271.4 180.9 273.0 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.8 180.9C279.4 180.9 280.9 180.9 282.5 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M287.3 180.9C288.9 180.9 290.5 180.9 292.0 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M296.9 180.9C298.4 180.9 300.0 180.9 301.5 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M306.4 180.9C307.9 180.9 309.5 180.9 311.1 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M315.9 180.9C317.5 180.9 319.0 180.9 320.6 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M325.4 180.9C327.0 180.9 328.5 180.9 330.1 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M334.9 180.9C336.5 180.9 338.1 180.9 339.6 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M344.5 180.9C346.0 180.9 347.6 180.9 349.2 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.0 180.9C355.6 180.9 357.1 180.9 358.7 180.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M363.5 180.9C365.1 180.9 366.6 180.9 368.2 180.9\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M63.5 180.9C65.1 180.9 66.7 180.9 68.3 180.9\"/><path fill=\"#0f172a\" d=\"M47.0 183.9C47.5 183.5 47.9 183.1 48.4 182.6C50.3 180.9 51.1 180.2 51.1 179.0C51.1 177.5 50.0 176.5 48.4 176.5C47.0 176.5 46.1 177.7 46.1 178.8C46.1 179.5 46.7 179.5 46.7 179.5C47.0 179.5 47.4 179.4 47.4 178.8C47.4 178.5 47.2 178.2 46.7 178.2C46.6 178.2 46.6 178.2 46.6 178.2C46.9 177.4 47.5 176.9 48.3 176.9C49.4 176.9 49.9 177.9 49.9 179.0C49.9 180.0 49.3 181.0 48.6 181.7C47.8 182.6 47.0 183.5 46.2 184.4C46.1 184.6 46.1 184.6 46.1 184.9C47.6 184.9 49.2 184.9 50.7 184.9C50.8 184.2 51.0 183.4 51.1 182.7C51.0 182.7 50.9 182.7 50.8 182.7C50.7 183.1 50.6 183.6 50.5 183.8C50.4 183.9 49.6 183.9 49.3 183.9C48.5 183.9 47.8 183.9 47.0 183.9\"/><path fill=\"#0f172a\" d=\"M57.5 180.9C57.5 179.9 57.4 178.9 57.0 177.9C56.4 176.7 55.4 176.5 54.9 176.5C54.1 176.5 53.2 176.9 52.7 178.0C52.3 178.9 52.2 179.9 52.2 180.9C52.2 181.8 52.3 182.9 52.8 183.9C53.3 184.9 54.2 185.2 54.8 185.2C55.5 185.2 56.5 184.9 57.0 183.7C57.4 182.8 57.5 181.9 57.5 180.9M54.8 184.9C54.4 184.9 53.6 184.6 53.4 183.4C53.3 182.6 53.3 181.5 53.3 180.7C53.3 179.9 53.3 179.1 53.4 178.4C53.6 176.9 54.5 176.8 54.8 176.8C55.3 176.8 56.1 177.0 56.3 178.3C56.5 179.0 56.5 179.9 56.5 180.7C56.5 181.7 56.5 182.5 56.3 183.3C56.1 184.5 55.4 184.9 54.8 184.9\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M68.3 146.4C69.9 146.4 71.4 146.4 73.0 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M77.8 146.4C79.4 146.4 80.9 146.4 82.5 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M87.3 146.4C88.9 146.4 90.5 146.4 92.0 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M96.9 146.4C98.4 146.4 100.0 146.4 101.5 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M106.4 146.4C107.9 146.4 109.5 146.4 111.1 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M115.9 146.4C117.5 146.4 119.0 146.4 120.6 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M125.4 146.4C127.0 146.4 128.6 146.4 130.1 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M135.0 146.4C136.5 146.4 138.1 146.4 139.6 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M144.5 146.4C146.0 146.4 147.6 146.4 149.2 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M154.0 146.4C155.6 146.4 157.1 146.4 158.7 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M163.5 146.4C165.1 146.4 166.6 146.4 168.2 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M173.0 146.4C174.6 146.4 176.2 146.4 177.7 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M182.6 146.4C184.1 146.4 185.7 146.4 187.3 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M192.1 146.4C193.7 146.4 195.2 146.4 196.8 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M201.6 146.4C203.2 146.4 204.7 146.4 206.3 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.1 146.4C212.7 146.4 214.3 146.4 215.8 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M220.7 146.4C222.2 146.4 223.8 146.4 225.4 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M230.2 146.4C231.8 146.4 233.3 146.4 234.9 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M239.7 146.4C241.3 146.4 242.8 146.4 244.4 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M249.2 146.4C250.8 146.4 252.4 146.4 253.9 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M258.8 146.4C260.3 146.4 261.9 146.4 263.4 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M268.3 146.4C269.8 146.4 271.4 146.4 273.0 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.8 146.4C279.4 146.4 280.9 146.4 282.5 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M287.3 146.4C288.9 146.4 290.5 146.4 292.0 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M296.9 146.4C298.4 146.4 300.0 146.4 301.5 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M306.4 146.4C307.9 146.4 309.5 146.4 311.1 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M315.9 146.4C317.5 146.4 319.0 146.4 320.6 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M325.4 146.4C327.0 146.4 328.5 146.4 330.1 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M334.9 146.4C336.5 146.4 338.1 146.4 339.6 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M344.5 146.4C346.0 146.4 347.6 146.4 349.2 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.0 146.4C355.6 146.4 357.1 146.4 358.7 146.4\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M363.5 146.4C365.1 146.4 366.6 146.4 368.2 146.4\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M63.5 146.4C65.1 146.4 66.7 146.4 68.3 146.4\"/><path fill=\"#0f172a\" d=\"M49.1 148.5C49.1 148.8 49.1 149.2 49.1 149.5C49.1 150.0 49.1 150.1 48.2 150.1C48.1 150.1 48.0 150.1 47.9 150.1C47.9 150.3 47.9 150.4 47.9 150.5C48.4 150.5 49.1 150.5 49.6 150.5C50.1 150.5 50.8 150.5 51.3 150.5C51.3 150.4 51.3 150.3 51.3 150.1C51.2 150.1 51.1 150.1 51.1 150.1C50.1 150.1 50.1 150.0 50.1 149.5C50.1 149.2 50.1 148.8 50.1 148.5C50.5 148.5 50.9 148.5 51.4 148.5C51.4 148.3 51.4 148.2 51.4 148.1C50.9 148.1 50.5 148.1 50.1 148.1C50.1 146.2 50.1 144.3 50.1 142.4C50.1 142.1 50.1 142.0 49.9 142.0C49.8 142.0 49.7 142.0 49.6 142.2C48.4 144.1 47.1 146.1 45.8 148.1C45.8 148.2 45.8 148.3 45.8 148.5C46.9 148.5 48.0 148.5 49.1 148.5M49.2 148.1C48.2 148.1 47.2 148.1 46.1 148.1C47.2 146.5 48.2 144.9 49.2 143.4C49.2 144.9 49.2 146.5 49.2 148.1\"/><path fill=\"#0f172a\" d=\"M57.5 146.5C57.5 145.5 57.4 144.5 57.0 143.6C56.4 142.4 55.4 142.2 54.9 142.2C54.1 142.2 53.2 142.5 52.7 143.7C52.3 144.5 52.2 145.5 52.2 146.5C52.2 147.5 52.3 148.6 52.8 149.5C53.3 150.6 54.2 150.8 54.8 150.8C55.5 150.8 56.5 150.5 57.0 149.3C57.4 148.5 57.5 147.5 57.5 146.5M54.8 150.5C54.4 150.5 53.6 150.2 53.4 149.0C53.3 148.3 53.3 147.1 53.3 146.4C53.3 145.6 53.3 144.7 53.4 144.1C53.6 142.6 54.5 142.4 54.8 142.4C55.3 142.4 56.1 142.7 56.3 143.9C56.5 144.6 56.5 145.6 56.5 146.4C56.5 147.3 56.5 148.2 56.3 149.0C56.1 150.1 55.4 150.5 54.8 150.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M68.3 112.0C69.9 112.0 71.4 112.0 73.0 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M77.8 112.0C79.4 112.0 80.9 112.0 82.5 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M87.3 112.0C88.9 112.0 90.5 112.0 92.0 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M96.9 112.0C98.4 112.0 100.0 112.0 101.5 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M106.4 112.0C107.9 112.0 109.5 112.0 111.1 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M115.9 112.0C117.5 112.0 119.0 112.0 120.6 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M125.4 112.0C127.0 112.0 128.6 112.0 130.1 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M135.0 112.0C136.5 112.0 138.1 112.0 139.6 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M144.5 112.0C146.0 112.0 147.6 112.0 149.2 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M154.0 112.0C155.6 112.0 157.1 112.0 158.7 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M163.5 112.0C165.1 112.0 166.6 112.0 168.2 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M173.0 112.0C174.6 112.0 176.2 112.0 177.7 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M182.6 112.0C184.1 112.0 185.7 112.0 187.3 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M192.1 112.0C193.7 112.0 195.2 112.0 196.8 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M201.6 112.0C203.2 112.0 204.7 112.0 206.3 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.1 112.0C212.7 112.0 214.3 112.0 215.8 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M220.7 112.0C222.2 112.0 223.8 112.0 225.4 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M230.2 112.0C231.8 112.0 233.3 112.0 234.9 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M239.7 112.0C241.3 112.0 242.8 112.0 244.4 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M249.2 112.0C250.8 112.0 252.4 112.0 253.9 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M258.8 112.0C260.3 112.0 261.9 112.0 263.4 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M268.3 112.0C269.8 112.0 271.4 112.0 273.0 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.8 112.0C279.4 112.0 280.9 112.0 282.5 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M287.3 112.0C288.9 112.0 290.5 112.0 292.0 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M296.9 112.0C298.4 112.0 300.0 112.0 301.5 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M306.4 112.0C307.9 112.0 309.5 112.0 311.1 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M315.9 112.0C317.5 112.0 319.0 112.0 320.6 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M325.4 112.0C327.0 112.0 328.5 112.0 330.1 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M334.9 112.0C336.5 112.0 338.1 112.0 339.6 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M344.5 112.0C346.0 112.0 347.6 112.0 349.2 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.0 112.0C355.6 112.0 357.1 112.0 358.7 112.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M363.5 112.0C365.1 112.0 366.6 112.0 368.2 112.0\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M63.5 112.0C65.1 112.0 66.7 112.0 68.3 112.0\"/><path fill=\"#0f172a\" d=\"M47.1 111.9C47.1 111.8 47.1 111.7 47.1 111.6C47.1 108.4 48.7 108.0 49.3 108.0C49.6 108.0 50.1 108.1 50.4 108.5C50.2 108.5 49.7 108.5 49.7 109.0C49.7 109.4 50.0 109.6 50.3 109.6C50.5 109.6 50.9 109.5 50.9 109.0C50.9 108.3 50.3 107.7 49.3 107.7C47.7 107.7 46.0 109.3 46.0 112.1C46.0 115.4 47.4 116.3 48.6 116.3C50.0 116.3 51.2 115.1 51.2 113.5C51.2 111.9 50.1 110.7 48.7 110.7C47.8 110.7 47.4 111.3 47.1 111.9M48.6 115.9C47.8 115.9 47.4 115.2 47.4 115.0C47.1 114.4 47.1 113.4 47.1 113.2C47.1 112.2 47.5 111.0 48.7 111.0C48.9 111.0 49.4 111.0 49.8 111.7C50.1 112.2 50.1 112.8 50.1 113.5C50.1 114.1 50.1 114.7 49.8 115.1C49.5 115.9 48.9 115.9 48.6 115.9\"/><path fill=\"#0f172a\" d=\"M57.5 112.0C57.5 111.0 57.4 110.0 57.0 109.1C56.4 107.9 55.4 107.7 54.9 107.7C54.1 107.7 53.2 108.0 52.7 109.2C52.3 110.0 52.2 111.0 52.2 112.0C52.2 112.9 52.3 114.1 52.8 115.0C53.3 116.0 54.2 116.3 54.8 116.3C55.5 116.3 56.5 116.0 57.0 114.8C57.4 114.0 57.5 113.0 57.5 112.0M54.8 116.0C54.4 116.0 53.6 115.7 53.4 114.5C53.3 113.8 53.3 112.6 53.3 111.9C53.3 111.1 53.3 110.2 53.4 109.5C53.6 108.1 54.5 107.9 54.8 107.9C55.3 107.9 56.1 108.2 56.3 109.4C56.5 110.1 56.5 111.1 56.5 111.9C56.5 112.8 56.5 113.7 56.3 114.5C56.1 115.6 55.4 116.0 54.8 116.0\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M68.3 77.5C69.9 77.5 71.4 77.5 73.0 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M77.8 77.5C79.4 77.5 80.9 77.5 82.5 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M87.3 77.5C88.9 77.5 90.5 77.5 92.0 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M96.9 77.5C98.4 77.5 100.0 77.5 101.5 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M106.4 77.5C107.9 77.5 109.5 77.5 111.1 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M115.9 77.5C117.5 77.5 119.0 77.5 120.6 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M125.4 77.5C127.0 77.5 128.6 77.5 130.1 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M135.0 77.5C136.5 77.5 138.1 77.5 139.6 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M144.5 77.5C146.0 77.5 147.6 77.5 149.2 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M154.0 77.5C155.6 77.5 157.1 77.5 158.7 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M163.5 77.5C165.1 77.5 166.6 77.5 168.2 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M173.0 77.5C174.6 77.5 176.2 77.5 177.7 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M182.6 77.5C184.1 77.5 185.7 77.5 187.3 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M192.1 77.5C193.7 77.5 195.2 77.5 196.8 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M201.6 77.5C203.2 77.5 204.7 77.5 206.3 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.1 77.5C212.7 77.5 214.3 77.5 215.8 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M220.7 77.5C222.2 77.5 223.8 77.5 225.4 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M230.2 77.5C231.8 77.5 233.3 77.5 234.9 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M239.7 77.5C241.3 77.5 242.8 77.5 244.4 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M249.2 77.5C250.8 77.5 252.4 77.5 253.9 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M258.8 77.5C260.3 77.5 261.9 77.5 263.4 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M268.3 77.5C269.8 77.5 271.4 77.5 273.0 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.8 77.5C279.4 77.5 280.9 77.5 282.5 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M287.3 77.5C288.9 77.5 290.5 77.5 292.0 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M296.9 77.5C298.4 77.5 300.0 77.5 301.5 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M306.4 77.5C307.9 77.5 309.5 77.5 311.1 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M315.9 77.5C317.5 77.5 319.0 77.5 320.6 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M325.4 77.5C327.0 77.5 328.5 77.5 330.1 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M334.9 77.5C336.5 77.5 338.1 77.5 339.6 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M344.5 77.5C346.0 77.5 347.6 77.5 349.2 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.0 77.5C355.6 77.5 357.1 77.5 358.7 77.5\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M363.5 77.5C365.1 77.5 366.6 77.5 368.2 77.5\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M63.5 77.5C65.1 77.5 66.7 77.5 68.3 77.5\"/><path fill=\"#0f172a\" d=\"M47.5 75.9C46.9 75.5 46.9 75.0 46.9 74.8C46.9 74.1 47.7 73.5 48.6 73.5C49.5 73.5 50.3 74.2 50.3 75.1C50.3 75.8 49.8 76.4 49.0 76.9C48.5 76.5 48.0 76.2 47.5 75.9M49.3 77.0C50.2 76.6 50.8 75.9 50.8 75.1C50.8 73.9 49.7 73.2 48.6 73.2C47.3 73.2 46.3 74.2 46.3 75.3C46.3 75.6 46.3 76.1 46.9 76.7C47.0 76.9 47.5 77.2 47.8 77.4C47.1 77.7 46.0 78.5 46.0 79.7C46.0 81.0 47.3 81.9 48.6 81.9C50.0 81.9 51.2 80.8 51.2 79.5C51.2 79.0 51.0 78.5 50.6 77.9C50.3 77.7 50.1 77.5 49.3 77.0M48.1 77.6C48.6 77.9 49.1 78.2 49.6 78.6C50.0 78.8 50.6 79.2 50.6 79.9C50.6 80.9 49.6 81.5 48.6 81.5C47.5 81.5 46.6 80.7 46.6 79.7C46.6 79.0 47.0 78.2 48.1 77.6\"/><path fill=\"#0f172a\" d=\"M57.5 77.6C57.5 76.6 57.4 75.6 57.0 74.6C56.4 73.4 55.4 73.2 54.9 73.2C54.1 73.2 53.2 73.6 52.7 74.7C52.3 75.6 52.2 76.6 52.2 77.6C52.2 78.5 52.3 79.6 52.8 80.6C53.3 81.6 54.2 81.9 54.8 81.9C55.5 81.9 56.5 81.6 57.0 80.4C57.4 79.5 57.5 78.6 57.5 77.6M54.8 81.6C54.4 81.6 53.6 81.3 53.4 80.1C53.3 79.3 53.3 78.2 53.3 77.4C53.3 76.6 53.3 75.8 53.4 75.1C53.6 73.6 54.5 73.5 54.8 73.5C55.3 73.5 56.1 73.7 56.3 75.0C56.5 75.7 56.5 76.6 56.5 77.4C56.5 78.4 56.5 79.2 56.3 80.0C56.1 81.2 55.4 81.6 54.8 81.6\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M68.3 43.1C69.9 43.1 71.4 43.1 73.0 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M77.8 43.1C79.4 43.1 80.9 43.1 82.5 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M87.3 43.1C88.9 43.1 90.5 43.1 92.0 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M96.9 43.1C98.4 43.1 100.0 43.1 101.5 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M106.4 43.1C107.9 43.1 109.5 43.1 111.1 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M115.9 43.1C117.5 43.1 119.0 43.1 120.6 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M125.4 43.1C127.0 43.1 128.6 43.1 130.1 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M135.0 43.1C136.5 43.1 138.1 43.1 139.6 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M144.5 43.1C146.0 43.1 147.6 43.1 149.2 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M154.0 43.1C155.6 43.1 157.1 43.1 158.7 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M163.5 43.1C165.1 43.1 166.6 43.1 168.2 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M173.0 43.1C174.6 43.1 176.2 43.1 177.7 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M182.6 43.1C184.1 43.1 185.7 43.1 187.3 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M192.1 43.1C193.7 43.1 195.2 43.1 196.8 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M201.6 43.1C203.2 43.1 204.7 43.1 206.3 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M211.1 43.1C212.7 43.1 214.3 43.1 215.8 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M220.7 43.1C222.2 43.1 223.8 43.1 225.4 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M230.2 43.1C231.8 43.1 233.3 43.1 234.9 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M239.7 43.1C241.3 43.1 242.8 43.1 244.4 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M249.2 43.1C250.8 43.1 252.4 43.1 253.9 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M258.8 43.1C260.3 43.1 261.9 43.1 263.4 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M268.3 43.1C269.8 43.1 271.4 43.1 273.0 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M277.8 43.1C279.4 43.1 280.9 43.1 282.5 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M287.3 43.1C288.9 43.1 290.5 43.1 292.0 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M296.9 43.1C298.4 43.1 300.0 43.1 301.5 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M306.4 43.1C307.9 43.1 309.5 43.1 311.1 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M315.9 43.1C317.5 43.1 319.0 43.1 320.6 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M325.4 43.1C327.0 43.1 328.5 43.1 330.1 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M334.9 43.1C336.5 43.1 338.1 43.1 339.6 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M344.5 43.1C346.0 43.1 347.6 43.1 349.2 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M354.0 43.1C355.6 43.1 357.1 43.1 358.7 43.1\"/><path fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.86\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M363.5 43.1C365.1 43.1 366.6 43.1 368.2 43.1\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M63.5 43.1C65.1 43.1 66.7 43.1 68.3 43.1\"/><path fill=\"#0f172a\" d=\"M42.9 39.1C42.9 38.8 42.9 38.8 42.6 38.8C41.8 39.6 40.7 39.6 40.3 39.6C40.3 39.7 40.3 39.9 40.3 40.0C40.5 40.0 41.3 40.0 41.9 39.7C41.9 41.8 41.9 44.0 41.9 46.2C41.9 46.6 41.9 46.8 40.8 46.8C40.6 46.8 40.5 46.8 40.4 46.8C40.4 46.9 40.4 47.0 40.4 47.2C40.8 47.1 41.9 47.1 42.4 47.1C42.9 47.1 44.0 47.1 44.4 47.2C44.4 47.0 44.4 46.9 44.4 46.8C44.3 46.8 44.2 46.8 44.0 46.8C42.9 46.8 42.9 46.6 42.9 46.2C42.9 43.8 42.9 41.5 42.9 39.1\"/><path fill=\"#0f172a\" d=\"M51.2 43.1C51.2 42.1 51.2 41.1 50.7 40.2C50.1 39.0 49.1 38.8 48.6 38.8C47.8 38.8 46.9 39.1 46.4 40.3C46.0 41.2 45.9 42.1 45.9 43.1C45.9 44.1 46.0 45.2 46.5 46.2C47.0 47.2 48.0 47.4 48.6 47.4C49.2 47.4 50.2 47.2 50.8 46.0C51.2 45.1 51.2 44.1 51.2 43.1M48.6 47.2C48.1 47.2 47.3 46.8 47.1 45.6C47.0 44.9 47.0 43.7 47.0 43.0C47.0 42.2 47.0 41.4 47.1 40.7C47.3 39.2 48.3 39.1 48.6 39.1C49.0 39.1 49.8 39.3 50.1 40.5C50.2 41.2 50.2 42.2 50.2 43.0C50.2 43.9 50.2 44.8 50.0 45.6C49.8 46.8 49.1 47.2 48.6 47.2\"/><path fill=\"#0f172a\" d=\"M57.5 43.1C57.5 42.1 57.4 41.1 57.0 40.2C56.4 39.0 55.4 38.8 54.9 38.8C54.1 38.8 53.2 39.1 52.7 40.3C52.3 41.2 52.2 42.1 52.2 43.1C52.2 44.1 52.3 45.2 52.8 46.2C53.3 47.2 54.2 47.4 54.8 47.4C55.5 47.4 56.5 47.2 57.0 46.0C57.4 45.1 57.5 44.1 57.5 43.1M54.8 47.2C54.4 47.2 53.6 46.8 53.4 45.6C53.3 44.9 53.3 43.7 53.3 43.0C53.3 42.2 53.3 41.4 53.4 40.7C53.6 39.2 54.5 39.1 54.8 39.1C55.3 39.1 56.1 39.3 56.3 40.5C56.5 41.2 56.5 42.2 56.5 43.0C56.5 43.9 56.5 44.8 56.3 45.6C56.1 46.8 55.4 47.2 54.8 47.2\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M107.2 215.3C107.2 216.9 107.2 218.5 107.2 220.1\"/><path fill=\"#0f172a\" d=\"M104.3 226.4C104.3 226.1 104.3 226.1 104.0 226.1C103.2 226.9 102.1 226.9 101.7 226.9C101.7 227.0 101.7 227.1 101.7 227.3C102.0 227.3 102.7 227.3 103.4 226.9C103.4 229.1 103.4 231.3 103.4 233.4C103.4 233.9 103.3 234.1 102.2 234.1C102.1 234.1 101.9 234.1 101.8 234.1C101.8 234.2 101.8 234.3 101.8 234.4C102.2 234.4 103.3 234.4 103.8 234.4C104.3 234.4 105.4 234.4 105.9 234.4C105.9 234.3 105.9 234.2 105.9 234.1C105.7 234.1 105.6 234.1 105.5 234.1C104.3 234.1 104.3 233.9 104.3 233.4C104.3 231.1 104.3 228.8 104.3 226.4\"/><path fill=\"#0f172a\" d=\"M111.5 230.5C111.5 230.6 111.5 230.7 111.5 230.9C111.5 233.8 110.2 234.4 109.5 234.4C109.2 234.4 108.6 234.3 108.2 233.9C108.8 233.9 108.9 233.5 108.9 233.3C108.9 232.9 108.6 232.8 108.3 232.8C108.1 232.8 107.7 232.9 107.7 233.4C107.7 234.2 108.4 234.7 109.5 234.7C111.1 234.7 112.6 233.0 112.6 230.3C112.6 226.9 111.2 226.1 110.1 226.1C109.4 226.1 108.7 226.3 108.2 226.9C107.7 227.4 107.4 228.0 107.4 228.9C107.4 230.5 108.5 231.7 109.9 231.7C110.7 231.7 111.2 231.2 111.5 230.5M109.9 231.4C109.7 231.4 109.2 231.4 108.8 230.6C108.5 230.2 108.5 229.5 108.5 228.9C108.5 228.2 108.5 227.7 108.8 227.2C109.1 226.6 109.6 226.4 110.1 226.4C110.6 226.4 111.0 226.8 111.3 227.4C111.4 227.8 111.5 228.6 111.5 229.2C111.5 230.2 111.0 231.4 109.9 231.4\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M162.7 215.3C162.7 216.9 162.7 218.5 162.7 220.1\"/><path fill=\"#0f172a\" d=\"M158.0 233.5C158.4 233.0 158.9 232.6 159.3 232.2C161.3 230.5 162.0 229.8 162.0 228.5C162.0 227.1 160.9 226.1 159.3 226.1C157.9 226.1 157.0 227.2 157.0 228.4C157.0 229.1 157.6 229.1 157.7 229.1C157.9 229.1 158.3 228.9 158.3 228.4C158.3 228.1 158.1 227.7 157.6 227.7C157.5 227.7 157.5 227.7 157.5 227.8C157.8 226.9 158.5 226.5 159.2 226.5C160.3 226.5 160.9 227.5 160.9 228.5C160.9 229.5 160.2 230.5 159.5 231.3C158.7 232.2 157.9 233.1 157.1 234.0C157.0 234.1 157.0 234.1 157.0 234.4C158.5 234.4 160.1 234.4 161.7 234.4C161.8 233.7 161.9 233.0 162.0 232.3C161.9 232.3 161.8 232.3 161.7 232.3C161.6 232.6 161.5 233.2 161.4 233.4C161.3 233.5 160.5 233.5 160.2 233.5C159.5 233.5 158.7 233.5 158.0 233.5\"/><path fill=\"#0f172a\" d=\"M168.4 230.4C168.4 229.4 168.4 228.4 167.9 227.5C167.3 226.3 166.3 226.1 165.8 226.1C165.0 226.1 164.1 226.4 163.6 227.6C163.2 228.4 163.1 229.4 163.1 230.4C163.1 231.4 163.2 232.5 163.7 233.4C164.2 234.5 165.2 234.7 165.8 234.7C166.4 234.7 167.4 234.5 168.0 233.3C168.4 232.4 168.4 231.4 168.4 230.4M165.8 234.4C165.3 234.4 164.5 234.1 164.3 232.9C164.2 232.2 164.2 231.0 164.2 230.3C164.2 229.5 164.2 228.6 164.3 228.0C164.5 226.5 165.5 226.4 165.8 226.4C166.2 226.4 167.0 226.6 167.3 227.8C167.4 228.5 167.4 229.5 167.4 230.3C167.4 231.2 167.4 232.1 167.2 232.9C167.0 234.1 166.3 234.4 165.8 234.4\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M218.2 215.3C218.2 216.9 218.2 218.5 218.2 220.1\"/><path fill=\"#0f172a\" d=\"M213.8 233.5C214.2 233.0 214.6 232.6 215.1 232.2C217.0 230.5 217.8 229.8 217.8 228.5C217.8 227.1 216.7 226.1 215.1 226.1C213.7 226.1 212.8 227.2 212.8 228.4C212.8 229.1 213.4 229.1 213.5 229.1C213.7 229.1 214.1 228.9 214.1 228.4C214.1 228.1 213.9 227.7 213.4 227.7C213.3 227.7 213.3 227.7 213.3 227.8C213.6 226.9 214.3 226.5 215.0 226.5C216.1 226.5 216.7 227.5 216.7 228.5C216.7 229.5 216.0 230.5 215.3 231.3C214.5 232.2 213.7 233.1 212.9 234.0C212.8 234.1 212.8 234.1 212.8 234.4C214.3 234.4 215.9 234.4 217.5 234.4C217.6 233.7 217.7 233.0 217.8 232.3C217.7 232.3 217.6 232.3 217.5 232.3C217.4 232.6 217.3 233.2 217.2 233.4C217.1 233.5 216.3 233.5 216.0 233.5C215.3 233.5 214.5 233.5 213.8 233.5\"/><path fill=\"#0f172a\" d=\"M222.1 226.4C222.1 226.1 222.1 226.1 221.8 226.1C221.1 226.9 220.0 226.9 219.6 226.9C219.6 227.0 219.6 227.1 219.6 227.3C219.8 227.3 220.5 227.3 221.2 226.9C221.2 229.1 221.2 231.3 221.2 233.4C221.2 233.9 221.2 234.1 220.0 234.1C219.9 234.1 219.8 234.1 219.6 234.1C219.6 234.2 219.6 234.3 219.6 234.4C220.1 234.4 221.2 234.4 221.7 234.4C222.2 234.4 223.3 234.4 223.7 234.4C223.7 234.3 223.7 234.2 223.7 234.1C223.6 234.1 223.4 234.1 223.3 234.1C222.2 234.1 222.1 233.9 222.1 233.4C222.1 231.1 222.1 228.8 222.1 226.4\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M273.8 215.3C273.8 216.9 273.8 218.5 273.8 220.1\"/><path fill=\"#0f172a\" d=\"M269.1 233.5C269.6 233.0 270.0 232.6 270.4 232.2C272.4 230.5 273.2 229.8 273.2 228.5C273.2 227.1 272.0 226.1 270.5 226.1C269.1 226.1 268.1 227.2 268.1 228.4C268.1 229.1 268.8 229.1 268.8 229.1C269.0 229.1 269.5 228.9 269.5 228.4C269.5 228.1 269.2 227.7 268.8 227.7C268.7 227.7 268.7 227.7 268.6 227.8C268.9 226.9 269.6 226.5 270.3 226.5C271.5 226.5 272.0 227.5 272.0 228.5C272.0 229.5 271.4 230.5 270.7 231.3C269.9 232.2 269.1 233.1 268.3 234.0C268.1 234.1 268.1 234.1 268.1 234.4C269.7 234.4 271.2 234.4 272.8 234.4C272.9 233.7 273.0 233.0 273.2 232.3C273.0 232.3 272.9 232.3 272.8 232.3C272.8 232.6 272.7 233.2 272.6 233.4C272.5 233.5 271.6 233.5 271.4 233.5C270.6 233.5 269.9 233.5 269.1 233.5\"/><path fill=\"#0f172a\" d=\"M275.4 233.5C275.8 233.0 276.3 232.6 276.7 232.2C278.7 230.5 279.4 229.8 279.4 228.5C279.4 227.1 278.3 226.1 276.8 226.1C275.3 226.1 274.4 227.2 274.4 228.4C274.4 229.1 275.0 229.1 275.1 229.1C275.3 229.1 275.7 228.9 275.7 228.4C275.7 228.1 275.5 227.7 275.1 227.7C275.0 227.7 274.9 227.7 274.9 227.8C275.2 226.9 275.9 226.5 276.6 226.5C277.7 226.5 278.3 227.5 278.3 228.5C278.3 229.5 277.7 230.5 277.0 231.3C276.2 232.2 275.4 233.1 274.6 234.0C274.4 234.1 274.4 234.1 274.4 234.4C276.0 234.4 277.5 234.4 279.1 234.4C279.2 233.7 279.3 233.0 279.4 232.3C279.3 232.3 279.2 232.3 279.1 232.3C279.1 232.6 279.0 233.2 278.8 233.4C278.8 233.5 277.9 233.5 277.6 233.5C276.9 233.5 276.1 233.5 275.4 233.5\"/><path fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M329.3 215.3C329.3 216.9 329.3 218.5 329.3 220.1\"/><path fill=\"#0f172a\" d=\"M324.6 233.5C325.0 233.0 325.5 232.6 325.9 232.2C327.9 230.5 328.6 229.8 328.6 228.5C328.6 227.1 327.5 226.1 326.0 226.1C324.6 226.1 323.6 227.2 323.6 228.4C323.6 229.1 324.3 229.1 324.3 229.1C324.5 229.1 325.0 228.9 325.0 228.4C325.0 228.1 324.7 227.7 324.3 227.7C324.2 227.7 324.2 227.7 324.1 227.8C324.4 226.9 325.1 226.5 325.8 226.5C327.0 226.5 327.5 227.5 327.5 228.5C327.5 229.5 326.9 230.5 326.2 231.3C325.4 232.2 324.6 233.1 323.8 234.0C323.6 234.1 323.6 234.1 323.6 234.4C325.2 234.4 326.7 234.4 328.3 234.4C328.4 233.7 328.5 233.0 328.6 232.3C328.5 232.3 328.4 232.3 328.3 232.3C328.3 232.6 328.2 233.2 328.1 233.4C328.0 233.5 327.1 233.5 326.9 233.5C326.1 233.5 325.4 233.5 324.6 233.5\"/><path fill=\"#0f172a\" d=\"M332.9 230.0C334.0 229.7 334.7 228.8 334.7 227.8C334.7 226.8 333.6 226.1 332.4 226.1C331.1 226.1 330.1 226.8 330.1 227.8C330.1 228.2 330.4 228.4 330.8 228.4C331.2 228.4 331.4 228.2 331.4 227.8C331.4 227.2 330.8 227.2 330.7 227.2C331.0 226.6 331.9 226.4 332.3 226.4C332.8 226.4 333.5 226.7 333.5 227.8C333.5 228.0 333.5 228.7 333.2 229.2C332.8 229.8 332.4 229.9 332.1 229.9C332.0 229.9 331.7 229.9 331.6 229.9C331.5 229.9 331.4 229.9 331.4 230.1C331.4 230.2 331.5 230.2 331.7 230.2C331.9 230.2 332.0 230.2 332.2 230.2C333.3 230.2 333.7 231.1 333.7 232.3C333.7 234.0 332.9 234.4 332.3 234.4C331.8 234.4 330.8 234.2 330.4 233.4C330.8 233.5 331.2 233.2 331.2 232.7C331.2 232.3 330.9 232.0 330.5 232.0C330.2 232.0 329.8 232.2 329.8 232.7C329.8 233.9 331.0 234.7 332.3 234.7C333.9 234.7 335.0 233.6 335.0 232.3C335.0 231.3 334.2 230.3 332.9 230.0\"/><path fill=\"#0f172a\" d=\"M23.6 225.8C24.7 225.8 25.7 225.8 26.7 225.8C26.7 226.5 26.7 227.1 26.7 227.8C23.7 227.8 20.8 227.8 17.9 227.8C17.9 226.8 17.9 225.7 17.9 224.7C17.9 222.5 18.8 221.4 20.7 221.4C21.6 221.4 22.3 221.7 22.8 222.4C23.4 223.0 23.6 223.8 23.6 224.9C23.6 225.2 23.6 225.5 23.6 225.8C23.6 225.8 23.6 225.8 23.6 225.8M19.4 225.8C20.3 225.8 21.2 225.8 22.1 225.8C22.1 225.6 22.1 225.3 22.1 225.1C22.1 224.0 21.7 223.5 20.8 223.5C19.9 223.5 19.4 224.0 19.4 225.1C19.4 225.3 19.4 225.6 19.4 225.8C19.4 225.8 19.4 225.8 19.4 225.8\"/><path fill=\"#0f172a\" d=\"M26.7 214.3C26.7 215.0 26.7 215.6 26.7 216.2C25.5 216.2 24.3 216.2 23.1 216.2C22.2 216.2 21.7 216.6 21.7 217.2C21.7 217.6 21.9 217.9 22.1 218.1C22.4 218.3 22.7 218.4 23.1 218.4C24.3 218.4 25.5 218.4 26.7 218.4C26.7 219.0 26.7 219.7 26.7 220.3C23.6 220.3 20.5 220.3 17.4 220.3C17.4 219.7 17.4 219.0 17.4 218.4C18.7 218.4 20.0 218.4 21.3 218.4C21.3 218.4 21.3 218.4 21.3 218.4C20.6 217.9 20.3 217.2 20.3 216.4C20.3 215.0 21.1 214.3 22.8 214.3C24.1 214.3 25.4 214.3 26.7 214.3C26.7 214.3 26.7 214.3 26.7 214.3\"/><path fill=\"#0f172a\" d=\"M26.7 207.6C26.7 208.2 26.7 208.8 26.7 209.4C26.4 209.4 26.1 209.4 25.8 209.4C25.8 209.4 25.8 209.4 25.8 209.4C26.5 209.9 26.8 210.5 26.8 211.3C26.8 211.9 26.6 212.4 26.3 212.7C26.0 213.1 25.5 213.3 24.9 213.3C23.7 213.3 23.0 212.5 22.8 211.1C22.7 210.5 22.7 210.0 22.6 209.4C21.9 209.4 21.6 209.8 21.6 210.5C21.6 211.3 21.8 212.0 22.2 212.6C21.7 212.6 21.3 212.6 20.8 212.6C20.6 212.4 20.5 212.0 20.4 211.5C20.3 211.1 20.3 210.7 20.3 210.3C20.3 208.5 21.2 207.6 22.9 207.6C24.2 207.6 25.4 207.6 26.7 207.6C26.7 207.6 26.7 207.6 26.7 207.6M24.1 209.4C24.0 209.4 23.8 209.4 23.7 209.4C23.7 209.8 23.8 210.2 23.8 210.5C23.9 211.2 24.2 211.5 24.7 211.5C24.9 211.5 25.1 211.4 25.2 211.3C25.4 211.1 25.4 210.9 25.4 210.6C25.4 210.3 25.3 210.0 25.1 209.8C24.8 209.5 24.5 209.4 24.1 209.4C24.1 209.4 24.1 209.4 24.1 209.4M18.3 211.8C18.3 212.2 18.3 212.6 18.3 213.0C17.8 213.5 17.3 214.0 16.8 214.6C16.8 214.0 16.8 213.4 16.8 212.9C17.3 212.5 17.8 212.1 18.3 211.8C18.3 211.8 18.3 211.8 18.3 211.8M19.2 208.1C19.2 208.5 19.2 208.9 19.2 209.3C18.9 209.6 18.7 209.9 18.4 210.2C18.7 210.5 18.9 210.8 19.2 211.1C19.2 211.5 19.2 211.9 19.2 212.3C18.7 211.9 18.2 211.4 17.7 210.9C17.7 210.5 17.7 210.0 17.7 209.5C18.2 209.0 18.7 208.6 19.2 208.1C19.2 208.1 19.2 208.1 19.2 208.1\"/><path fill=\"#0f172a\" d=\"M26.7 200.0C26.7 200.7 26.7 201.3 26.7 202.0C25.5 202.0 24.3 202.0 23.2 202.0C22.2 202.0 21.7 202.3 21.7 203.0C21.7 203.3 21.9 203.6 22.1 203.8C22.4 204.0 22.7 204.1 23.1 204.1C24.3 204.1 25.5 204.1 26.7 204.1C26.7 204.8 26.7 205.4 26.7 206.1C24.6 206.1 22.5 206.1 20.4 206.1C20.4 205.4 20.4 204.8 20.4 204.1C20.7 204.1 21.1 204.1 21.4 204.1C21.4 204.1 21.4 204.1 21.4 204.1C20.6 203.7 20.3 203.0 20.3 202.1C20.3 200.7 21.1 200.0 22.8 200.0C24.1 200.0 25.4 200.0 26.7 200.0C26.7 200.0 26.7 200.0 26.7 200.0\"/><path fill=\"#0f172a\" d=\"M26.6 191.3C26.7 191.6 26.8 192.0 26.8 192.6C26.8 193.9 26.1 194.6 24.7 194.6C23.7 194.6 22.8 194.6 21.8 194.6C21.8 195.0 21.8 195.3 21.8 195.6C21.4 195.6 20.9 195.6 20.4 195.6C20.4 195.3 20.4 195.0 20.4 194.6C20.0 194.6 19.5 194.6 19.1 194.6C18.9 194.0 18.7 193.3 18.5 192.7C19.2 192.7 19.8 192.7 20.4 192.7C20.4 192.2 20.4 191.8 20.4 191.3C20.9 191.3 21.4 191.3 21.8 191.3C21.8 191.8 21.8 192.2 21.8 192.7C22.7 192.7 23.5 192.7 24.4 192.7C25.0 192.7 25.3 192.4 25.3 191.9C25.3 191.7 25.3 191.5 25.2 191.3C25.6 191.3 26.1 191.3 26.6 191.3C26.6 191.3 26.6 191.3 26.6 191.3\"/><path fill=\"#0f172a\" d=\"M22.1 186.1C22.0 186.4 22.0 186.6 22.0 186.9C22.0 187.4 22.1 187.7 22.4 187.9C22.7 188.2 23.1 188.3 23.7 188.3C24.7 188.3 25.7 188.3 26.7 188.3C26.7 188.9 26.7 189.6 26.7 190.2C24.6 190.2 22.5 190.2 20.4 190.2C20.4 189.6 20.4 188.9 20.4 188.3C20.8 188.3 21.2 188.3 21.6 188.3C21.6 188.3 21.6 188.3 21.6 188.3C20.7 187.9 20.3 187.4 20.3 186.6C20.3 186.4 20.3 186.2 20.4 186.1C21.0 186.1 21.6 186.1 22.1 186.1C22.1 186.1 22.1 186.1 22.1 186.1\"/><path fill=\"#0f172a\" d=\"M26.7 180.0C26.7 180.6 26.7 181.3 26.7 181.9C26.4 181.9 26.1 181.9 25.8 181.9C25.8 181.9 25.8 181.9 25.8 181.9C26.5 182.3 26.8 182.9 26.8 183.7C26.8 184.3 26.6 184.8 26.3 185.2C26.0 185.5 25.5 185.7 24.9 185.7C23.7 185.7 23.0 185.0 22.8 183.5C22.7 183.0 22.7 182.4 22.6 181.8C21.9 181.8 21.6 182.2 21.6 182.9C21.6 183.7 21.8 184.4 22.2 185.1C21.7 185.1 21.3 185.1 20.8 185.1C20.6 184.8 20.5 184.4 20.4 184.0C20.3 183.5 20.3 183.1 20.3 182.7C20.3 180.9 21.2 180.0 22.9 180.0C24.2 180.0 25.4 180.0 26.7 180.0C26.7 180.0 26.7 180.0 26.7 180.0M24.1 181.8C24.0 181.8 23.8 181.8 23.7 181.8C23.7 182.2 23.8 182.6 23.8 183.0C23.9 183.6 24.2 183.9 24.7 183.9C24.9 183.9 25.1 183.8 25.2 183.7C25.4 183.5 25.4 183.3 25.4 183.1C25.4 182.7 25.3 182.4 25.1 182.2C24.8 182.0 24.5 181.8 24.1 181.8C24.1 181.8 24.1 181.8 24.1 181.8M17.5 180.5C18.1 180.5 18.6 180.8 18.9 181.1C19.3 181.5 19.4 182.0 19.4 182.6C19.4 183.2 19.2 183.7 18.9 184.0C18.6 184.4 18.1 184.6 17.5 184.6C17.5 184.3 17.5 183.9 17.5 183.5C18.1 183.5 18.4 183.1 18.4 182.6C18.4 182.0 18.1 181.7 17.5 181.6C17.5 181.2 17.5 180.9 17.5 180.5C17.5 180.5 17.5 180.5 17.5 180.5\"/><path fill=\"#0f172a\" d=\"M26.7 168.6C26.7 169.2 26.7 169.9 26.7 170.5C25.5 170.5 24.3 170.5 23.1 170.5C22.2 170.5 21.7 170.8 21.7 171.5C21.7 171.8 21.9 172.1 22.1 172.3C22.4 172.5 22.8 172.6 23.2 172.6C24.3 172.6 25.5 172.6 26.7 172.6C26.7 173.2 26.7 173.9 26.7 174.5C25.5 174.5 24.3 174.5 23.1 174.5C22.2 174.5 21.7 174.8 21.7 175.5C21.7 175.8 21.9 176.1 22.1 176.3C22.4 176.5 22.7 176.6 23.2 176.6C24.3 176.6 25.5 176.6 26.7 176.6C26.7 177.2 26.7 177.9 26.7 178.5C24.6 178.5 22.5 178.5 20.4 178.5C20.4 177.9 20.4 177.2 20.4 176.6C20.7 176.6 21.1 176.6 21.4 176.6C21.4 176.6 21.4 176.6 21.4 176.6C21.1 176.4 20.8 176.1 20.6 175.7C20.4 175.4 20.3 175.0 20.3 174.5C20.3 173.7 20.6 173.1 21.4 172.7C20.6 172.2 20.3 171.6 20.3 170.6C20.3 169.3 21.1 168.6 22.8 168.6C24.1 168.6 25.4 168.6 26.7 168.6C26.7 168.6 26.7 168.6 26.7 168.6\"/><path fill=\"#0f172a\" d=\"M26.5 164.0C26.0 164.0 25.5 164.0 24.9 164.0C25.1 163.7 25.3 163.4 25.4 163.1C25.5 162.8 25.5 162.5 25.5 162.2C25.5 161.8 25.5 161.6 25.4 161.4C25.3 161.2 25.1 161.1 24.9 161.1C24.8 161.1 24.7 161.1 24.6 161.2C24.6 161.3 24.5 161.4 24.4 161.6C24.4 161.7 24.3 161.9 24.2 162.0C24.2 162.2 24.1 162.3 24.1 162.5C24.0 162.8 23.9 163.0 23.8 163.2C23.7 163.3 23.6 163.5 23.4 163.6C23.3 163.8 23.1 163.9 22.9 163.9C22.7 164.0 22.5 164.0 22.2 164.0C21.9 164.0 21.6 163.9 21.3 163.8C21.1 163.6 20.9 163.4 20.7 163.2C20.6 162.9 20.5 162.6 20.4 162.3C20.3 162.0 20.3 161.7 20.3 161.3C20.3 161.0 20.3 160.7 20.3 160.4C20.4 160.2 20.4 159.9 20.5 159.6C21.0 159.6 21.5 159.6 22.0 159.6C21.9 159.8 21.8 160.1 21.7 160.4C21.6 160.7 21.6 160.9 21.6 161.2C21.6 161.3 21.6 161.5 21.6 161.6C21.6 161.7 21.7 161.8 21.7 161.9C21.7 162.0 21.8 162.0 21.9 162.1C21.9 162.1 22.0 162.1 22.1 162.1C22.2 162.1 22.3 162.1 22.4 162.0C22.5 162.0 22.5 161.9 22.6 161.7C22.7 161.6 22.7 161.5 22.8 161.3C22.8 161.2 22.9 161.1 22.9 160.9C23.0 160.7 23.1 160.4 23.2 160.2C23.3 160.0 23.4 159.8 23.6 159.7C23.7 159.5 23.9 159.4 24.1 159.3C24.3 159.3 24.5 159.2 24.8 159.2C25.1 159.2 25.4 159.3 25.7 159.5C26.0 159.6 26.2 159.8 26.3 160.1C26.5 160.4 26.6 160.7 26.7 161.0C26.8 161.4 26.8 161.7 26.8 162.1C26.8 162.8 26.7 163.4 26.5 164.0C26.5 164.0 26.5 164.0 26.5 164.0\"/><path fill=\"#0f172a\" d=\"M26.8 155.1C26.8 156.2 26.5 157.0 25.9 157.6C25.3 158.2 24.6 158.5 23.6 158.5C22.5 158.5 21.7 158.2 21.1 157.6C20.6 157.0 20.3 156.1 20.3 155.1C20.3 154.0 20.6 153.2 21.1 152.6C21.7 152.0 22.5 151.7 23.4 151.7C24.5 151.7 25.3 152.0 25.9 152.6C26.5 153.2 26.8 154.1 26.8 155.1C26.8 155.1 26.8 155.1 26.8 155.1M21.7 155.1C21.7 155.5 21.9 155.9 22.2 156.2C22.5 156.4 23.0 156.5 23.5 156.5C24.7 156.5 25.3 156.0 25.3 155.1C25.3 154.2 24.7 153.7 23.5 153.7C22.3 153.7 21.7 154.2 21.7 155.1C21.7 155.1 21.7 155.1 21.7 155.1M16.8 150.6C17.3 151.2 17.8 151.7 18.3 152.2C18.3 152.6 18.3 153.0 18.3 153.4C17.8 153.1 17.3 152.7 16.8 152.3C16.8 151.8 16.8 151.2 16.8 150.6C16.8 150.6 16.8 150.6 16.8 150.6M19.2 152.9C19.2 153.3 19.2 153.7 19.2 154.1C18.9 154.4 18.7 154.7 18.4 155.0C18.7 155.3 18.9 155.6 19.2 155.9C19.2 156.3 19.2 156.7 19.2 157.1C18.7 156.6 18.2 156.2 17.7 155.7C17.7 155.2 17.7 154.7 17.7 154.3C18.2 153.8 18.7 153.3 19.2 152.9C19.2 152.9 19.2 152.9 19.2 152.9\"/><path fill=\"#0f172a\" d=\"M26.7 141.0C26.7 141.6 26.7 142.3 26.7 142.9C25.5 142.9 24.3 142.9 23.2 142.9C22.2 142.9 21.7 143.3 21.7 144.0C21.7 144.3 21.9 144.6 22.1 144.8C22.4 145.0 22.7 145.1 23.1 145.1C24.3 145.1 25.5 145.1 26.7 145.1C26.7 145.7 26.7 146.4 26.7 147.0C24.6 147.0 22.5 147.0 20.4 147.0C20.4 146.4 20.4 145.7 20.4 145.1C20.7 145.1 21.1 145.1 21.4 145.1C21.4 145.1 21.4 145.1 21.4 145.1C20.6 144.6 20.3 144.0 20.3 143.1C20.3 141.7 21.1 141.0 22.8 141.0C24.1 141.0 25.4 141.0 26.7 141.0C26.7 141.0 26.7 141.0 26.7 141.0\"/><path fill=\"#0f172a\" d=\"M25.9 133.3C27.1 133.3 28.0 133.7 28.6 134.4C29.3 135.0 29.6 136.0 29.6 137.3C29.6 138.1 29.5 138.8 29.2 139.3C28.7 139.3 28.2 139.3 27.6 139.3C28.0 138.6 28.2 138.0 28.2 137.3C28.2 136.7 28.0 136.2 27.7 135.8C27.3 135.5 26.8 135.3 26.3 135.3C26.1 135.3 25.9 135.3 25.8 135.3C25.8 135.3 25.8 135.3 25.8 135.3C26.5 135.7 26.8 136.4 26.8 137.3C26.8 138.0 26.5 138.7 26.0 139.1C25.4 139.6 24.7 139.9 23.7 139.9C22.7 139.9 21.8 139.6 21.2 139.1C20.6 138.5 20.3 137.9 20.3 137.0C20.3 136.2 20.6 135.7 21.1 135.3C21.1 135.3 21.1 135.3 21.1 135.3C20.9 135.3 20.7 135.3 20.4 135.3C20.4 134.6 20.4 134.0 20.4 133.3C22.3 133.3 24.1 133.3 25.9 133.3C25.9 133.3 25.9 133.3 25.9 133.3M23.7 135.2C23.5 135.2 23.3 135.2 23.2 135.2C22.8 135.2 22.4 135.4 22.1 135.6C21.9 135.8 21.7 136.1 21.7 136.5C21.7 136.9 21.9 137.3 22.2 137.5C22.6 137.8 23.0 137.9 23.6 137.9C24.2 137.9 24.6 137.8 24.9 137.5C25.2 137.3 25.3 137.0 25.3 136.6C25.3 136.2 25.2 135.9 24.9 135.6C24.6 135.4 24.2 135.2 23.7 135.2C23.7 135.2 23.7 135.2 23.7 135.2\"/><path fill=\"#0f172a\" d=\"M26.7 125.8C26.7 126.4 26.7 127.1 26.7 127.7C26.3 127.7 26.0 127.7 25.7 127.7C25.7 127.7 25.7 127.7 25.7 127.8C26.4 128.2 26.8 128.9 26.8 129.7C26.8 131.1 25.9 131.8 24.2 131.8C22.9 131.8 21.7 131.8 20.4 131.8C20.4 131.2 20.4 130.6 20.4 129.9C21.6 129.9 22.8 129.9 24.0 129.9C24.9 129.9 25.3 129.6 25.3 128.9C25.3 128.5 25.2 128.2 25.0 128.0C24.7 127.8 24.4 127.7 24.0 127.7C22.8 127.7 21.6 127.7 20.4 127.7C20.4 127.1 20.4 126.4 20.4 125.8C22.5 125.8 24.6 125.8 26.7 125.8C26.7 125.8 26.7 125.8 26.7 125.8\"/><path fill=\"#0f172a\" d=\"M20.4 118.2C22.7 119.1 24.9 119.9 27.2 120.8C28.8 121.4 29.6 122.3 29.6 123.5C29.6 124.0 29.5 124.4 29.4 124.7C28.9 124.7 28.4 124.7 27.9 124.7C28.1 124.4 28.1 124.1 28.1 123.8C28.1 123.4 27.9 123.0 27.4 122.8C27.2 122.7 26.9 122.6 26.6 122.5C24.6 123.3 22.5 124.2 20.4 125.0C20.4 124.3 20.4 123.6 20.4 122.9C21.7 122.5 22.9 122.1 24.2 121.7C24.4 121.6 24.7 121.6 25.1 121.5C25.1 121.5 25.1 121.5 25.1 121.5C24.8 121.5 24.5 121.4 24.2 121.3C23.0 120.9 21.7 120.5 20.4 120.1C20.4 119.5 20.4 118.9 20.4 118.2C20.4 118.2 20.4 118.2 20.4 118.2\"/><path fill=\"#0f172a\" d=\"M24.1 112.0C24.1 113.3 24.1 114.7 24.1 116.0C25.0 116.0 25.4 115.4 25.4 114.3C25.4 113.6 25.3 113.0 25.0 112.5C25.4 112.5 25.9 112.5 26.3 112.5C26.7 113.1 26.8 113.8 26.8 114.8C26.8 115.8 26.5 116.6 26.0 117.1C25.4 117.7 24.6 118.0 23.6 118.0C22.6 118.0 21.8 117.7 21.2 117.0C20.6 116.4 20.3 115.7 20.3 114.8C20.3 113.9 20.5 113.2 21.1 112.7C21.6 112.2 22.3 112.0 23.3 112.0C23.5 112.0 23.8 112.0 24.1 112.0C24.1 112.0 24.1 112.0 24.1 112.0M22.9 113.8C22.0 113.8 21.6 114.1 21.6 114.8C21.6 115.1 21.7 115.4 21.9 115.6C22.2 115.9 22.5 116.0 22.9 116.1C22.9 115.3 22.9 114.5 22.9 113.8C22.9 113.8 22.9 113.8 22.9 113.8M19.4 112.6C19.4 113.0 19.4 113.4 19.4 113.9C19.0 114.2 18.7 114.5 18.3 114.8C18.7 115.1 19.0 115.4 19.4 115.7C19.4 116.1 19.4 116.6 19.4 117.0C18.8 116.5 18.1 116.0 17.4 115.6C17.4 115.1 17.4 114.5 17.4 114.0C18.1 113.6 18.8 113.1 19.4 112.6C19.4 112.6 19.4 112.6 19.4 112.6\"/><path fill=\"#0f172a\" d=\"M26.7 104.8C26.7 105.4 26.7 106.1 26.7 106.7C25.5 106.7 24.3 106.7 23.2 106.7C22.2 106.7 21.7 107.1 21.7 107.7C21.7 108.1 21.9 108.4 22.1 108.6C22.4 108.8 22.7 108.9 23.1 108.9C24.3 108.9 25.5 108.9 26.7 108.9C26.7 109.5 26.7 110.2 26.7 110.8C24.6 110.8 22.5 110.8 20.4 110.8C20.4 110.2 20.4 109.5 20.4 108.9C20.7 108.9 21.1 108.9 21.4 108.9C21.4 108.9 21.4 108.9 21.4 108.9C20.6 108.4 20.3 107.7 20.3 106.9C20.3 105.5 21.1 104.8 22.8 104.8C24.1 104.8 25.4 104.8 26.7 104.8C26.7 104.8 26.7 104.8 26.7 104.8\"/><path fill=\"#0f172a\" d=\"M26.6 96.0C26.7 96.3 26.8 96.7 26.8 97.3C26.8 98.7 26.1 99.4 24.7 99.4C23.7 99.4 22.8 99.4 21.8 99.4C21.8 99.7 21.8 100.0 21.8 100.4C21.4 100.4 20.9 100.4 20.4 100.4C20.4 100.0 20.4 99.7 20.4 99.4C20.0 99.4 19.5 99.4 19.1 99.4C18.9 98.7 18.7 98.1 18.5 97.4C19.2 97.4 19.8 97.4 20.4 97.4C20.4 97.0 20.4 96.5 20.4 96.0C20.9 96.0 21.4 96.0 21.8 96.0C21.8 96.5 21.8 97.0 21.8 97.4C22.7 97.4 23.5 97.4 24.4 97.4C25.0 97.4 25.3 97.2 25.3 96.7C25.3 96.5 25.3 96.3 25.2 96.0C25.6 96.0 26.1 96.0 26.6 96.0C26.6 96.0 26.6 96.0 26.6 96.0\"/><path fill=\"#0f172a\" d=\"M21.2 89.0C23.0 89.0 24.8 89.0 26.7 89.0C26.7 89.7 26.7 90.3 26.7 90.9C26.3 90.9 26.0 90.9 25.7 90.9C25.7 90.9 25.7 91.0 25.7 91.0C26.4 91.4 26.8 92.1 26.8 92.9C26.8 94.3 25.9 95.0 24.2 95.0C22.9 95.0 21.7 95.0 20.4 95.0C20.4 94.4 20.4 93.8 20.4 93.1C21.6 93.1 22.8 93.1 24.0 93.1C24.9 93.1 25.3 92.8 25.3 92.1C25.3 91.7 25.2 91.5 25.0 91.3C24.7 91.0 24.4 90.9 24.0 90.9C22.8 90.9 21.6 90.9 20.4 90.9C20.4 90.4 20.4 89.8 20.4 89.2C20.4 88.7 20.1 88.4 19.5 88.4C19.3 88.4 19.1 88.5 18.9 88.5C18.9 88.1 18.9 87.8 18.9 87.4C19.1 87.3 19.3 87.3 19.6 87.3C20.1 87.3 20.5 87.5 20.7 87.8C21.0 88.1 21.2 88.5 21.2 89.0C21.2 89.0 21.2 89.0 21.2 89.0M18.9 91.8C19.0 91.8 19.1 91.8 19.2 91.8C19.2 92.1 19.2 92.4 19.2 92.7C19.0 92.7 18.7 92.7 18.5 92.7C18.4 92.2 18.3 92.0 18.1 92.0C17.8 92.0 17.7 92.1 17.7 92.5C17.7 92.6 17.8 92.8 17.8 92.9C17.6 92.9 17.3 92.9 17.1 92.9C17.1 92.6 17.1 92.3 17.1 92.2C17.1 91.4 17.4 91.0 18.0 91.0C18.5 91.0 18.8 91.3 18.9 91.8C18.9 91.8 18.9 91.8 18.9 91.8\"/><path fill=\"#0f172a\" d=\"M19.5 76.2C19.5 76.5 19.5 76.8 19.5 77.0C21.9 77.0 24.3 77.0 26.7 77.0C26.7 77.7 26.7 78.3 26.7 79.0C26.4 79.0 26.1 79.0 25.8 79.0C25.8 79.0 25.8 79.0 25.8 79.0C26.5 79.4 26.8 80.1 26.8 80.9C26.8 81.7 26.5 82.3 26.0 82.8C25.4 83.3 24.7 83.5 23.7 83.5C22.6 83.5 21.8 83.3 21.2 82.7C20.6 82.2 20.3 81.5 20.3 80.7C20.3 79.9 20.5 79.3 21.1 79.0C21.1 79.0 21.1 79.0 21.1 79.0C20.6 79.0 20.1 79.0 19.5 79.0C19.5 79.6 19.5 80.3 19.5 81.0C19.1 81.0 18.7 81.0 18.3 81.0C18.3 80.3 18.3 79.6 18.3 79.0C18.0 79.0 17.7 79.0 17.4 79.0C17.4 78.3 17.4 77.7 17.4 77.0C17.7 77.0 18.0 77.0 18.3 77.0C18.3 76.8 18.3 76.5 18.3 76.2C18.7 76.2 19.1 76.2 19.5 76.2C19.5 76.2 19.5 76.2 19.5 76.2M23.6 78.9C23.5 78.9 23.3 78.9 23.2 78.9C22.7 78.9 22.4 79.0 22.1 79.3C21.9 79.5 21.7 79.8 21.7 80.2C21.7 80.6 21.9 81.0 22.2 81.2C22.6 81.5 23.0 81.6 23.6 81.6C24.2 81.6 24.6 81.5 24.9 81.2C25.2 81.0 25.3 80.7 25.3 80.3C25.3 79.9 25.2 79.6 24.9 79.3C24.6 79.1 24.1 78.9 23.6 78.9C23.6 78.9 23.6 78.9 23.6 78.9\"/><path fill=\"#0f172a\" d=\"M26.8 72.3C26.8 73.3 26.5 74.1 25.9 74.7C25.3 75.3 24.6 75.6 23.6 75.6C22.5 75.6 21.7 75.3 21.1 74.7C20.6 74.1 20.3 73.2 20.3 72.2C20.3 71.2 20.6 70.3 21.1 69.8C21.7 69.2 22.5 68.9 23.4 68.9C24.5 68.9 25.3 69.2 25.9 69.8C26.5 70.4 26.8 71.2 26.8 72.3C26.8 72.3 26.8 72.3 26.8 72.3M21.7 72.2C21.7 72.7 21.9 73.0 22.2 73.3C22.5 73.6 23.0 73.7 23.5 73.7C24.7 73.7 25.3 73.2 25.3 72.2C25.3 71.3 24.7 70.8 23.5 70.8C22.3 70.8 21.7 71.3 21.7 72.2C21.7 72.2 21.7 72.2 21.7 72.2M18.3 73.8C18.3 74.2 18.3 74.6 18.3 75.0C17.8 75.5 17.3 76.1 16.8 76.6C16.8 76.0 16.8 75.5 16.8 74.9C17.3 74.5 17.8 74.2 18.3 73.8C18.3 73.8 18.3 73.8 18.3 73.8M19.2 70.1C19.2 70.5 19.2 70.9 19.2 71.3C18.9 71.6 18.7 71.9 18.4 72.2C18.7 72.5 18.9 72.8 19.2 73.1C19.2 73.5 19.2 73.9 19.2 74.4C18.7 73.9 18.2 73.4 17.7 73.0C17.7 72.5 17.7 72.0 17.7 71.5C18.2 71.0 18.7 70.6 19.2 70.1C19.2 70.1 19.2 70.1 19.2 70.1\"/><path fill=\"#0f172a\" d=\"M26.7 61.6C26.7 62.2 26.7 62.9 26.7 63.5C25.5 63.5 24.3 63.5 23.2 63.5C22.2 63.5 21.7 63.9 21.7 64.5C21.7 64.9 21.9 65.2 22.1 65.4C22.4 65.6 22.7 65.7 23.1 65.7C24.3 65.7 25.5 65.7 26.7 65.7C26.7 66.3 26.7 67.0 26.7 67.6C24.6 67.6 22.5 67.6 20.4 67.6C20.4 67.0 20.4 66.3 20.4 65.7C20.7 65.7 21.1 65.7 21.4 65.7C21.4 65.7 21.4 65.7 21.4 65.7C20.6 65.2 20.3 64.5 20.3 63.7C20.3 62.3 21.1 61.6 22.8 61.6C24.1 61.6 25.4 61.6 26.7 61.6C26.7 61.6 26.7 61.6 26.7 61.6\"/><path fill=\"#0f172a\" d=\"M25.9 53.9C27.1 53.9 28.0 54.3 28.6 54.9C29.3 55.6 29.6 56.6 29.6 57.9C29.6 58.7 29.5 59.4 29.2 59.9C28.7 59.9 28.2 59.9 27.6 59.9C28.0 59.2 28.2 58.6 28.2 57.9C28.2 57.3 28.0 56.8 27.7 56.4C27.3 56.0 26.8 55.9 26.3 55.9C26.1 55.9 25.9 55.9 25.8 55.9C25.8 55.9 25.8 55.9 25.8 55.9C26.5 56.3 26.8 57.0 26.8 57.8C26.8 58.6 26.5 59.3 26.0 59.7C25.4 60.2 24.7 60.4 23.7 60.4C22.7 60.4 21.8 60.2 21.2 59.7C20.6 59.1 20.3 58.4 20.3 57.6C20.3 56.8 20.6 56.3 21.1 55.9C21.1 55.9 21.1 55.9 21.1 55.9C20.9 55.9 20.7 55.9 20.4 55.9C20.4 55.2 20.4 54.6 20.4 53.9C22.3 53.9 24.1 53.9 25.9 53.9C25.9 53.9 25.9 53.9 25.9 53.9M23.7 55.8C23.5 55.8 23.3 55.8 23.2 55.8C22.8 55.8 22.4 56.0 22.1 56.2C21.9 56.4 21.7 56.7 21.7 57.1C21.7 57.5 21.9 57.9 22.2 58.1C22.6 58.4 23.0 58.5 23.6 58.5C24.2 58.5 24.6 58.4 24.9 58.1C25.2 57.9 25.3 57.6 25.3 57.2C25.3 56.8 25.2 56.5 24.9 56.2C24.6 56.0 24.2 55.8 23.7 55.8C23.7 55.8 23.7 55.8 23.7 55.8\"/><path fill=\"#0f172a\" d=\"M20.4 42.9C22.5 43.7 24.6 44.5 26.7 45.2C26.7 46.0 26.7 46.7 26.7 47.5C24.6 48.2 22.5 48.9 20.4 49.7C20.4 49.0 20.4 48.3 20.4 47.6C21.7 47.2 23.0 46.9 24.3 46.5C24.7 46.4 25.1 46.3 25.4 46.3C25.4 46.3 25.4 46.3 25.4 46.3C25.1 46.2 24.7 46.2 24.3 46.1C23.0 45.7 21.7 45.3 20.4 44.9C20.4 44.3 20.4 43.6 20.4 42.9C20.4 42.9 20.4 42.9 20.4 42.9\"/><path fill=\"#0f172a\" d=\"M19.4 41.1C19.4 41.5 19.3 41.7 19.1 41.9C18.9 42.1 18.7 42.2 18.4 42.2C18.1 42.2 17.9 42.1 17.7 41.9C17.5 41.7 17.4 41.5 17.4 41.1C17.4 40.8 17.5 40.5 17.7 40.3C17.9 40.1 18.1 40.0 18.4 40.0C18.7 40.0 19.0 40.1 19.1 40.3C19.3 40.5 19.4 40.8 19.4 41.1C19.4 41.1 19.4 41.1 19.4 41.1M26.7 40.2C26.7 40.8 26.7 41.5 26.7 42.1C24.6 42.1 22.5 42.1 20.4 42.1C20.4 41.5 20.4 40.8 20.4 40.2C22.5 40.2 24.6 40.2 26.7 40.2C26.7 40.2 26.7 40.2 26.7 40.2M29.0 41.1C29.0 41.4 29.0 41.6 28.8 41.8C28.6 42.0 28.4 42.1 28.2 42.1C28.0 42.1 27.8 42.0 27.6 41.8C27.5 41.6 27.4 41.4 27.4 41.1C27.4 40.9 27.5 40.6 27.6 40.5C27.8 40.3 28.0 40.2 28.2 40.2C28.5 40.2 28.7 40.3 28.8 40.5C29.0 40.6 29.0 40.9 29.0 41.1C29.0 41.1 29.0 41.1 29.0 41.1\"/><path fill=\"#0f172a\" d=\"M28.7 31.4C28.7 31.9 28.7 32.5 28.7 33.0C27.2 34.3 25.4 35.0 23.3 35.0C21.3 35.0 19.5 34.3 17.9 33.0C17.9 32.5 17.9 31.9 17.9 31.4C19.5 32.7 21.3 33.3 23.3 33.3C25.3 33.3 27.1 32.7 28.7 31.4C28.7 31.4 28.7 31.4 28.7 31.4\"/><path fill=\"#0f172a\" d=\"M22.3 28.7C22.3 29.3 22.1 29.8 21.8 30.2C21.4 30.6 20.8 30.8 20.2 30.8C19.4 30.8 18.9 30.6 18.4 30.1C18.0 29.7 17.8 29.2 17.8 28.5C17.8 27.9 18.0 27.4 18.4 27.0C18.8 26.7 19.3 26.5 20.0 26.5C20.7 26.5 21.3 26.7 21.7 27.1C22.1 27.5 22.3 28.0 22.3 28.7C22.3 28.7 22.3 28.7 22.3 28.7M18.9 28.6C18.9 29.2 19.3 29.5 20.1 29.5C20.9 29.5 21.3 29.2 21.3 28.6C21.3 28.0 20.9 27.7 20.1 27.7C19.3 27.7 18.9 28.0 18.9 28.6C18.9 28.6 18.9 28.6 18.9 28.6M17.9 22.3C20.8 24.2 23.7 26.1 26.7 28.0C26.7 28.5 26.7 29.0 26.7 29.5C23.7 27.6 20.8 25.7 17.9 23.8C17.9 23.3 17.9 22.8 17.9 22.3C17.9 22.3 17.9 22.3 17.9 22.3M26.8 23.2C26.8 23.9 26.6 24.4 26.2 24.7C25.8 25.1 25.3 25.3 24.6 25.3C23.9 25.3 23.3 25.1 22.9 24.7C22.4 24.3 22.2 23.8 22.2 23.1C22.2 22.4 22.4 21.9 22.8 21.6C23.2 21.2 23.7 21.0 24.4 21.0C25.1 21.0 25.7 21.2 26.1 21.6C26.6 22.0 26.8 22.6 26.8 23.2C26.8 23.2 26.8 23.2 26.8 23.2M23.3 23.1C23.3 23.7 23.7 24.0 24.5 24.0C25.3 24.0 25.7 23.7 25.7 23.2C25.7 22.6 25.3 22.3 24.5 22.3C24.1 22.3 23.8 22.4 23.6 22.5C23.4 22.7 23.3 22.9 23.3 23.1C23.3 23.1 23.3 23.1 23.3 23.1\"/><path fill=\"#0f172a\" d=\"M28.7 18.8C28.7 19.3 28.7 19.8 28.7 20.4C27.1 19.1 25.3 18.5 23.3 18.5C21.4 18.5 19.5 19.1 17.9 20.4C17.9 19.8 17.9 19.3 17.9 18.8C19.5 17.5 21.3 16.8 23.3 16.8C25.4 16.8 27.2 17.5 28.7 18.8C28.7 18.8 28.7 18.8 28.7 18.8\"/><path fill=\"#0f172a\" d=\"M115.9 253.1C115.1 253.1 114.3 253.1 113.4 253.1C113.4 255.5 113.4 257.9 113.4 260.2C112.8 260.2 112.1 260.2 111.5 260.2C111.5 257.9 111.5 255.5 111.5 253.1C110.6 253.1 109.8 253.1 109.0 253.1C109.0 252.6 109.0 252.0 109.0 251.5C111.3 251.5 113.6 251.5 115.9 251.5C115.9 252.0 115.9 252.6 115.9 253.1C115.9 253.1 115.9 253.1 115.9 253.1\"/><path fill=\"#0f172a\" d=\"M118.8 260.2C118.2 260.2 117.6 260.2 116.9 260.2C116.9 258.2 116.9 256.1 116.9 254.0C117.6 254.0 118.2 254.0 118.8 254.0C118.8 256.1 118.8 258.2 118.8 260.2C118.8 260.2 118.8 260.2 118.8 260.2M118.1 252.5C118.1 252.6 118.1 252.7 118.1 252.8C117.8 252.8 117.6 252.8 117.3 252.8C117.3 252.6 117.3 252.3 117.3 252.1C117.8 252.0 118.0 251.9 118.0 251.7C118.0 251.4 117.8 251.3 117.5 251.3C117.3 251.3 117.2 251.3 117.0 251.4C117.0 251.1 117.0 250.9 117.0 250.7C117.4 250.6 117.6 250.6 117.7 250.6C118.6 250.6 119.0 251.0 119.0 251.6C119.0 252.1 118.7 252.4 118.1 252.5C118.1 252.5 118.1 252.5 118.1 252.5\"/><path fill=\"#0f172a\" d=\"M123.5 260.1C123.5 259.6 123.5 259.0 123.5 258.5C123.8 258.7 124.1 258.8 124.5 258.9C124.8 259.0 125.1 259.1 125.4 259.1C125.7 259.1 126.0 259.0 126.2 258.9C126.4 258.8 126.5 258.7 126.5 258.5C126.5 258.4 126.4 258.3 126.3 258.2C126.2 258.1 126.1 258.1 126.0 258.0C125.8 257.9 125.7 257.9 125.5 257.8C125.3 257.8 125.2 257.7 125.0 257.7C124.8 257.6 124.6 257.5 124.4 257.4C124.2 257.3 124.0 257.1 123.9 257.0C123.8 256.8 123.7 256.7 123.6 256.5C123.5 256.3 123.5 256.1 123.5 255.8C123.5 255.5 123.6 255.2 123.7 254.9C123.9 254.7 124.1 254.5 124.3 254.3C124.6 254.1 124.9 254.0 125.2 253.9C125.5 253.9 125.9 253.8 126.2 253.8C126.5 253.8 126.8 253.9 127.1 253.9C127.4 253.9 127.7 254.0 127.9 254.1C127.9 254.6 127.9 255.1 127.9 255.6C127.7 255.4 127.4 255.3 127.1 255.3C126.9 255.2 126.6 255.2 126.3 255.2C126.2 255.2 126.1 255.2 126.0 255.2C125.8 255.2 125.8 255.2 125.7 255.3C125.6 255.3 125.5 255.4 125.5 255.4C125.4 255.5 125.4 255.6 125.4 255.7C125.4 255.8 125.4 255.9 125.5 256.0C125.6 256.0 125.7 256.1 125.8 256.2C125.9 256.2 126.0 256.3 126.2 256.3C126.3 256.4 126.5 256.4 126.6 256.5C126.9 256.6 127.1 256.7 127.3 256.8C127.5 256.9 127.7 257.0 127.8 257.1C128.0 257.3 128.1 257.5 128.2 257.7C128.3 257.8 128.3 258.1 128.3 258.3C128.3 258.7 128.2 259.0 128.1 259.3C127.9 259.5 127.7 259.8 127.4 259.9C127.2 260.1 126.9 260.2 126.5 260.3C126.2 260.4 125.8 260.4 125.4 260.4C124.7 260.4 124.1 260.3 123.5 260.1C123.5 260.1 123.5 260.1 123.5 260.1\"/><path fill=\"#0f172a\" d=\"M132.4 260.4C131.4 260.4 130.5 260.1 129.9 259.5C129.3 258.9 129.0 258.1 129.0 257.1C129.0 256.1 129.4 255.3 130.0 254.7C130.6 254.1 131.4 253.8 132.5 253.8C133.5 253.8 134.3 254.1 134.9 254.7C135.5 255.3 135.8 256.1 135.8 257.0C135.8 258.1 135.5 258.9 134.9 259.5C134.3 260.1 133.5 260.4 132.4 260.4C132.4 260.4 132.4 260.4 132.4 260.4M132.4 255.3C132.0 255.3 131.6 255.5 131.4 255.8C131.1 256.1 131.0 256.5 131.0 257.1C131.0 258.3 131.5 258.9 132.5 258.9C133.4 258.9 133.8 258.3 133.8 257.1C133.8 255.9 133.4 255.3 132.4 255.3C132.4 255.3 132.4 255.3 132.4 255.3M136.9 250.4C136.4 250.9 135.8 251.4 135.3 251.9C134.9 251.9 134.5 251.9 134.1 251.9C134.5 251.4 134.8 250.9 135.2 250.4C135.8 250.4 136.3 250.4 136.9 250.4C136.9 250.4 136.9 250.4 136.9 250.4M134.7 252.8C134.2 252.8 133.8 252.8 133.4 252.8C133.1 252.5 132.8 252.2 132.5 252.0C132.2 252.2 131.9 252.5 131.6 252.8C131.2 252.8 130.8 252.8 130.4 252.8C130.9 252.3 131.4 251.8 131.8 251.3C132.3 251.3 132.8 251.3 133.3 251.3C133.7 251.8 134.2 252.3 134.7 252.8C134.7 252.8 134.7 252.8 134.7 252.8\"/><path fill=\"#0f172a\" d=\"M146.5 260.2C145.9 260.2 145.2 260.2 144.6 260.2C144.6 259.1 144.6 257.9 144.6 256.8C144.6 255.8 144.3 255.3 143.6 255.3C143.2 255.3 143.0 255.4 142.7 255.7C142.5 256.0 142.4 256.3 142.4 256.7C142.4 257.9 142.4 259.1 142.4 260.2C141.8 260.2 141.1 260.2 140.5 260.2C140.5 258.2 140.5 256.1 140.5 254.0C141.1 254.0 141.8 254.0 142.4 254.0C142.4 254.3 142.4 254.7 142.4 255.0C142.4 255.0 142.4 255.0 142.5 255.0C142.9 254.2 143.6 253.8 144.5 253.8C145.8 253.8 146.5 254.7 146.5 256.4C146.5 257.7 146.5 259.0 146.5 260.2C146.5 260.2 146.5 260.2 146.5 260.2\"/><path fill=\"#0f172a\" d=\"M154.2 259.5C154.2 260.7 153.9 261.6 153.2 262.2C152.5 262.9 151.5 263.2 150.3 263.2C149.4 263.2 148.7 263.1 148.3 262.8C148.3 262.3 148.3 261.7 148.3 261.2C148.9 261.6 149.6 261.8 150.2 261.8C150.9 261.8 151.4 261.6 151.7 261.2C152.1 260.9 152.3 260.4 152.3 259.8C152.3 259.7 152.3 259.5 152.3 259.3C152.3 259.3 152.2 259.3 152.2 259.3C151.8 260.0 151.1 260.4 150.3 260.4C149.5 260.4 148.9 260.1 148.4 259.5C147.9 259.0 147.7 258.2 147.7 257.3C147.7 256.2 147.9 255.4 148.5 254.8C149.0 254.1 149.7 253.8 150.5 253.8C151.3 253.8 151.9 254.1 152.2 254.7C152.2 254.7 152.3 254.7 152.3 254.7C152.3 254.5 152.3 254.2 152.3 254.0C152.9 254.0 153.5 254.0 154.2 254.0C154.2 255.8 154.2 257.7 154.2 259.5C154.2 259.5 154.2 259.5 154.2 259.5M152.3 257.2C152.3 257.1 152.3 256.9 152.3 256.7C152.3 256.4 152.2 256.0 151.9 255.7C151.7 255.5 151.4 255.3 151.0 255.3C150.6 255.3 150.3 255.5 150.0 255.8C149.8 256.2 149.6 256.6 149.6 257.2C149.6 257.7 149.8 258.2 150.0 258.5C150.2 258.8 150.5 258.9 150.9 258.9C151.3 258.9 151.7 258.8 151.9 258.5C152.2 258.1 152.3 257.7 152.3 257.2C152.3 257.2 152.3 257.2 152.3 257.2\"/><path fill=\"#0f172a\" d=\"M161.7 260.2C161.1 260.2 160.4 260.2 159.8 260.2C159.8 259.9 159.8 259.6 159.8 259.3C159.8 259.3 159.8 259.3 159.8 259.3C159.3 260.0 158.7 260.4 157.9 260.4C156.4 260.4 155.7 259.5 155.7 257.8C155.7 256.5 155.7 255.3 155.7 254.0C156.3 254.0 157.0 254.0 157.6 254.0C157.6 255.2 157.6 256.4 157.6 257.6C157.6 258.5 158.0 258.9 158.7 258.9C159.0 258.9 159.3 258.8 159.5 258.6C159.7 258.3 159.8 258.0 159.8 257.6C159.8 256.4 159.8 255.2 159.8 254.0C160.4 254.0 161.1 254.0 161.7 254.0C161.7 256.1 161.7 258.2 161.7 260.2C161.7 260.2 161.7 260.2 161.7 260.2\"/><path fill=\"#0f172a\" d=\"M169.3 254.0C168.5 256.2 167.6 258.5 166.8 260.7C166.1 262.4 165.2 263.2 164.0 263.2C163.5 263.2 163.2 263.1 162.9 263.0C162.9 262.5 162.9 262.0 162.9 261.5C163.1 261.6 163.4 261.7 163.7 261.7C164.2 261.7 164.5 261.5 164.7 261.0C164.8 260.7 164.9 260.5 165.1 260.2C164.2 258.2 163.4 256.1 162.5 254.0C163.2 254.0 163.9 254.0 164.7 254.0C165.0 255.3 165.4 256.5 165.8 257.8C165.9 258.0 166.0 258.3 166.0 258.6C166.0 258.6 166.0 258.6 166.0 258.6C166.0 258.4 166.1 258.1 166.2 257.8C166.6 256.5 167.0 255.3 167.4 254.0C168.0 254.0 168.7 254.0 169.3 254.0C169.3 254.0 169.3 254.0 169.3 254.0\"/><path fill=\"#0f172a\" d=\"M175.6 257.7C174.2 257.7 172.9 257.7 171.5 257.7C171.6 258.6 172.1 259.0 173.2 259.0C173.9 259.0 174.5 258.9 175.0 258.5C175.0 259.0 175.0 259.5 175.0 259.9C174.4 260.2 173.7 260.4 172.8 260.4C171.8 260.4 171.0 260.1 170.4 259.5C169.9 259.0 169.6 258.2 169.6 257.2C169.6 256.2 169.9 255.4 170.5 254.7C171.1 254.1 171.8 253.8 172.7 253.8C173.6 253.8 174.3 254.1 174.8 254.7C175.3 255.2 175.6 255.9 175.6 256.9C175.6 257.1 175.6 257.4 175.6 257.7C175.6 257.7 175.6 257.7 175.6 257.7M173.8 256.5C173.8 255.6 173.4 255.1 172.7 255.1C172.4 255.1 172.1 255.3 171.9 255.5C171.7 255.8 171.5 256.1 171.5 256.5C172.2 256.5 173.0 256.5 173.8 256.5C173.8 256.5 173.8 256.5 173.8 256.5M174.9 253.0C174.5 253.0 174.1 253.0 173.7 253.0C173.3 252.6 173.0 252.2 172.7 251.9C172.4 252.2 172.1 252.6 171.8 253.0C171.4 253.0 171.0 253.0 170.5 253.0C171.0 252.3 171.5 251.7 172.0 251.0C172.5 251.0 173.0 251.0 173.5 251.0C174.0 251.7 174.4 252.3 174.9 253.0C174.9 253.0 174.9 253.0 174.9 253.0\"/><path fill=\"#0f172a\" d=\"M182.7 260.2C182.1 260.2 181.5 260.2 180.8 260.2C180.8 259.1 180.8 257.9 180.8 256.8C180.8 255.8 180.5 255.3 179.8 255.3C179.4 255.3 179.2 255.4 179.0 255.7C178.7 256.0 178.6 256.3 178.6 256.7C178.6 257.9 178.6 259.1 178.6 260.2C178.0 260.2 177.4 260.2 176.7 260.2C176.7 258.2 176.7 256.1 176.7 254.0C177.4 254.0 178.0 254.0 178.6 254.0C178.6 254.3 178.6 254.7 178.6 255.0C178.6 255.0 178.7 255.0 178.7 255.0C179.1 254.2 179.8 253.8 180.7 253.8C182.1 253.8 182.7 254.7 182.7 256.4C182.7 257.7 182.7 259.0 182.7 260.2C182.7 260.2 182.7 260.2 182.7 260.2\"/><path fill=\"#0f172a\" d=\"M191.5 260.2C191.2 260.3 190.8 260.4 190.2 260.4C188.9 260.4 188.2 259.7 188.2 258.3C188.2 257.3 188.2 256.4 188.2 255.4C187.8 255.4 187.5 255.4 187.2 255.4C187.2 254.9 187.2 254.5 187.2 254.0C187.5 254.0 187.8 254.0 188.2 254.0C188.2 253.5 188.2 253.1 188.2 252.6C188.8 252.5 189.5 252.3 190.1 252.1C190.1 252.7 190.1 253.4 190.1 254.0C190.6 254.0 191.0 254.0 191.5 254.0C191.5 254.5 191.5 254.9 191.5 255.4C191.0 255.4 190.6 255.4 190.1 255.4C190.1 256.3 190.1 257.1 190.1 257.9C190.1 258.6 190.4 258.9 190.9 258.9C191.1 258.9 191.3 258.9 191.5 258.7C191.5 259.2 191.5 259.7 191.5 260.2C191.5 260.2 191.5 260.2 191.5 260.2\"/><path fill=\"#0f172a\" d=\"M198.5 254.8C198.5 256.6 198.5 258.4 198.5 260.2C197.9 260.2 197.2 260.2 196.6 260.2C196.6 259.9 196.6 259.6 196.6 259.3C196.6 259.3 196.6 259.3 196.6 259.3C196.1 260.0 195.4 260.4 194.7 260.4C193.2 260.4 192.5 259.5 192.5 257.8C192.5 256.5 192.5 255.3 192.5 254.0C193.1 254.0 193.8 254.0 194.4 254.0C194.4 255.2 194.4 256.4 194.4 257.6C194.4 258.5 194.8 258.9 195.5 258.9C195.8 258.9 196.1 258.8 196.3 258.6C196.5 258.3 196.6 258.0 196.6 257.6C196.6 256.4 196.6 255.2 196.6 254.0C197.2 254.0 197.8 254.0 198.4 254.0C198.9 254.0 199.1 253.7 199.1 253.1C199.1 252.9 199.1 252.7 199.0 252.4C199.4 252.4 199.8 252.4 200.1 252.4C200.2 252.6 200.2 252.9 200.2 253.2C200.2 253.6 200.1 254.0 199.8 254.3C199.5 254.6 199.1 254.8 198.5 254.8C198.5 254.8 198.5 254.8 198.5 254.8M195.7 252.5C195.7 252.6 195.7 252.7 195.7 252.8C195.4 252.8 195.1 252.8 194.8 252.8C194.8 252.6 194.8 252.3 194.8 252.1C195.3 252.0 195.6 251.9 195.6 251.7C195.6 251.4 195.4 251.3 195.1 251.3C194.9 251.3 194.8 251.3 194.6 251.4C194.6 251.1 194.6 250.9 194.6 250.7C195.0 250.6 195.2 250.6 195.3 250.6C196.1 250.6 196.6 251.0 196.6 251.6C196.6 252.1 196.3 252.4 195.7 252.5C195.7 252.5 195.7 252.5 195.7 252.5\"/><path fill=\"#0f172a\" d=\"M210.6 260.2C209.9 260.2 209.1 260.2 208.3 260.2C207.7 259.2 207.0 258.2 206.3 257.1C206.3 257.1 206.3 257.1 206.3 257.1C206.3 258.2 206.3 259.2 206.3 260.2C205.7 260.2 205.0 260.2 204.4 260.2C204.4 257.2 204.4 254.1 204.4 251.0C205.0 251.0 205.7 251.0 206.3 251.0C206.3 252.9 206.3 254.9 206.3 256.9C206.3 256.9 206.3 256.9 206.3 256.9C206.9 255.9 207.6 255.0 208.2 254.0C209.0 254.0 209.7 254.0 210.5 254.0C209.7 255.0 209.0 255.9 208.2 256.9C209.0 258.0 209.8 259.1 210.6 260.2C210.6 260.2 210.6 260.2 210.6 260.2\"/><path fill=\"#0f172a\" d=\"M217.4 260.2C216.7 260.2 216.1 260.2 215.4 260.2C215.4 259.1 215.4 257.9 215.4 256.7C215.4 255.8 215.1 255.3 214.4 255.3C214.1 255.3 213.8 255.4 213.6 255.7C213.4 256.0 213.3 256.3 213.3 256.7C213.3 257.9 213.3 259.1 213.3 260.2C212.6 260.2 212.0 260.2 211.4 260.2C211.4 257.2 211.4 254.1 211.4 251.0C212.0 251.0 212.6 251.0 213.3 251.0C213.3 252.3 213.3 253.6 213.3 254.9C213.3 254.9 213.3 254.9 213.3 254.9C213.8 254.2 214.4 253.8 215.2 253.8C216.7 253.8 217.4 254.7 217.4 256.4C217.4 257.7 217.4 259.0 217.4 260.2C217.4 260.2 217.4 260.2 217.4 260.2\"/><path fill=\"#0f172a\" d=\"M221.9 260.4C220.8 260.4 220.0 260.1 219.4 259.5C218.8 258.9 218.5 258.1 218.5 257.1C218.5 256.1 218.8 255.3 219.4 254.7C220.0 254.1 220.9 253.8 221.9 253.8C223.0 253.8 223.8 254.1 224.4 254.7C225.0 255.3 225.3 256.1 225.3 257.0C225.3 258.1 225.0 258.9 224.4 259.5C223.8 260.1 222.9 260.4 221.9 260.4C221.9 260.4 221.9 260.4 221.9 260.4M221.9 255.3C221.5 255.3 221.1 255.5 220.8 255.8C220.6 256.1 220.5 256.5 220.5 257.1C220.5 258.3 221.0 258.9 221.9 258.9C222.8 258.9 223.3 258.3 223.3 257.1C223.3 255.9 222.8 255.3 221.9 255.3C221.9 255.3 221.9 255.3 221.9 255.3M226.4 250.4C225.8 250.9 225.3 251.4 224.8 251.9C224.4 251.9 224.0 251.9 223.6 251.9C223.9 251.4 224.3 250.9 224.7 250.4C225.2 250.4 225.8 250.4 226.4 250.4C226.4 250.4 226.4 250.4 226.4 250.4M224.1 252.8C223.7 252.8 223.3 252.8 222.9 252.8C222.6 252.5 222.3 252.2 222.0 252.0C221.7 252.2 221.4 252.5 221.1 252.8C220.7 252.8 220.3 252.8 219.9 252.8C220.4 252.3 220.8 251.8 221.3 251.3C221.8 251.3 222.3 251.3 222.7 251.3C223.2 251.8 223.7 252.3 224.1 252.8C224.1 252.8 224.1 252.8 224.1 252.8\"/><path fill=\"#0f172a\" d=\"M227.5 253.0C227.2 253.0 226.9 252.9 226.7 252.7C226.5 252.5 226.4 252.3 226.4 252.0C226.4 251.7 226.5 251.5 226.7 251.3C226.9 251.1 227.2 251.0 227.5 251.0C227.8 251.0 228.1 251.1 228.3 251.3C228.5 251.5 228.6 251.7 228.6 252.0C228.6 252.3 228.5 252.5 228.3 252.7C228.1 252.9 227.8 253.0 227.5 253.0C227.5 253.0 227.5 253.0 227.5 253.0M228.4 260.2C227.8 260.2 227.2 260.2 226.5 260.2C226.5 258.2 226.5 256.1 226.5 254.0C227.2 254.0 227.8 254.0 228.4 254.0C228.4 256.1 228.4 258.2 228.4 260.2C228.4 260.2 228.4 260.2 228.4 260.2\"/><path fill=\"#0f172a\" d=\"M238.4 251.5C237.0 254.9 235.5 258.3 234.1 261.7C233.5 261.7 233.0 261.7 232.4 261.7C233.8 258.3 235.2 254.9 236.7 251.5C237.2 251.5 237.8 251.5 238.4 251.5C238.4 251.5 238.4 251.5 238.4 251.5\"/><path fill=\"#0f172a\" d=\"M249.5 253.1C249.2 253.1 248.9 253.1 248.6 253.1C248.6 255.5 248.6 257.9 248.6 260.2C248.0 260.2 247.3 260.2 246.7 260.2C246.7 260.0 246.7 259.7 246.7 259.4C246.7 259.4 246.7 259.4 246.7 259.4C246.2 260.1 245.6 260.4 244.7 260.4C244.0 260.4 243.3 260.1 242.8 259.6C242.4 259.0 242.1 258.2 242.1 257.3C242.1 256.2 242.4 255.4 242.9 254.8C243.4 254.1 244.1 253.8 245.0 253.8C245.8 253.8 246.3 254.1 246.7 254.7C246.7 254.7 246.7 254.7 246.7 254.7C246.7 254.2 246.7 253.6 246.7 253.1C246.0 253.1 245.4 253.1 244.7 253.1C244.7 252.7 244.7 252.3 244.7 251.8C245.4 251.8 246.0 251.8 246.7 251.8C246.7 251.6 246.7 251.3 246.7 251.0C247.3 251.0 248.0 251.0 248.6 251.0C248.6 251.3 248.6 251.6 248.6 251.8C248.9 251.8 249.2 251.8 249.5 251.8C249.5 252.3 249.5 252.7 249.5 253.1C249.5 253.1 249.5 253.1 249.5 253.1M246.7 257.2C246.7 257.0 246.7 256.9 246.7 256.7C246.7 256.3 246.6 256.0 246.4 255.7C246.1 255.4 245.8 255.3 245.5 255.3C245.0 255.3 244.7 255.5 244.4 255.8C244.2 256.2 244.1 256.6 244.1 257.2C244.1 257.8 244.2 258.2 244.4 258.5C244.7 258.8 245.0 258.9 245.4 258.9C245.8 258.9 246.1 258.8 246.4 258.4C246.6 258.1 246.7 257.7 246.7 257.2C246.7 257.2 246.7 257.2 246.7 257.2\"/><path fill=\"#0f172a\" d=\"M251.4 253.0C251.1 253.0 250.8 252.9 250.6 252.7C250.4 252.5 250.3 252.3 250.3 252.0C250.3 251.7 250.4 251.5 250.6 251.3C250.8 251.1 251.1 251.0 251.4 251.0C251.7 251.0 252.0 251.1 252.2 251.3C252.4 251.5 252.5 251.7 252.5 252.0C252.5 252.3 252.4 252.5 252.2 252.7C252.0 252.9 251.7 253.0 251.4 253.0C251.4 253.0 251.4 253.0 251.4 253.0M252.3 260.2C251.7 260.2 251.0 260.2 250.4 260.2C250.4 258.2 250.4 256.1 250.4 254.0C251.0 254.0 251.7 254.0 252.3 254.0C252.3 256.1 252.3 258.2 252.3 260.2C252.3 260.2 252.3 260.2 252.3 260.2\"/><path fill=\"#0f172a\" d=\"M259.6 257.7C258.2 257.7 256.8 257.7 255.5 257.7C255.6 258.6 256.1 259.0 257.2 259.0C257.9 259.0 258.5 258.9 259.0 258.5C259.0 259.0 259.0 259.5 259.0 259.9C258.4 260.2 257.7 260.4 256.8 260.4C255.8 260.4 255.0 260.1 254.4 259.5C253.9 259.0 253.6 258.2 253.6 257.2C253.6 256.2 253.9 255.4 254.5 254.7C255.1 254.1 255.8 253.8 256.7 253.8C257.6 253.8 258.3 254.1 258.8 254.7C259.3 255.2 259.6 255.9 259.6 256.9C259.6 257.1 259.6 257.4 259.6 257.7C259.6 257.7 259.6 257.7 259.6 257.7M257.8 256.5C257.8 255.6 257.4 255.1 256.7 255.1C256.4 255.1 256.1 255.3 255.9 255.5C255.7 255.8 255.5 256.1 255.5 256.5C256.2 256.5 257.0 256.5 257.8 256.5C257.8 256.5 257.8 256.5 257.8 256.5M258.9 253.0C258.5 253.0 258.1 253.0 257.7 253.0C257.3 252.6 257.0 252.2 256.7 251.9C256.4 252.2 256.1 252.6 255.8 253.0C255.4 253.0 254.9 253.0 254.5 253.0C255.0 252.3 255.5 251.7 256.0 251.0C256.5 251.0 257.0 251.0 257.5 251.0C258.0 251.7 258.4 252.3 258.9 253.0C258.9 253.0 258.9 253.0 258.9 253.0M256.8 262.6C256.5 262.6 256.3 262.5 256.2 262.4C256.0 262.2 255.9 262.0 255.9 261.8C255.9 261.5 256.0 261.4 256.2 261.2C256.3 261.0 256.6 261.0 256.8 261.0C257.1 261.0 257.3 261.0 257.5 261.2C257.7 261.4 257.8 261.6 257.8 261.8C257.8 262.0 257.7 262.2 257.5 262.4C257.3 262.5 257.1 262.6 256.8 262.6C256.8 262.6 256.8 262.6 256.8 262.6\"/><path fill=\"#0f172a\" d=\"M266.7 260.2C266.1 260.2 265.5 260.2 264.8 260.2C264.8 259.1 264.8 257.9 264.8 256.8C264.8 255.8 264.5 255.3 263.8 255.3C263.4 255.3 263.2 255.4 263.0 255.7C262.7 256.0 262.6 256.3 262.6 256.7C262.6 257.9 262.6 259.1 262.6 260.2C262.0 260.2 261.4 260.2 260.7 260.2C260.7 258.2 260.7 256.1 260.7 254.0C261.4 254.0 262.0 254.0 262.6 254.0C262.6 254.3 262.6 254.7 262.6 255.0C262.6 255.0 262.7 255.0 262.7 255.0C263.1 254.2 263.8 253.8 264.7 253.8C266.1 253.8 266.7 254.7 266.7 256.4C266.7 257.7 266.7 259.0 266.7 260.2C266.7 260.2 266.7 260.2 266.7 260.2\"/><path fill=\"#0f172a\" d=\"M275.5 260.2C275.2 260.3 274.8 260.4 274.2 260.4C272.9 260.4 272.2 259.7 272.2 258.3C272.2 257.3 272.2 256.4 272.2 255.4C271.8 255.4 271.5 255.4 271.2 255.4C271.2 254.9 271.2 254.5 271.2 254.0C271.5 254.0 271.8 254.0 272.2 254.0C272.2 253.5 272.2 253.1 272.2 252.6C272.8 252.5 273.5 252.3 274.1 252.1C274.1 252.7 274.1 253.4 274.1 254.0C274.6 254.0 275.0 254.0 275.5 254.0C275.5 254.5 275.5 254.9 275.5 255.4C275.0 255.4 274.6 255.4 274.1 255.4C274.1 256.3 274.1 257.1 274.1 257.9C274.1 258.6 274.4 258.9 274.9 258.9C275.1 258.9 275.3 258.9 275.5 258.7C275.5 259.2 275.5 259.7 275.5 260.2C275.5 260.2 275.5 260.2 275.5 260.2\"/><path fill=\"#0f172a\" d=\"M278.5 260.2C277.9 260.2 277.2 260.2 276.6 260.2C276.6 258.2 276.6 256.1 276.6 254.0C277.2 254.0 277.9 254.0 278.5 254.0C278.5 256.1 278.5 258.2 278.5 260.2C278.5 260.2 278.5 260.2 278.5 260.2M279.5 251.0C278.9 251.7 278.2 252.3 277.6 253.0C277.1 253.0 276.7 253.0 276.2 253.0C276.7 252.3 277.3 251.7 277.8 251.0C278.4 251.0 278.9 251.0 279.5 251.0C279.5 251.0 279.5 251.0 279.5 251.0\"/><path fill=\"#0f172a\" d=\"M284.9 260.0C284.4 260.3 283.8 260.4 283.0 260.4C282.0 260.4 281.2 260.1 280.7 259.5C280.1 258.9 279.8 258.2 279.8 257.3C279.8 256.2 280.1 255.4 280.7 254.8C281.3 254.1 282.2 253.8 283.3 253.8C284.0 253.8 284.5 253.9 284.9 254.1C284.9 254.7 284.9 255.2 284.9 255.8C284.5 255.5 284.0 255.3 283.5 255.3C283.0 255.3 282.5 255.5 282.2 255.8C281.9 256.1 281.7 256.6 281.7 257.1C281.7 257.7 281.9 258.1 282.2 258.4C282.5 258.8 282.9 258.9 283.5 258.9C283.9 258.9 284.4 258.8 284.9 258.5C284.9 259.0 284.9 259.5 284.9 260.0C284.9 260.0 284.9 260.0 284.9 260.0\"/><path fill=\"#0f172a\" d=\"M292.1 260.2C291.5 260.2 290.8 260.2 290.2 260.2C290.2 259.1 290.2 257.9 290.2 256.7C290.2 255.8 289.9 255.3 289.2 255.3C288.9 255.3 288.6 255.4 288.4 255.7C288.2 256.0 288.1 256.3 288.1 256.7C288.1 257.9 288.1 259.1 288.1 260.2C287.4 260.2 286.8 260.2 286.1 260.2C286.1 257.2 286.1 254.1 286.1 251.0C286.8 251.0 287.4 251.0 288.1 251.0C288.1 252.3 288.1 253.6 288.1 254.9C288.1 254.9 288.1 254.9 288.1 254.9C288.5 254.2 289.2 253.8 290.0 253.8C291.4 253.8 292.1 254.7 292.1 256.4C292.1 257.7 292.1 259.0 292.1 260.2C292.1 260.2 292.1 260.2 292.1 260.2\"/><path fill=\"#0f172a\" d=\"M300.8 262.2C300.3 262.2 299.7 262.2 299.2 262.2C297.9 260.8 297.2 259.0 297.2 256.9C297.2 254.9 297.9 253.0 299.2 251.5C299.7 251.5 300.3 251.5 300.8 251.5C299.6 253.1 298.9 254.9 298.9 256.9C298.9 258.9 299.6 260.6 300.8 262.2C300.8 262.2 300.8 262.2 300.8 262.2\"/><path fill=\"#0f172a\" d=\"M311.6 260.2C311.0 260.2 310.3 260.2 309.7 260.2C309.7 259.1 309.7 257.9 309.7 256.7C309.7 255.8 309.4 255.3 308.7 255.3C308.4 255.3 308.1 255.4 307.9 255.7C307.7 256.0 307.6 256.3 307.6 256.7C307.6 257.9 307.6 259.1 307.6 260.2C307.0 260.2 306.3 260.2 305.7 260.2C305.7 259.0 305.7 257.8 305.7 256.6C305.7 255.8 305.4 255.3 304.7 255.3C304.4 255.3 304.1 255.4 303.9 255.7C303.7 256.0 303.6 256.3 303.6 256.8C303.6 257.9 303.6 259.1 303.6 260.2C303.0 260.2 302.4 260.2 301.7 260.2C301.7 258.2 301.7 256.1 301.7 254.0C302.4 254.0 303.0 254.0 303.6 254.0C303.6 254.3 303.6 254.6 303.6 255.0C303.6 255.0 303.7 255.0 303.7 255.0C303.9 254.6 304.1 254.4 304.5 254.1C304.9 253.9 305.3 253.8 305.7 253.8C306.6 253.8 307.2 254.2 307.5 255.0C308.0 254.2 308.7 253.8 309.6 253.8C310.9 253.8 311.6 254.7 311.6 256.4C311.6 257.6 311.6 258.9 311.6 260.2C311.6 260.2 311.6 260.2 311.6 260.2\"/><path fill=\"#0f172a\" d=\"M318.0 251.5C316.6 254.9 315.2 258.3 313.8 261.7C313.2 261.7 312.6 261.7 312.0 261.7C313.5 258.3 314.9 254.9 316.3 251.5C316.9 251.5 317.4 251.5 318.0 251.5C318.0 251.5 318.0 251.5 318.0 251.5\"/><path fill=\"#0f172a\" d=\"M323.6 260.2C321.8 260.2 319.9 260.2 318.0 260.2C318.0 260.0 318.0 259.7 318.0 259.4C319.1 258.1 320.1 256.8 321.2 255.4C320.2 255.4 319.3 255.4 318.4 255.4C318.4 254.9 318.4 254.5 318.4 254.0C320.1 254.0 321.9 254.0 323.6 254.0C323.6 254.3 323.6 254.6 323.6 254.9C322.6 256.2 321.6 257.5 320.6 258.8C321.6 258.8 322.6 258.8 323.6 258.8C323.6 259.3 323.6 259.8 323.6 260.2C323.6 260.2 323.6 260.2 323.6 260.2\"/><path fill=\"#0f172a\" d=\"M325.5 262.2C325.0 262.2 324.5 262.2 324.0 262.2C325.2 260.6 325.8 258.9 325.8 256.9C325.8 254.9 325.2 253.1 324.0 251.5C324.5 251.5 325.0 251.5 325.6 251.5C326.9 253.1 327.5 254.9 327.5 256.9C327.5 259.0 326.9 260.8 325.5 262.2C325.5 262.2 325.5 262.2 325.5 262.2\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.92\" stroke=\"#1d4ed8\" stroke-width=\"1.08\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M166.9 58.8C164.1 58.8 161.3 58.8 158.5 58.8C158.5 110.9 158.5 163.1 158.5 215.3C161.3 215.3 164.1 215.3 166.9 215.3C166.9 163.1 166.9 110.9 166.9 58.8\"/><path fill=\"#1d4ed8\" d=\"M151.0 45.1C151.0 45.2 151.0 45.4 151.0 45.5C151.0 48.4 149.7 49.0 149.0 49.0C148.8 49.0 148.1 49.0 147.8 48.6C148.3 48.6 148.4 48.2 148.4 48.0C148.4 47.6 148.1 47.4 147.8 47.4C147.6 47.4 147.3 47.5 147.3 48.0C147.3 48.8 147.9 49.4 149.0 49.4C150.6 49.4 152.2 47.6 152.2 45.0C152.2 41.6 150.7 40.7 149.6 40.7C148.9 40.7 148.3 40.9 147.7 41.5C147.2 42.1 146.9 42.6 146.9 43.5C146.9 45.1 148.1 46.3 149.5 46.3C150.2 46.3 150.7 45.8 151.0 45.1M149.5 46.1C149.3 46.1 148.7 46.1 148.3 45.3C148.1 44.8 148.1 44.2 148.1 43.6C148.1 42.9 148.1 42.3 148.3 41.8C148.7 41.2 149.2 41.0 149.6 41.0C150.2 41.0 150.6 41.5 150.8 42.0C150.9 42.4 151.0 43.2 151.0 43.8C151.0 44.8 150.6 46.1 149.5 46.1\"/><path fill=\"#1d4ed8\" d=\"M158.5 45.1C158.5 44.1 158.4 43.1 158.0 42.1C157.4 40.9 156.4 40.7 155.8 40.7C155.1 40.7 154.2 41.0 153.6 42.2C153.2 43.1 153.2 44.1 153.2 45.1C153.2 46.0 153.2 47.1 153.7 48.1C154.3 49.1 155.2 49.4 155.8 49.4C156.5 49.4 157.5 49.1 158.0 47.9C158.4 47.0 158.5 46.1 158.5 45.1M155.8 49.1C155.3 49.1 154.6 48.8 154.4 47.6C154.2 46.8 154.2 45.7 154.2 44.9C154.2 44.1 154.2 43.3 154.3 42.6C154.6 41.1 155.5 41.0 155.8 41.0C156.2 41.0 157.1 41.2 157.3 42.5C157.4 43.2 157.4 44.1 157.4 44.9C157.4 45.9 157.4 46.7 157.3 47.5C157.1 48.7 156.4 49.1 155.8 49.1\"/><path fill=\"#1d4ed8\" d=\"M161.5 49.1C161.5 48.2 161.2 47.7 160.7 47.7C160.3 47.7 160.0 48.1 160.0 48.4C160.0 48.8 160.3 49.1 160.7 49.1C160.9 49.1 161.0 49.0 161.2 48.9C161.2 48.9 161.2 48.9 161.2 48.9C161.2 48.9 161.2 48.9 161.2 49.1C161.2 50.0 160.8 50.7 160.4 51.2C160.2 51.3 160.2 51.3 160.2 51.4C160.2 51.5 160.3 51.5 160.4 51.5C160.5 51.5 161.5 50.5 161.5 49.1\"/><path fill=\"#1d4ed8\" d=\"M167.1 45.1C167.1 45.2 167.1 45.4 167.1 45.5C167.1 48.4 165.8 49.0 165.0 49.0C164.8 49.0 164.1 49.0 163.8 48.6C164.3 48.6 164.5 48.2 164.5 48.0C164.5 47.6 164.1 47.4 163.9 47.4C163.7 47.4 163.3 47.5 163.3 48.0C163.3 48.8 164.0 49.4 165.0 49.4C166.7 49.4 168.2 47.6 168.2 45.0C168.2 41.6 166.7 40.7 165.6 40.7C164.9 40.7 164.3 40.9 163.8 41.5C163.3 42.1 163.0 42.6 163.0 43.5C163.0 45.1 164.1 46.3 165.5 46.3C166.3 46.3 166.8 45.8 167.1 45.1M165.5 46.1C165.3 46.1 164.7 46.1 164.3 45.3C164.1 44.8 164.1 44.2 164.1 43.6C164.1 42.9 164.1 42.3 164.4 41.8C164.7 41.2 165.2 41.0 165.6 41.0C166.2 41.0 166.6 41.5 166.8 42.0C167.0 42.4 167.0 43.2 167.0 43.8C167.0 44.8 166.6 46.1 165.5 46.1\"/><path fill=\"#1d4ed8\" d=\"M177.3 40.1C177.4 40.0 177.4 40.0 177.4 39.9C177.4 39.8 177.3 39.7 177.2 39.7C177.0 39.7 177.0 39.8 176.9 39.8C176.3 40.7 175.4 41.0 174.5 41.0C173.6 41.0 172.9 40.7 172.2 40.1C171.9 39.9 171.7 39.7 171.3 39.7C170.3 39.7 169.4 40.7 169.4 42.2C169.4 43.7 170.3 44.7 171.3 44.7C172.2 44.7 172.9 43.6 172.9 42.2C172.9 42.0 172.9 41.4 172.6 40.8C173.5 41.2 174.1 41.3 174.5 41.3C175.5 41.3 176.1 40.9 176.2 40.9C176.2 40.9 176.2 40.9 176.2 40.9C174.3 43.7 172.5 46.5 170.6 49.3C170.5 49.4 170.5 49.5 170.5 49.5C170.5 49.7 170.6 49.8 170.7 49.8C170.9 49.8 170.9 49.7 171.0 49.6C173.1 46.4 175.2 43.3 177.3 40.1M171.3 44.4C171.0 44.4 170.2 44.3 170.2 42.2C170.2 40.1 171.0 39.9 171.3 39.9C172.0 39.9 172.6 40.9 172.6 42.2C172.6 43.5 171.9 44.4 171.3 44.4M176.8 49.5C176.6 49.5 175.8 49.3 175.8 47.3C175.8 45.2 176.6 45.0 176.8 45.0C177.5 45.0 178.2 45.9 178.2 47.2C178.2 48.6 177.5 49.5 176.8 49.5M178.5 47.3C178.5 45.8 177.7 44.7 176.8 44.7C175.9 44.7 175.0 45.8 175.0 47.2C175.0 48.8 175.9 49.8 176.8 49.8C177.8 49.8 178.5 48.7 178.5 47.3\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.92\" stroke=\"#1d4ed8\" stroke-width=\"1.08\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M222.4 211.7C219.6 211.7 216.8 211.7 214.0 211.7C214.0 212.9 214.0 214.1 214.0 215.3C216.8 215.3 219.6 215.3 222.4 215.3C222.4 214.1 222.4 212.9 222.4 211.7\"/><path fill=\"#1d4ed8\" d=\"M210.9 201.1C210.9 200.0 210.8 199.0 210.4 198.1C209.8 196.9 208.8 196.7 208.3 196.7C207.5 196.7 206.6 197.0 206.1 198.2C205.7 199.1 205.6 200.0 205.6 201.1C205.6 202.0 205.7 203.1 206.2 204.1C206.7 205.1 207.6 205.3 208.2 205.3C208.9 205.3 209.9 205.1 210.4 203.9C210.8 203.0 210.9 202.0 210.9 201.1M208.2 205.1C207.8 205.1 207.0 204.8 206.8 203.5C206.6 202.8 206.6 201.6 206.6 200.9C206.6 200.1 206.6 199.3 206.7 198.6C207.0 197.1 207.9 197.0 208.2 197.0C208.7 197.0 209.5 197.2 209.7 198.5C209.8 199.2 209.8 200.1 209.8 200.9C209.8 201.8 209.8 202.7 209.7 203.5C209.5 204.7 208.8 205.1 208.2 205.1\"/><path fill=\"#1d4ed8\" d=\"M213.9 205.1C213.9 204.2 213.6 203.7 213.1 203.7C212.7 203.7 212.5 204.1 212.5 204.4C212.5 204.7 212.7 205.1 213.1 205.1C213.3 205.1 213.4 205.0 213.6 204.9C213.6 204.9 213.6 204.9 213.6 204.9C213.6 204.9 213.7 204.9 213.7 205.1C213.7 206.0 213.2 206.7 212.8 207.2C212.7 207.3 212.7 207.3 212.7 207.4C212.7 207.4 212.7 207.5 212.8 207.5C212.9 207.5 213.9 206.5 213.9 205.1\"/><path fill=\"#1d4ed8\" d=\"M218.5 200.7C219.5 200.3 220.3 199.4 220.3 198.4C220.3 197.4 219.2 196.7 218.0 196.7C216.7 196.7 215.7 197.5 215.7 198.4C215.7 198.8 216.0 199.1 216.4 199.1C216.8 199.1 217.0 198.8 217.0 198.4C217.0 197.8 216.4 197.8 216.2 197.8C216.6 197.2 217.5 197.0 217.9 197.0C218.4 197.0 219.1 197.3 219.1 198.4C219.1 198.6 219.1 199.3 218.8 199.9C218.4 200.5 218.0 200.5 217.6 200.5C217.5 200.5 217.2 200.6 217.2 200.6C217.1 200.6 217.0 200.6 217.0 200.7C217.0 200.8 217.1 200.8 217.3 200.8C217.5 200.8 217.6 200.8 217.8 200.8C218.9 200.8 219.3 201.7 219.3 202.9C219.3 204.6 218.5 205.0 217.9 205.0C217.4 205.0 216.4 204.8 216.0 204.0C216.4 204.1 216.8 203.8 216.8 203.3C216.8 202.9 216.5 202.6 216.1 202.6C215.8 202.6 215.4 202.8 215.4 203.4C215.4 204.5 216.6 205.3 217.9 205.3C219.5 205.3 220.6 204.2 220.6 202.9C220.6 201.9 219.8 200.9 218.5 200.7\"/><path fill=\"#1d4ed8\" d=\"M229.7 196.1C229.8 196.0 229.8 196.0 229.8 195.9C229.8 195.8 229.7 195.7 229.6 195.7C229.5 195.7 229.4 195.7 229.3 195.8C228.7 196.7 227.9 197.0 226.9 197.0C226.1 197.0 225.3 196.7 224.6 196.1C224.4 195.8 224.1 195.7 223.7 195.7C222.7 195.7 221.9 196.7 221.9 198.2C221.9 199.7 222.8 200.7 223.7 200.7C224.6 200.7 225.3 199.6 225.3 198.2C225.3 198.0 225.3 197.4 225.1 196.8C225.9 197.2 226.5 197.3 227.0 197.3C227.9 197.3 228.6 196.9 228.6 196.9C228.6 196.9 228.6 196.9 228.6 196.9C226.8 199.7 224.9 202.5 223.0 205.3C222.9 205.4 222.9 205.5 222.9 205.5C222.9 205.7 223.0 205.8 223.1 205.8C223.3 205.8 223.3 205.7 223.4 205.6C225.5 202.4 227.6 199.3 229.7 196.1M223.7 200.4C223.5 200.4 222.6 200.3 222.6 198.2C222.6 196.1 223.4 195.9 223.7 195.9C224.4 195.9 225.0 196.9 225.0 198.2C225.0 199.5 224.4 200.4 223.7 200.4M229.3 205.5C229.0 205.5 228.2 205.3 228.2 203.2C228.2 201.2 229.0 201.0 229.3 201.0C229.9 201.0 230.6 201.9 230.6 203.2C230.6 204.6 229.9 205.5 229.3 205.5M230.9 203.2C230.9 201.8 230.1 200.7 229.3 200.7C228.3 200.7 227.4 201.8 227.4 203.2C227.4 204.8 228.3 205.8 229.3 205.8C230.2 205.8 230.9 204.7 230.9 203.2\"/><path fill=\"#1d4ed8\" fill-opacity=\"0.92\" stroke=\"#1d4ed8\" stroke-width=\"1.08\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M278.0 200.1C275.2 200.1 272.4 200.1 269.6 200.1C269.6 205.2 269.6 210.2 269.6 215.3C272.4 215.3 275.2 215.3 278.0 215.3C278.0 210.2 278.0 205.2 278.0 200.1\"/><path fill=\"#1d4ed8\" d=\"M262.7 184.7C262.1 184.3 262.1 183.9 262.1 183.7C262.1 182.9 262.9 182.4 263.8 182.4C264.7 182.4 265.5 183.0 265.5 183.9C265.5 184.7 265.0 185.3 264.2 185.7C263.7 185.4 263.2 185.0 262.7 184.7M264.5 185.9C265.4 185.4 266.0 184.8 266.0 183.9C266.0 182.8 264.9 182.1 263.8 182.1C262.5 182.1 261.5 183.0 261.5 184.2C261.5 184.4 261.5 185.0 262.1 185.6C262.2 185.7 262.7 186.0 263.0 186.2C262.2 186.6 261.2 187.3 261.2 188.5C261.2 189.9 262.4 190.7 263.8 190.7C265.2 190.7 266.4 189.7 266.4 188.3C266.4 187.9 266.2 187.3 265.8 186.8C265.5 186.5 265.3 186.4 264.5 185.9M263.3 186.4C263.8 186.7 264.3 187.1 264.8 187.4C265.2 187.6 265.7 188.0 265.7 188.8C265.7 189.7 264.8 190.4 263.8 190.4C262.7 190.4 261.8 189.6 261.8 188.5C261.8 187.8 262.2 187.0 263.3 186.4\"/><path fill=\"#1d4ed8\" d=\"M269.5 190.4C269.5 189.6 269.1 189.1 268.7 189.1C268.2 189.1 268.0 189.4 268.0 189.8C268.0 190.1 268.2 190.4 268.7 190.4C268.8 190.4 269.0 190.4 269.1 190.3C269.1 190.2 269.1 190.2 269.2 190.2C269.2 190.2 269.2 190.2 269.2 190.4C269.2 191.3 268.7 192.1 268.3 192.5C268.2 192.7 268.2 192.7 268.2 192.7C268.2 192.8 268.3 192.9 268.3 192.9C268.5 192.9 269.5 191.9 269.5 190.4\"/><path fill=\"#1d4ed8\" d=\"M272.4 184.7C271.9 184.3 271.8 183.9 271.8 183.7C271.8 182.9 272.6 182.4 273.5 182.4C274.4 182.4 275.2 183.0 275.2 183.9C275.2 184.7 274.8 185.3 274.0 185.7C273.5 185.4 273.0 185.0 272.4 184.7M274.3 185.9C275.2 185.4 275.8 184.8 275.8 183.9C275.8 182.8 274.7 182.1 273.5 182.1C272.3 182.1 271.3 183.0 271.3 184.2C271.3 184.4 271.3 185.0 271.8 185.6C272.0 185.7 272.4 186.0 272.7 186.2C272.0 186.6 270.9 187.3 270.9 188.5C270.9 189.9 272.2 190.7 273.5 190.7C274.9 190.7 276.1 189.7 276.1 188.3C276.1 187.9 276.0 187.3 275.5 186.8C275.3 186.5 275.1 186.4 274.3 185.9M273.0 186.4C273.5 186.7 274.0 187.1 274.6 187.4C274.9 187.6 275.5 188.0 275.5 188.8C275.5 189.7 274.6 190.4 273.5 190.4C272.5 190.4 271.6 189.6 271.6 188.5C271.6 187.8 272.0 187.0 273.0 186.4\"/><path fill=\"#1d4ed8\" d=\"M285.3 181.5C285.3 181.4 285.4 181.3 285.4 181.3C285.4 181.1 285.3 181.0 285.1 181.0C285.0 181.0 284.9 181.1 284.9 181.2C284.2 182.1 283.4 182.4 282.5 182.4C281.6 182.4 280.8 182.1 280.1 181.4C279.9 181.2 279.6 181.0 279.2 181.0C278.3 181.0 277.4 182.1 277.4 183.5C277.4 185.1 278.3 186.1 279.2 186.1C280.1 186.1 280.9 185.0 280.9 183.6C280.9 183.4 280.9 182.8 280.6 182.1C281.4 182.6 282.0 182.7 282.5 182.7C283.4 182.7 284.1 182.3 284.2 182.2C284.2 182.2 284.2 182.2 284.2 182.2C282.3 185.0 280.4 187.8 278.5 190.6C278.4 190.8 278.4 190.9 278.4 190.9C278.4 191.0 278.5 191.1 278.7 191.1C278.8 191.1 278.8 191.1 278.9 190.9C281.0 187.8 283.2 184.6 285.3 181.5M279.2 185.8C279.0 185.8 278.2 185.6 278.2 183.6C278.2 181.5 279.0 181.3 279.2 181.3C279.9 181.3 280.5 182.2 280.5 183.5C280.5 184.9 279.9 185.8 279.2 185.8M284.8 190.9C284.5 190.9 283.7 190.7 283.7 188.6C283.7 186.5 284.5 186.4 284.8 186.4C285.5 186.4 286.1 187.3 286.1 188.6C286.1 190.0 285.4 190.9 284.8 190.9M286.4 188.6C286.4 187.2 285.7 186.1 284.8 186.1C283.8 186.1 282.9 187.1 282.9 188.6C282.9 190.1 283.8 191.1 284.8 191.1C285.7 191.1 286.4 190.0 286.4 188.6\"/></svg></div>",
+        "Phân tử formaldehyde có công thức Lewis như sau: Số cặp electron dùng chung trong phân tử formaldehyde là<div class=\"exam-figure\"><svg viewBox=\"0 0 170 104\" role=\"img\" aria-label=\"Công thức Lewis của formaldehyde\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><text x=\"32\" y=\"24\">H</text><text x=\"32\" y=\"88\">H</text><text x=\"77\" y=\"56\">C</text><text x=\"133\" y=\"56\">O</text><path d=\"M40 23L68 45M40 78L68 57M87 48H124M87 54H124\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"130.00\" cy=\"33.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"136.00\" cy=\"33.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"130.00\" cy=\"68.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"136.00\" cy=\"68.00\" r=\"2\" fill=\"currentColor\"/></svg></div>",
         [
           "1.",
           "2.",
-          "3.",
-          "4."
+          "4.",
+          "3."
         ],
         2,
-        "Phổ khối lượng của neon xuất hiện 3 tín hiệu (đỉnh) ứng với $m/z = 20$ ($90{,}9\\%$), $m/z = 21$ ($0{,}3\\%$) và $m/z = 22$ ($8{,}8\\%$), suy ra neon có 3 đồng vị bền."
+        "Hai liên kết C–H góp hai cặp electron, liên kết đôi C=O góp hai cặp nữa."
       ],
       [
-        "Nguyên tố X ở chu kì 4, nhóm VIIA. Nguyên tử của nguyên tố X có cấu hình electron là",
+        "Cho thành phần cấu tạo của hạt nhân một số nguyên tử như sau: <table class=\"source-exam-table\"><tr><th>Nguyên tử</th><th>Proton</th><th>Neutron</th></tr><tr><td>Protium</td><td>1</td><td>0</td></tr><tr><td>Deuterium</td><td>1</td><td>1</td></tr><tr><td>Beryllium</td><td>4</td><td>5</td></tr><tr><td>Tritium</td><td>1</td><td>2</td></tr><tr><td>Helium</td><td>2</td><td>2</td></tr></table> Các nguyên tử trong dãy trên thuộc cùng một nguyên tố hóa học là",
         [
-          "$1s^2 2s^2 2p^6 3s^2 3p^6 3d^{10} 4s^2 4p^5$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^6 3d^{10} 4p^2$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 4p^5$.",
-          "$1s^2 2s^2 2p^6 3s^2 3p^6 4p^2$."
+          "Beryllium, helium.",
+          "Protium, deuterium, tritium.",
+          "Tritium, helium.",
+          "Protium, beryllium, helium."
+        ],
+        1,
+        "Ba loại hạt nhân có cùng một proton nên cùng là đồng vị của hydrogen."
+      ],
+      [
+        "Ba nguyên tố $_{3}\\mathrm{Li}$; $_{11}\\mathrm{Na}$ và $_{19}\\mathrm{K}$ thuộc cùng nhóm IA trong bảng tuần hoàn. Tính kim loại của ba nguyên tố được sắp xếp theo thứ tự tăng dần như sau:",
+        [
+          "Li < $\\mathrm{Na}$ < K.",
+          "$\\mathrm{Na}$ < Li < K.",
+          "$\\mathrm{Na}$ < K < Li.",
+          "Li < K < $\\mathrm{Na}$."
         ],
         0,
-        "Chu kì 4 (4 lớp electron), nhóm VIIA (7 electron lớp ngoài cùng $4s^2 4p^5$), đồng thời phân lớp $3d$ phải điền đầy trước $4p$: $1s^2 2s^2 2p^6 3s^2 3p^6 3d^{10} 4s^2 4p^5$."
+        "Từ Li đến K, bán kính tăng và electron ngoài cùng dễ tách hơn, làm tăng tính kim loại."
+      ],
+      [
+        "Cho các hợp chất sau: $\\mathrm{HCl}$; $\\mathrm{KCl}$; $\\mathrm{O_2}$; $\\mathrm{H_2O}$. Độ âm điện của các nguyên tố: H (2,20); O (3,44); K (0,82); $\\mathrm{Cl}$ (3,16). Liên kết trong hợp chất nào (ở dãy trên) thuộc loại liên kết ion?",
+        [
+          "$\\mathrm{H_2O}$.",
+          "$\\mathrm{KCl}$.",
+          "$\\mathrm{HCl}$.",
+          "$\\mathrm{O_2}$."
+        ],
+        1,
+        "Hiệu độ âm điện giữa K và Cl là $3{,}16-0{,}82=2{,}34>1{,}7$. Các chất còn lại có liên kết cộng hóa trị."
+      ],
+      [
+        "Trong hợp chất ion $\\mathrm{NaF}$, ion fluoride ($_{9}\\mathrm{F}$) mang điện tích:",
+        [
+          "1+.",
+          "2-.",
+          "2+.",
+          "1-."
+        ],
+        3,
+        "Fluorine có chín electron, nhận một electron để đạt cấu hình neon nên ion có điện tích một âm."
+      ],
+      [
+        "Cho công thức cấu tạo mô tả sự liên kết trong một số hợp chất như sau: Biết rằng số hiệu nguyên tử $_{1}\\mathrm{H}$; $_{6}\\mathrm{C}$; $_{7}\\mathrm{N}$; $_{8}\\mathrm{O}$; $_{11}\\mathrm{Na}$; $_{17}\\mathrm{Cl}$. Trong số các hợp chất trên, hợp chất nào vừa có liên kết cộng hóa trị, vừa có liên kết ion?<div class=\"exam-figure\"><svg viewBox=\"0 0 465 138\" role=\"img\" aria-label=\"Công thức cấu tạo của bốn hợp chất\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><text x=\"68\" y=\"20\">NH₄Cl</text><text x=\"184\" y=\"20\">NaCl</text><text x=\"285\" y=\"20\">HCl</text><text x=\"399\" y=\"20\">CO₂</text><text x=\"51\" y=\"85\">N</text><text x=\"51\" y=\"51\">H</text><text x=\"51\" y=\"119\">H</text><text x=\"18\" y=\"85\">H</text><text x=\"84\" y=\"85\">H</text><text x=\"102\" y=\"46\">+</text><text x=\"119\" y=\"85\">Cl⁻</text><text x=\"184\" y=\"85\">Na⁺ Cl⁻</text><text x=\"285\" y=\"85\">H–Cl</text><text x=\"399\" y=\"85\">O=C=O</text><path d=\"M1 29H464M140 0V136M231 0V136M335 0V136M8 36H3V128H8M94 36H98V128H94M51 69V55l-4 5m4 -5l4 5M51 91V105M26 79H43M60 79H76\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/></svg></div>",
+        [
+          "$\\mathrm{NaCl}$.",
+          "$\\mathrm{NH_4Cl}$.",
+          "$\\mathrm{CO_2}$.",
+          "$\\mathrm{HCl}$."
+        ],
+        1,
+        "Bốn liên kết N–H trong ion ammonium là cộng hóa trị. Ion này liên kết với ion chloride bằng lực hút tĩnh điện."
       ]
     ],
     "tf": [
       {
-        "stem": "Cho các phát biểu sau:",
+        "stem": "Ammonia ($\\mathrm{NH_3}$) là hợp chất quan trọng trong ngành công nghiệp hóa chất, phần lớn được sử dụng làm nguyên liệu sản xuất phân bón. Cho biết: <table class=\"source-exam-table\"><tr><th>Nguyên tố</th><th>Số hiệu nguyên tử</th><th>Độ âm điện</th></tr><tr><td>Hydrogen (H)</td><td>1</td><td>2,2</td></tr><tr><td>Nitrogen (N)</td><td>7</td><td>3,04</td></tr></table> Mô hình phân tử ammonia<div class=\"exam-figure\"><svg viewBox=\"0 0 190 120\" role=\"img\" aria-label=\"Mô hình ammonia\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><path d=\"M44 60L92 46L146 56M92 46L100 93\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"44.00\" cy=\"60.00\" r=\"21\" fill=\"#999\"/><circle cx=\"146.00\" cy=\"56.00\" r=\"21\" fill=\"#999\"/><circle cx=\"92.00\" cy=\"46.00\" r=\"29\" fill=\"#3662ba\"/><circle cx=\"100.00\" cy=\"93.00\" r=\"21\" fill=\"#999\"/><g fill=\"white\"><text x=\"44\" y=\"66\">H</text><text x=\"146\" y=\"62\">H</text><text x=\"92\" y=\"52\">N</text><text x=\"100\" y=\"99\">H</text></g></svg></div>",
         "items": [
           [
-            "Tất cả các nguyên tử được cấu tạo bởi 3 loại hạt proton, neutron, electron.",
-            false,
-            "Đồng vị phổ biến nhất của hydrogen ($^{1}_{1}\\text{H}$) chỉ gồm 1 proton và 1 electron, không có neutron."
-          ],
-          [
-            "Nguyên tử được cấu tạo bởi hai phần, hạt nhân nguyên tử và lớp vỏ electron.",
+            "Nguyên tử nitrogen có 7 electron.",
             true,
-            "Mọi nguyên tử đều gồm hạt nhân mang điện dương ở tâm và lớp vỏ chứa các electron mang điện âm."
+            "Nguyên tử trung hòa có số electron bằng số proton là 7."
           ],
           [
-            "Nguyên tử cấu tạo đặc.",
-            false,
-            "Nguyên tử có cấu tạo rỗng vì kích thước hạt nhân nhỏ hơn rất nhiều so với kích thước nguyên tử."
+            "Phân tử $\\mathrm{NH_3}$ có ba cặp electron dùng chung.",
+            true,
+            "Có ba liên kết đơn N–H, mỗi liên kết gồm một cặp chung."
           ],
           [
-            "Nguyên tử trung hòa về điện nên số proton bằng số neutron.",
+            "Trong bảng tuần hoàn, nguyên tố nitrogen ở chu kì 3.",
             false,
-            "Nguyên tử trung hòa về điện nên số proton bằng số electron (không nhất thiết bằng số neutron)."
+            "Cấu hình $1s^22s^22p^3$ có hai lớp nên N thuộc chu kì 2."
+          ],
+          [
+            "Liên kết trong phân tử $\\mathrm{NH_3}$ thuộc loại liên kết cộng hóa trị phân cực.",
+            true,
+            "Hiệu độ âm điện $3{,}04-2{,}2=0{,}84$ nằm trong khoảng liên kết cộng hóa trị phân cực."
           ]
         ]
       },
       {
-        "stem": "Sulfur ($\\text{S}$) dạng kem bôi được sử dụng để điều trị mụn trứng cá. Nguyên tử sulfur có phân lớp electron ngoài cùng là $3p^4$.",
+        "stem": "Magnesium oxide ($\\mathrm{MgO}$) là hợp chất ion, có nhiệt độ nóng chảy rất cao ($2852^\\circ C$) nên được sử dụng để làm gạch chịu lửa trong lò luyện kim. Hai nguyên tố magnesium ($\\mathrm{Mg}$) và oxygen (O) có số hiệu nguyên tử là $_{12}\\mathrm{Mg}$ và $_{8}\\mathrm{O}$.",
         "items": [
           [
-            "Lớp ngoài cùng của $\\text{S}$ có 4 electron.",
-            false,
-            "Cấu hình của $\\text{S}$ là $1s^2 2s^2 2p^6 3s^2 3p^4$, lớp ngoài cùng ($n = 3$) có $2 + 4 = 6$ electron (4 chỉ là số electron ở phân lớp $3p$)."
-          ],
-          [
-            "Số electron hóa trị của $\\text{S}$ là 6.",
+            "Trong hợp chất magnesium oxide, ion magnesium mang điện tích dương.",
             true,
-            "Nguyên tố nhóm A có số electron hóa trị bằng số electron lớp ngoài cùng, bằng 6."
+            "Mg nhường hai electron nên tạo ion dương."
           ],
           [
-            "$\\text{S}$ thuộc chu kỳ 6 trong bảng tuần hoàn.",
+            "Nguyên tố magnesium và oxygen thuộc cùng một chu kì trong bảng tuần hoàn.",
             false,
-            "$\\text{S}$ có 3 lớp electron nên thuộc chu kì 3, không phải chu kì 6."
+            "Mg ở chu kì 3, oxygen ở chu kì 2."
           ],
           [
-            "$\\text{S}$ thuộc nhóm VIA trong bảng tuần hoàn.",
+            "Trong ion oxygen (của hợp chất magnesium oxide) có 10 hạt electron.",
             true,
-            "$\\text{S}$ là nguyên tố $p$ có 6 electron hóa trị nên thuộc nhóm VIA."
+            "Oxygen có tám electron, nhận hai electron thành ion oxide với mười electron."
+          ],
+          [
+            "Ở điều kiện thường, hợp chất magnesium oxide tồn tại ở dạng tinh thể.",
+            true,
+            "Lực hút giữa các ion trái dấu giữ chúng trong mạng tinh thể ở nhiệt độ phòng."
           ]
         ]
       }
     ],
-    "short": [],
+    "short": [
+      {
+        "question": "Nguyên tử X có cấu hình electron lớp ngoài cùng là $ns^2np^3$. Trong hợp chất có hóa trị cao nhất với oxygen, nguyên tố X chiếm 25,93% về khối lượng. Khối lượng nguyên tử của oxygen là 16 amu. Khối lượng nguyên tử của X là bao nhiêu amu? (kết quả làm tròn đến phần nguyên. Ví dụ kết quả tính được là 20,123 sẽ làm tròn thành 20)",
+        "answer": "14",
+        "explain": "Oxide cao nhất là $\\mathrm{X_2O_5}$. Từ $2M/(2M+80)=0{,}2593$ suy ra $M\\approx14$ amu."
+      },
+      {
+        "question": "Cho các ion sau: $\\mathrm{K^+,S^{2-},SO_4^{2-},NH_4^+,CO_3^{2-},NO_3^-,Cl^-}$. Có bao nhiêu cation trong dãy các ion trên?",
+        "answer": "2",
+        "explain": "Chỉ ion potassium và ion ammonium mang điện dương nên có hai cation."
+      },
+      {
+        "question": "Ở trạng thái cơ bản, nguyên tử X có cấu hình electron là $1s^{2}2s^{2}2p^{2}$. Số hiệu nguyên tử của X là bao nhiêu?",
+        "answer": "6",
+        "explain": "Nguyên tử có $2+2+2=6$ electron nên số proton cũng bằng 6."
+      },
+      {
+        "question": "Cho các hợp chất sau: $\\mathrm{Na_2O}$; $\\mathrm{H_2O}$; $\\mathrm{HCl}$; $\\mathrm{Cl_2}$; $\\mathrm{N_2}$. Có bao nhiêu chất trong dãy trên mà liên kết trong phân tử thuộc loại liên kết cộng hóa trị không phân cực?",
+        "answer": "2",
+        "explain": "Chỉ $\\mathrm{Cl_2}$ và $\\mathrm{N_2}$ có hai nguyên tử giống nhau, dùng chung electron cân bằng."
+      },
+      {
+        "question": "Tụ điện phẳng là thiết bị gồm 2 vật dẫn điện phẳng (ví dụ hai tấm kim loại), được ngăn cách với nhau bởi vật liệu cách điện (ví dụ chân không). Khi được tích điện, hai vật dẫn có thể mang điện tích ngược dấu nhau. Hình ảnh tụ điện được mô tả như hình 1. Phóng các chùm hạt electron (1), neutron (2), hạt nhân nguyên tử helium (3) qua tụ điện, nhận thấy dòng hạt di chuyển mô tả như Hình 2: Gán số thứ tự các loại hạt tương ứng với chùm hạt (a), chùm hạt (b) và chùm hạt (c) và sắp xếp theo trình tự thành dãy ba số (ví dụ: 123, 231, …).<div class=\"exam-figure\"><svg viewBox=\"0 0 582 147\" role=\"img\" aria-label=\"Tụ điện và quỹ đạo ba chùm hạt\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(75,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(220,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(220,67)\"><path d=\"M-66 0Q-8 0 27 -14l-9 8m9 -8l-8 4\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"0\" y=\"-53\">Chùm hạt (a)</text></g><g transform=\"translate(365,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(365,67)\"><path d=\"M-66 0Q-8 0 27 14l-9 -4m9 4l-8 -9\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"0\" y=\"-53\">Chùm hạt (b)</text></g><g transform=\"translate(510,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(510,67)\"><path d=\"M-66 0Q-8 0 27 0l-9 -4m9 4l-8 4\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"0\" y=\"-53\">Chùm hạt (c)</text></g><text x=\"75\" y=\"72\">Chân không</text><text x=\"75\" y=\"138\">Hình 1</text><text x=\"366\" y=\"138\">Hình 2</text></svg></div>",
+        "answer": "312",
+        "explain": "Chùm a lệch về bản âm là hạt nhân helium (3). Chùm b lệch về bản dương là electron (1). Chùm c đi thẳng là neutron (2)."
+      },
+      {
+        "question": "Mô hình cấu tạo nguyên tử sodium như sau: Hãy cho biết nguyên tố khí hiếm gần nhất với nguyên tố sodium có số hiệu nguyên tử bao nhiêu?<div class=\"exam-figure\"><svg viewBox=\"0 0 384 210\" role=\"img\" aria-label=\"Mô hình nguyên tử sodium\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><text x=\"111\" y=\"110\">+</text><text x=\"284\" y=\"79\">Electron</text><text x=\"284\" y=\"122\">Hạt nhân nguyên tử</text><circle cx=\"215.00\" cy=\"73.00\" r=\"5\" fill=\"#4a91de\"/><text x=\"193\" y=\"122\">+</text><circle cx=\"111\" cy=\"104\" r=\"40\" stroke=\"currentColor\" fill=\"none\"/><circle cx=\"151.00\" cy=\"104.00\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"71.00\" cy=\"104.00\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"111\" cy=\"104\" r=\"69\" stroke=\"currentColor\" fill=\"none\"/><circle cx=\"179.66\" cy=\"97.11\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"179.66\" cy=\"110.89\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"117.89\" cy=\"172.66\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"104.11\" cy=\"172.66\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"42.34\" cy=\"110.89\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"42.34\" cy=\"97.11\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"104.11\" cy=\"35.34\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"117.89\" cy=\"35.34\" r=\"5\" fill=\"#4a91de\"/><circle cx=\"111\" cy=\"104\" r=\"92\" stroke=\"currentColor\" fill=\"none\"/><circle cx=\"45.70\" cy=\"39.19\" r=\"5\" fill=\"#4a91de\"/></svg></div>",
+        "answer": "10",
+        "explain": "Sodium có 11 electron theo phân bố 2, 8, 1. Khí hiếm gần nhất là neon có 10 electron."
+      }
+    ],
     "essay": [
       {
         "title": "Câu 1",
-        "points": 2,
-        "question": "X là nguyên tố phổ biến thứ 8 trong lớp vỏ của Trái Đất, ở điều kiện thường là chất rắn, có màu trắng bạc, rất nhẹ. X được sử dụng để làm cho hợp kim bền nhẹ, đặc biệt là cho ngành công nghiệp hàng không vũ trụ, cũng như sử dụng trong pháo hoa bởi vì nó đốt cháy với một ngọn lửa trắng rực rỡ. Nguyên tử X có tổng số hạt proton, neutron, electron là 36, trong đó số hạt mang điện trong hạt nhân bằng với số hạt không mang điện.<br>a) Viết cấu hình electron của X.<br>b) Xác định vị trí của X trong bảng tuần hoàn.",
-        "solution": "a) Ta có hệ phương trình: $2p + n = 36$ và $p = n$.<br>Giải hệ thu được $p = e = n = 12$ (nguyên tố magnesium, $\\text{Mg}$).<br>Cấu hình electron của $\\text{Mg}$: $1s^2 2s^2 2p^6 3s^2$.<br>b) Vị trí của $\\text{Mg}$ trong bảng tuần hoàn:<br>• Số thứ tự ô: 12 (do $Z = 12$).<br>• Chu kì: 3 (do có 3 lớp electron).<br>• Nhóm: IIA (do là nguyên tố $s$ có 2 electron lớp ngoài cùng)."
+        "points": 1,
+        "question": "Trong tự nhiên, nguyên tố chlorine có 2 đồng vị là $^{35}_{17}\\mathrm{Cl}$ và $^{37}_{17}\\mathrm{Cl}$. 1. Hãy cho biết số hạt proton, neutron, electron của đồng vị $^{35}_{17}\\mathrm{Cl}$. 2. Viết cấu hình electron của nguyên tử chlorine. 3. Khảo sát cho thấy trong một mẫu khí $\\mathrm{Cl_2}$ nhận thấy có 6,25% là khí A1 có phân tử khối 74; 37,50% là khí A2 có phân tử khối 72 và 56,25% là khí A3 có phân tử khối 70. Các giá trị % về thể tích (hay tỉ lệ về số phân tử). a) Hãy cho biết mỗi phân tử khí A1, A2, A3 được tạo thành từ các đồng vị nào? b) Hãy tính tỉ lệ phần trăm số nguyên tử của mỗi đồng vị $^{35}_{17}\\mathrm{Cl}$ và $^{37}_{17}\\mathrm{Cl}$.",
+        "solution": "1. Với $Z=17,A=35$ có 17 proton, 17 electron và $35-17=18$ neutron.<br>2. Cấu hình $1s^22s^22p^63s^23p^5$.<br>3. Phân tử khối 74, 72, 70 ứng với các cặp số khối (37,37), (37,35), (35,35). Xét 10 000 phân tử có 625, 3750 và 5625 phân tử từng loại. Số nguyên tử chlorine-37 là $2(625)+3750=5000$ trên 20 000, chiếm 25%. Chlorine-35 chiếm 75%."
       },
       {
         "title": "Câu 2",
         "points": 1,
-        "question": "Một nguyên tố R có 3 đồng vị X, Y, Z biết tổng số hạt của 3 đồng vị bằng 129, số neutron đồng vị X hơn đồng vị Y một hạt. Đồng vị Z có số proton bằng số neutron.<br>a) Xác định điện tích hạt nhân nguyên tử và số khối của 3 đồng vị X, Y, Z.<br>b) Biết tỉ lệ số nguyên tử các đồng vị như sau: $\\text{Z} : \\text{Y} = 2769 : 141$ và $\\text{Y} : \\text{X} = 611 : 390$. Xác định nguyên tử khối trung bình của R.",
-        "solution": "a) Gọi $x$ là số proton của R và $y$ là số neutron của Y. Khi đó số neutron của X là $y + 1$, số neutron của Z là $x$.<br>Tổng số hạt cơ bản của 3 đồng vị là $(2x + y + 1) + (2x + y) + 3x = 129 \\Rightarrow 7x + 2y = 128 \\Rightarrow y = \\frac{128 - 7x}{2}$.<br>Áp dụng điều kiện bền hạt nhân nhẹ ($1 \\le \\frac{y}{x} \\le 1{,}22$): $1 \\le \\frac{128 - 7x}{2x} \\le 1{,}22 \\Rightarrow 13{,}56 \\le x \\le 14{,}22 \\Rightarrow x = 14$, suy ra $y = 15$.<br>Vậy điện tích hạt nhân của R là $+14$ ($\\text{Si}$); số neutron của X, Y, Z lần lượt là $16, 15, 14$ và số khối lần lượt là $A_{\\text{X}} = 30$, $A_{\\text{Y}} = 29$, $A_{\\text{Z}} = 28$.<br>b) Tỉ lệ số nguyên tử $\\text{X} : \\text{Y} : \\text{Z} = \\frac{390}{611} : 1 : \\frac{2769}{141} = \\frac{30}{47} : 1 : \\frac{923}{47} = 30 : 47 : 923$ (tổng bằng 1000).<br>Nguyên tử khối trung bình của R là:<br>$\\overline{A}_{\\text{R}} = \\frac{30 \\times 30 + 29 \\times 47 + 28 \\times 923}{30 + 47 + 923} = \\frac{28107}{1000} = 28{,}107$."
+        "question": "Nguyên tố oxygen và fluorine có số hiệu nguyên tử lần lượt là 8 và 9. 1. Viết cấu hình electron của nguyên tử oxygen và fluorine ở trạng thái cơ bản. 2. Xác định vị trí của nguyên tố oxygen và fluorine trong bảng tuần hoàn (gồm các thông tin: ô nguyên tố, chu kì, nhóm). 3. So sánh bán kính nguyên tử oxygen và fluorine (không cần giải thích). 4. Liên kết giữa các nguyên tử trong phân tử hợp chất $\\mathrm{OF_2}$ là liên kết cộng hóa trị. Các nguyên tử trong phân tử đều thỏa mãn quy tắc octet. Trong công thức electron của $\\mathrm{OF_2}$ sau đây, nguyên tử oxygen chưa điền đủ các cặp electron riêng: Hãy cho biết nguyên tử oxygen trong phân tử $\\mathrm{OF_2}$ có bao nhiêu cặp electron riêng (không cần giải thích)?<div class=\"exam-figure\"><svg viewBox=\"0 0 180 82\" role=\"img\" aria-label=\"Công thức electron chưa hoàn chỉnh của oxygen difluoride\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><text x=\"39\" y=\"46\">F</text><text x=\"90\" y=\"46\">O</text><text x=\"141\" y=\"46\">F</text><circle cx=\"65.00\" cy=\"37.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"65.00\" cy=\"43.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"115.00\" cy=\"37.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"115.00\" cy=\"43.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"23.00\" cy=\"37.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"23.00\" cy=\"43.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"157.00\" cy=\"37.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"157.00\" cy=\"43.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"36.00\" cy=\"24.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"42.00\" cy=\"24.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"36.00\" cy=\"56.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"42.00\" cy=\"56.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"138.00\" cy=\"24.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"144.00\" cy=\"24.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"138.00\" cy=\"56.00\" r=\"2\" fill=\"currentColor\"/><circle cx=\"144.00\" cy=\"56.00\" r=\"2\" fill=\"currentColor\"/></svg></div>",
+        "solution": "1. O có cấu hình $1s^22s^22p^4$, F có cấu hình $1s^22s^22p^5$.<br>2. O ở ô 8, chu kì 2, nhóm VIA. F ở ô 9, chu kì 2, nhóm VIIA.<br>3. Trong chu kì 2, bán kính giảm khi điện tích hạt nhân tăng nên $r_O>r_F$.<br>4. O có sáu electron hóa trị, dùng hai electron tạo hai liên kết đơn nên còn bốn electron, tức hai cặp riêng."
       }
     ]
   },
@@ -2664,7 +2863,8 @@ const examsChemistry10 = [
         "question": "Viết sơ đồ mô tả sự hình thành liên kết ion trong các phân tử chất (sản phẩm) theo các diễn đạt sau:<br>a) Khi cho sodium ($Z_{\\text{Na}} = 11$) tác dụng với sulfur ($Z_{\\text{S}} = 16$) tạo thành sodium sulfide ($\\text{Na}_2\\text{S}$).<br>b) Khi cho chlorine (cấu hình electron là $[\\text{Ne}]3s^2 3p^5$) tác dụng với calcium (cấu hình electron là $[\\text{Ar}]4s^2$) tạo thành calcium chloride ($\\text{CaCl}_2$).",
         "solution": "a) Hình thành $\\text{Na}_2\\text{S}$:<br>• $\\text{Na}$ ($1s^2 2s^2 2p^6 3s^1$) nhường 1 electron: $\\text{Na} \\rightarrow \\text{Na}^+ + 1e$ (mỗi 2 nguyên tử $\\text{Na}$ nhường $2 \\times 1e = 2e$).<br>• $\\text{S}$ ($1s^2 2s^2 2p^6 3s^2 3p^4$) nhận 2 electron: $\\text{S} + 2e \\rightarrow \\text{S}^{2-}$.<br>• Các ion trái dấu hút nhau bằng lực hút tĩnh điện tạo liên kết ion: $2\\text{Na}^+ + \\text{S}^{2-} \\rightarrow \\text{Na}_2\\text{S}$.<br>b) Hình thành $\\text{CaCl}_2$:<br>• $\\text{Ca}$ ($[\\text{Ar}]4s^2$) nhường 2 electron: $\\text{Ca} \\rightarrow \\text{Ca}^{2+} + 2e$.<br>• $\\text{Cl}$ ($[\\text{Ne}]3s^2 3p^5$) nhận 1 electron: $\\text{Cl} + 1e \\rightarrow \\text{Cl}^-$ (phân tử $\\text{Cl}_2$ gồm 2 nguyên tử $\\text{Cl}$ nhận tổng cộng $2e$).<br>• Lực hút tĩnh điện giữa các ion trái dấu tạo hợp chất ion: $\\text{Ca}^{2+} + 2\\text{Cl}^- \\rightarrow \\text{CaCl}_2$."
       }
-    ]
+    ],
+    "tfScoring": "per-item"
   }
 ];
 

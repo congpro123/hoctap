@@ -23,7 +23,7 @@ function cleanItemText(text) {
 }
 
 const isTfTrue = v => (v === true || v === 'true' || v === 'Đúng' || v === 'đúng');
-const isTfMatch = (user, expected) => user !== undefined && user !== null && isTfTrue(user) === isTfTrue(expected);
+const isTfMatch = (user, expected) => isTfTrue(expected) ? isTfTrue(user) : [false, 'false', 'Sai', 'sai'].includes(user);
 
 // Hàm chuẩn hóa dữ liệu đề thi tự động tương thích
 function normalizeExam(e) {
@@ -39,7 +39,7 @@ function normalizeExam(e) {
   if (!e.minutes && e.duration) e.minutes = e.duration;
   if (!e.minutes) e.minutes = e.subject === 'math' ? 90 : 45;
   if (!e.description) {
-    e.description = `Bộ đề kiểm tra giữa Học kì I môn ${e.subject === 'math' ? 'Toán 10' : e.subject === 'chemistry' ? 'Hóa học 10' : 'Vật lý 10'}.`;
+    e.description = `Bộ đề kiểm tra cuối học kì I môn ${e.subject === 'math' ? 'Toán 10' : e.subject === 'chemistry' ? 'Hóa học 10' : 'Vật lý 10'}.`;
   }
   
   const letterMap = { 'A': 0, 'B': 1, 'C': 2, 'D': 3 };
@@ -304,7 +304,7 @@ function card(e) {
       <span class="card-code">${esc(e.id)}</span>
     </div>
     <h3>${esc(e.title)}</h3>
-    <p>${esc(e.description || 'Đề kiểm tra giữa học kì I theo cấu trúc mới Bộ GD&ĐT.')}</p>
+    <p>${esc(e.description || 'Đề kiểm tra cuối học kì I theo cấu trúc mới Bộ GD&ĐT.')}</p>
     <div class="meta">
       <span>${examUiIcon('clock', 14)} ${minutes} phút</span>
       ${qCount ? `<span>${qCount} trắc nghiệm</span>` : ''}
@@ -314,7 +314,7 @@ function card(e) {
     </div>
     ${sourceLine(e)}
     <div class="card-bottom">
-      <span>Giữa Học kì I</span>
+      <span>Cuối học kì I</span>
       <button type="button" class="primary" data-start="${esc(e.id)}">Bắt đầu làm bài</button>
     </div>
   </article>`;
@@ -358,7 +358,7 @@ function home() {
     
     <section class="section-head">
       <div>
-        <h2>Đề thi nổi bật giữa kì I</h2>
+        <h2>Đề thi nổi bật cuối học kì I</h2>
         <p>Kho ${exams.length} đề chọn lọc chuẩn cấu trúc mới kèm đáp án và hướng dẫn giải chi tiết</p>
       </div>
       <button class="text-link" data-viewto="subjects">Xem toàn bộ kho đề ➔</button>
@@ -389,15 +389,15 @@ function catalog(index) {
   
   if (index === 0) {
     filtered = exams.filter(e => e.subject === 'math');
-    title = 'Toán 10 · Kho đề thi giữa kì I';
+    title = 'Toán 10 · Kho đề thi cuối học kì I';
     subtitle = `Trọn bộ ${filtered.length} đề thi Toán 10 (thời gian làm bài 90 phút), cấu trúc chuẩn có lời giải chi tiết.`;
   } else if (index === 1) {
     filtered = exams.filter(e => e.subject === 'physics');
-    title = 'Vật lý 10 · Kho đề thi giữa kì I';
+    title = 'Vật lý 10 · Kho đề thi cuối học kì I';
     subtitle = `Trọn bộ ${filtered.length} đề thi Vật lý 10 (thời gian làm bài 45 phút), cấu trúc chuẩn có lời giải chi tiết.`;
   } else if (index === 2) {
     filtered = exams.filter(e => e.subject === 'chemistry');
-    title = 'Hóa học 10 · Kho đề thi giữa kì I';
+    title = 'Hóa học 10 · Kho đề thi cuối học kì I';
     subtitle = `Trọn bộ ${filtered.length} đề thi Hóa học 10 (thời gian làm bài 45 phút), cấu trúc chuẩn có lời giải chi tiết.`;
   }
 
@@ -699,7 +699,7 @@ function startExam(id) {
   if (draft) {
     try {
       const d = JSON.parse(draft);
-      if (d.id === id) {
+      if (d.id === id && d.historyEpoch === window.auth.HISTORY_EPOCH) {
         answers = d.answers || {};
         if (Array.isArray(d.flagged)) flaggedQuestions = new Set(d.flagged);
         if (d.isPaused && typeof d.remainingMs === 'number' && d.remainingMs > 0) {
@@ -743,6 +743,7 @@ function persistDraft() {
   if (activeExam) {
     localStorage.setItem('hoctap-draft', JSON.stringify({
       id: activeExam.id,
+      historyEpoch: window.auth.HISTORY_EPOCH,
       answers,
       flagged: [...flaggedQuestions],
       deadline,
@@ -1277,7 +1278,7 @@ function submitExam(reason) {
     score: totalScore,
     points: totalScore,
     maxPoints: 10,
-    historyEpoch: (typeof window !== 'undefined' && window.auth?.HISTORY_EPOCH) || '2026-12-16-reset-30',
+    historyEpoch: (typeof window !== 'undefined' && window.auth?.HISTORY_EPOCH) || '2026-12-16-final-hk1-30',
     answers: { ...answers },
     date: new Date().toISOString(),
     reason,
@@ -1375,7 +1376,7 @@ function renderResult(r) {
       return `<div class="sub-review">
         <div style="font-size: 14.5px; line-height: 1.5; font-weight:600;"><b>Ý ${'abcd'[j]}):</b> ${cleanItemText(item[0])}</div>
         <div class="review-status-row">
-          ${ok ? `<span class="badge-user-ans correct">✓ Bạn chọn: ${user ? 'ĐÚNG' : 'SAI'} (Chính xác)</span>` : user === undefined ? `<span class="badge-user-ans unanswered">Chưa chọn ý này</span>` : `<span class="badge-user-ans wrong">✗ Bạn chọn: ${user ? 'ĐÚNG' : 'SAI'}</span>`}
+          ${ok ? `<span class="badge-user-ans correct">✓ Bạn chọn: ${isTfTrue(user) ? 'ĐÚNG' : 'SAI'} (Chính xác)</span>` : user === undefined ? `<span class="badge-user-ans unanswered">Chưa chọn ý này</span>` : `<span class="badge-user-ans wrong">✗ Bạn chọn: ${isTfTrue(user) ? 'ĐÚNG' : 'SAI'}</span>`}
           <span class="badge-correct-ans">✓ Khẳng định này là: <b>${expTrue ? 'ĐÚNG' : 'SAI'}</b></span>
         </div>
         <div class="solution-box theme-study" style="margin-top:8px;">

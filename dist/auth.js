@@ -10,9 +10,8 @@
   const STORAGE_CURRENT_USER = 'hoctap-current-user';
   const STORAGE_RESULTS = 'hoctap-results';
   const STORAGE_DRAFT = 'hoctap-draft';
-  const HISTORY_EPOCH = '2026-12-16-reset-30';
+  const HISTORY_EPOCH = '2026-12-16-final-hk1-30';
   const STORAGE_HISTORY_EPOCH = 'hoctap-history-epoch';
-  const HISTORY_RESET_AT = Date.parse('2026-12-15T22:55:00+07:00');
   // One-time cleanup requested on 2026-11-03. Keep later attempts, even below 3 points.
   const LOW_SCORE_CUTOFF = Date.parse('2026-11-03T16:53:42Z');
   const resultSubmittedAt = result => {
@@ -26,7 +25,7 @@
   };
   const keepResults = results => (Array.isArray(results) ? results : []).filter(result =>
     result &&
-    (result.historyEpoch === HISTORY_EPOCH || resultSubmittedAt(result) >= HISTORY_RESET_AT) &&
+    result.historyEpoch === HISTORY_EPOCH &&
     !isRemovedLowScore(result)
   );
 

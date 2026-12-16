@@ -7,9 +7,7 @@ function scoreExam(e,a={},legacy=false){
   let tfCorrect=0,tf=0,shortCorrectCount=0,short=0,essayCorrect=0,essay=0,essayMax=0;
   const shortUnit = (e && typeof e.shortUnit === 'number') ? e.shortUnit : ((e && e.subject === 'chemistry') ? 0.25 : 0.5);
   if(!legacy){
-    const isTrue=v=>(v===true||v==='true'||v==='Đúng'||v==='đúng');
-    const isMatch=(u,exp)=>u!==undefined&&u!==null&&isTrue(u)===isTrue(exp);
-    e.tf.forEach((q,i)=>{const count=q.items.reduce((n,item,j)=>n+(isMatch(a['t'+i+'-'+j],item[1])?1:0),0);tfCorrect+=count;tf+=e.tfScoring==='per-item'?count*.25:[0,.1,.25,.5,1][count]});
+    e.tf.forEach((q,i)=>{const count=q.items.reduce((n,item,j)=>n+(isTfMatch(a['t'+i+'-'+j],item[1])?1:0),0);tfCorrect+=count;tf+=e.tfScoring==='per-item'?count*.25:[0,.1,.25,.5,1][count]});
     e.short.forEach((q,i)=>{if(shortCorrect(a['s'+i],q.answer,q)){shortCorrectCount++;short+=shortUnit}});
   }
   const hasAiEssay = !legacy && Array.isArray(e.essay) && e.essay.length > 0 && e.essay.some((_,i)=>a['tlMode'+i] === 'ai' || a['tlGrade'+i] !== undefined);
@@ -68,7 +66,7 @@ submitExam=async function(reason){
     points:score.points,
     maxPoints:score.max,
     aiGradingVersion:5,
-    historyEpoch:(typeof window!=='undefined'&&window.auth?.HISTORY_EPOCH)||'2026-12-16-reset-30',
+    historyEpoch:(typeof window!=='undefined'&&window.auth?.HISTORY_EPOCH)||'2026-12-16-final-hk1-30',
     answers:{...answers},
     date:new Date().toISOString(),
     reason,

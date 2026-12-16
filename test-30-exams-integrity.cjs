@@ -39,6 +39,7 @@ storageStore.set('hoctap-current-user', JSON.stringify(seededUsers[1]));
 storageStore.set('hoctap-results', JSON.stringify([
   { id: 'old-exam-1', title: 'Đề cũ', subject: 'history', userId: 'u-test-keep', points: 8, maxPoints: 10, date: '2026-11-05T10:00:00.000Z' }
 ]));
+storageStore.set('hoctap-history-epoch', '2026-12-16-reset-30');
 storageStore.set('hoctap-draft', JSON.stringify({ id: 'old-exam-1', answers: { m0: 1 } }));
 
 function mockEl(id) {
@@ -101,7 +102,7 @@ for (const f of [...EXAM_FILES, 'handbook.js', 'auth.js', 'app.js', 'ui-upgrades
 }
 
 // Kiểm tra HISTORY_EPOCH đã xóa lịch sử cũ & giữ nguyên users
-assert.strictEqual(storageStore.get('hoctap-history-epoch'), '2026-12-16-reset-30', 'Phải đánh dấu HISTORY_EPOCH sau khi migration');
+assert.strictEqual(storageStore.get('hoctap-history-epoch'), '2026-12-16-final-hk1-30', 'Phải đánh dấu HISTORY_EPOCH sau khi migration');
 assert.strictEqual(storageStore.get('hoctap-results'), undefined, 'Lịch sử cũ hoctap-results phải bị xóa sạch');
 assert.strictEqual(storageStore.get('hoctap-draft'), undefined, 'Bản nháp cũ hoctap-draft phải bị xóa sạch');
 const keptUsers = JSON.parse(storageStore.get('hoctap-users'));
@@ -120,24 +121,32 @@ console.log('✓ Cấu hình 3 môn (Toán, Vật lý, Hóa học) hợp lệ');
 
 // 3. Kiểm tra 30 đề thi
 const exams = vm.runInContext('exams', ctx);
-assert.strictEqual(exams.length, 30, `Tổng số đề phải đúng 30, hiện có ${exams.length}`);
+const recentDraft = { id: exams[0].id, answers: {m0: 2}, deadline: Date.now() + 3600000 };
+storageStore.set('hoctap-draft', JSON.stringify(recentDraft));
+assert.equal(ctx.readActiveDraft(), null, 'Không khôi phục nháp chưa có phiên bản');
+recentDraft.historyEpoch = '2026-12-16-reset-30';
+storageStore.set('hoctap-draft', JSON.stringify(recentDraft));
+assert.equal(ctx.readActiveDraft(), null, 'Không khôi phục nháp từ tab cũ');
+vm.runInContext('activeExam=exams[0]; persistDraft(); activeExam=null;', ctx);
+assert.equal(ctx.readActiveDraft()?.draft.historyEpoch, ctxWindow.auth.HISTORY_EPOCH);
+assert.equal(ctxWindow.auth.applyHistoryEpochMigration(), false);
+assert.ok(ctx.readActiveDraft(), 'Không xóa lại bản nháp mới');
+storageStore.delete('hoctap-draft');
 
-const bySubj = { math: [], physics: [], chemistry: [] };
-for (const e of exams) {
-  assert.ok(bySubj[e.subject], `Môn không hợp lệ: ${e.subject} (${e.id})`);
-  bySubj[e.subject].push(e);
+const normalizeTerm = value => String(value ?? '').normalize('NFD')
+  .replace(/\p{M}/gu, '').toLowerCase().replace(/[-_.\s]+/g, ' ').trim();
+const midterm = /\b(?:giua\s*(?:hoc\s*k[iy]|k[iy]|hk)\s*(?:1|i)?|gk(?:1|i)?)\b/;
+const finalTerm = /\b(?:cuoi\s*(?:hoc\s*)?k[iy]|(?:cuoi\s*)?hk|hoc\s*k[iy])\s*(?:1|i)\b/;
+const invalid = exams.filter(e => {
+  const fields = [e.title, e.description, e.source?.note].map(normalizeTerm);
+  const url = new URL(e.source.url);
+  return !url.hostname || fields.some(field => midterm.test(field)) ||
+    midterm.test(normalizeTerm(url.pathname)) || !fields.some(field => finalTerm.test(field));
+});
+assert.deepEqual(Array.from(invalid, e => e.id), [], 'Đề giữa kì hoặc thiếu thông tin cuối học kì I');
+for (const file of ['app.js', 'ui-upgrades.js', 'index.html', 'auth.js', 'scoring.js']) {
+  assert.doesNotMatch(normalizeTerm(fs.readFileSync(path.join(DIST, file), 'utf8')), midterm, file);
 }
-assert.strictEqual(bySubj.math.length, 10, `Toán phải có đúng 10 đề, hiện có ${bySubj.math.length}`);
-assert.strictEqual(bySubj.physics.length, 10, `Vật lý phải có đúng 10 đề, hiện có ${bySubj.physics.length}`);
-assert.strictEqual(bySubj.chemistry.length, 10, `Hóa học phải có đúng 10 đề, hiện có ${bySubj.chemistry.length}`);
-
-for (let i = 1; i <= 10; i++) {
-  const num = String(i).padStart(2, '0');
-  assert.ok(bySubj.math.some(e => e.id === `toan-10-de-${num}`), `Thiếu ID toan-10-de-${num}`);
-  assert.ok(bySubj.physics.some(e => e.id === `vatli-10-de-${num}`), `Thiếu ID vatli-10-de-${num}`);
-  assert.ok(bySubj.chemistry.some(e => e.id === `hoahoc-10-de-${num}`), `Thiếu ID hoahoc-10-de-${num}`);
-}
-console.log('✓ Đủ 30 đề (10 Toán, 10 Vật lý, 10 Hóa học), đúng quy ước ID');
 
 // Helpers kiểm tra KaTeX, SVG, trùng lặp
 function checkKatexInText(text, where) {
@@ -201,6 +210,7 @@ for (const e of exams) {
   assert.ok(!e.originalPdf && !e.paperExam && !e.paperBase, `Đề ${e.id} không được dùng ảnh đề gốc`);
   assert.ok(e.source && typeof e.source === 'object', `Đề ${e.id} thiếu object source`);
   assert.ok(String(e.source.school || '').trim().length >= 5, `Đề ${e.id} thiếu source.school`);
+  assert.ok(e.source.province?.trim() && e.source.note?.trim(), e.id);
   assert.ok(/202\d/.test(String(e.source.year || '')), `Đề ${e.id} thiếu source.year hợp lệ`);
   assert.ok(/^https?:\/\/.+/.test(String(e.source.url || '')), `Đề ${e.id} thiếu URL nguồn thật: ${e.source.url}`);
   assert.ok(!seenUrls.has(e.source.url), `URL nguồn bị trùng giữa các đề: ${e.source.url} (${e.id})`);
@@ -217,7 +227,7 @@ for (const e of exams) {
     totalSvgs += checkKatexInText(q[0], `${loc} stem`);
     q[1].forEach((opt, oi) => { totalSvgs += checkKatexInText(opt, `${loc} opt${oi}`); });
     totalSvgs += checkKatexInText(q[3], `${loc} explain`);
-    const key = `${e.subject}::mc::${normStem(q[0])}||${q[1].map(normStem).join('|')}`;
+    const key = `${e.subject}::mc::${normStem(q[0])}||${q[1].map(normStem).sort().join('|')}`;
     assert.ok(!seenStems.has(key), `Trùng câu MC giữa ${seenStems.get(key)} và ${loc}: ${normStem(q[0]).slice(0, 90)}`);
     seenStems.set(key, loc);
     totalQuestions++;
@@ -267,11 +277,27 @@ for (const e of exams) {
   assert.ok(Array.isArray(e.essay), `Đề ${e.id} thiếu mảng essay`);
   e.essay.forEach((q, idx) => {
     const loc = `${e.id} Essay#${idx + 1}`;
+    assert.ok(q.question?.trim() && q.solution?.trim(), loc);
+    const key = e.subject + '::essay::' + normStem(q.question);
+    assert.ok(!seenStems.has(key), loc + ' trùng ' + seenStems.get(key));
+    seenStems.set(key, loc);
     totalSvgs += checkKatexInText(q.question, `${loc} question`);
     totalSvgs += checkKatexInText(q.solution, `${loc} solution`);
   });
 
   // Kiểm tra chấm tự động scoreExam: bỏ trống = 0, đúng toàn bộ = max
+  const empty = {};
+  e.tf.forEach((q,i) => {
+    const partial = {};
+    q.items.forEach((item,j) => {
+      const key = 't' + i + '-' + j;
+      empty[key] = '';
+      partial[key] = String(item[1]);
+      const expected = e.tfScoring === 'per-item' ? (j + 1) / 4 : [0.1,0.25,0.5,1][j];
+      assert.equal(ctx.scoreExam(e, partial).tf, expected, e.id + ' điểm đúng sai ' + key);
+    });
+  });
+  assert.equal(ctx.scoreExam(e, empty).points, 0, e.id + ' ô rỗng');
   const blankScore = ctx.scoreExam(e, {});
   assert.strictEqual(blankScore.points, 0, `${e.id}: bỏ trống phải đạt 0 điểm, nhận ${blankScore.points}`);
   assert.strictEqual(blankScore.correct, 0, `${e.id}: bỏ trống phải đạt 0 ý đúng`);
@@ -289,6 +315,26 @@ for (const e of exams) {
   assert.ok(Math.abs(totalMatrix - 10) < 0.05, `${e.id}: tổng ma trận điểm phải = 10, hiện = ${totalMatrix} (auto=${fullScore.max}, essay=${e.essayPoints})`);
 }
 
-console.log(`✓ 30/30 đề qua kiểm tra nguồn thật, 0 trùng lặp, 0 ảnh đề, 0 lỗi KaTeX (${totalQuestions} câu trắc nghiệm/ĐS/TLN, ${totalSvgs} hình inline SVG)`);
+console.log('Đã kiểm tra', exams.length, 'đề,', totalQuestions, 'câu khách quan và', totalSvgs, 'SVG');
+assert.strictEqual(exams.length, 30, `Tổng số đề phải đúng 30, hiện có ${exams.length}`);
+
+const bySubj = { math: [], physics: [], chemistry: [] };
+for (const e of exams) {
+  assert.ok(bySubj[e.subject], `Môn không hợp lệ: ${e.subject} (${e.id})`);
+  bySubj[e.subject].push(e);
+}
+assert.strictEqual(bySubj.math.length, 10, `Toán phải có đúng 10 đề, hiện có ${bySubj.math.length}`);
+assert.strictEqual(bySubj.physics.length, 10, `Vật lý phải có đúng 10 đề, hiện có ${bySubj.physics.length}`);
+assert.strictEqual(bySubj.chemistry.length, 10, `Hóa học phải có đúng 10 đề, hiện có ${bySubj.chemistry.length}`);
+
+for (let i = 1; i <= 10; i++) {
+  const num = String(i).padStart(2, '0');
+  assert.ok(bySubj.math.some(e => e.id === `toan-10-de-${num}`), `Thiếu ID toan-10-de-${num}`);
+  assert.ok(bySubj.physics.some(e => e.id === `vatli-10-de-${num}`), `Thiếu ID vatli-10-de-${num}`);
+  assert.ok(bySubj.chemistry.some(e => e.id === `hoahoc-10-de-${num}`), `Thiếu ID hoahoc-10-de-${num}`);
+}
+console.log('✓ Đủ 30 đề (10 Toán, 10 Vật lý, 10 Hóa học), đúng quy ước ID');
+
+console.log(`✓ 30/30 đề qua kiểm tra metadata, 0 trùng lặp, 0 ảnh đề, 0 lỗi KaTeX (${totalQuestions} câu trắc nghiệm/ĐS/TLN, ${totalSvgs} hình inline SVG)`);
 console.log('✓ 30/30 đề chấm tự động scoreExam đạt chính xác 0 khi bỏ trống và điểm tối đa khi điền đúng toàn bộ!');
 console.log('=== TẤT CẢ KIỂM TRA TOÀN VẸN 30 ĐỀ THI ĐỀU PASS 100%! ===');

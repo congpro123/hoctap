@@ -1,9 +1,7 @@
 (function () {
   'use strict';
   const DB = 'https://hoctap-b7d06-default-rtdb.asia-southeast1.firebasedatabase.app';
-  const HISTORY_EPOCH = '2026-12-16-reset-30';
-  const HISTORY_RESET_AT = Date.parse('2026-12-15T22:55:00+07:00');
-  const isCurrentEpochResult = r => Boolean(r && (r.historyEpoch === HISTORY_EPOCH || Date.parse(r.date || '') >= HISTORY_RESET_AT));
+  const isCurrentEpochResult = r => Boolean(r && window.auth?.HISTORY_EPOCH && r.historyEpoch === window.auth.HISTORY_EPOCH);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
   const list = value => Array.isArray(value) ? value.filter(Boolean) : Object.values(value || {}).filter(Boolean);
   const pct = result => {

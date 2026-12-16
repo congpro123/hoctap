@@ -3,9 +3,9 @@ const uiPointText = n => Number(n || 0).toLocaleString('vi-VN', { maximumFractio
 const uiIcon = (name, cls = 'ui-icon') => `<span class="${cls} nav-icon-mask" style="--nav-icon:url('vendor/tabler/icons/${name}.svg')" aria-hidden="true"></span>`;
 
 const SUBJECT_META = {
-  0: { key: 'math', code: 'TO', label: 'Toán', full: 'Toán 10', desc: 'Mệnh đề, tập hợp, BPT bậc nhất hai ẩn và hệ thức lượng' },
-  1: { key: 'physics', code: 'VL', label: 'Vật lý', full: 'Vật lý 10', desc: 'Đo lường, sai số, chuyển động biến đổi và rơi tự do' },
-  2: { key: 'chemistry', code: 'HH', label: 'Hóa học', full: 'Hóa học 10', desc: 'Cấu tạo nguyên tử, orbital AO và bảng tuần hoàn' }
+  0: { key: 'math', code: 'TO', label: 'Toán', full: 'Toán 10', desc: 'Mệnh đề, tập hợp, bất phương trình, hệ thức lượng, vectơ và thống kê' },
+  1: { key: 'physics', code: 'VL', label: 'Vật lý', full: 'Vật lý 10', desc: 'Đo lường, động học, các định luật Newton và cân bằng lực' },
+  2: { key: 'chemistry', code: 'HH', label: 'Hóa học', full: 'Hóa học 10', desc: 'Cấu tạo nguyên tử, bảng tuần hoàn và liên kết hóa học' }
 };
 
 const ACTIVE_HOME_SUBJECTS = [0, 1, 2];
@@ -16,7 +16,7 @@ function readActiveDraft() {
     const raw = localStorage.getItem('hoctap-draft');
     if (!raw) return null;
     const parsed = JSON.parse(raw);
-    if (!parsed || !parsed.id) return null;
+    if (!parsed || !parsed.id || parsed.historyEpoch !== window.auth.HISTORY_EPOCH) return null;
     const exam = exams.find(e => e.id === parsed.id);
     return exam ? { draft: parsed, exam } : null;
   } catch (_) {
@@ -125,7 +125,7 @@ function home() {
         </div>
         <div class="course-list">${courseRowsHtml}</div>
         <div class="card-footer">
-          <span>Kiểm tra giữa Học kì I</span>
+          <span>Kiểm tra cuối học kì I</span>
           <button class="text-link" data-viewto="subjects">Tất cả 3 môn ${uiIcon('arrow-right')}</button>
         </div>
       </section>
@@ -272,15 +272,13 @@ function reviewPast(index) {
   });
 
   if (!legacy) {
-    const isTrue = v => (v === true || v === 'true' || v === 'Đúng' || v === 'đúng');
-    const isMatch = (u, exp) => u !== undefined && u !== null && isTrue(u) === isTrue(exp);
     (e.tf || []).forEach((q, i) => {
       (q.items || []).forEach((item, j) => {
         const chosen = a['t' + i + '-' + j];
-        const ok = isMatch(chosen, item[1]);
-        const expTrue = isTrue(item[1]);
+        const ok = isTfMatch(chosen, item[1]);
+        const expTrue = isTfTrue(item[1]);
         const statusHtml = `<div class="review-status-row">
-          ${ok ? `<span class="badge-user-ans correct">${uiIcon('check')} Bạn chọn: ${chosen ? 'ĐÚNG' : 'SAI'} (Chính xác)</span>` : chosen === undefined ? `<span class="badge-user-ans unanswered">${uiIcon('alert-circle')} Chưa chọn ý này (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">${uiIcon('x')} Bạn chọn: ${chosen ? 'ĐÚNG' : 'SAI'}</span>`}
+          ${ok ? `<span class="badge-user-ans correct">${uiIcon('check')} Bạn chọn: ${isTfTrue(chosen) ? 'ĐÚNG' : 'SAI'} (Chính xác)</span>` : chosen === undefined ? `<span class="badge-user-ans unanswered">${uiIcon('alert-circle')} Chưa chọn ý này (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">${uiIcon('x')} Bạn chọn: ${isTfTrue(chosen) ? 'ĐÚNG' : 'SAI'}</span>`}
           <span class="badge-correct-ans">${uiIcon('check')} Khẳng định này là: <b>${expTrue ? 'ĐÚNG' : 'SAI'}</b></span>
         </div>`;
         const explainText = item[2] || (expTrue ? 'Khẳng định này là ĐÚNG theo kiến thức lý thuyết và định lý trong SGK Lớp 10.' : 'Khẳng định này là SAI theo kiến thức lý thuyết và định lý trong SGK Lớp 10.');
@@ -341,7 +339,7 @@ function reviewPast(index) {
       essayCards.push(`
         <div class="review-item" id="review-essay-${i}">
           <div class="review-item-header">
-            <span class="review-part-tag">Phần IV · Tự luận</span>
+            <span class="review-part-tag">Phần ${e.short?.length ? 'IV' : 'III'} · Tự luận</span>
             <span class="review-item-number">${esc(essay.title || `Câu ${i + 1}`)}</span>
           </div>
           <div class="review-q-text"><b>${esc(essay.title || `Câu ${i + 1}.`)}</b> ${essay.question}</div>
