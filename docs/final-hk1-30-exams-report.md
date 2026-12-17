@@ -1,10 +1,10 @@
 # 30 đề cuối học kì I lớp 10 · 17/12/2026
 
-**Chưa phát hành.** Nhánh final-hk1-30-exams tách từ b90927e, giữ worktree riêng. Đã push [nhánh riêng](https://github.com/congpro123/hoctap/tree/final-hk1-30-exams) và đối chiếu commit 29d4ef0 với GitHub. Chưa merge vào main. Dự án cũ từ chối quyền xóa lịch sử. Website đã chuyển cấu hình sang KHKT.
+**Đã hợp nhất và push lên main.** Nhánh final-hk1-30-exams được hợp nhất theo fast-forward từ b90927e đến [4d64ce1](https://github.com/congpro123/hoctap/commit/4d64ce1). Đã đối chiếu commit trên GitHub và dọn worktree riêng. Cả 15 tệp kiểm thử đều đạt trên bản hợp nhất.
 
 ## Lịch sử và tài khoản
 
-DELETE /results.json trên hoctap-b7d06-default-rtdb bị từ chối. GET với shallow=true trả HTTP 401 (Permission denied). **Chưa xóa và chưa xác minh được dữ liệu trống.** Không ghi vào /users hay sửa quy tắc truy cập. Cần phiên có quyền xóa /results và đọc lại để xác nhận trước khi phát hành.
+Theo xác nhận của người dùng, website dùng KHKT với lịch sử ban đầu trống và giữ nguyên dữ liệu dự án cũ. Lần thử xóa /results trên hoctap-b7d06 trước khi đổi dự án bị từ chối (HTTP 401 khi kiểm tra). Không xóa kết quả hoặc thay đổi /users của dự án cũ. Không chuyển tài khoản cũ sang KHKT.
 
 HISTORY_EPOCH mới là 2026-12-16-final-hk1-30. Khi tải bản mới, ứng dụng loại lịch sử và bản nháp cũ trong trình duyệt (hoctap-results, hoctap-draft). Kiểm tra mốc trước khi lưu giúp ngăn tab cũ ghi lại kết quả. Đổi mốc không xóa dữ liệu máy chủ.
 
