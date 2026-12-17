@@ -1,6 +1,6 @@
 # 30 đề cuối học kì I lớp 10 · 17/12/2026
 
-**Chưa phát hành.** Nhánh final-hk1-30-exams tách từ b90927e, giữ worktree riêng. Chưa merge vào main, chưa push. Firebase từ chối quyền xóa lịch sử.
+**Chưa phát hành.** Nhánh final-hk1-30-exams tách từ b90927e, giữ worktree riêng. Chưa merge vào main, chưa push. Dự án cũ từ chối quyền xóa lịch sử. Website đã chuyển cấu hình sang KHKT.
 
 ## Lịch sử và tài khoản
 
@@ -184,3 +184,9 @@ HISTORY_EPOCH mới là 2026-12-16-final-hk1-30. Khi tải bản mới, ứng d�
 - Hóa học 10 · TN 3 — Ô nguyên tố Aluminium: số hiệu 13, nguyên tử khối 26,98, độ âm điện 1,61, kí hiệu Al, tên Aluminium, cấu hình [Ne]3s23p1
 - Hóa học 10 · ĐS 1 — Bốn kiểu xen phủ orbital: (1) xen phủ trục s-s, (2) xen phủ trục s-p, (3) xen phủ trục p-p, (4) xen phủ bên p-p
 - Hóa học 10 · TL 3 — Công thức cấu tạo đầy đủ của (a) Ethyl acetate CH3COOC2H5 và (b) Tert-butylamine (CH3)3C-NH2
+
+## Chuyển sang KHKT theo yêu cầu mới
+
+Realtime Database của khkt-e54b4 đã được bật ở Singapore trong chế độ khóa. Console hiển thị null tại gốc khi tạo. Dữ liệu cũ không được sao chép hoặc xóa. Đã khởi tạo Firebase Authentication. Phương thức Email/Password chưa được lưu và chưa có đồng bộ trực tuyến được xác thực.
+
+Nhánh riêng đã cập nhật địa chỉ cho tài khoản, kết quả, bảng xếp hạng và trạng thái phòng thi. Khi Firebase từ chối đọc, ứng dụng giữ dữ liệu trên máy và không gửi sang dịch vụ REST công cộng. Kiểm thử bổ sung tests/khkt.test.cjs mô phỏng HTTP 401 và dữ liệu trống. Tổng cộng 14 tệp kiểm thử.

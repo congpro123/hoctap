@@ -1,7 +1,7 @@
 // Lightweight exam presence: no answers or scores are sent to this endpoint.
 (function () {
   'use strict';
-  const DEFAULT_DB = 'https://hoctap-b7d06-default-rtdb.asia-southeast1.firebasedatabase.app';
+  const DEFAULT_DB = 'https://khkt-e54b4-default-rtdb.asia-southeast1.firebasedatabase.app';
   const HEARTBEAT_MS = 15000;
   const ACTIVE_FOR_MS = 120000;
   const newId = () => {
@@ -26,7 +26,7 @@
 
   function endpoint() {
     let base = DEFAULT_DB;
-    try { base = localStorage.getItem('hoctap-firebase-url') || base; } catch (_) {}
+    try { base = localStorage.getItem('hoctap-firebase-url-khkt-e54b4') || base; } catch (_) {}
     return base.replace(/\/+$/, '') + '/exam-presence';
   }
 

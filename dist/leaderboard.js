@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const DB = 'https://hoctap-b7d06-default-rtdb.asia-southeast1.firebasedatabase.app';
+  const DB = 'https://khkt-e54b4-default-rtdb.asia-southeast1.firebasedatabase.app';
   const isCurrentEpochResult = r => Boolean(r && window.auth?.HISTORY_EPOCH && r.historyEpoch === window.auth.HISTORY_EPOCH);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
   const list = value => Array.isArray(value) ? value.filter(Boolean) : Object.values(value || {}).filter(Boolean);

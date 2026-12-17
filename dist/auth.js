@@ -44,13 +44,7 @@
 
   // Cấu hình Google Firebase Realtime Database (Đồng bộ thời gian thực đa trình duyệt, đa thiết bị)
   const FIREBASE_CONFIG = {
-    databaseURL: 'https://hoctap-b7d06-default-rtdb.asia-southeast1.firebasedatabase.app'
-  };
-
-  // Cloud Database Endpoints (REST API dự phòng cho web tĩnh GitHub Pages)
-  const CLOUD_CONFIG = {
-    USERS_URL: 'https://api.restful-api.dev/objects/ff808181a09d98f701a19a5fa72d05a5',
-    RESULTS_URL: 'https://api.restful-api.dev/objects/ff808181a09d98f701a19a5fa7c905a6'
+    databaseURL: 'https://khkt-e54b4-default-rtdb.asia-southeast1.firebasedatabase.app'
   };
 
   // Tài khoản cốt lõi khởi tạo mặc định (Admin và học sinh congpro123 / thaithanhcong)
@@ -83,16 +77,16 @@
 
   const DEFAULT_USERS = [DEFAULT_ADMIN, DEFAULT_STUDENT_CONGPRO, DEFAULT_STUDENT_CONG];
 
-  // 1. Adapter Đồng bộ Cơ sở Dữ liệu Đám mây (Google Firebase Realtime Database + REST Fallback)
+  // 1. Adapter Đồng bộ Cơ sở Dữ liệu Đám mây (Google Firebase Realtime Database)
   const CloudDB = {
     isSyncing: false,
     status: 'unknown', // 'online' | 'limited' | 'offline' | 'unknown'
     statusMessage: '',
-    engine: 'firebase', // 'firebase' | 'rest'
+    engine: 'firebase',
 
     getFirebaseUrl() {
       try {
-        const custom = localStorage.getItem('hoctap-firebase-url');
+        const custom = localStorage.getItem('hoctap-firebase-url-khkt-e54b4');
         if (custom && custom.trim()) {
           return custom.trim().replace(/\/+$/, '');
         }
@@ -103,9 +97,9 @@
     setFirebaseUrl(url) {
       try {
         if (url && url.trim()) {
-          localStorage.setItem('hoctap-firebase-url', url.trim().replace(/\/+$/, ''));
+          localStorage.setItem('hoctap-firebase-url-khkt-e54b4', url.trim().replace(/\/+$/, ''));
         } else {
-          localStorage.removeItem('hoctap-firebase-url');
+          localStorage.removeItem('hoctap-firebase-url-khkt-e54b4');
         }
       } catch (_) {}
     },
@@ -117,6 +111,7 @@
           const res = await fetch(`${fbUrl}/users.json`, { cache: 'no-store' });
           if (res.ok) {
             const data = await res.json();
+            if (data === null) return [];
             if (data) {
               this.status = 'online';
               this.engine = 'firebase';
@@ -129,30 +124,8 @@
           console.warn('Firebase fetchUsers err:', err);
         }
       }
-
-      try {
-        const res = await fetch(CLOUD_CONFIG.USERS_URL, { cache: 'no-store' });
-        if (res.status === 429) {
-          this.status = 'limited';
-          this.statusMessage = 'API công cộng đạt hạn ngạch 50 lượt/ngày. Dữ liệu đang được lưu trữ an toàn trong trình duyệt.';
-          return null;
-        }
-        if (!res.ok) {
-          this.status = 'offline';
-          this.statusMessage = 'Không thể kết nối máy chủ Cloud (' + res.status + ').';
-          return null;
-        }
-        const json = await res.json();
-        if (json && json.data && Array.isArray(json.data.users)) {
-          this.status = 'online';
-          this.engine = 'rest';
-          this.statusMessage = 'Đã kết nối và đồng bộ Cloud Database.';
-          return json.data.users;
-        }
-      } catch (err) {
-        this.status = 'offline';
-        this.statusMessage = 'Lỗi kết nối Cloud: ' + (err.message || 'Offline');
-      }
+      this.status = 'offline';
+      this.statusMessage = 'Chưa kết nối được Firebase. Dữ liệu được lưu trên thiết bị.';
       return null;
     },
 
@@ -160,7 +133,8 @@
       const fbUrl = this.getFirebaseUrl();
       if (fbUrl) {
         try {
-          const remote = (await this.fetchUsers()) || [];
+          const remote = await this.fetchUsers();
+          if (!remote) return false;
           const local = auth.getLocalUsers();
           const merged = [...local];
           remote.forEach(ru => {
@@ -188,31 +162,7 @@
           console.warn('Firebase pushUser err:', err);
         }
       }
-
-      try {
-        const currentUsers = (await this.fetchUsers()) || auth.getLocalUsers();
-        if (newUser) {
-          const idx = currentUsers.findIndex(u => u.username.toLowerCase() === newUser.username.toLowerCase());
-          if (idx >= 0) currentUsers[idx] = { ...currentUsers[idx], ...newUser };
-          else currentUsers.push(newUser);
-          const res = await fetch(CLOUD_CONFIG.USERS_URL, {
-            method: 'PUT',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              name: 'hoctap_database_users',
-              data: { users: currentUsers }
-            })
-          });
-          if (res.ok) {
-            this.status = 'online';
-            this.engine = 'rest';
-          } else if (res.status === 429) {
-            this.status = 'limited';
-          }
-        }
-      } catch (err) {
-        console.warn('Lỗi lưu Cloud User:', err);
-      }
+      return false;
     },
 
     async fetchResults() {
@@ -222,6 +172,7 @@
           const res = await fetch(`${fbUrl}/results.json`, { cache: 'no-store' });
           if (res.ok) {
             const data = await res.json();
+            if (data === null) return [];
             if (data) {
               this.status = 'online';
               this.engine = 'firebase';
@@ -233,26 +184,7 @@
           console.warn('Firebase fetchResults err:', err);
         }
       }
-
-      try {
-        const res = await fetch(CLOUD_CONFIG.RESULTS_URL, { cache: 'no-store' });
-        if (res.status === 429) {
-          this.status = 'limited';
-          return null;
-        }
-        if (!res.ok) {
-          this.status = 'offline';
-          return null;
-        }
-        const json = await res.json();
-        if (json && json.data && Array.isArray(json.data.results)) {
-          this.status = 'online';
-          this.engine = 'rest';
-          return keepResults(json.data.results);
-        }
-      } catch (err) {
-        console.warn('Lỗi đọc Cloud Results:', err);
-      }
+      this.status = 'offline';
       return null;
     },
 
@@ -260,7 +192,8 @@
       const fbUrl = this.getFirebaseUrl();
       if (fbUrl) {
         try {
-          const remote = (await this.fetchResults()) || [];
+          const remote = await this.fetchResults();
+          if (!remote) return false;
           const local = auth.getLocalResults();
           const merged = [...local];
           remote.forEach(rr => {
@@ -286,32 +219,6 @@
         } catch (err) {
           console.warn('Firebase pushResult err:', err);
         }
-      }
-
-      try {
-        const currentResults = (await this.fetchResults()) || auth.getLocalResults();
-        const exists = currentResults.some(r => r.id === newResult.id && r.userId === newResult.userId && r.date === newResult.date);
-        if (!exists) {
-          currentResults.unshift(newResult);
-          const trimmed = currentResults.slice(0, 500);
-          const res = await fetch(CLOUD_CONFIG.RESULTS_URL, {
-            method: 'PUT',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              name: 'hoctap_database_results',
-              data: { results: trimmed }
-            })
-          });
-          if (res.ok) {
-            this.status = 'online';
-            this.engine = 'rest';
-            return true;
-          } else if (res.status === 429) {
-            this.status = 'limited';
-          }
-        }
-      } catch (err) {
-        console.warn('Lỗi lưu Cloud Result:', err);
       }
       return false;
     },
@@ -354,25 +261,6 @@
         } catch (err) {
           console.warn('Firebase replaceResults err:', err);
         }
-      }
-
-      try {
-        const res = await fetch(CLOUD_CONFIG.RESULTS_URL, {
-          method: 'PUT',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            name: 'hoctap_database_results',
-            data: { results: trimmed }
-          })
-        });
-        if (res.ok) {
-          this.status = 'online';
-          this.engine = 'rest';
-          auth.saveLocalResults(trimmed);
-          return true;
-        }
-      } catch (err) {
-        console.warn('REST replaceResults err:', err);
       }
       return false;
     }
