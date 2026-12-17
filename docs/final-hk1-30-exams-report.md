@@ -187,6 +187,8 @@ HISTORY_EPOCH mới là 2026-12-16-final-hk1-30. Khi tải bản mới, ứng d�
 
 ## Chuyển sang KHKT theo yêu cầu mới
 
-Realtime Database của khkt-e54b4 đã được bật ở Singapore trong chế độ khóa. Console hiển thị null tại gốc khi tạo. Dữ liệu cũ không được sao chép hoặc xóa. Đã khởi tạo Firebase Authentication. Phương thức Email/Password chưa được lưu và chưa có đồng bộ trực tuyến được xác thực.
+Realtime Database của khkt-e54b4 đã được bật ở Singapore trong chế độ khóa. Console hiển thị null tại gốc khi tạo. Dữ liệu cũ không được sao chép hoặc xóa. Đã khởi tạo Firebase Authentication. Đã xác nhận Email/Password ở trạng thái Enabled và đăng ký ứng dụng web HocTap Lop 10 HK1. Chưa xác nhận đồng bộ trên máy chủ thật.
 
-Nhánh riêng đã cập nhật địa chỉ cho tài khoản, kết quả, bảng xếp hạng và trạng thái phòng thi. Khi Firebase từ chối đọc, ứng dụng giữ dữ liệu trên máy và không gửi sang dịch vụ REST công cộng. Kiểm thử bổ sung tests/khkt.test.cjs mô phỏng HTTP 401 và dữ liệu trống. Tổng cộng 14 tệp kiểm thử.
+Nhánh riêng đã cập nhật địa chỉ cho tài khoản, kết quả, bảng xếp hạng và trạng thái phòng thi. Khi Firebase từ chối đọc, ứng dụng giữ dữ liệu trên máy và không gửi sang dịch vụ REST công cộng. Kiểm thử bổ sung tests/khkt.test.cjs mô phỏng HTTP 401 và dữ liệu trống. Bộ kiểm thử hiện có 15 tệp.
+
+Mục Lịch sử có tùy chọn đồng bộ bảng điểm cá nhân qua email đã xác minh. Chỉ lưu mã đề, thời điểm, điểm và điểm tối đa. Không gửi đáp án hoặc mật khẩu cục bộ qua chức năng này. tests/score-sync.test.cjs sử dụng Chrome và phản hồi giả lập. Quy tắc trong database.rules.json chỉ dành cho /hoctap/hk1/$uid, chưa triển khai. Điểm do trình duyệt cung cấp chỉ dùng cho tự luyện.

@@ -1433,7 +1433,7 @@
               <div class="drilldown-header">
                 <div>
                   <h2>${escapeHtml(selectedUser.name)} (@${escapeHtml(selectedUser.username)})</h2>
-                  <p>Tổng cộng <b>${studentResults.length}</b> lượt thi đã được đồng bộ lên cơ sở dữ liệu.</p>
+                  <p>Tổng cộng <b>${studentResults.length}</b> lượt thi trong danh sách hiện tại.</p>
                 </div>
                 <div class="drilldown-filter-tabs">
                   <button type="button" class="filter ${!filterSubject ? 'active' : ''}" data-filter-sub="">Tất cả môn (${allSelectedUserResults.length})</button>

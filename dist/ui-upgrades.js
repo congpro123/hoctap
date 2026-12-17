@@ -211,6 +211,7 @@ function history() {
         </div>
       </div>
     ` : ''}
+    <div id="score-sync"></div>
     ${items.length ? `<div class="history-list">${items.map(x => {
       const realIdx = allItems.indexOf(x);
       const timeHtml = x.timeSpentText
@@ -220,6 +221,7 @@ function history() {
     }).join('')}</div>` : `<div class="notice"><b>Chưa có bài thi nào cho tài khoản ${currentUser ? esc(currentUser.name) : ''}</b>Hãy thử một bộ đề để bắt đầu theo dõi kết quả.<br><br><button class="primary" data-viewto="subjects">Khám phá đề thi ${uiIcon('arrow-right', 'button-icon')}</button></div>`}
   </div>`;
   setNav('history');
+  window.mountScoreSync?.(document.getElementById('score-sync'), currentUser?.id);
   const swBtn = document.getElementById('btn-hist-switch');
   if (swBtn && window.auth) swBtn.onclick = () => window.auth.openModal('login');
 }
