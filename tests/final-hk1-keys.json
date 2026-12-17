@@ -1,0 +1,232 @@
+{
+  "toan-10-de-01": {
+    "mc": "ABBABBDADAAA",
+    "tf": "SSĐĐĐSĐS",
+    "short": [
+      17,
+      6.26,
+      1,
+      45
+    ]
+  },
+  "toan-10-de-02": {
+    "mc": "ADBCADACBABCDBCA",
+    "tf": "SĐSĐSĐSĐ",
+    "short": [
+      92,
+      1
+    ]
+  },
+  "toan-10-de-03": {
+    "mc": "DDBCABACBCCA",
+    "tf": "SĐSSĐĐSĐ",
+    "short": [
+      340,
+      50,
+      4,
+      5
+    ]
+  },
+  "toan-10-de-04": {
+    "mc": "BDDACDDDCCAD",
+    "tf": "SSĐĐĐĐSĐ",
+    "short": [
+      1,
+      -0.3,
+      300,
+      2.9
+    ]
+  },
+  "toan-10-de-05": {
+    "mc": "CDBDBADCCAAB",
+    "tf": "ĐSSĐĐSSĐĐSĐSSĐĐS",
+    "short": [
+      37,
+      6,
+      17,
+      8229,
+      2026,
+      4
+    ]
+  },
+  "toan-10-de-06": {
+    "mc": "DBDDDCDDAACA",
+    "tf": "ĐĐSSĐSSĐ",
+    "short": [
+      5,
+      27.1,
+      0.04,
+      259
+    ]
+  },
+  "toan-10-de-07": {
+    "mc": "BACAABCDDBDC",
+    "tf": "ĐSSĐĐSĐS",
+    "short": [
+      360,
+      10,
+      287,
+      55
+    ]
+  },
+  "toan-10-de-08": {
+    "mc": "DCADACBCACBA",
+    "tf": "SĐSĐĐĐSĐ",
+    "short": [
+      7,
+      0.08,
+      131,
+      7.3
+    ]
+  },
+  "toan-10-de-09": {
+    "mc": "ACBBDBABBADC",
+    "tf": "SĐĐSĐSSĐ",
+    "short": [
+      10,
+      1,
+      50,
+      -31
+    ]
+  },
+  "toan-10-de-10": {
+    "mc": "DCBDAD",
+    "tf": "ĐSĐSSĐĐS",
+    "short": [
+      10.6,
+      336
+    ]
+  },
+  "vatli-10-de-01": {
+    "mc": "ADDCACBDBABB",
+    "tf": "SSĐĐĐĐSS",
+    "short": []
+  },
+  "vatli-10-de-02": {
+    "mc": "CDAAABDDABBDADDDAADCBCDACABD",
+    "tf": "",
+    "short": []
+  },
+  "vatli-10-de-03": {
+    "mc": "CDBACDAACCCD",
+    "tf": "ĐSSĐSĐĐS",
+    "short": [
+      0.8,
+      2.5,
+      4.9,
+      500
+    ]
+  },
+  "vatli-10-de-04": {
+    "mc": "DCAACACABCCCADB",
+    "tf": "",
+    "short": []
+  },
+  "vatli-10-de-05": {
+    "mc": "CBCADAAADBCACDCC",
+    "tf": "ĐĐSSĐĐSS",
+    "short": [
+      0.03,
+      5.8,
+      90,
+      32
+    ]
+  },
+  "vatli-10-de-06": {
+    "mc": "CCBDCCDBBABDCBAACCBD",
+    "tf": "ĐSĐSSSĐS",
+    "short": []
+  },
+  "vatli-10-de-07": {
+    "mc": "ABAAABADACBBABDDDAAD",
+    "tf": "",
+    "short": []
+  },
+  "vatli-10-de-08": {
+    "mc": "AADDCCACBCADCDCB",
+    "tf": "ĐĐSSĐSSĐĐSSS",
+    "short": []
+  },
+  "vatli-10-de-09": {
+    "mc": "BBCDDCDADCDABDA",
+    "tf": "",
+    "short": []
+  },
+  "vatli-10-de-10": {
+    "mc": "CBBCACCDCBCA",
+    "tf": "ĐĐĐSĐSĐS",
+    "short": []
+  },
+  "hoahoc-10-de-01": {
+    "mc": "DBCBBCDCDCAA",
+    "tf": "ĐSĐĐĐĐSS",
+    "short": []
+  },
+  "hoahoc-10-de-02": {
+    "mc": "BCDDCBADABDA",
+    "tf": "SĐSĐSSĐĐ",
+    "short": []
+  },
+  "hoahoc-10-de-03": {
+    "mc": "CCCBDCBDBBAB",
+    "tf": "ĐĐSSSĐĐĐ",
+    "short": [
+      17,
+      3,
+      27,
+      3
+    ]
+  },
+  "hoahoc-10-de-04": {
+    "mc": "BBACAADADBDC",
+    "tf": "SĐSĐSSĐS",
+    "short": [
+      1,
+      16,
+      2,
+      14
+    ]
+  },
+  "hoahoc-10-de-05": {
+    "mc": "CBABABABDDDBADACBABA",
+    "tf": "SĐĐSĐSSĐ",
+    "short": []
+  },
+  "hoahoc-10-de-06": {
+    "mc": "BACBDDACBCDDABAC",
+    "tf": "ĐĐĐSĐĐĐĐ",
+    "short": [
+      1,
+      3,
+      3,
+      3
+    ]
+  },
+  "hoahoc-10-de-07": {
+    "mc": "CCACBBBCDBAADACCBACD",
+    "tf": "SĐSĐĐSSS",
+    "short": []
+  },
+  "hoahoc-10-de-08": {
+    "mc": "ACDBDBDBDCAAAABBBAAD",
+    "tf": "ĐĐSSĐSĐS",
+    "short": []
+  },
+  "hoahoc-10-de-09": {
+    "mc": "DCBDBBCDDADDCBABDB",
+    "tf": "ĐĐSĐĐSĐĐ",
+    "short": [
+      14,
+      2,
+      6,
+      2,
+      312,
+      10
+    ]
+  },
+  "hoahoc-10-de-10": {
+    "mc": "CDCBCCDDDDAD",
+    "tf": "ĐĐSSSĐĐĐ",
+    "short": []
+  }
+}

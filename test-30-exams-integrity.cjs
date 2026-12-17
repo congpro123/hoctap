@@ -133,10 +133,15 @@ assert.equal(ctxWindow.auth.applyHistoryEpochMigration(), false);
 assert.ok(ctx.readActiveDraft(), 'Không xóa lại bản nháp mới');
 storageStore.delete('hoctap-draft');
 
+const newResult = {id: exams[0].id, date:'2099-01-01', historyEpoch: ctxWindow.auth.HISTORY_EPOCH};
+storageStore.set('hoctap-results', JSON.stringify([newResult, {...newResult, historyEpoch:'2026-12-16-reset-30'}, {date:newResult.date}]));
+assert.deepEqual(Array.from(ctxWindow.auth.getLocalResults(), r => r.historyEpoch), [newResult.historyEpoch]);
+storageStore.delete('hoctap-results');
+
 const normalizeTerm = value => String(value ?? '').normalize('NFD')
   .replace(/\p{M}/gu, '').toLowerCase().replace(/[-_.\s]+/g, ' ').trim();
 const midterm = /\b(?:giua\s*(?:hoc\s*k[iy]|k[iy]|hk)\s*(?:1|i)?|gk(?:1|i)?)\b/;
-const finalTerm = /\b(?:cuoi\s*(?:hoc\s*)?k[iy]|(?:cuoi\s*)?hk|hoc\s*k[iy])\s*(?:1|i)\b/;
+const finalTerm = /\bcuoi\s*(?:(?:hoc\s*)?k[iy]|hk)\s*(?:1|i)\b/;
 const invalid = exams.filter(e => {
   const fields = [e.title, e.description, e.source?.note].map(normalizeTerm);
   const url = new URL(e.source.url);
@@ -311,6 +316,15 @@ for (const e of exams) {
   assert.strictEqual(fullScore.correct, fullScore.total, `${e.id}: số ý đúng phải bằng tổng số ý (${fullScore.correct} !== ${fullScore.total})`);
   assert.ok(fullScore.max > 0 && fullScore.max <= 10.01, `${e.id}: max points tự động bất thường: ${fullScore.max}`);
 
+  // Verify weighting separately from the external service that evaluates free text.
+  const graded = {...perfectAnswers};
+  e.essay.forEach((q,i) => {
+    graded['tlMode'+i] = 'ai';
+    graded['tlGrade'+i] = {scorePercent: 100, verdict:'correct'};
+  });
+  const complete = ctx.scoreExam(e, graded);
+  assert.equal(complete.max, 10, e.id + ' tổng điểm từng phần');
+  assert.equal(complete.points, 10, e.id + ' tổng điểm khi tự luận đạt tối đa');
   const totalMatrix = fullScore.max + (e.essay.length > 0 ? (typeof e.essayPoints === 'number' ? e.essayPoints : 0) : 0);
   assert.ok(Math.abs(totalMatrix - 10) < 0.05, `${e.id}: tổng ma trận điểm phải = 10, hiện = ${totalMatrix} (auto=${fullScore.max}, essay=${e.essayPoints})`);
 }

@@ -23,14 +23,26 @@ const assert = require('node:assert/strict');
           let math = 0, figures = 0, reviewed = 0;
           const failures = [];
           for (const exam of exams) {
+            if (!card(exam).includes('Cuối học kì I')) failures.push(exam.id + ' card');
             activeExam = exam;
             answers = {};
             deadline = Date.now() + 3600000;
             renderExam();
             await document.fonts.ready;
             const root = document.querySelector('.exam-main');
+            const partCount = [exam.questions,exam.tf,exam.short,exam.essay].filter(section => section.length).length;
+            if (root.querySelectorAll('h2.part-heading').length !== partCount) failures.push(exam.id + ' sections');
             if (root.scrollWidth > root.clientWidth + 1) failures.push(exam.id + ' exam overflow');
-            math += root.querySelectorAll('.katex').length;
+            const prompts = [
+              exam.questions.map(q => q.slice(0,2)),
+              exam.tf.map(q => [q.stem, q.items.map(item => item[0])]),
+              exam.short.map(q => q.question),
+              exam.essay.map(q => q.question)
+            ];
+            const expressions = value => (JSON.stringify(value).match(/\$\$|\$/g) || []).length / 2;
+            const rendered = root.querySelectorAll('.katex').length;
+            if (rendered !== expressions(prompts)) failures.push(exam.id + ' KaTeX ' + rendered + '/' + expressions(prompts));
+            math += rendered;
             if (root.querySelector('.katex-error')) failures.push(exam.id + ' KaTeX');
             for (const svg of root.querySelectorAll('svg[viewBox][role=img]')) {
               const box = svg.getBoundingClientRect();
@@ -43,10 +55,19 @@ const assert = require('node:assert/strict');
             await document.fonts.ready;
             const review = document.querySelector('.result-panel');
             const expected = (JSON.stringify([exam.questions, exam.tf, exam.short.map(q => [q.question,q.explanation]), exam.essay]).match(/<svg\b/g) || []).length;
+            const solutions = [exam.questions.map(q => q[3]), exam.tf.map(q => q.items.map(it => it[2])),
+              exam.short.map(q => q.explanation), exam.essay.map(q => q.solution)];
+            const bodies = review.querySelectorAll('#review-list-all .solution-body .katex, .review-essay-section .solution-body .katex');
+            if (bodies.length !== expressions(solutions)) failures.push(exam.id + ' solutions ' + bodies.length + '/' + expressions(solutions));
             const images = review.querySelectorAll('#review-list-all svg[role=img], .review-essay-section svg[role=img]');
             if (images.length !== expected || review.querySelector('.katex-error')) failures.push(exam.id + ' review ' + images.length + '/' + expected);
             for (const image of images) {
               const box = image.getBoundingClientRect();
+              for (const label of image.querySelectorAll('text')) {
+                const rect = label.getBoundingClientRect();
+                const offset = Math.max(box.left-rect.left,rect.right-box.right,box.top-rect.top,rect.bottom-box.bottom);
+                if (offset>1) failures.push(exam.id + ' ' + image.ariaLabel.slice(0,25) + ' ' + label.textContent.slice(0,35) + ' ' + Math.ceil(offset));
+              }
               if (!box.width || !box.height || box.width > innerWidth) failures.push(exam.id + ' review SVG');
             }
             reviewed += images.length;

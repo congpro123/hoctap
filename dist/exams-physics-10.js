@@ -20,7 +20,7 @@ const examsPhysics10 = [
     },
     "questions": [
       [
-        "Các hình sau là các thao tác sử dụng các thiết bị điện, thao tác ở hình nào không gây nguy hiểm trong phòng thực hành?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M4 33h43v62H4ZM19 52h13v25H19ZM53 63H26M65 81h19V60H65ZM84 65h15m-15 11h15M107 48h14V90h-14ZM78 32l14 32M132 82h48v14h-48ZM145 82V65h20V82M155 65V31l-6 8m6-8 6 8M192 67h22l8-9m-8 9 9 6m18-6h16m-16 0-9-7m9 7-10 6\"/><text fill=\"currentColor\" font-size=\"13\" x=\"15\" y=\"18\">1</text><text fill=\"currentColor\" font-size=\"13\" x=\"81\" y=\"18\">2</text><text fill=\"currentColor\" font-size=\"13\" x=\"149\" y=\"18\">3</text><text fill=\"currentColor\" font-size=\"13\" x=\"222\" y=\"18\">4</text><text fill=\"currentColor\" font-size=\"13\" x=\"1\" y=\"111\">Bật quạt</text><text fill=\"currentColor\" font-size=\"13\" x=\"68\" y=\"111\">Cắm</text><text fill=\"currentColor\" font-size=\"13\" x=\"133\" y=\"111\">Rút dây</text><text fill=\"currentColor\" font-size=\"13\" x=\"198\" y=\"111\">Dây sờn</text><text fill=\"currentColor\" font-size=\"13\" x=\"65\" y=\"126\">phích</text><text fill=\"currentColor\" font-size=\"13\" x=\"130\" y=\"126\">điện</text></svg></div>",
+        "Các hình sau là các thao tác sử dụng các thiết bị điện, thao tác ở hình nào không gây nguy hiểm trong phòng thực hành?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bật quạt, chạm chân phích khi cắm, kéo dây để rút phích và dây bị sờn\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M4 33h43v62H4ZM19 52h13v25H19ZM53 63H26M65 81h19V60H65ZM84 65h15m-15 11h15M107 48h14V90h-14ZM78 32l14 32M132 82h48v14h-48ZM145 82V65h20V82M155 65V31l-6 8m6-8 6 8M192 67h22l8-9m-8 9 9 6m18-6h16m-16 0-9-7m9 7-10 6\"/><circle cx=\"92\" cy=\"65\" r=\"3\" fill=\"#b42318\"/><text fill=\"currentColor\" font-size=\"13\" x=\"15\" y=\"18\">1</text><text fill=\"currentColor\" font-size=\"13\" x=\"81\" y=\"18\">2</text><text fill=\"currentColor\" font-size=\"13\" x=\"149\" y=\"18\">3</text><text fill=\"currentColor\" font-size=\"13\" x=\"222\" y=\"18\">4</text><text fill=\"currentColor\" font-size=\"13\" x=\"1\" y=\"111\">Bật quạt</text><text fill=\"currentColor\" font-size=\"13\" x=\"64\" y=\"111\">Tay chạm</text><text fill=\"currentColor\" font-size=\"13\" x=\"132\" y=\"111\">Kéo dây</text><text fill=\"currentColor\" font-size=\"13\" x=\"198\" y=\"111\">Dây sờn</text><text fill=\"currentColor\" font-size=\"13\" x=\"62\" y=\"126\">chân phích</text><text fill=\"currentColor\" font-size=\"13\" x=\"135\" y=\"126\">để rút</text></svg></div>",
         [
           "Hình 1.",
           "Hình 2.",
@@ -228,316 +228,353 @@ const examsPhysics10 = [
   },
   {
     "id": "vatli-10-de-02",
-    "title": "Đề 02 · Cuối học kì I Vật lý 10 · THPT Gio Linh",
+    "title": "Đề 02 · Cuối học kì I Vật lý 10 · THPT Thống Nhất A",
     "subject": "physics",
     "minutes": 45,
     "mcUnit": 0.25,
     "shortUnit": 0,
     "essayPoints": 3,
-    "school": "THPT Gio Linh",
-    "province": "Quảng Trị",
-    "year": "2024–2025",
-    "description": "Kiểm tra cuối học kì I năm học 2024–2025, mã đề 001.",
+    "school": "THPT Thống Nhất A",
+    "province": "Đồng Nai",
+    "year": "2023–2024",
+    "description": "Kiểm tra cuối học kì I năm học 2023–2024, mã đề 101.",
     "source": {
-      "school": "THPT Gio Linh",
-      "province": "Quảng Trị",
-      "year": "2024–2025",
-      "url": "https://vndethi.com/de-cuoi-ki-1-vat-li-10-nam-2024-2025-truong-thpt-gio-linh-quang-tri/",
-      "note": "Cuối học kì I. Câu II.2d chấm Đ theo phép tính góc, khác khóa S của trường."
+      "school": "THPT Thống Nhất A",
+      "province": "Đồng Nai",
+      "year": "2023–2024",
+      "url": "https://thi247.com/de-cuoi-ky-1-vat-li-10-nam-2023-2024-truong-thpt-thong-nhat-a-dong-nai/",
+      "note": "Cuối học kì I. Khóa 101 tại trang cuối. Phần tự luận 3 điểm được chia đều cho ba câu khi luyện tập."
     },
     "questions": [
       [
-        "Đâu không phải là một ứng dụng của kĩ thuật Vật lí hiện đại trong đời sống.",
+        "Chọn phát biểu đúng. Tầm ném xa của một vật chuyển động ném trong không khí",
         [
-          "Tàu vũ trụ mang theo vệ tinh địa tĩnh.",
-          "Máy tính lượng tử xử lí các dữ liệu lớn.",
-          "Máy chụp cắt lớp dùng trong y học.",
-          "Làm mắm bằng cách ngâm cá với muối."
+          "không phụ thuộc vào góc ném chỉ phụ thuộc vào vận tốc ban đầu",
+          "không phụ thuộc góc ném, không phụ thuộc vận tốc ban đầu",
+          "phụ thuộc vào góc ném và vận tốc ban đầu",
+          "phụ thuộc góc ném, không phụ thuộc vào vận tốc ban đầu"
         ],
-        3,
-        "Ngâm cá với muối là phương pháp chế biến truyền thống, không phải ứng dụng kĩ thuật vật lí hiện đại."
+        2,
+        "Với điểm rơi cùng độ cao điểm ném, $L=v_0^2\\sin(2\\alpha)/g$, phụ thuộc cả góc và vận tốc ban đầu."
       ],
       [
-        "Một vật đang chuyển động thẳng với tốc độ $3\\,\\mathrm{m/s}$. Nếu bỗng nhiên các lực tác dụng lên nó mất đi thì",
+        "Xét về hiện tượng vật lí, hiện tượng người ngồi trên xe bị lao về phía trước khi xe đột ngột dừng lại là do",
         [
-          "vật dừng lại ngay.",
-          "vật tiếp tục chuyển thẳng đều theo hướng cũ với tốc độ $3\\,\\mathrm{m/s}$.",
-          "vật đổi hướng chuyển động.",
-          "vật chuyển động một lúc sau đó dừng."
+          "trọng lực nhỏ",
+          "khối lượng xe lớn",
+          "ma sát nhỏ",
+          "quán tính"
+        ],
+        3,
+        "Xe dừng đột ngột, cơ thể có xu hướng giữ vận tốc cũ do quán tính."
+      ],
+      [
+        "Một vật có khối lượng $1\\,\\mathrm{kg}$ đặt tại một nơi trên Trái Đất có gia tốc rơi tự do $g=10\\,\\mathrm{m/s^2}$. Trọng lượng của vật có độ lớn",
+        [
+          "$10\\,\\mathrm{N}$",
+          "$100\\,\\mathrm{N}$",
+          "$1000\\,\\mathrm{N}$",
+          "$10000\\,\\mathrm{N}$"
+        ],
+        0,
+        "Trọng lượng $P=mg=1\\cdot10=10\\,\\mathrm N$."
+      ],
+      [
+        "Chọn phát biểu đúng khi nói về trọng lực",
+        [
+          "Trọng lực là lực hấp dẫn của Trái Đất tác dụng lên một vật",
+          "Trọng lực tác dụng lên mọi vật có độ lớn như nhau",
+          "Trọng lực có phương tiếp xúc với vật tác dụng",
+          "Trọng lực có độ lớn bằng khối lượng của vật"
+        ],
+        0,
+        "Trọng lực là lực hút của Trái Đất tác dụng lên vật."
+      ],
+      [
+        "Nếu kí hiệu tốc độ trung bình là $v_{tb}$; quãng đường vật đi được là s; thời gian vật đi hết quãng đường s là t thì biểu thức nào sau đây đúng",
+        [
+          "$v_{tb}=s/t$",
+          "$v_{tb}=s-t$",
+          "$v_{tb}=st$",
+          "$v_{tb}=t/s$"
+        ],
+        0,
+        "Tốc độ trung bình bằng tổng quãng đường chia thời gian đi."
+      ],
+      [
+        "Bước nào là bước đầu tiên trong phương pháp tìm hiểu thế giới tự nhiên dưới góc độ vật lí",
+        [
+          "Đề xuất vấn đề",
+          "Quan sát suy luận",
+          "Hình thành giả thuyết",
+          "Kiểm tra giả thuyết"
         ],
         1,
-        "Không còn lực, vật giữ nguyên vận tốc theo định luật I Newton."
+        "Quan sát hiện tượng giúp nhận ra vấn đề cần nghiên cứu, rồi mới hình thành và kiểm tra giả thuyết."
       ],
       [
-        "Gia tốc của vật được xác định bởi biểu thức",
+        "Đặc điểm nào sau đây đúng khi nói về lực ma sát trượt. Lực ma sát trượt tác dụng lên vật có hướng",
         [
-          "$\\vec a=\\frac{\\vec v-\\vec v_0}{t+t_0}$",
-          "$\\vec a=\\frac{\\Delta\\vec x}{\\Delta t}$",
-          "$\\vec a=\\frac{\\Delta\\vec v}{\\Delta t}$",
-          "$\\vec a=\\frac{\\vec v+\\vec v_0}{t-t_0}$"
+          "cùng hướng chuyển động của vật",
+          "vuông góc với hướng chuyển động của vật",
+          "hợp với hướng chuyển động một góc 450",
+          "ngược với hướng chuyến động của vật"
         ],
-        2,
-        "Gia tốc trung bình là biến thiên vectơ vận tốc chia khoảng thời gian."
+        3,
+        "Ma sát trượt cản chuyển động tương đối giữa hai mặt."
       ],
       [
-        "Một xe máy chuyển động trên đường thẳng theo hướng từ Đông sang Tây. Sau một khoảng thời gian t là 20 phút, xe máy cách vị trí xuất phát $15\\,\\mathrm{km}$. Vận tốc của xe máy trong khoảng thời gian t được xác định như thế nào?",
+        "Xét chuyển động ném ngang của một vật trong không khí và vật rơi tự do ở cùng độ cao. Bỏ qua sức cản của không khí, vật ở gần so với mặt đất. Thời gian chuyển động của vật ném ngang",
         [
-          "$45\\,\\mathrm{km/h}$ theo hướng Đông – Tây.",
-          "$45\\,\\mathrm{km/h}$.",
-          "$55\\,\\mathrm{km/h}$ theo hướng Đông – Tây.",
-          "$55\\,\\mathrm{km/h}$."
+          "nhỏ hơn thời gian chuyển động rơi tự do",
+          "lớn hơn thời gian chuyển động rơi tự do",
+          "bằng hoặc lớn hơn thời gian rơi tự do",
+          "bằng thời gian chuyển động rơi tự do"
+        ],
+        3,
+        "Cả hai có cùng độ cao và cùng vận tốc đầu theo phương đứng bằng không, nên thời gian rơi bằng nhau."
+      ],
+      [
+        "Chọn câu đúng. Gia tốc rơi tự do của một vật rơi trên bề mặt trái đất",
+        [
+          "tùy thuộc vào vị trí của vật trên trái đất",
+          "có giá trị luôn bằng $9{,}8\\,\\mathrm{m/s^2}$",
+          "có giá trị luôn bằng – $9{,}8\\,\\mathrm{m/s^2}$",
+          "không phụ thuộc vào vị trí của vật trên trái đất"
         ],
         0,
-        "Đổi 20 phút thành một phần ba giờ. Vận tốc có độ lớn $15\\cdot3=45\\,\\mathrm{km/h}$, hướng từ Đông sang Tây."
+        "Gia tốc rơi tự do thay đổi theo vĩ độ và độ cao."
       ],
       [
-        "Ký hiệu trên các thiết bị thí nghiệm mang ý nghĩa nào sau đây?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M116 104L151 56M121 96L104 82L138 47L154 60M131 72Q115 62 122 42Q90 67 110 82\"/><circle cx=\"130\" cy=\"78\" r=\"54\" fill=\"none\" stroke=\"#e53d39\" stroke-width=\"7\"/><path d=\"M92 40L168 116\" stroke=\"#e53d39\" stroke-width=\"7\"/></svg></div>",
+        "Chọn phát biểu đúng. Rơi tự do là sự rơi của một vật",
         [
-          "Nơi cấm lửa.",
-          "Nhiệt độ cao.",
-          "Tránh ánh nắng chiếu trực tiếp.",
-          "Chất dễ cháy."
-        ],
-        0,
-        "Vòng tròn đỏ gạch chéo biểu tượng lửa chỉ nơi cấm lửa."
-      ],
-      [
-        "Một vật có khối lượng m đặt ở nơi có gia tốc trọng trường g. Phát biểu nào sau đây sai?",
-        [
-          "Trọng lực có độ lớn được xác định bởi biểu thức $P=mg$.",
-          "Điểm đặt của trọng lực là trọng tâm của vật.",
-          "Trọng lực tỉ lệ nghịch với khối lượng của vật.",
-          "Trọng lực là lực hút của Trái Đất tác dụng lên vật."
-        ],
-        2,
-        "Trọng lực $P=mg$ tỉ lệ thuận với khối lượng."
-      ],
-      [
-        "Tính chất của chuyển động rơi tự do là",
-        [
-          "chuyển động ném ngang.",
-          "chuyển động thẳng nhanh dần đều.",
-          "chuyển động thẳng đều.",
-          "chuyển động thẳng chậm dần đều."
+          "chịu tác dụng của trọng lực và lực cản không khí",
+          "chỉ chịu tác dụng của trọng lực",
+          "chịu tác dụng của nhiều lực",
+          "chỉ chịu tác dụng của lực cản không khí"
         ],
         1,
-        "Vật thả từ nghỉ rơi thẳng đứng với gia tốc không đổi."
+        "Trong rơi tự do chỉ có trọng lực tác dụng."
       ],
       [
-        "Mét trên giây bình phương (m/s²) là đơn vị của:",
+        "Đặc điểm nào sau đây đúng khi nói về hai lực cân bằng. Hai lực cân bằng",
         [
-          "gia tốc.",
-          "lực",
-          "vận tốc",
-          "khối lượng."
-        ],
-        0,
-        "Gia tốc có đơn vị vận tốc chia thời gian, tức $\\mathrm{m/s^2}$."
-      ],
-      [
-        "Điều nào sau đây sai khi nói về đặc điểm của hai lực cân bằng?",
-        [
-          "Đặt vào hai vật.",
-          "Cùng giá.",
-          "Ngược chiều.",
-          "Cùng độ lớn."
-        ],
-        0,
-        "Hai lực cân bằng cùng tác dụng lên một vật."
-      ],
-      [
-        "Khi vật được ném theo phương ngang thì trên phương ngang Ox",
-        [
-          "vật chuyển động nhanh dần đều.",
-          "vật có gia tốc a = g.",
-          "vật chuyển động thẳng đều.",
-          "phương trình chuyển động của vật là $x=v_0t+gt^2/2$."
-        ],
-        2,
-        "Bỏ qua lực cản, gia tốc ngang bằng không nên vận tốc ngang không đổi."
-      ],
-      [
-        "Đâu là hành động không phù hợp khi học sinh tiến hành làm việc trong phòng thí nghiệm của nhà trường ?",
-        [
-          "Đọc kĩ hướng dẫn sử dụng hoặc lắng nghe kĩ thầy cô hướng dẫn sử dụng dụng cụ.",
-          "Không di chuyển, nô đùa trong phòng thí nghiệm",
-          "Tắt điện khi ra khỏi phòng thí nghiệm.",
-          "Để nguyên đồ thí nghiệm tại chỗ sau khi thực hành xong."
-        ],
-        3,
-        "Sau buổi thực hành phải thu dọn thiết bị theo hướng dẫn."
-      ],
-      [
-        "Hai lực cân bằng không thể:",
-        [
-          "đồng quy tại một điểm.",
-          "cùng phương.",
-          "cùng độ lớn.",
-          "cùng hướng."
-        ],
-        3,
-        "Hai lực cùng hướng khác không có tổng độ lớn dương nên không cân bằng."
-      ],
-      [
-        "Vật được ném ngang ở độ cao $45\\,\\mathrm{m}$. Bỏ qua sức cản của không khí và lấy $g=10\\,\\mathrm{m/s^2}$. Thời gian vật rơi tới khi chạm đất là:",
-        [
-          "$9\\,\\mathrm{s}$.",
-          "$4{,}5\\,\\mathrm{s}$",
-          "$3\\,\\mathrm{s}$.",
-          "$\\sqrt3\\,\\mathrm s$."
-        ],
-        2,
-        "Thời gian rơi $t=\\sqrt{2h/g}=\\sqrt9=3\\,\\mathrm s$."
-      ],
-      [
-        "Phát biểu nào sau đây đúng?",
-        [
-          "Vật giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều khi nó không chịu lực nào tác dụng hoặc các lực tác dụng lên vật có hợp lực bằng không.",
-          "Gia tốc của vật tỉ lệ thuận với độ lớn lực tác dụng tác dụng lên vật.",
-          "Khi hợp lực tác dụng lên một vât bằng không thì vật không thể chuyển động được",
-          "Do quán tính nên mọi vật đang chuyển động đều có xu hướng dừng lại."
-        ],
-        0,
-        "Định luật I Newton nêu điều kiện giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều."
-      ],
-      [
-        "Chọn phát biểu sai: Độ dịch chuyển",
-        [
-          "có đơn vị là mét.",
-          "phụ thuộc vào điểm đầu và điểm cuối của vật chuyển động, không phụ thuộc vào hình dạng quỹ đạo.",
-          "là đại lượng vectơ.",
-          "luôn có độ lớn bằng quãng đường đi được."
-        ],
-        3,
-        "Quãng đường phụ thuộc lộ trình, còn dịch chuyển chỉ phụ thuộc hai đầu mút."
-      ],
-      [
-        "Theo định luật III Newton thì lực và phản lực là cặp lực",
-        [
-          "xuất hiện hoặc mất đi đồng thời.",
-          "cân bằng.",
-          "có cùng điểm đặt.",
-          "cùng độ lớn và cùng chiều."
-        ],
-        0,
-        "Lực và phản lực xuất hiện đồng thời trên hai vật khác nhau."
-      ],
-      [
-        "Một vật rơi tự do, thời gian rơi từ khi thả đến khi vật chạm đất là t. Độ cao nơi thả  vật là",
-        [
-          "$h=v_0t-\\frac{at^2}{2}$",
-          "$h=\\frac{gt^2}{2}$",
-          "$h=vt$",
-          "$h=gt$"
+          "tác dụng lên 2 vật",
+          "có cùng độ lớn",
+          "cùng chiều",
+          "khác nhau về độ lớn"
         ],
         1,
-        "Vật thả từ nghỉ có vận tốc đầu bằng không nên $h=gt^2/2$."
+        "Hai lực cân bằng cùng giá, cùng độ lớn, ngược chiều và tác dụng lên cùng vật."
       ],
       [
-        "Tổng hợp lực là",
+        "Chọn phát biểu đúng. Theo định luật I Newton, một vật chuyển động thẳng đều là do",
         [
-          "phép thay thế các lực tác dụng đồng thời vào cùng một vật bằng một lực có tác dụng giống hệt như các lực ấy.",
-          "phép thay thế một lực tác dụng vào một vật bằng bằng hai hay nhiều lực tác dụng lên vật đó.",
-          "phép thay thế một lực tác dụng vào vật bằng các lực có tác dụng giống hệt như lực ấy.",
-          "phép thay thế các lực tác dụng đồng thời vào cùng một vật bằng một lực."
-        ],
-        0,
-        "Tổng hợp lực là thay các lực đồng thời bằng một lực duy nhất có cùng tác dụng."
-      ],
-      [
-        "Các lực tác dụng lên một vật gọi là cân bằng khi",
-        [
-          "hợp lực của tất cả các lực tác dụng lên vật bằng không.",
-          "hợp lực của tất cả các lực tác dụng lên vật là hằng số.",
-          "vật chuyển động với gia tốc không đổi.",
-          "vật đứng yên."
-        ],
-        0,
-        "Cân bằng khi tổng vectơ các lực bằng không."
-      ],
-      [
-        "Vật nào sau đây chuyển động theo quán tính?",
-        [
-          "Vật chuyển động rơi tự do.",
-          "Vật chuyển động trên một đường thẳng.",
-          "Vật rơi tự do từ trên cao xuống không ma sát.",
-          "Vật chuyển động khi tất cả các lực tác dụng lên vật mất đi."
+          "hợp lực tác dụng lên vật khác không",
+          "lực ma sát tác dụng lên vật quá nhỏ không cản trở được chuyển động",
+          "vật chịu tác dụng của trọng lực và lực ma sát",
+          "không có lực tác dụng hoặc hợp lực tác dụng vào vật bằng không"
         ],
         3,
-        "Chuyển động theo quán tính xảy ra khi không còn lực hoặc khi hợp lực bằng không."
+        "Theo quán tính, khi hợp lực bằng không thì vật đang chuyển động sẽ giữ vận tốc."
+      ],
+      [
+        "Trong chuyển động ném ngang của một vật trong không khí ở gần so với mặt đất, bỏ qua sức cản của không khí. Ta có thể phân tích chuyển động ném ngang thành 2 thành phần: theo phương ngang và theo phương thẳng đứng. Phát biểu nào sau đây đúng",
+        [
+          "vận tốc của vật theo phương ngang không thay đổi",
+          "vận tốc của vật ngay khi vừa chạm đất bằng không",
+          "vận tốc của vật trong quá trình chuyển động không đổi",
+          "vận tốc của vật theo phương thẳng đứng không đổi"
+        ],
+        0,
+        "Khi bỏ qua lực cản, gia tốc ngang bằng không nên vận tốc ngang không đổi."
+      ],
+      [
+        "Một xe máy chuyển động từ hướng Bắc đến hướng Nam thì lực cản của không khí tác dụng lên xe có hướng",
+        [
+          "từ hướng Bắc đến Nam",
+          "từ hướng Tây đến Đông",
+          "từ hướng Đông đến Tây",
+          "từ hướng Nam đến Bắc"
+        ],
+        3,
+        "Lực cản không khí ngược hướng xe chuyển động, tức từ Nam hướng Bắc."
+      ],
+      [
+        "Chọn phát biểu đúng. Chuyển động thẳng biến đổi đều là chuyển động thẳng có",
+        [
+          "độ dịch chuyển không đổi",
+          "vận tốc không đổi",
+          "quãng đường không đổi",
+          "gia tốc không đổi"
+        ],
+        3,
+        "Chuyển động thẳng biến đổi đều có vận tốc biến thiên đều, tức gia tốc không đổi."
+      ],
+      [
+        "Chọn phát biểu đúng khi nói về gia tốc. Gia tốc là",
+        [
+          "độ thay đổi độ dịch chuyển theo thời gian",
+          "độ thay đổi quãng đường trong một đơn vị thời gian",
+          "độ thay đổi thời gian theo độ dịch chuyển",
+          "độ thay đổi vận tốc trong một đơn vị thời gian"
+        ],
+        3,
+        "Gia tốc cho biết mức thay đổi vận tốc trong một đơn vị thời gian."
+      ],
+      [
+        "Trong hệ đo lường quốc tế (SI). Đơn vị nào sau đây là đơn vị cơ bản",
+        [
+          "giây (s)",
+          "mét/giây (m/s)",
+          "kilômét/giờ (km/h)",
+          "Niutơn (N)"
+        ],
+        0,
+        "Giây là đơn vị cơ bản của thời gian, các đơn vị còn lại là dẫn xuất."
+      ],
+      [
+        "Gọi $F_{ms}$ là độ lớn của lực ma sát trượt, $\\mu$ là hệ số ma sát trượt, N là độ lớn lực ép vuông góc với bề mặt tiếp xúc giữa hai vật. Biểu thức nào sau đây đúng",
+        [
+          "$F_{ms}=\\mu N$",
+          "$N=\\mu F_{ms}$",
+          "$F_{ms}=N-\\mu$",
+          "$\\mu=NF_{ms}$"
+        ],
+        0,
+        "Độ lớn ma sát trượt bằng hệ số ma sát nhân áp lực."
+      ],
+      [
+        "Phát biểu nào sau đây đúng khi nói về độ dịch chuyển",
+        [
+          "Độ dịch chuyển chính là quãng đường vật đi được",
+          "Độ dịch chuyển được đo bằng tốc độ chuyển động",
+          "Độ dịch chuyển là đại lượng vô hướng",
+          "Độ dịch chuyển là đại lượng véctơ"
+        ],
+        3,
+        "Độ dịch chuyển có độ lớn và hướng từ vị trí đầu tới vị trí cuối."
+      ],
+      [
+        "Phát biểu nào sau đây đúng. Độ dịch chuyển và quãng đường vật đi được",
+        [
+          "cùng là đại lượng vô hướng",
+          "luôn cùng dấu",
+          "cùng đơn vị",
+          "cùng là đại lượng vectơ"
+        ],
+        2,
+        "Cả hai cùng đo bằng đơn vị độ dài, chẳng hạn mét."
+      ],
+      [
+        "Cho hai lực cùng phương, cùng chiều, có độ lớn: $F_1=6\\,\\mathrm{N}$; $F_2=8\\,\\mathrm{N}$. Hợp lực của hai lực có độ lớn bằng",
+        [
+          "$10\\,\\mathrm{N}$",
+          "$14\\,\\mathrm{N}$",
+          "$15\\,\\mathrm{N}$",
+          "$2\\,\\mathrm{N}$"
+        ],
+        1,
+        "Hai lực cùng chiều nên cộng độ lớn, $6+8=14\\,\\mathrm N$."
+      ],
+      [
+        "Cho lực F có độ lớn bằng $5\\,\\mathrm{N}$. Phân tích lực F ra thành 2 lực $F_1$, $F_2$ theo hai phương vuông góc nhau. Biết $F_1=3\\,\\mathrm{N}$, lực $F_2$ có độ lớn bằng",
+        [
+          "$2\\,\\mathrm{N}$",
+          "$8\\,\\mathrm{N}$",
+          "$4\\,\\mathrm{N}$",
+          "$3\\,\\mathrm{N}$"
+        ],
+        2,
+        "Hai thành phần vuông góc, $F_2=\\sqrt{5^2-3^2}=4\\,\\mathrm N$."
+      ],
+      [
+        "Khi vật có khối lượng $1\\,\\mathrm{kg}$ trượt trên mặt phẳng ngang và lực kéo theo phương ngang. Lấy $g=10\\,\\mathrm{m/s^2}$ hệ số ma sát trượt giữa vật và mặt phẳng bằng 0,1. Lực ma sát trượt tác dụng lên vật có độ lớn<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M23 120H238M67 120V78H127V120M127 99H210l-9-6M210 99l-9 6\"/><text fill=\"currentColor\" font-size=\"13\" x=\"168\" y=\"89\">F</text></svg></div>",
+        [
+          "$100\\,\\mathrm{N}$",
+          "$10\\,\\mathrm{N}$",
+          "$0{,}1\\,\\mathrm{N}$",
+          "$1\\,\\mathrm{N}$"
+        ],
+        3,
+        "Lực kéo ngang nên $N=mg$. Ma sát trượt $F=0{,}1\\cdot1\\cdot10=1\\,\\mathrm N$."
+      ],
+      [
+        "Một vật chịu tác dụng của các lực cân bằng thì",
+        [
+          "vật đứng yên hoặc chuyển động thẳng đều",
+          "vật chuyển động chậm dần đều",
+          "vật chuyển động nhanh dần đều",
+          "vật chuyển động rơi tự do"
+        ],
+        0,
+        "Các lực cân bằng cho gia tốc bằng không nên vật đứng yên hoặc đi thẳng đều."
+      ],
+      [
+        "Chọn câu đúng. Những nghiên cứu về bức xạ ánh sáng đã giúp cho các nhà vật lí phát hiện ra",
+        [
+          "pin và acquy",
+          "Kính hiển vi",
+          "tia laser",
+          "ôtô điện"
+        ],
+        2,
+        "Laser là ứng dụng của hiện tượng phát xạ kích thích trong quang học."
+      ],
+      [
+        "Chọn phát biểu đúng. Tàu thuyền có thể nổi và di chuyển được trên mặt nước là do",
+        [
+          "lực nâng của nước cân bằng với trọng lực",
+          "trọng lực tác dụng lên thuyền không đáng kể",
+          "thuyền có trọng lượng quá lớn",
+          "thuyền có trọng lượng quá nhỏ"
+        ],
+        0,
+        "Khi thuyền nổi cân bằng theo phương đứng, lực đẩy của nước cân bằng trọng lực."
+      ],
+      [
+        "Trong chuyển động thẳng biến đổi đều, chọn gốc thời gian tại thời điểm vật bắt đầu biến đổi chuyển động ($t_0=0$). Với các kí hiệu: a là gia tốc; t là thời gian; v là vận tốc tại thời điểm t, $v_0$ là vận tốc ban đầu. Biểu thức nào sau đây đúng:",
+        [
+          "$a=v_0+vt$",
+          "$v=v_0+at$",
+          "$a=v+v_0t$",
+          "$v=a+v_0t$"
+        ],
+        1,
+        "Tích phân gia tốc không đổi hoặc biến đổi $a=(v-v_0)/t$ cho $v=v_0+at$."
+      ],
+      [
+        "Cách làm nào sau đây có thể làm giảm sai số ngẫu nhiên trong quá trình làm thí nghiệm",
+        [
+          "Thay dụng cụ trong quá trình đo",
+          "Đo một lần duy nhất, lấy kết quả",
+          "Đo thật nhanh, đọc kết quả nhanh",
+          "Thực hiện đo lặp đi lặp lại nhiều lần"
+        ],
+        3,
+        "Đo lặp lại nhiều lần và lấy trung bình giúp giảm ảnh hưởng sai số ngẫu nhiên."
       ]
     ],
-    "tf": [
-      {
-        "stem": "Một bóng đèn có khối lượng $500\\,\\mathrm{g}$ được treo thẳng đứng vào trần nhà bằng một sợi dây và đang ở trạng thái cân bằng. Lấy $g=10\\,\\mathrm{m/s^2}$.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M40 18H220M130 18V86M117 86H143V99H117Z\"/><circle cx=\"130\" cy=\"120\" r=\"24\" stroke=\"currentColor\" fill=\"none\"/></svg></div>",
-        "items": [
-          [
-            "Bóng đèn chịu tác dụng của 2 lực là trọng lực và lực căng dây.",
-            true,
-            "Bóng đèn chịu lực kéo của dây và lực hút của Trái Đất."
-          ],
-          [
-            "Lực căng dây có độ lớn $5\\,\\mathrm{N}$.",
-            true,
-            "Đèn cân bằng nên $T=mg=0{,}5\\cdot10=5\\,\\mathrm N$."
-          ],
-          [
-            "Nếu dây treo chỉ chịu tác dụng của một lực căng giới hạn là $5{,}5\\,\\mathrm{N}$ thì nó bị đứt.",
-            false,
-            "Lực căng 5 N thấp hơn giới hạn 5,5 N nên dây không đứt."
-          ],
-          [
-            "Cặp lực dây tác dụng lên trần nhà và lực dây tác dụng lên đèn là cặp lực cân bằng.",
-            false,
-            "Các lực đặt trên hai vật khác nhau nên không cân bằng."
-          ]
-        ]
-      },
-      {
-        "stem": "Một vật được ném theo phương ngang ở độ cao h so với mặt đất, thời gian chuyển động của vật là $0{,}5\\,\\mathrm{s}$, vận tốc đầu $10\\,\\mathrm{m/s}$. Lấy $g=10\\,\\mathrm{m/s^2}$.",
-        "items": [
-          [
-            "Vật chuyển động theo phương thẳng đứng là chuyển động thẳng nhanh dần đều.",
-            true,
-            "Gia tốc đứng không đổi hướng xuống, ban đầu vận tốc đứng bằng không."
-          ],
-          [
-            "Vật được ném ở độ cao $1{,}25\\,\\mathrm{m}$.",
-            true,
-            "Độ cao $h=10\\cdot0{,}5^2/2=1{,}25\\,\\mathrm m$."
-          ],
-          [
-            "Tầm bay xa của vật $5\\,\\mathrm{m}$.",
-            true,
-            "Tầm xa $L=10\\cdot0{,}5=5\\,\\mathrm m$."
-          ],
-          [
-            "Góc hợp bởi phương vận tốc và phương ngang sau khi ném $0{,}2\\,\\mathrm{s}$ là $11^\\circ$ (làm tròn đến phần nguyên)",
-            true,
-            "Khóa gốc ghi sai nhưng $\\tan\\theta=gt/v_0=0{,}2$ nên $\\theta\\approx11{,}31^\\circ$, làm tròn được $11^\\circ$. Vì vậy mệnh đề đúng."
-          ]
-        ]
-      }
-    ],
+    "tf": [],
     "short": [],
     "essay": [
       {
         "title": "Câu 1",
-        "points": 1.5,
-        "question": "a. Dưới tác dụng của một lực $30\\,\\mathrm{N}$ không đổi, một vật chuyển động với gia tốc bằng $0{,}5\\,\\mathrm{m/s^2}$. Tìm khối lượng của vật? b. Ở các sân bay thường người ta thiết kế đường băng rất dài. Tại sao phải thiết kế như vậy, mà không làm ngắn hơn?",
-        "solution": "$m=F/a=30/0{,}5=60\\,\\mathrm{kg}$. Máy bay có quán tính lớn, cần quãng đường dài để đạt tốc độ cất cánh với gia tốc hữu hạn hoặc giảm tốc khi hạ cánh."
+        "points": 1,
+        "question": "Một vật chuyển động thẳng đều có đồ thị độ dịch chuyển theo thời gian như hình bên. Dựa vào đồ thị hãy tính a. vận tốc của vật trong khoảng thời gian từ 0 đến 2h b. Quãng đường vật đi được trong thời gian từ 0 đến 2h<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M36 15V130H235M36 130L206 30M36 30H206V130M36 80H121V130\"/><text fill=\"currentColor\" font-size=\"13\" x=\"3\" y=\"13\">d (km)</text><text fill=\"currentColor\" font-size=\"13\" x=\"227\" y=\"147\">t (h)</text><text fill=\"currentColor\" font-size=\"13\" x=\"12\" y=\"34\">90</text><text fill=\"currentColor\" font-size=\"13\" x=\"12\" y=\"84\">45</text><text fill=\"currentColor\" font-size=\"13\" x=\"17\" y=\"141\">O</text><text fill=\"currentColor\" font-size=\"13\" x=\"118\" y=\"146\">1</text><text fill=\"currentColor\" font-size=\"13\" x=\"202\" y=\"146\">2</text></svg></div>",
+        "solution": "Độ dốc đồ thị là $v=90/2=45\\,\\mathrm{km/h}$. Vật đi một chiều nên quãng đường bằng độ lớn dịch chuyển, $90\\,\\mathrm{km}$."
       },
       {
         "title": "Câu 2",
         "points": 1,
-        "question": "Một người công nhân đẩy chiếc xe trượt có khối lượng m bằng $320\\,\\mathrm{kg}$ qua đoạn đường $1{,}8\\,\\mathrm{m}$ trên một mặt hồ đóng băng không ma sát. Anh ta tác dụng một lực F theo phương ngang có độ lớn không đổi $130\\,\\mathrm{N}$. Nếu xe xuất phát từ trạng thái nghỉ thì vận tốc cuối cùng của nó là bao nhiêu ?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M14 138H249M40 65L66 90L92 89M66 90L38 135M61 100L72 134M92 58H200V117H92ZM92 58L200 117M80 132H224L239 120M120 117V132M178 117V132\"/><circle cx=\"36\" cy=\"52\" r=\"10\" fill=\"currentColor\"/></svg></div>",
-        "solution": "Gia tốc $a=130/320=0{,}40625\\,\\mathrm{m/s^2}$. Từ nghỉ, $v=\\sqrt{2as}=\\sqrt{2\\cdot0{,}40625\\cdot1{,}8}\\approx1{,}21\\,\\mathrm{m/s}$."
+        "question": "Một chiếc xe đang chạy với tốc độ $72\\,\\mathrm{km/h}$ thì hãm phanh và chuyển động thẳng chậm dần đều, sau 10 giây kể từ lúc hãm phanh thì xe dừng lại. Tính gia tốc của xe và quãng đường xe đi được trong khoảng thời gian $1\\,\\mathrm{s}$ cuối cùng trước khi xe dừng lại.",
+        "solution": "Đổi $72\\,\\mathrm{km/h}=20\\,\\mathrm{m/s}$. Gia tốc $a=(0-20)/10=-2\\,\\mathrm{m/s^2}$. Ở giây cuối tốc độ giảm từ 2 m/s về 0 nên đi được $(2+0)/2=1\\,\\mathrm m$."
       },
       {
         "title": "Câu 3",
-        "points": 0.5,
-        "question": "Vật $m=20\\,\\mathrm{kg}$ được giữ vào tường nhờ dây treo AC và thanh nhẹ AB. Cho $\\alpha=45^\\circ$, $\\beta=60^\\circ$. Tính lực căng dây AC và lực đàn hồi của thanh AB. Lấy $g=10\\,\\mathrm{m/s^2}$.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M66 5V154M66 138L185 19L66 87M185 19V74M66 107Q81 107 88 116M66 62Q82 62 88 74\"/><text fill=\"currentColor\" font-size=\"13\" x=\"190\" y=\"19\">A</text><text fill=\"currentColor\" font-size=\"13\" x=\"48\" y=\"145\">B</text><text fill=\"currentColor\" font-size=\"13\" x=\"47\" y=\"89\">C</text><text fill=\"currentColor\" font-size=\"13\" x=\"74\" y=\"101\">α</text><text fill=\"currentColor\" font-size=\"13\" x=\"75\" y=\"60\">β</text><text fill=\"currentColor\" font-size=\"13\" x=\"204\" y=\"88\">m</text><circle cx=\"185\" cy=\"84\" r=\"11\" fill=\"currentColor\"/></svg></div>",
-        "solution": "Gọi lực thanh là $F$, lực căng là $T$. Cân bằng cho $F\\sin45^\\circ=T\\sin60^\\circ$ và $F\\cos45^\\circ-T\\cos60^\\circ=200$. Suy ra $T=200/(\\sin60^\\circ-\\cos60^\\circ)\\approx546{,}4\\,\\mathrm N$ và $F\\approx669{,}2\\,\\mathrm N$."
+        "points": 1,
+        "question": "Hai lực đồng quy có độ lớn $F_1=6\\,\\mathrm{N}$, $F_2=8\\,\\mathrm{N}$. Biết hai lực có phương vuông góc nhau. Hãy tìm độ lớn của hợp lực và vẽ hình biểu diễn hợp lực đó",
+        "solution": "Hai lực vuông góc nên hợp lực là đường chéo hình chữ nhật, độ lớn $F=\\sqrt{6^2+8^2}=10\\,\\mathrm N$.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M55 120V30l-5 8M55 30l5 8M55 120H175l-8-5M175 120l-8 5M55 120L175 30l-10 1M175 30l-4 9M55 30H175V120\"/><text fill=\"currentColor\" font-size=\"13\" x=\"23\" y=\"73\">6 N</text><text fill=\"currentColor\" font-size=\"13\" x=\"99\" y=\"140\">8 N</text><text fill=\"currentColor\" font-size=\"13\" x=\"107\" y=\"60\">10 N</text></svg></div>"
       }
     ]
   },
@@ -789,231 +826,210 @@ const examsPhysics10 = [
   },
   {
     "id": "vatli-10-de-04",
-    "title": "Đề 04 · Cuối học kì I Vật lý 10 · THPT số 1 Ngô Gia Tự",
+    "title": "Đề 04 · Cuối học kì I Vật lý 10 · THPT Quế Sơn",
     "subject": "physics",
     "minutes": 45,
-    "mcUnit": 0.3,
-    "shortUnit": 0.5,
-    "essayPoints": 3,
-    "school": "Trường THPT số 1 Ngô Gia Tự",
-    "province": "Đắk Lắk",
-    "year": "2025–2026",
-    "description": "Kiểm tra cuối học kì I năm học 2025–2026, mã đề 010.",
+    "mcUnit": 0.3333333333333333,
+    "shortUnit": 0,
+    "essayPoints": 5,
+    "school": "THPT Quế Sơn",
+    "province": "Quảng Nam",
+    "year": "2022–2023",
+    "description": "Kiểm tra cuối học kì I năm học 2022–2023, mã đề 201.",
     "source": {
-      "school": "Trường THPT số 1 Ngô Gia Tự",
-      "province": "Đắk Lắk",
-      "year": "2025–2026",
-      "url": "https://vndethi.com/de-cuoi-ki-1-vat-li-10-nam-2025-2026-truong-thpt-so-1-ngo-gia-tu-dak-lak/",
-      "note": "Cuối học kì I. Đề in nhầm chỉ dẫn 18 câu, đáp án có 10 câu phần I. Phân bổ điểm luyện tập phần I và III theo tổng 5 điểm. Bổ sung đơn vị mét cho gia tốc câu 10."
+      "school": "THPT Quế Sơn",
+      "province": "Quảng Nam",
+      "year": "2022–2023",
+      "url": "https://thi247.com/de-cuoi-ky-1-vat-ly-10-nam-2022-2023-truong-thpt-que-son-quang-nam/",
+      "note": "Cuối học kì I. Hướng dẫn chấm mã 201, mỗi câu trắc nghiệm bằng 1/3 điểm."
     },
     "questions": [
       [
-        "Đặc điểm nào sau đây là của cặp \"lực và phản lực\"?",
+        "Với $\\vec F$ là lực tác dụng, $m$ là khối lượng, $\\vec a$ là gia tốc, hệ thức nào sau đây là đúng theo định luật II Niuton.",
         [
-          "Tác dụng vào cùng một vật.",
-          "Bằng nhau về độ lớn nhưng không cùng giá.",
-          "Tác dụng vào hai vật khác nhau.",
-          "Không bằng nhau về độ lớn."
-        ],
-        2,
-        "Theo định luật III Newton, mỗi vật trong cặp tương tác chịu một lực do vật còn lại tác dụng."
-      ],
-      [
-        "Đại lượng đặc trưng cho mức quán tính của một vật là",
-        [
-          "vận tốc.",
-          "trọng lượng.",
-          "khối lượng.",
-          "lực."
-        ],
-        2,
-        "Khối lượng càng lớn, gia tốc càng nhỏ khi cùng chịu một lực nên quán tính càng lớn."
-      ],
-      [
-        "Điều gì xảy ra đối với hệ số ma sát giữa hai mặt tiếp xúc nếu diện tích hai mặt tiếp xúc tăng lên?",
-        [
-          "Tăng lên.",
-          "Giảm đi.",
-          "Không biết được.",
-          "Không thay đổi."
+          "$\\vec F=-m\\vec a$",
+          "$a=F/m$",
+          "$\\vec a=F/m$",
+          "$\\vec F=m\\vec a$"
         ],
         3,
-        "Hệ số ma sát phụ thuộc vật liệu và trạng thái bề mặt, độc lập với diện tích tiếp xúc trong mô hình này."
+        "Dạng vectơ của định luật II là $\\vec F=m\\vec a$, thể hiện cả hướng và độ lớn."
       ],
       [
-        "Sử dụng dụng cụ đo để đọc kết quả là",
+        "Theo định luật III Niu-tơn thì lực và phản lực là cặp lực",
         [
-          "phép đo thực nghiệm.",
-          "phép đo gián tiếp.",
-          "phép đo đồ thị.",
-          "phép đo trực tiếp."
+          "cùng độ lớn và cùng chiều.",
+          "có cùng điểm đặt.",
+          "xuất hiện hoặc mất đi đồng thời.",
+          "cân bằng."
         ],
-        3,
-        "Kết quả đọc ngay trên dụng cụ, không cần suy ra qua công thức nên đây là đo trực tiếp."
+        2,
+        "Hai lực là hai mặt của cùng một tương tác nên xuất hiện và mất đi đồng thời."
       ],
       [
-        "Cho hai lực đồng qui có cùng độ lớn $600\\,\\mathrm{N}$. Hỏi góc giữa 2 lực bằng bao nhiêu thì hợp lực cũng có độ lớn bằng $600\\,\\mathrm{N}$.",
+        "Cho 2 lực cùng phương, cùng chiều, có độ lớn bằng $4\\,\\mathrm{N}$ và $3\\,\\mathrm{N}$. Độ lớn hợp lực của hai lực này bằng",
         [
-          "$\\alpha=180^\\circ$",
-          "$\\alpha=120^\\circ$",
-          "$\\alpha=0^\\circ$",
-          "$\\alpha=90^\\circ$"
-        ],
-        1,
-        "$F^2=2F^2(1+\\cos\\alpha)$ nên $\\cos\\alpha=-1/2$, suy ra $\\alpha=120^\\circ$."
-      ],
-      [
-        "Một lực có độ lớn $4\\,\\mathrm{N}$ tác dụng lên vật có khối lượng $0{,}8\\,\\mathrm{kg}$ đang đứng yên. Bỏ qua ma sát và các lực cản. Gia tốc của vật bằng",
-        [
-          "$32\\,\\mathrm{m/s^2}$.",
-          "$5\\,\\mathrm{m/s^2}$.",
-          "$0{,}005\\,\\mathrm{m/s^2}$.",
-          "$3{,}2\\,\\mathrm{m/s^2}$."
-        ],
-        1,
-        "Định luật II Newton cho $a=F/m=4/0{,}8=5\\,\\mathrm{m/s^2}$."
-      ],
-      [
-        "Một vật đang đứng yên bắt đầu chuyển động nhanh dần đều, sau $30\\,\\mathrm{s}$ thì vật đạt vận tốc $54\\,\\mathrm{km/h}$. Gia tốc của vật chuyển động là bao nhiêu?",
-        [
-          "$0{,}5\\,\\mathrm{m/s^2}$",
-          "$2\\,\\mathrm{m/s^2}$",
-          "$1{,}8\\,\\mathrm{m/s^2}$",
-          "$0{,}6\\,\\mathrm{m/s^2}$"
+          "$7\\,\\mathrm{N}$.",
+          "$1\\,\\mathrm{N}$.",
+          "$12\\,\\mathrm{N}$.",
+          "$5\\,\\mathrm{N}$."
         ],
         0,
-        "Đổi $54\\,\\mathrm{km/h}=15\\,\\mathrm{m/s}$. Do đó $a=15/30=0{,}5\\,\\mathrm{m/s^2}$."
+        "Cùng chiều, hợp lực có độ lớn $4+3=7\\,\\mathrm N$."
       ],
       [
-        "Biểu hiện nào sau đây không phải là biểu hiện để phát triển năng lực vật lí?",
+        "Gia tốc là một đại lượng",
         [
-          "Có được những kiến thức, kĩ năng cơ bản về vật lí.",
-          "Vận dụng được kiến thức, kĩ năng để khám phá, giải quyết các vấn đề có liên quan trong học tập cũng như trong đời sống.",
-          "Nhận biết được năng lực, sở trường của bản thân, định hướng nghề nghiệp.",
-          "Nhận biết được hạn chế của bản thân để tìm cách khắc phục."
+          "vectơ, cho biết sự thay đổi nhanh hay chậm của sự thay đổi vận tốc",
+          "vô hướng, đặc trưng cho sự biến thiên nhanh hay chậm của chuyển động.",
+          "vectơ, đặc trưng cho sự biến thiên nhanh hay chậm của chuyển động.",
+          "vô hướng, đặc trưng cho tính không đổi của vận tốc."
         ],
-        3,
-        "Tự đánh giá hạn chế và khắc phục thuộc năng lực tự học chung, không đặc thù cho môn Vật lí."
+        0,
+        "Gia tốc là vectơ mô tả biến thiên vận tốc trong một đơn vị thời gian."
       ],
       [
-        "Một vật có khối lượng $2\\,\\mathrm{kg}$ được đặt trên mặt bàn. Trọng lượng của vật bằng bao nhiêu? Lấy $g=9{,}8\\,\\mathrm{m/s^2}$",
+        "Gọi $F_1$, $F_2$ là độ lớn của hai lực thành phần đồng qui, F là độ lớn hợp lực của chúng. Câu nào sau đây là đúng?",
         [
-          "$20\\,\\mathrm{N}$.",
-          "$19{,}6\\,\\mathrm{N}$.",
-          "$19\\,\\mathrm{N}$.",
-          "$19{,}4\\,\\mathrm{N}$."
-        ],
-        1,
-        "$P=mg=2\\cdot9{,}8=19{,}6\\,\\mathrm N$."
-      ],
-      [
-        "Một viên bi được ném theo phương ngang với vận tốc $2\\,\\mathrm{m/s}$ từ độ cao $5\\,\\mathrm{m}$ so với mặt đất. Lấy $g=9{,}8\\,\\mathrm{m/s^2}$. Tầm ném xa của viên bi là ",
-        [
-          "$2{,}82\\,\\mathrm{m}$.",
-          "$1{,}41\\,\\mathrm{m}$.",
-          "$2{,}02\\,\\mathrm{m}$.",
-          "$1\\,\\mathrm{m}$."
+          "F luôn luôn lớn hơn cả $F_1$ và $F_2$.",
+          "F không bao giờ nhỏ hơn cả $F_1$ và $F_2$.",
+          "Trong mọi trường hợp: $\\lvert F_1-F_2\\rvert\\le F\\le F_1+F_2$.",
+          "F không bao giờ bằng $F_1$ hoặc $F_2$."
         ],
         2,
-        "Thời gian rơi $t=\\sqrt{2h/g}$. Tầm xa $L=v_0t=2\\sqrt{10/9{,}8}\\approx2{,}02\\,\\mathrm m$."
+        "Bất đẳng thức tam giác cho giới hạn dưới là hiệu tuyệt đối, giới hạn trên là tổng hai độ lớn."
+      ],
+      [
+        "Một xe khách đang chuyển động với vận tốc $50\\,\\mathrm{km/h}$ thì bất ngờ tăng tốc độ đột ngột, ngay lúc đó các hành khách ngồi trên xe sẽ",
+        [
+          "ngả người về phía sau.",
+          "chúi người về phía trước.",
+          "ngả người sang bên trái.",
+          "ngả người sang bên phải."
+        ],
+        0,
+        "Thân trên người có xu hướng giữ vận tốc cũ khi xe tăng tốc nên ngả về sau so với xe."
+      ],
+      [
+        "Rơi tự do là chuyển động",
+        [
+          "thẳng đều không vận đầu.",
+          "thẳng chậm dần đều.",
+          "thẳng nhanh dần đều không vận đầu.",
+          "thẳng nhanh dần không vận đầu."
+        ],
+        2,
+        "Vật thả từ nghỉ có gia tốc không đổi theo phương thẳng đứng."
+      ],
+      [
+        "Điều nào sau đây là sai khi nói về đặc điểm hai lực cân bằng?",
+        [
+          "Hai lực có điểm đặt trên hai vật khác nhau.",
+          "Hai lực có cùng giá.",
+          "Hai lực có cùng độ lớn.",
+          "Hai lực ngược chiều nhau."
+        ],
+        0,
+        "Hai lực cân bằng phải cùng tác dụng lên một vật."
+      ],
+      [
+        "Đồ thị độ dịch chuyển theo thời gian của vật chuyển động thẳng đều trong hệ tọa độ (dOt) là",
+        [
+          "đường thẳng song song với trục thời gian.",
+          "đường thẳng xiên góc.",
+          "đường cong parabol.",
+          "đường thẳng vuông góc với trục thời gian"
+        ],
+        1,
+        "Vận tốc không đổi khác không cho đồ thị thẳng có độ dốc khác không."
+      ],
+      [
+        "Kết luận nào sau đây là đúng khi nói về độ dịch chuyển và quãng đường đi được của một vật.",
+        [
+          "Độ dịch chuyển và quãng đường đi được đều là đại lượng vectơ.",
+          "Độ dịch chuyển và quãng đường đi được đều là đại lượng vô hướng.",
+          "Độ dịch chuyển là đại lượng vectơ còn quãng đường đi được là đại lượng vô hướng.",
+          "Độ dịch chuyển và quãng đường đi được đều là đại lượng không âm."
+        ],
+        2,
+        "Dịch chuyển có hướng còn quãng đường chỉ thể hiện chiều dài quỹ đạo."
+      ],
+      [
+        "Nếu gọi $v_0$ là vận tốc đầu, v là vận tốc ở thời điểm t, d là độ dịch chuyển, a là gia tốc, công thức nào sau đây không liên quan đến chuyển động thẳng biến đổi đều?",
+        [
+          "$d=v_0t+at^2/2$",
+          "$v^2-v_0^2=2ad$",
+          "$d=vt$",
+          "$v=v_0+at$"
+        ],
+        2,
+        "Vận tốc cuối không bằng vận tốc trung bình trong chuyển động có gia tốc khác không, nên không thể lấy vận tốc cuối nhân thời gian."
+      ],
+      [
+        "Định luật quán tính là tên gọi thay thế cho định luật nào?",
+        [
+          "Định luật II Newton.",
+          "Định luật bảo toàn năng lượng.",
+          "Định luật I Newton.",
+          "Định luật III Newton."
+        ],
+        2,
+        "Định luật I Newton mô tả sự bảo toàn trạng thái chuyển động khi không có hợp lực."
+      ],
+      [
+        "Một chất điểm chuyển động thẳng biến đổi đều có độ dịch chuyển mô tả bằng phương trình $d=2t^2+4t$. Trong đó thời gian t tính bằng giây (s), độ dịch chuyển d tính bằng mét (m). Gia tốc của chất điểm bằng",
+        [
+          "$4\\,\\mathrm{m/s^2}$.",
+          "$8\\,\\mathrm{m/s^2}$",
+          "$2\\,\\mathrm{m/s^2}$.",
+          "$1\\,\\mathrm{m/s^2}$."
+        ],
+        0,
+        "Đối chiếu $d=v_0t+at^2/2$ với phương trình đề cho, $a/2=2$ nên $a=4\\,\\mathrm{m/s^2}$."
+      ],
+      [
+        "Hai vật ở cùng một độ cao, vật I được ném ngang với vận tốc đầu $\\vec v_0$, cùng lúc đó vật II được thả rơi tự do không vận tốc đầu. Bỏ qua sức cản không khí. Kết luận nào đúng?",
+        [
+          "Thời gian rơi phụ thuộc vào khối lượng của mỗi vật.",
+          "Vật I chạm đất trước vật II.",
+          "Vật I chạm đất sau vật II.",
+          "Vật I chạm đất cùng một lúc với vật II."
+        ],
+        3,
+        "Hai vật có cùng phương trình chuyển động theo chiều đứng nên chạm đất cùng lúc."
+      ],
+      [
+        "Trọng lượng của một vật là",
+        [
+          "phương của trọng lực tác dụng lên vật đó.",
+          "độ lớn của trọng lực tác dụng lên vật đó.",
+          "khối lượng của trọng lực tác dụng lên vật đó.",
+          "chiều của trọng lực tác dụng lên vật đó."
+        ],
+        1,
+        "Trọng lượng là độ lớn của lực hút Trái Đất tác dụng lên vật."
       ]
     ],
-    "tf": [
-      {
-        "stem": "Một vật nhỏ chuyển động theo phương ngang với tốc độ $65\\,\\mathrm{m/s}$ và ở độ cao $300\\,\\mathrm{m}$ so với mặt đất. Lấy $g=10\\,\\mathrm{m/s^2}$ và bỏ qua lực cản của không khí.",
-        "items": [
-          [
-            "Tầm bay xa của vật là $503{,}49\\,\\mathrm{m}$",
-            true,
-            "$L=65\\sqrt{60}\\approx503{,}49\\,\\mathrm m$."
-          ],
-          [
-            "Thời gian rơi của vật là $8\\,\\mathrm{s}$.",
-            false,
-            "$t=\\sqrt{2h/g}=\\sqrt{60}\\approx7{,}75\\,\\mathrm s$."
-          ],
-          [
-            "Theo phương ngang vật chuyển động thẳng đều",
-            true,
-            "Không có lực theo phương ngang nên vận tốc ngang không đổi."
-          ],
-          [
-            "Vật chuyển động theo quỹ đạo là một phần của Parabol.",
-            true,
-            "Khử thời gian giữa $x=v_0t$ và $y=gt^2/2$ cho $y=gx^2/(2v_0^2)$."
-          ]
-        ]
-      },
-      {
-        "stem": "Một xe máy có khối lượng $100\\,\\mathrm{kg}$ và một xe ô tô có khối lượng $1000\\,\\mathrm{kg}$ cùng chạy trên đường thẳng nằm ngang. Lấy $g=10\\,\\mathrm{m/s^2}$. Cho hệ số ma sát giữa bánh xe ô tô và mặt đường là 0,05",
-        "items": [
-          [
-            "Trọng lượng của xe máy là $1000\\,\\mathrm{N}$",
-            true,
-            "$P=mg=100\\cdot10=1000\\,\\mathrm N$."
-          ],
-          [
-            "Độ lớn lực ma sát tác dụng lên ô tô là $500\\,\\mathrm{N}$",
-            true,
-            "$F_{ms}=\\mu mg=0{,}05\\cdot1000\\cdot10=500\\,\\mathrm N$."
-          ],
-          [
-            "Xe máy có mức quán tính lớn hơn xe ô tô",
-            false,
-            "Ô tô có khối lượng gấp 10 lần nên quán tính lớn hơn."
-          ],
-          [
-            "Nếu lực phát động của xe ô tô là $1000\\,\\mathrm{N}$ thì gia tốc của xe ô tô là $1\\,\\mathrm{m/s^2}$",
-            false,
-            "$a=(1000-500)/1000=0{,}5\\,\\mathrm{m/s^2}$."
-          ]
-        ]
-      }
-    ],
-    "short": [
-      {
-        "question": "Người ta đẩy một chiếc hộp có khối lượng $2\\,\\mathrm{kg}$ để truyền cho nó một vận tốc đầu $v_0=3\\,\\mathrm{m/s}$. Sau khi đẩy, hộp chuyển động trượt trên sàn nhà. Hệ số ma sát trượt giữa hộp và sàn nhà là 0,2. Lấy $g=9{,}8\\,\\mathrm{m/s^2}$. Lực ma sát tác dụng lên vật có độ lớn bao nhiêu Newton? (Làm tròn kết quả đến chữ số hàng phần trăm)",
-        "answer": "3.92",
-        "unit": "N",
-        "explanation": "$F_{ms}=\\mu mg=0{,}2\\cdot2\\cdot9{,}8=3{,}92\\,\\mathrm N$."
-      },
-      {
-        "question": "Một sợi dây không dãn có khối lượng không đáng kể, đầu trên đươc giữ cố định, đầu dưới treo vật nặng có khối lượng $500\\,\\mathrm{g}$. Lấy $g=9{,}8\\,\\mathrm{m/s^2}$. Khi vật nằm yên cân bằng thì lực căng dây tác dụng lên vật có độ lớn bao nhiêu Newton? (Làm tròn kết quả đến chữ số hàng đơn vị)",
-        "answer": "5",
-        "unit": "N",
-        "explanation": "Vật cân bằng nên $T=mg=0{,}5\\cdot9{,}8=4{,}9\\,\\mathrm N$, làm tròn được $5\\,\\mathrm N$."
-      },
-      {
-        "question": "Hai lực thành phần ngược hướng nhau có các độ lớn $F_1=3\\,\\mathrm{N}$; $F_2=4\\,\\mathrm{N}$ cùng tác dụng lên một vật. Độ lớn hợp lực của chúng bằng bao nhiêu Newton? (Làm tròn kết quả đến chữ số hàng đơn vị)",
-        "answer": "1",
-        "unit": "N",
-        "explanation": "Hai lực ngược hướng nên $F=|4-3|=1\\,\\mathrm N$."
-      },
-      {
-        "question": "Một quả cầu có trọng lượng $20\\,\\mathrm{N}$ được treo vào bức tường nhờ một sợi dây. Dây hợp với tường góc $\\alpha=60^\\circ$. Bỏ qua ma sát ở chỗ tiếp xúc giữa quả cầu và tường. Tính độ lớn áp lực của quả cầu lên bức tường. Cho $g=10\\,\\mathrm{m/s^2}$. (Làm tròn kết quả đến chữ số hàng phần chục) <div class=\"exam-figure\"><svg viewBox=\"0 0 220 200\" width=\"220\" role=\"img\" aria-label=\"Quả cầu tựa tường, dây hợp với tường góc 60 độ\"><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"><path d=\"M40 4V192M40 40L50.18 45.88M40 48A8 8 0 0 0 46.93 44\"/><circle cx=\"116\" cy=\"83.88\" r=\"76\"/></g><text x=\"20\" y=\"50\" fill=\"currentColor\">α</text></svg></div>",
-        "answer": "34.6",
-        "unit": "N",
-        "explanation": "Cân bằng theo hai trục cho $T\\cos\\alpha=P$ và $N=T\\sin\\alpha$. Áp lực bằng $P\\tan60^\\circ\\approx34{,}6\\,\\mathrm N$."
-      }
-    ],
+    "tf": [],
+    "short": [],
     "essay": [
       {
         "title": "Câu 1",
-        "points": 1,
-        "question": "Tại hiện trường một vụ tai nạn trên đường quốc lộ ngoài đô thị, cảnh sát phát hiện vết trượt của bánh xe trên đường kéo dài $50\\,\\mathrm{m}$ (kể từ khi phanh khẩn cấp đến khi dừng lại). Qua các đo đạc trên mặt đường, cảnh sát kết luận gia tốc của ô tô trong quá trình giảm tốc có độ lớn $6\\,\\mathrm{m/s^2}$. Giả sử trong quá trình giảm tốc, ô tô chuyển động chậm dần đều. Tính tốc độ của xe ngay trước khi phanh khẩn cấp.",
-        "solution": "Chọn chiều dương cùng chiều xe. Từ $v^2-v_0^2=2as$ suy ra $v_0=\\sqrt{2\\cdot6\\cdot50}=10\\sqrt6\\,\\mathrm{m/s}$."
+        "points": 2,
+        "question": "Một vật được ném theo phương ngang từ độ cao $125\\,\\mathrm{m}$ so với mặt đất, có tầm xa trên mặt đất là $100\\,\\mathrm{m}$. Bỏ qua sức cản của không khí. Lấy $g=10\\,\\mathrm{m/s^2}$. a. Sau bao lâu kể từ lúc ném thì vật chạm mặt đất ? b. Tính vận tốc ban đầu của vật?",
+        "solution": "$t=\\sqrt{2h/g}=5\\,\\mathrm s$. Theo phương ngang, $v_0=L/t=100/5=20\\,\\mathrm{m/s}$."
       },
       {
         "title": "Câu 2",
         "points": 1,
-        "question": "Quả bóng khối lượng $200\\,\\mathrm{g}$ bay với gia tốc $800\\,\\mathrm{m/s^2}$ đến đập vuông góc vào một bức tường rồi bật trở lại theo phương cũ. Thời gian va chạm là $0{,}05\\,\\mathrm{s}$. Độ lớn lực mà tường tác dụng lên quả bóng là bao nhiêu Newton?",
-        "solution": "Coi gia tốc đã cho là gia tốc khi va chạm theo hướng dẫn chấm. Độ lớn lực của tường lên bóng là $F=ma=0{,}2\\cdot800=160\\,\\mathrm N$."
+        "question": "Hai người đi xe đạp từ A đến C, người thứ nhất đi theo đường từ A đến B rồi từ B đến C. Người thứ 2 đi thẳng từ A đến C như hình vẽ. Cả hai người đều về đích cùng lúc. Tính quãng đường đi được và độ lớn độ dịch chuyển của người thứ nhất và người thứ hai ?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"-8 -8 276 176\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M62 126H174V14ZM162 126V114H174M89 126l-6-4m6 4-6 4M174 77l-4 6m4-6l4 6M118 70l-8 2m8-2-2 8M42 13V48M24 30H60\"/><text fill=\"currentColor\" font-size=\"13\" x=\"52\" y=\"142\">A</text><text fill=\"currentColor\" font-size=\"13\" x=\"178\" y=\"140\">B</text><text fill=\"currentColor\" font-size=\"13\" x=\"180\" y=\"19\">C</text><text fill=\"currentColor\" font-size=\"13\" x=\"97\" y=\"145\">4 km</text><text fill=\"currentColor\" font-size=\"13\" x=\"183\" y=\"79\">4 km</text><text fill=\"currentColor\" font-size=\"13\" x=\"38\" y=\"11\">B</text><text fill=\"currentColor\" font-size=\"13\" x=\"38\" y=\"60\">N</text><text fill=\"currentColor\" font-size=\"13\" x=\"14\" y=\"34\">T</text><text fill=\"currentColor\" font-size=\"13\" x=\"63\" y=\"34\">Đ</text></svg></div>",
+        "solution": "Người thứ nhất đi $4+4=8\\,\\mathrm{km}$. Người thứ hai đi thẳng nên quãng đường là $AC=\\sqrt{4^2+4^2}=4\\sqrt2\\,\\mathrm{km}$. Cả hai cùng xuất phát ở A và đến C nên độ lớn dịch chuyển đều là $4\\sqrt2\\,\\mathrm{km}$."
       },
       {
         "title": "Câu 3",
-        "points": 1,
-        "question": "Người ta đẩy một thùng hàng có khối lượng $30\\,\\mathrm{kg}$ ban đầu đứng yên trên mặt sàn nằm ngang một lực có phương ngang với một lực $210\\,\\mathrm{N}$ làm thùng hàng chuyển động trên mặt sàn. Biết hệ số ma sát trượt giữa thùng hàng và mặt sàn là 0,2. Tính độ lớn gia tốc của thùng hàng? Lấy $g=10\\,\\mathrm{m/s^2}$.",
-        "solution": "Phản lực $N=mg=300\\,\\mathrm N$, ma sát $F_{ms}=0{,}2N=60\\,\\mathrm N$. Chiếu định luật II Newton lên phương ngang, $a=(210-60)/30=5\\,\\mathrm{m/s^2}$."
+        "points": 2,
+        "question": "Một vật có khối lượng $m=1\\,\\mathrm{kg}$ đang nằm yên trên mặt phẳng ngang nhẵn thì chịu tác dụng đồng thời của lực kéo $\\vec F_k$ và lực cản $\\vec F_c$ song song với mặt phẳng ngang và ngược chiều nhau làm vật chuyển động thẳng nhanh dần đều theo hướng của lực kéo, sau $3\\,\\mathrm{s}$ vận tốc tăng lên đến $6\\,\\mathrm{m/s}$. Biết độ lớn lực cản không đổi bằng $2\\,\\mathrm{N}$ trong suốt qua trình chuyển động của vật. Cho rằng vật chuyển động thẳng theo một chiều và chọn chiều đó làm chiều dương. a. Tính gia tốc của vật và độ lớn của lực kéo? b. Sau 5 giây, lực kéo ngừng tác dụng.Tính thời gian vật đi được quãng đường $16\\,\\mathrm{m}$ kể từ khi lực kéo ngừng tác dụng?",
+        "solution": "Từ nghỉ, $a=6/3=2\\,\\mathrm{m/s^2}$. Lực kéo $F_k=ma+F_c=4\\,\\mathrm N$. Sau 5 giây vận tốc là $10\\,\\mathrm{m/s}$. Tắt lực kéo, gia tốc là $-2\\,\\mathrm{m/s^2}$. Sau 16 m, tốc độ $v=\\sqrt{100-64}=6\\,\\mathrm{m/s}$ nên thời gian là $(10-6)/2=2\\,\\mathrm s$."
       }
     ]
   },
@@ -1162,7 +1178,7 @@ const examsPhysics10 = [
         "Một vật đang chuyển động với vận tốc $8\\,\\mathrm{m/s}$. nếu bỗng nhiên các lực tác dụng lên nó mất đi thì",
         [
           "Vật tiếp tục chuyển động theo hướng cũ với vận tốc $8\\,\\mathrm{m/s}$.",
-          "Vật chuyển động cnậm dần rồi dừng lại.",
+          "Vật chuyển động chậm dần rồi dừng lại.",
           "vật dừng lại ngay.",
           "vật đổi hướng chuyển động."
         ],
@@ -1241,7 +1257,7 @@ const examsPhysics10 = [
         ]
       },
       {
-        "stem": "Đồ thị độ dịch chuyển thời gian trong chuyển động thẳng của một xe ô tô đồ chơi điều khiển từ xa được vẽ ở hình 7.4.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M30 12V140M30 110H235M30 110L70 30H110L210 130H230M70 30V110M110 30V110\"/><text fill=\"currentColor\" font-size=\"13\" x=\"0\" y=\"12\">d (m)</text><text fill=\"currentColor\" font-size=\"13\" x=\"225\" y=\"97\">t (s)</text><text fill=\"currentColor\" font-size=\"13\" x=\"14\" y=\"112\">0</text><text fill=\"currentColor\" font-size=\"13\" x=\"13\" y=\"33\">4</text><text fill=\"currentColor\" font-size=\"13\" x=\"7\" y=\"135\">-1</text><text fill=\"currentColor\" font-size=\"13\" x=\"66\" y=\"125\">2</text><text fill=\"currentColor\" font-size=\"13\" x=\"107\" y=\"125\">4</text><text fill=\"currentColor\" font-size=\"13\" x=\"184\" y=\"125\">8</text><text fill=\"currentColor\" font-size=\"13\" x=\"207\" y=\"146\">9</text><text fill=\"currentColor\" font-size=\"13\" x=\"224\" y=\"146\">10</text></svg></div>",
+        "stem": "Đồ thị độ dịch chuyển thời gian trong chuyển động thẳng của một xe ô tô đồ chơi điều khiển từ xa được vẽ ở hình 7.4.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"-8 -8 276 176\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M30 12V140M30 110H235M30 110L70 30H110L210 130H230M70 30V110M110 30V110\"/><text fill=\"currentColor\" font-size=\"13\" x=\"0\" y=\"12\">d (m)</text><text fill=\"currentColor\" font-size=\"13\" x=\"225\" y=\"97\">t (s)</text><text fill=\"currentColor\" font-size=\"13\" x=\"14\" y=\"112\">0</text><text fill=\"currentColor\" font-size=\"13\" x=\"13\" y=\"33\">4</text><text fill=\"currentColor\" font-size=\"13\" x=\"7\" y=\"135\">-1</text><text fill=\"currentColor\" font-size=\"13\" x=\"66\" y=\"125\">2</text><text fill=\"currentColor\" font-size=\"13\" x=\"107\" y=\"125\">4</text><text fill=\"currentColor\" font-size=\"13\" x=\"184\" y=\"125\">8</text><text fill=\"currentColor\" font-size=\"13\" x=\"207\" y=\"146\">9</text><text fill=\"currentColor\" font-size=\"13\" x=\"224\" y=\"146\">10</text></svg></div>",
         "items": [
           [
             "Trong $2\\,\\mathrm{s}$ đầu, xe chuyển động theo chiều dương, độ dịch chuyển là $4\\,\\mathrm{m}$.",
@@ -1350,7 +1366,7 @@ const examsPhysics10 = [
         "Từ $P=mg$, trọng lực tỉ lệ thuận với khối lượng."
       ],
       [
-        "Hình bên biểu diễn đồ thị vận tốc – thời gian của một xe chuyển động trên đường thẳng. Xe chuyển động thẳng chậm dần đều trong giai đoạn<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M35 10V135H235M35 40H80L120 110H145L180 70L223 60\"/><text fill=\"currentColor\" font-size=\"13\" x=\"4\" y=\"12\">v (m/s)</text><text fill=\"currentColor\" font-size=\"13\" x=\"222\" y=\"150\">t (s)</text><text fill=\"currentColor\" font-size=\"13\" x=\"49\" y=\"34\">(1)</text><text fill=\"currentColor\" font-size=\"13\" x=\"101\" y=\"66\">(2)</text><text fill=\"currentColor\" font-size=\"13\" x=\"123\" y=\"125\">(3)</text><text fill=\"currentColor\" font-size=\"13\" x=\"164\" y=\"104\">(4)</text><text fill=\"currentColor\" font-size=\"13\" x=\"193\" y=\"55\">(5)</text></svg></div>",
+        "Hình bên biểu diễn đồ thị vận tốc – thời gian của một xe chuyển động trên đường thẳng. Xe chuyển động thẳng chậm dần đều trong giai đoạn<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"-8 -8 276 176\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M35 10V135H235M35 40H80L120 110H145L180 70L223 60\"/><text fill=\"currentColor\" font-size=\"13\" x=\"4\" y=\"12\">v (m/s)</text><text fill=\"currentColor\" font-size=\"13\" x=\"222\" y=\"150\">t (s)</text><text fill=\"currentColor\" font-size=\"13\" x=\"49\" y=\"34\">(1)</text><text fill=\"currentColor\" font-size=\"13\" x=\"101\" y=\"66\">(2)</text><text fill=\"currentColor\" font-size=\"13\" x=\"123\" y=\"125\">(3)</text><text fill=\"currentColor\" font-size=\"13\" x=\"164\" y=\"104\">(4)</text><text fill=\"currentColor\" font-size=\"13\" x=\"193\" y=\"55\">(5)</text></svg></div>",
         [
           "(1).",
           "(2).",
@@ -1405,7 +1421,7 @@ const examsPhysics10 = [
         "Đáp án D theo khóa trường, hiểu độ dịch chuyển xét từng khoảng nhỏ ngay trước và sau khi đổi chiều. Độ dịch chuyển tính từ gốc ban đầu không nhất thiết đổi dấu."
       ],
       [
-        "Tốc độ giới hạn quy định cho xe tải thường nhỏ hơn tốc độ giới hạn của xe con vì so với xe con thì xe tải có",
+        "Tốc độ giới hạn quy định cho xe tải thường nhỏ hơn tốc độ giới hạn của xe con vì so với xe con thì xe tải có<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 175\" width=\"390\" role=\"img\" aria-label=\"Xe tải và xe con trên đường. Biển giới hạn 75, xe tải 65, tối thiểu 55\"><rect width=\"420\" height=\"175\" fill=\"#d7eafb\"/><path d=\"M0 92L62 53L170 89L274 72L420 96V175H0Z\" fill=\"#739763\"/><path d=\"M0 175L190 95H222L291 175Z\" fill=\"#646b74\"/><path d=\"M80 175L202 95M284 175L220 95\" stroke=\"white\" stroke-width=\"3\"/><g fill=\"#413c36\"><rect x=\"257\" y=\"45\" width=\"5\" height=\"104\"/><rect x=\"380\" y=\"45\" width=\"5\" height=\"104\"/><rect x=\"78\" y=\"103\" width=\"18\" height=\"30\" rx=\"4\"/><rect x=\"139\" y=\"103\" width=\"18\" height=\"30\" rx=\"4\"/></g><path d=\"M73 27H158L180 38V110L158 120H73Z\" fill=\"#eee\" stroke=\"#363c49\" stroke-width=\"2\"/><path d=\"M158 28V119L180 110V38Z\" fill=\"#8b9298\"/><path d=\"M116 27V109M73 109H158M104 60V83M126 60V83\" stroke=\"#313745\" stroke-width=\"3\"/><path d=\"M77 102H93M137 102H154\" stroke=\"#d73327\" stroke-width=\"6\"/><path d=\"M7 158V129L17 105H65L79 130V158Z\" fill=\"#bb3e44\" stroke=\"#3b2021\" stroke-width=\"2\"/><path d=\"M16 128L22 111H60L69 128Z\" fill=\"#243745\"/><path d=\"M12 140H26M62 140H74\" stroke=\"#ffeaae\" stroke-width=\"5\"/><path d=\"M15 157V166M68 157V166\" stroke=\"#202532\" stroke-width=\"11\"/><rect x=\"231\" y=\"8\" width=\"180\" height=\"85\" rx=\"4\" fill=\"white\" stroke=\"#15191c\" stroke-width=\"2\"/><path d=\"M291 8V93M351 8V93\" stroke=\"black\"/><g text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" fill=\"#181c1d\"><text x=\"261\" y=\"29\">SPEED</text><text x=\"261\" y=\"45\">LIMIT</text><text x=\"321\" y=\"29\">TRUCK</text><text x=\"321\" y=\"45\">SPEED</text><text x=\"381\" y=\"29\">MINIMUM</text><text x=\"381\" y=\"45\">SPEED</text><g font-size=\"31\" font-weight=\"bold\"><text x=\"261\" y=\"80\">75</text><text x=\"321\" y=\"80\">65</text><text x=\"381\" y=\"80\">55</text></g></g></svg></div>",
         [
           "trọng tâm thấp hơn nên dễ lật hơn.",
           "mức quán tính lớn hơn xe con.",
@@ -1575,7 +1591,7 @@ const examsPhysics10 = [
         ]
       },
       {
-        "stem": "Hai bạn Bình và An cùng tác dụng lực song song mặt sàn để dịch chuyển cái tủ nặng $100\\,\\mathrm{kg}$. Lực tác dụng của bạn An có độ lớn $F_A=100\\,\\mathrm{N}$; lực tác dụng của bạn Bình có độ lớn $F_B=60\\,\\mathrm{N}$. Lấy $g=9{,}8\\,\\mathrm{m/s^2}$. Giả sử tủ dịch chuyển nhanh dần đều với gia tốc $0{,}2\\,\\mathrm{m/s^2}$. Các phát biểu sau đây đúng hay sai?",
+        "stem": "Hai bạn Bình và An cùng tác dụng lực song song mặt sàn để dịch chuyển cái tủ nặng $100\\,\\mathrm{kg}$. Lực tác dụng của bạn An có độ lớn $F_A=100\\,\\mathrm{N}$; lực tác dụng của bạn Bình có độ lớn $F_B=60\\,\\mathrm{N}$. Lấy $g=9{,}8\\,\\mathrm{m/s^2}$. Giả sử tủ dịch chuyển nhanh dần đều với gia tốc $0{,}2\\,\\mathrm{m/s^2}$. Các phát biểu sau đây đúng hay sai?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" width=\"340\" role=\"img\" aria-label=\"An kéo tủ bên trái, Bình đẩy tủ từ bên phải. Cả hai tác dụng lực cùng chiều sang trái.\"><path d=\"M15 168H346\" stroke=\"currentColor\"/><rect x=\"113\" y=\"18\" width=\"110\" height=\"148\" fill=\"#edbd5a\" stroke=\"#9e6a1d\" stroke-width=\"3\"/><path d=\"M168 19V164M121 25H215V160H121ZM160 80V101M176 80V101\" fill=\"none\" stroke=\"#916225\" stroke-width=\"3\"/><g stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><path d=\"M56 133L83 143L70 161M57 133L91 141L101 161M288 117L273 135L280 161M288 117L305 141L330 161\" stroke=\"#8b95a4\" stroke-width=\"13\"/><path d=\"M70 163H62M100 163H110M280 163H267M330 163H320\" stroke=\"currentColor\" stroke-width=\"7\"/><path d=\"M68 101L56 128M266 86L288 115\" stroke=\"#3367b4\" stroke-width=\"24\"/><path d=\"M67 101L93 101H113M68 111L94 111H113M266 86L244 86H223M266 76L244 76H223\" stroke=\"#dd985c\" stroke-width=\"6\"/><path d=\"M67 101H87M68 111H88M266 86H248M266 76H248\" stroke=\"#3367b4\" stroke-width=\"9\"/></g><g fill=\"#f0b67a\" stroke=\"#593e2a\"><circle cx=\"70\" cy=\"77\" r=\"12\"/><circle cx=\"256\" cy=\"56\" r=\"12\"/></g><path d=\"M57 78Q58 56 78 67L83 73L64 72L62 82ZM243 53Q252 36 266 47L269 61L262 64L259 52Z\" fill=\"#433129\"/><g fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><text x=\"64\" y=\"54\">An</text><text x=\"260\" y=\"32\">Bình</text><text x=\"180\" y=\"191\">Hai người tác dụng lực để dịch chuyển cái tủ</text></g></svg></div>",
         "items": [
           [
             "Lực ma sát giữa tủ và sàn nhà là lực ma sát trượt có cùng chiều với chuyển động của tủ.",
@@ -1590,7 +1606,7 @@ const examsPhysics10 = [
           [
             "Lực ma sát giữa tủ và sàn là $140\\,\\mathrm{N}$.",
             true,
-            "Hai người đẩy cùng chiều, $F_{ms}=100+60-100\\cdot0{,}2=140\\,\\mathrm N$."
+            "An kéo, Bình đẩy cùng chiều, $F_{ms}=100+60-100\\cdot0{,}2=140\\,\\mathrm N$."
           ],
           [
             "Hệ số ma sát giữa tủ và sàn 0,2.",
@@ -1624,250 +1640,267 @@ const examsPhysics10 = [
   },
   {
     "id": "vatli-10-de-07",
-    "title": "Đề 07 · Cuối học kì I Vật lý 10 · THPT Nguyễn Khuyến – Bà Rịa – Vũng Tàu",
+    "title": "Đề 07 · Cuối học kì I Vật lý 10 · THPT Lê Hồng Phong",
     "subject": "physics",
     "minutes": 45,
-    "mcUnit": 0.25,
-    "shortUnit": 0.5,
+    "mcUnit": 0.35,
+    "shortUnit": 0,
     "essayPoints": 3,
-    "school": "THPT Nguyễn Khuyến – Bà Rịa – Vũng Tàu",
-    "province": "TP Hồ Chí Minh",
-    "year": "2025–2026",
-    "description": "Kiểm tra cuối học kì I năm học 2025–2026, mã đề 101.",
+    "school": "THPT Lê Hồng Phong",
+    "province": "Đắk Lắk",
+    "year": "2023–2024",
+    "description": "Kiểm tra cuối học kì I năm học 2023–2024, mã đề 072.",
     "source": {
-      "school": "THPT Nguyễn Khuyến – Bà Rịa – Vũng Tàu",
-      "province": "TP Hồ Chí Minh",
-      "year": "2025–2026",
-      "url": "https://vndethi.com/de-cuoi-ky-1-vat-li-10-nam-2025-2026-truong-thpt-nguyen-khuyen-tp-hcm/",
-      "note": "Cuối học kì I. Chấm từng ý đúng sai 0,25 điểm."
+      "school": "THPT Lê Hồng Phong",
+      "province": "Đắk Lắk",
+      "year": "2023–2024",
+      "url": "https://thi247.com/de-cuoi-ki-1-vat-li-10-nam-2023-2024-truong-thpt-le-hong-phong-dak-lak/",
+      "note": "Cuối học kì I. Bảng đáp án cột 072. Trắc nghiệm 20 câu chiếm 7 điểm."
     },
     "questions": [
       [
-        "Phát biểu nào sau đây mô tả đúng nhất về vận tốc?",
+        "Cho m, V lần lượt là khối lượng và thể tích của một vật. Công thức xác định khối lượng riêng của chất tạo thành vật là:",
         [
-          "Vận tốc bằng quãng đường nhân với thời gian.",
-          "Vận tốc là đại lượng vô hướng đặc trưng cho sự nhanh chậm của chuyển động.",
-          "Vận tốc là đại lượng vectơ cho biết độ lớn và hướng chuyển động của vật.",
-          "Vận tốc bằng độ dịch chuyển nhân với thời gian."
-        ],
-        2,
-        "Vận tốc có cả độ lớn và hướng chuyển động."
-      ],
-      [
-        "Độ dịch chuyển và quãng đường đi được của vật có độ lớn bằng nhau khi vật",
-        [
-          "chuyển động thẳng và chỉ đổi chiều 2 lần.",
-          "chuyển động thẳng và chỉ đổi chiều 1 lần.",
-          "chuyển động thẳng và không đổi chiều.",
-          "chuyển động tròn."
-        ],
-        2,
-        "Chuyển động thẳng không đổi chiều có độ dài quỹ đạo đúng bằng khoảng cách giữa hai đầu."
-      ],
-      [
-        "Bạn An dùng một lực $20\\,\\mathrm{N}$ để đẩy một cái thùng gỗ nặng $50\\,\\mathrm{kg}$ đặt trên sàn nhà nằm ngang, nhưng cái thùng vẫn đứng yên. Phát biểu nào sau đây mô tả đúng nhất về lực ma sát lúc này?",
-        [
-          "Lực ma sát phải lớn hơn $20\\,\\mathrm{N}$ thì mới giữ được vật đứng yên.",
-          "Lực ma sát bằng trọng lượng của vật $500\\,\\mathrm{N}$ nên vật mới không nhúc nhích.",
-          "Lực ma sát bằng 0 vì vật chưa chuyển động.",
-          "Lực ma sát nghỉ có độ lớn đúng bằng $20\\,\\mathrm{N}$ và ngược chiều với lực đẩy của An."
-        ],
-        3,
-        "Vì thùng vẫn đứng yên, ma sát nghỉ cân bằng lực đẩy 20 N."
-      ],
-      [
-        "Một vật có khối lượng M, được ném ngang với vận tốc ban đầu V ở độ cao h. Bỏ qua sức cản không khí. Tầm bay xa của vật phụ thuộc vào",
-        [
-          "V và h.",
-          "M, V và h.",
-          "M và h.",
-          "M và v."
+          "$\\rho=m/V$",
+          "$\\rho=pV$",
+          "$\\rho=mV$",
+          "$\\rho=V/m$"
         ],
         0,
-        "Tầm xa $L=V\\sqrt{2h/g}$ không chứa khối lượng."
+        "Khối lượng riêng là khối lượng trên một đơn vị thể tích."
       ],
       [
-        "Trong thí nghiệm đo tầm xa của chuyển động ném ngang, nếu ta giữ nguyên vận tốc ném nhưng thực hiện thí nghiệm ở những nơi có độ cao h khác nhau, đồ thị biểu diễn mối quan hệ giữa tầm xa L và h có dạng gì?",
+        "Một vật chịu tác dụng đồng thời của hai lực $\\vec F_1$ và $\\vec F_2$ có cùng giá, cùng chiều. Biết $F_1=2F_2=10\\,\\mathrm N$. Hợp lực của hai lực trên có độ lớn là",
         [
-          "Một đường thẳng song song với trục hoành.",
-          "Một đường cong Parabol.",
-          "Một đường thẳng đi qua gốc tọa độ.",
-          "Một nữa đường Parabol."
-        ],
-        3,
-        "Vì $h=gL^2/(2V^2)$ và cả hai đại lượng đều không âm, đồ thị là nửa parabol."
-      ],
-      [
-        "Vào năm 1589, Galileo Galilei đã thực hiện một thí nghiệm lịch sử: Ông thả rơi đồng thời hai quả cầu có kích thước giống hệt nhau nhưng khối lượng khác nhau (một quả bằng gang nặng và một quả bằng gỗ nhẹ) từ đỉnh tháp. Kết quả là cả hai quả cầu chạm đất gần như cùng một lúc. Nguyên nhân chính của hiện tượng này là gì?",
-        [
-          "Vì thời gian rơi không phụ thuộc vào khối lượng của vật.",
-          "Vì quả cầu gỗ nhẹ nên được không khí đẩy xuống nhanh hơn.",
-          "Vì Trái Đất hút hai quả cầu với một lực bằng nhau.",
-          "Vì vật nặng luôn rơi nhanh hơn vật nhẹ."
-        ],
-        0,
-        "Thời gian rơi $t=\\sqrt{2h/g}$ không chứa khối lượng khi bỏ qua cản khí."
-      ],
-      [
-        "Trong các đồ thị vận tốc – thời gian dưới đây, đồ thị nào mô tả chuyển động thẳng đều?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M10 35V113h53M74 35V113h53M138 35V113h53M202 35V113h53M10 85H54M74 75Q95 44 120 100M138 80L182 43M206 42Q207 95 249 102\"/><text fill=\"currentColor\" font-size=\"13\" x=\"4\" y=\"27\">v</text><text fill=\"currentColor\" font-size=\"13\" x=\"59\" y=\"121\">t</text><text fill=\"currentColor\" font-size=\"13\" x=\"68\" y=\"27\">v</text><text fill=\"currentColor\" font-size=\"13\" x=\"123\" y=\"121\">t</text><text fill=\"currentColor\" font-size=\"13\" x=\"132\" y=\"27\">v</text><text fill=\"currentColor\" font-size=\"13\" x=\"187\" y=\"121\">t</text><text fill=\"currentColor\" font-size=\"13\" x=\"196\" y=\"27\">v</text><text fill=\"currentColor\" font-size=\"13\" x=\"249\" y=\"121\">t</text><text fill=\"currentColor\" font-size=\"13\" x=\"27\" y=\"142\">1</text><text fill=\"currentColor\" font-size=\"13\" x=\"91\" y=\"142\">2</text><text fill=\"currentColor\" font-size=\"13\" x=\"155\" y=\"142\">3</text><text fill=\"currentColor\" font-size=\"13\" x=\"219\" y=\"142\">4</text></svg></div>",
-        [
-          "Hình vẽ 3.",
-          "Hình vẽ 1.",
-          "Hình vẽ 4.",
-          "Hình vẽ 2."
+          "$25\\,\\mathrm{N}$.",
+          "$15\\,\\mathrm{N}$.",
+          "$20\\,\\mathrm{N}$.",
+          "$30\\,\\mathrm{N}$."
         ],
         1,
-        "Đồ thị 1 là đường ngang ứng với vận tốc không đổi."
+        "Lực thứ hai bằng 5 N. Cùng chiều nên tổng là $10+5=15\\,\\mathrm N$."
       ],
       [
-        "Đơn vị của gia tốc trong hệ SI là",
+        "Trong một tai nạn giao thông, một ôtô tải va chạm vào một ôtô con đang chạy ngược chiều. Ôtô nào chịu lực lớn hơn? Ô tô nào nhận được gia tốc lớn hơn?",
         [
-          "mét trên giây bình ($\\mathrm{m/s^2}$).",
-          "mét trên giây (m/s).",
-          "giây (s).",
-          "mét (m)."
+          "Hai ôtô chịu lực như nhau, ô tô con thu được gia tốc lớn hơn.",
+          "Hai ôtô chịu lực như nhau, ô tô con thu được gia tốc nhỏ hơn.",
+          "Ôtô con chịu lực lớn hơn, hai ô tô có cùng gia tốc.",
+          "Ôtô con chịu lực nhỏ hơn, hai ô tô có cùng gia tốc."
         ],
         0,
-        "Gia tốc bằng biến thiên vận tốc chia cho thời gian, đơn vị $\\mathrm{m/s^2}$."
+        "Hai lực tương tác bằng nhau về độ lớn, xe con có khối lượng nhỏ hơn nên gia tốc lớn hơn."
       ],
       [
-        "Trong sứ mệnh Apollo 15, phi hành gia David Scott đã đứng trên bề mặt Mặt Trăng (nơi không có không khí) và thả rơi đồng thời một chiếc búa sắt cùng một chiếc lông chim ở cùng một độ cao. Hiện tượng nào sau đây đã xảy ra?",
+        "Độ lớn gia tốc của một vật có khối lượng xác định có mối quan hệ thế nào với độ lớn của hợp lực gây ra gia tốc cho vật?",
         [
-          "Chiếc lông bay lơ lửng do không có trọng lực.",
-          "Chiếc búa chạm bề mặt Mặt Trăng trước chiếc lông.",
-          "Cả búa và lông chim đều chạm bề mặt Mặt Trăng cùng một lúc.",
-          "Chiếc lông chạm bề mặt Mặt Trăng trước chiếc búa."
-        ],
-        2,
-        "Hai vật rơi tự do với cùng gia tốc, cùng độ cao và vận tốc đầu bằng không."
-      ],
-      [
-        "Phát biểu nào dưới đây là sai. Một máy bay đang chuyển động, chịu tác dụng đồng thời bởi bốn lực như hình vẽ bên.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M44 108L188 65L205 69L192 78L45 114ZM138 84L78 37L97 32L155 76M137 90L106 146L124 146L160 84M145 84L232 58L221 56M232 58L224 65M130 85V145l-5-9M130 145l5-9M130 85L25 116l6-7M25 116l10 3M130 85L111 17l-2 10M111 17l7 7\"/><text fill=\"currentColor\" font-size=\"13\" x=\"232\" y=\"53\">F₁</text><text fill=\"currentColor\" font-size=\"13\" x=\"135\" y=\"150\">F₂</text><text fill=\"currentColor\" font-size=\"13\" x=\"8\" y=\"112\">F₃</text><text fill=\"currentColor\" font-size=\"13\" x=\"90\" y=\"17\">F₄</text></svg></div>",
-        [
-          "Lực $\\vec F_1$ chính là lực đẩy của không khí.",
-          "Lực $\\vec F_3$ chính là lực cản của không khí.",
-          "Lực $\\vec F_2$ chính là lực hút của Trái đất.",
-          "Lực $\\vec F_4$ chính là lực nâng của không khí."
+          "Tỉ lệ thuận với độ lớn của hợp lực gây ra gia tốc cho vật.",
+          "Tăng khi độ lớn lực tăng",
+          "Tỉ lệ nghịch với độ lớn của hợp lực gây ra gia tốc cho vật.",
+          "Không thay đổi dù độ lớn của lực thay đổi."
         ],
         0,
-        "Lực 1 biểu diễn lực đẩy do động cơ tạo ra, không phải lực đẩy của không khí theo cách phân loại trong đáp án."
+        "Theo định luật II Newton, khi khối lượng cố định thì $a=F/m$ tỉ lệ thuận với lực."
       ],
       [
-        "Trong vật lý, một hằng số quan trọng là hệ số nhớt $\\eta$ (eta) xuất hiện trong công thức tính lực cản của chất lỏng tác dụng lên một vật hình cầu: $F=6\\pi\\eta rv$, trong đó F là lực cản, r là bán kính vật và v là tốc độ của vật. Đơn vị của hệ số nhớt $\\eta$ khi được biểu diễn hoàn toàn qua các đơn vị cơ bản của hệ SI là:",
+        "Công thức tính trọng lượng của vật?",
         [
-          "$\\mathrm{kg\\,m^2\\,s^{-2}}$",
-          "$\\mathrm{kg\\,m^{-1}\\,s^{-1}}$",
-          "$\\mathrm{kg\\,m^{-2}\\,s^{-1}}$",
-          "$\\mathrm{kg\\,m\\,s^{-1}}$"
+          "$P=mg$",
+          "$\\vec P=mg$",
+          "$P=m\\vec g$",
+          "$P=m/g$"
+        ],
+        0,
+        "Trọng lượng là độ lớn của trọng lực nên $P=mg$."
+      ],
+      [
+        "Đồ thị vận tốc - thời gian nào sau đây mô tả chuyển động có độ lớn gia tốc lớn nhất?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M8 26V120h55M72 26V120h55M136 26V120h55M200 26V120h55M8 76H55M72 76L120 50M136 72L186 62M200 68L221 115\"/><text fill=\"currentColor\" font-size=\"13\" x=\"23\" y=\"138\">(I)</text><text fill=\"currentColor\" font-size=\"13\" x=\"88\" y=\"138\">(II)</text><text fill=\"currentColor\" font-size=\"13\" x=\"149\" y=\"138\">(III)</text><text fill=\"currentColor\" font-size=\"13\" x=\"216\" y=\"138\">(IV)</text><text fill=\"currentColor\" font-size=\"13\" x=\"5\" y=\"21\">v</text><text fill=\"currentColor\" font-size=\"13\" x=\"68\" y=\"21\">v</text><text fill=\"currentColor\" font-size=\"13\" x=\"133\" y=\"21\">v</text><text fill=\"currentColor\" font-size=\"13\" x=\"198\" y=\"21\">v</text><text fill=\"currentColor\" font-size=\"13\" x=\"55\" y=\"115\">t</text><text fill=\"currentColor\" font-size=\"13\" x=\"117\" y=\"115\">t</text><text fill=\"currentColor\" font-size=\"13\" x=\"180\" y=\"115\">t</text><text fill=\"currentColor\" font-size=\"13\" x=\"246\" y=\"115\">t</text></svg></div>",
+        [
+          "(II)",
+          "(IV)",
+          "(III)",
+          "(I)"
         ],
         1,
-        "Từ $\\eta=F/(6\\pi rv)$ suy ra đơn vị $\\mathrm{kg\\,m^{-1}\\,s^{-1}}$."
+        "Đồ thị IV dốc nhất theo trị tuyệt đối nên độ lớn gia tốc lớn nhất."
       ],
       [
-        "Một vận động viên thể dục dụng cụ đang thực hiện động tác treo mình đứng yên trên xà đơn. Khi đó, vận động viên chịu tác dụng của hai lực cân bằng là:<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M31 146V13H229V146M95 13L105 67H155L165 13M130 67V105L119 145M130 105L141 145\"/><circle cx=\"130\" cy=\"52\" r=\"10\" fill=\"currentColor\"/></svg></div>",
+        "Câu nào sau đây sai khi nói về lực căng dây?",
         [
-          "Phản lực của mặt đất và trọng lực.",
-          "Lực đẩy của không khí và lực quán tính.",
-          "Lực nắm của bàn tay và lực ma sát với thanh xà.",
-          "Trọng lực của vận động viên và lực đàn hồi (lực kéo) từ thanh xà thông qua cánh tay."
+          "Lực căng có thể là lực kéo hoặc lực nén.",
+          "Lực căng dây có điểm đặt là điểm mà đầu dây tiếp xúc với vật.",
+          "Lực căng có phương trùng với chính sợi dây, chiều hướng từ hai đầu vào phần giữa của dây.",
+          "Lực căng dây có bản chất là lực đàn hồi."
+        ],
+        0,
+        "Dây mềm chỉ kéo vật khi bị căng, không đẩy nén vật."
+      ],
+      [
+        "Một vật có thể tích V khi chìm trong chất lỏng, khối lượng riêng chất lỏng là ρ. Biểu thức lực đẩy Archimedes tác dụng lên vật là:",
+        [
+          "$F_A=hgV$",
+          "$F_A=\\rho hV$",
+          "$F_A=\\rho gh$",
+          "$F_A=\\rho gV$"
         ],
         3,
-        "Trọng lực cân bằng lực đàn hồi từ thanh xà truyền qua hai tay."
+        "Khi chìm hoàn toàn, lượng chất lỏng bị chiếm chỗ có trọng lượng $\\rho gV$."
+      ],
+      [
+        "Hợp của hai lực $\\vec F_1$ và $\\vec F_2$ ($F_2\\gt F_1$) cùng giá, ngược chiều đồng thời tác dụng vào vật có",
+        [
+          "cùng giá, ngược chiều với $\\vec F_1$",
+          "cùng giá, ngược chiều với $\\vec F_1$, $\\vec F_2$",
+          "cùng giá, cùng chiều với $\\vec F_1$ và $\\vec F_2$",
+          "cùng giá, cùng chiều với $\\vec F_1$"
+        ],
+        0,
+        "Hai lực đối chiều nên hợp lực theo lực thứ hai lớn hơn, tức ngược chiều lực thứ nhất."
+      ],
+      [
+        "Đại lượng đặc trưng cho độ nhanh hay chậm của chuyển động, được đo bằng thương số giữa quãng đường đi được và thời gian thực hiện quãng đường đó là",
+        [
+          "Thời gian",
+          "Quãng đường",
+          "Tốc độ",
+          "Vận tốc"
+        ],
+        2,
+        "Tốc độ trung bình bằng quãng đường chia cho thời gian đi hết quãng đường."
+      ],
+      [
+        "Công thức tính quãng đường đi được của chuyển động thẳng nhanh dần đều là:",
+        [
+          "$s=x_0+v_0t+at^2/2$ (a và v₀ trái dấu).",
+          "$s=v_0t+at^2/2$ (a và v₀ cùng dấu).",
+          "$s=v_0t+at^2/2$ (a và v₀ trái dấu).",
+          "$s=x_0+v_0t+at^2/2$ (a và v₀ cùng dấu)."
+        ],
+        1,
+        "Chọn chiều dương cùng chiều chuyển động. Gia tốc cùng dấu vận tốc đầu và $s=v_0t+at^2/2$."
+      ],
+      [
+        "Điều nào sau đây đúng khi nói về áp suất do chất lỏng gây ra.",
+        [
+          "Áp suất gây ra do trọng lượng của chất lỏng tác dụng lên một điểm tỉ lệ nghịch với độ sâu.",
+          "Chất lỏng gây áp suất theo mọi phương.",
+          "Nếu cùng độ sâu thì áp suất như nhau trong mọi chất lỏng khác nhau.",
+          "Áp suất tác dụng lên thành bình không phụ thuộc diện tích bị ép."
+        ],
+        1,
+        "Ở trạng thái tĩnh, áp suất chất lỏng tại một điểm tác dụng theo mọi phương."
+      ],
+      [
+        "Độ lớn của hợp lực hai lực đồng quy hợp với nhau góc α là:",
+        [
+          "$F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha$",
+          "$F=F_1+F_2+2F_1F_2\\cos\\alpha$",
+          "$F^2=F_1^2+F_2^2-2F_1F_2\\cos\\alpha$",
+          "$F^2=F_1^2+F_2^2-2F_1F_2$"
+        ],
+        0,
+        "Bình phương tổng vectơ cho $F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha$."
+      ],
+      [
+        "Biểu thức gia tốc của một vật chuyển động thẳng có dạng tổng quát là",
+        [
+          "$a=\\frac{\\Delta v}{\\Delta t}$",
+          "$\\vec a=\\frac{\\Delta\\vec v}{\\Delta t}$",
+          "$\\vec a=\\frac{\\Delta v}{\\Delta\\vec t}$",
+          "$a=\\frac{\\Delta v}{\\Delta\\vec t}$"
+        ],
+        1,
+        "Gia tốc là vectơ biến thiên vận tốc chia cho khoảng thời gian vô hướng."
+      ],
+      [
+        "Công thức tính áp suất do chất lỏng gây ra tại đáy bình là? Biết chiều cao cột chất lỏng chứa trong bình là h.",
+        [
+          "$p=\\frac{\\rho g}{h}$",
+          "$p=\\frac{h}{\\rho g}$",
+          "$p=\\rho gV$",
+          "$p=\\rho gh$"
+        ],
+        3,
+        "Áp suất do cột chất lỏng bằng trọng lượng riêng nhân chiều cao."
+      ],
+      [
+        "Theo định luật I Niu-tơn thì",
+        [
+          "với mỗi lực tác dụng luôn có một phản lực trực đối với nó.",
+          "một vật không thể chuyển động được nếu hợp lực tác dụng lên nó bằng 0.",
+          "mọi vật đang chuyển động đều có xu hướng dừng lại do quán tính.",
+          "một vật sẽ giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều nếu vật có hợp lực tác dụng lên nó bằng không"
+        ],
+        3,
+        "Hợp lực bằng không thì gia tốc bằng không, vật giữ nguyên vận tốc."
+      ],
+      [
+        "Lực ma sát trượt không phụ thuộc yếu tố nào?",
+        [
+          "Các điều kiện về bề mặt tiếp xúc.",
+          "Áp lực lên mặt tiếp xúc.",
+          "Vật liệu làm mặt tiếp xúc.",
+          "Diện tích tiếp xúc và ngoại lực tác dụng vào vật."
+        ],
+        3,
+        "Trong mô hình $F_{ms}=\\mu N$, diện tích không ảnh hưởng, ngoại lực kéo ngang không đổi áp lực."
+      ],
+      [
+        "Một vật có khối lượng m, chịu tác dụng của vectơ lực $\\vec F$ thu được gia tốc $\\vec a$. Biểu thức của định luật II Niutơn là",
+        [
+          "$\\vec a=\\frac{\\vec F}{m}$",
+          "$a=\\frac{\\vec F}{m}$",
+          "$a=\\frac Fm$",
+          "$m=\\frac{\\vec F}a$"
+        ],
+        0,
+        "Định luật II Newton ở dạng vectơ là $\\vec a=\\vec F/m$."
+      ],
+      [
+        "Đồ thị mô tả độ dịch chuyển theo thời gian của một vật ở hình bên thể hiện điều gì ?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M38 12V128H220M38 65H210\"/><text fill=\"currentColor\" font-size=\"13\" x=\"21\" y=\"20\">d</text><text fill=\"currentColor\" font-size=\"13\" x=\"21\" y=\"141\">0</text><text fill=\"currentColor\" font-size=\"13\" x=\"224\" y=\"135\">t</text></svg></div>",
+        [
+          "Độ dốc đồ thị bằng không, vật đứng yên",
+          "Độ dốc đồ thị không đổi, vận tốc không đổi",
+          "Độ dốc đồ thị dương, vận tốc dương",
+          "Độ dốc đồ thị âm, vận tốc âm"
+        ],
+        0,
+        "Đồ thị nằm ngang có độ dốc đúng bằng 0, nghĩa là vật đứng yên."
+      ],
+      [
+        "Một xe máy đang chạy với tốc độ $64{,}8\\,\\mathrm{km/h}$ bỗng người lái xe thấy có một cái hố trước mặt cách xe $36\\,\\mathrm{m}$. Người ấy phanh gấp và xe đến ngay trước miệng hố thì dừng lại. Gia tốc của xe máy là",
+        [
+          "-$2{,}25\\,\\mathrm{m/s^2}$.",
+          "$4{,}5\\,\\mathrm{m/s^2}$.",
+          "$2{,}25\\,\\mathrm{m/s^2}$.",
+          "-$4{,}5\\,\\mathrm{m/s^2}$"
+        ],
+        3,
+        "Đổi vận tốc thành 18 m/s, từ $0-18^2=2a\\cdot36$ được $a=-4{,}5\\,\\mathrm{m/s^2}$."
       ]
     ],
-    "tf": [
-      {
-        "stem": "Một tàu ngầm của Hải quân Nhân dân Việt Nam đang thực hiện nhiệm vụ lặn xuống dưới lòng biển. Để tàu lặn xuống, thuyền trưởng điều khiển cho nước tràn vào các khoang chứa để thay đổi trọng lượng của tàu. Dựa vào kiến thức Vật lí, em hãy chọn tính Đúng hoặc Sai cho các nhận định sau:",
-        "items": [
-          [
-            "Lực mà tàu tác dụng vào nước và lực mà nước tác dụng lại tàu là một cặp lực cân bằng vì chúng có cùng độ lớn, cùng phương và ngược chiều nhau.",
-            false,
-            "Hai lực này đặt lên hai vật khác nhau nên không phải lực cân bằng."
-          ],
-          [
-            "Để tàu có thể lặn xuống dưới mặt nước, tổng hợp các lực tác dụng lên tàu theo phương thẳng đứng phải có hợp lực hướng xuống dưới.",
-            true,
-            "Để bắt đầu lặn từ nghỉ, hợp lực cần hướng xuống."
-          ],
-          [
-            "Khi tàu ngầm đang lặn xuống, ngoài trọng lực thì lực nâng Archimedes cũng tác dụng lên tàu và lực này có phương thẳng đứng, hướng từ dưới lên trên.",
-            true,
-            "Lực đẩy do chất lỏng có phương thẳng đứng và hướng lên."
-          ],
-          [
-            "Khi chân vịt của tàu đẩy nước về phía sau một lực F, thì nước sẽ tác dụng lại chân vịt một phản lực cùng độ lớn nhưng ngược chiều giúp tàu tiến về phía trước.",
-            true,
-            "Chân vịt đẩy nước về sau, nước đẩy tàu về trước theo định luật III Newton."
-          ]
-        ]
-      },
-      {
-        "stem": "Khi nghiên cứu chuyển động của một người nhảy dù từ khi bắt đầu nhảy khỏi một chiếc máy bay đến khi chạm đất có thể được tóm tắt qua 3 giai đoạn sau: Giai đoạn 1-Rơi tự do: Giai đoạn này bắt đầu ngay sau khi người nhảy dù rời khỏi máy bay và kết thúc khi dù được mở. Giai đoạn 2 - Mở dù và giảm tốc. Giai đoạn này xảy ra khi người nhảy dù kéo dây dù. Giai đoạn 3: Rơi ổn định với dù mở. Giai đoạn này kéo dài từ khi dù mở hoàn toàn cho đến khi chạm đất.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M86 54L110 75L148 83L182 56M145 83L170 115L206 118M142 83L161 125L187 136M80 13V41l-6-7M80 41l6-7\"/><circle cx=\"105\" cy=\"90\" r=\"11\" fill=\"currentColor\"/></svg></div>",
-        "items": [
-          [
-            "Trong giai đoạn rơi tự do, người nhảy dù chỉ chịu tác dụng của trọng lực tác dụng có điểm đặt tại trọng tâm của người đó, phương thẳng đứng, hướng lên.",
-            false,
-            "Trọng lực hướng xuống, không hướng lên."
-          ],
-          [
-            "Ở giai đoạn cuối khi rơi ổn định, nếu ta tổng hợp trọng lực và lực cản không khí tác dụng lên người nhảy dù thì thu được hợp lực bằng 0.",
-            true,
-            "Vận tốc ổn định nên gia tốc và hợp lực bằng không."
-          ],
-          [
-            "Khi vừa mở dù, lực cản không khí tăng đột ngột và lớn hơn trọng lực. Hợp lực hướng lên làm cho người nhảy dù ngay lập tức đổi chiều chuyển động bay ngược lên trên.",
-            true,
-            "Khi lực cản vượt trọng lượng, gia tốc ngược chiều vận tốc rơi, làm giảm tốc độ."
-          ],
-          [
-            "Trong giai đoạn đầu khi vừa rời máy bay, người đó chuyển động nhanh dần xuống dưới.",
-            true,
-            "Ban đầu trọng lực trội hơn lực cản, tốc độ rơi tăng."
-          ]
-        ]
-      }
-    ],
-    "short": [
-      {
-        "question": "Trong một bài thực hành về tương tác lực, hai xe lăn được đặt trên một mặt phẳng nằm ngang nhẵn (bỏ qua ma sát). Xe 1 có khối lượng $m_1$ = $2\\,\\mathrm{kg}$, xe 2 có khối lượng $m_2$ = $5\\,\\mathrm{kg}$. Người ta đặt một lò xo nén giữa hai xe rồi buông nhẹ. Trong quá trình lò xo giãn ra, nó tác dụng lên xe 1 một lực trung bình có độ lớn $10\\,\\mathrm{N}$. Tính gia tốc của vật 2 theo đơn vị $\\mathrm{m/s^2}$",
-        "answer": "2",
-        "unit": "m/s²",
-        "explanation": "Lực lò xo lên xe 2 có độ lớn 10 N nên $a_2=10/5=2\\,\\mathrm{m/s^2}$."
-      },
-      {
-        "question": "Trong một bài thực hành về tương tác lực, hai xe lăn được đặt trên một mặt phẳng nằm ngang nhẵn (bỏ qua ma sát). Xe 1 có khối lượng $m_1$ = $2\\,\\mathrm{kg}$, xe 2 có khối lượng $m_2$ = $5\\,\\mathrm{kg}$. Người ta đặt một lò xo nén giữa hai xe rồi buông nhẹ. Trong quá trình lò xo giãn ra, nó tác dụng lên xe 1 một lực trung bình có độ lớn $10\\,\\mathrm{N}$. Độ lớn của lực mà xe 2 nhận được là bao nhiêu Newton?",
-        "answer": "10",
-        "unit": "N",
-        "explanation": "Hai lực do lò xo nhẹ đẩy hai xe ngược chiều và cùng độ lớn 10 N."
-      },
-      {
-        "question": "Một hòn đá có khối lượng 2,0 (kg) được đặt tại một nơi trên Trái đất có gia tốc rơi tự do là g ($\\mathrm{m/s^2}$ ). Biết trọng lượng của hòn đá là 19,8 (N). Kết quả được ghi đến một chữ số thập phân sau dấu phẩy của g là bao nhiêu?",
-        "answer": "9.9",
-        "unit": "m/s²",
-        "explanation": "$g=P/m=19{,}8/2=9{,}9\\,\\mathrm{m/s^2}$."
-      },
-      {
-        "question": "Học sinh A thực hiện thí nghiệm so sánh mức quá tính của các vật. Học sinh tiến hành kéo các vật có khối lượng khác nhau với cùng một lực và dùng cảm biến để ghi lại sự thay đổi vận tốc theo thời gian của vật. Với vật $m_1$ tác dụng lên vật trong khoảng thời gian $0{,}8\\,\\mathrm{s}$ thì làm vận tốc của  vật thay đổi từ $0{,}4\\,\\mathrm{m/s}$ đến $0{,}8\\,\\mathrm{m/s}$. Với vật $m_2$ tác dụng lên vật trong khoảng thời gian $2\\,\\mathrm{s}$ thì làm vận tốc thay đổi từ $0{,}8\\,\\mathrm{m/s}$ đến $1\\,\\mathrm{m/s}$. Tỉ số $\\frac{m_2}{m_1}$ là bao nhiêu? (kết quả làm tròn đến hàng phần chục)",
-        "answer": "5",
-        "unit": "",
-        "explanation": "$a_1=(0{,}8-0{,}4)/0{,}8=0{,}5$ và $a_2=(1-0{,}8)/2=0{,}1$ theo SI. Cùng lực nên $m_2/m_1=a_1/a_2=5$."
-      }
-    ],
+    "tf": [],
+    "short": [],
     "essay": [
       {
         "title": "Câu 1",
-        "points": 2,
-        "question": "Một khối gỗ có khối lượng $15\\,\\mathrm{kg}$ được kéo trên sàn nhà bằng một lực kéo F như hình vẽ. Nếu biết $\\alpha=60^\\circ$, $F=100\\,\\mathrm{N}$. a. Biểu diễn thành phần lực giúp khối gỗ chuyển động trên sàn nhà. Tính độ lớn của lực này. b. Biết lực ma sát của khối gỗ với sàn nhà là $20\\,\\mathrm{N}$. Tính gia tốc của khối gỗ. Nhận xét tính chất chuyển động của khối gỗ.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M18 132H240M63 132V92H135V132M101 112H209M101 112L155 18L145 24M155 18l1 11M135 112Q135 93 118 83\"/><text fill=\"currentColor\" font-size=\"13\" x=\"160\" y=\"22\">F</text><text fill=\"currentColor\" font-size=\"13\" x=\"142\" y=\"102\">α</text><text fill=\"currentColor\" font-size=\"13\" x=\"87\" y=\"120\">O</text></svg></div>",
-        "solution": "Chiếu lực kéo lên phương ngang theo chiều chuyển động được $F_x=100\\cos60^\\circ=50\\,\\mathrm N$. Do đó $a=(50-20)/15=2\\,\\mathrm{m/s^2}$, khối gỗ nhanh dần đều."
+        "points": 1,
+        "question": "Một khối lập phương có cạnh $0{,}4\\,\\mathrm{m}$ nổi trên mặt nước như hình bên, phần chìm dưới nước cao $0{,}3\\,\\mathrm{m}$. Khối lượng riêng của nước là $1000\\,\\mathrm{kg/m^3}$. Tính lực đẩy Archimedes của nước tác dụng lên khối lập phương. Lấy $g=9{,}8\\,\\mathrm{m/s^2}$.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M23 32V133H237V32M88 25H172V109H88ZM24 46H236\"/><rect x=\"24\" y=\"46\" width=\"212\" height=\"86\" fill=\"#29a9d1\" opacity=\".3\"/></svg></div>",
+        "solution": "Thể tích nước bị chiếm chỗ $V=0{,}4^2\\cdot0{,}3=0{,}048\\,\\mathrm{m^3}$. Lực đẩy $F_A=1000\\cdot9{,}8\\cdot0{,}048=470{,}4\\,\\mathrm N$."
       },
       {
         "title": "Câu 2",
         "points": 1,
-        "question": "Trong một buổi biểu diễn kỹ năng, một vận động viên golf chuyên nghiệp thực hiện một cú đánh \"sky-shot\" (đánh bóng thẳng đứng). Bằng cách sử dụng các thiết bị theo dõi hiện đại, người ta thu thập được các dữ liệu sau: • Quả bóng đạt được độ cao cực đại là $180\\,\\mathrm{m}$ so với mặt đất. • Thời gian gậy tác dụng lực vào quả bóng là $0{,}01\\,\\mathrm{s}$. Cho gia tốc trọng trường là $g=10\\,\\mathrm{m/s^2}$. Khối lượng của quả bóng golf là $46\\,\\mathrm{g}$. Bỏ qua lực cản của không khí. Tính độ lớn của lực đánh quả bóng của vận động viên.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M25 141H230M153 141V125M63 13L142 120H102L95 110H133\"/><circle cx=\"153\" cy=\"111\" r=\"14\" fill=\"currentColor\"/></svg></div>",
-        "solution": "Khi rời gậy, bóng có tốc độ $v=\\sqrt{2gh}=60\\,\\mathrm{m/s}$. Gia tốc trung bình $a=60/0{,}01=6000\\,\\mathrm{m/s^2}$. Lực đánh trung bình $F=m(a+g)=0{,}046\\cdot6010=276{,}46\\,\\mathrm N$."
+        "question": "Một chiếc thuyền máy đang được lái về phía tây dọc theo một con sông. Lực đẩy gây ra bởi động cơ là $500\\,\\mathrm{N}$ có hướng tây. Lực ma sát giữa thuyền và mặt nước là $150\\,\\mathrm{N}$, lực cản của không khí lên thuyền là $50\\,\\mathrm{N}$ hướng về phía đông (Hình bên) a) Biểu diễn các lực tác dụng lên thuyền theo phương ngang. b) Xác định độ lớn lực tổng hợp tác dụng lên thuyền máy theo phương ngang.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M15 111H240M45 83H202L178 107H67ZM79 83L95 50H149L176 83M79 65H170M120 48V18M40 30H13l8-5M210 30H240l-8-5\"/><text fill=\"currentColor\" font-size=\"13\" x=\"18\" y=\"48\">Tây</text><text fill=\"currentColor\" font-size=\"13\" x=\"199\" y=\"49\">Đông</text></svg></div>",
+        "solution": "Lực đẩy 500 N hướng tây, lực ma sát 150 N và lực cản 50 N hướng đông. Hợp lực hướng tây và có độ lớn $500-150-50=300\\,\\mathrm N$."
+      },
+      {
+        "title": "Câu 3",
+        "points": 1,
+        "question": "Trên đường khô ráo, một người đang lái xe với tốc độ v thì nhìn thấy đèn xanh ở xa còn 3 giây nên quyết định hãm phanh để xe chuyển động chậm dần đều. Biết sau khi hết đèn xanh, đèn vàng sẽ hiện trong 2 giây rồi đến đèn đỏ. Khi đèn vừa chuyển sang màu đỏ thì xe dừng. Khi đường trơn tượt, để đảm bảo an toàn, người lái xe hãm phanh sao cho độ lớn của tổng hợp lực khi này bằng 5/8 lần so với khi đường khô ráo. Biết thời gian của đèn vàng sáng là không đổi. Hỏi người lái xe phải bắt đầu hãm phanh kể từ khi nhìn thấy đèn xanh còn lại bao nhiêu giây, ứng với tốc độ lúc bắt đầu hãm phanh cũng là v, để vừa dừng lại khi bắt đầu có tín hiệu đèn đỏ.",
+        "solution": "Đường khô, thời gian hãm $3+2=5\\,\\mathrm s$. Trên đường trơn độ lớn gia tốc bằng $5/8$ ban đầu nên thời gian tăng lên $5\\cdot8/5=8\\,\\mathrm s$. Trừ 2 giây đèn vàng, cần hãm lúc đèn xanh còn 6 giây."
       }
-    ],
-    "tfScoring": "per-item"
+    ]
   },
   {
     "id": "vatli-10-de-08",
@@ -2167,301 +2200,210 @@ const examsPhysics10 = [
   },
   {
     "id": "vatli-10-de-09",
-    "title": "Đề 09 · Cuối học kì I Vật lý 10 · Sở GD&ĐT Bắc Ninh",
+    "title": "Đề 09 · Cuối học kì I Vật lý 10 · THPT Nguyễn Dục",
     "subject": "physics",
     "minutes": 45,
-    "mcUnit": 0.25,
-    "shortUnit": 0.25,
-    "essayPoints": 3,
-    "school": "Sở GD&ĐT Bắc Ninh",
-    "province": "Bắc Ninh",
-    "year": "2025–2026",
-    "description": "Kiểm tra cuối học kì I năm học 2025–2026, đề chung của Sở.",
+    "mcUnit": 0.3333333333333333,
+    "shortUnit": 0,
+    "essayPoints": 5,
+    "school": "THPT Nguyễn Dục",
+    "province": "Quảng Nam",
+    "year": "2022–2023",
+    "description": "Kiểm tra cuối học kì I năm học 2022–2023, mã đề 178.",
     "source": {
-      "school": "Sở GD&ĐT Bắc Ninh",
-      "province": "Bắc Ninh",
-      "year": "2025–2026",
-      "url": "https://vndethi.com/de-cuoi-ki-1-vat-li-10-nam-hoc-2025-2026-so-gddt-bac-ninh/",
-      "note": "Cuối học kì I. Sơ đồ tuyến đường lược bỏ nền bản đồ và giữ số liệu."
+      "school": "THPT Nguyễn Dục",
+      "province": "Quảng Nam",
+      "year": "2022–2023",
+      "url": "https://thi247.com/de-hoc-ki-1-vat-ly-10-nam-2022-2023-truong-thpt-nguyen-duc-quang-nam/",
+      "note": "Cuối học kì I. Khóa 178 trang 3. Lời giải câu tự luận 3b tính theo vận tốc đầu đã cho."
     },
     "questions": [
       [
-        "Máy hơi nước do James Watt (Giêm Oát) sáng chế năm 1765 dựa trên những kết quả nghiên cứu về Nhiệt của Vật lí đã tạo nên bước khởi đầu cho cuộc cách mạng công nghiệp",
+        "Loại sai số không có nguyên nhân rõ ràng gọi là",
         [
-          "lần thứ nhất.",
-          "lần thứ hai.",
-          "lần thứ ba.",
-          "lần thứ tư."
-        ],
-        0,
-        "Máy hơi nước mở đầu cơ giới hóa của cách mạng công nghiệp lần thứ nhất."
-      ],
-      [
-        "Hiện tượng cảm ứng điện từ được tìm ra bởi nhà bác học nào sau đây?",
-        [
-          "Newton.",
-          "Jun.",
-          "Faraday.",
-          "Edison."
-        ],
-        2,
-        "Faraday phát hiện hiện tượng cảm ứng điện từ trong thí nghiệm biến thiên từ thông."
-      ],
-      [
-        "Biển báo nào dưới đây cảnh báo nơi nguy hiểm về điện?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M5 115H255\"/><text fill=\"currentColor\" font-size=\"13\" x=\"26\" y=\"135\">A</text><text fill=\"currentColor\" font-size=\"13\" x=\"91\" y=\"135\">B</text><text fill=\"currentColor\" font-size=\"13\" x=\"156\" y=\"135\">C</text><text fill=\"currentColor\" font-size=\"13\" x=\"221\" y=\"135\">D</text><path d=\"M30 44l-27 52h54Z\" fill=\"#ffdb43\" stroke=\"#151515\" stroke-width=\"3\"/><path d=\"M95 44l-27 52h54Z\" fill=\"#ffdb43\" stroke=\"#151515\" stroke-width=\"3\"/><path d=\"M160 44l-27 52h54Z\" fill=\"#ffdb43\" stroke=\"#151515\" stroke-width=\"3\"/><path d=\"M225 44l-27 52h54Z\" fill=\"#ffdb43\" stroke=\"#151515\" stroke-width=\"3\"/><path d=\"M29 61l-9 18h9l-4 13 16-21h-9l6-10Z\"/><text x=\"82\" y=\"89\" font-size=\"29\" fill=\"black\">☢</text><text x=\"147\" y=\"89\" font-size=\"29\" fill=\"black\">☣</text><text x=\"221\" y=\"89\" font-size=\"29\" fill=\"black\">!</text></svg></div>",
-        [
-          "Hình A",
-          "Hình B",
-          "Hình C",
-          "Hình D"
-        ],
-        0,
-        "Tia sét trên biển tam giác cảnh báo nguy hiểm điện."
-      ],
-      [
-        "Nếu thấy có người bị điện giật chúng ta không được",
-        [
-          "tách người bị giật ra khỏi nguồn điện bằng dụng cụ cách điện.",
-          "dùng tay không để kéo người bị giật ra khỏi nguồn điện.",
-          "chạy nhanh ngắt nguồn điện.",
-          "chạy đi gọi người tới cứu chữa."
+          "sai số gián tiếp.",
+          "sai số ngẫu nhiên.",
+          "sai số dụng cụ.",
+          "sai số tỉ đối."
         ],
         1,
-        "Tiếp xúc trực tiếp có thể khiến dòng điện đi qua cả người cứu."
+        "Sai số thay đổi không theo quy luật do các nguyên nhân khó xác định là sai số ngẫu nhiên."
       ],
       [
-        "Gọi $\\bar A$ và $\\Delta A$ lần lượt là giá trị trung bình và sai số tuyệt đối của phép đo một đại lượng vật lí. Biểu thức nào dưới đây được dùng để biểu diễn kết quả đo của đại lượng A ?",
+        "Khi sử dụng các thiết bị điện trong phòng thí nghiệm Vật lí chúng ta cần lưu ý điều gì?",
         [
-          "$A=\\bar A-\\Delta A$",
-          "$A=\\bar A+\\Delta A$",
-          "$A=\\bar A\\pm\\Delta A$",
-          "$A=\\bar A$"
-        ],
-        2,
-        "Kết quả bằng giá trị trung bình kèm sai số tuyệt đối hai phía."
-      ],
-      [
-        "Một học sinh thực hiện phép đo thời gian rơi tự do của một vật được kết quả: $t=(0{,}118\\pm0{,}002)\\,\\mathrm s$. Sai số tỉ đối của phép đo đó bằng",
-        [
-          "2,0%.",
-          "1,7%.",
-          "5,9%.",
-          "1,2%."
+          "Khởi động luôn hệ thống và tiến hành thí nghiệm.",
+          "Cần quan sát kĩ các kí hiệu và nhãn thông số trên thiết bị để sử dụng đúng chức năng, đúng yêu cầu kĩ thuật.",
+          "Không cần sử dụng đúng chức năng của thiết bị.",
+          "Quan sát sơ bộ các kí hiệu rồi khởi động hệ thống để tiến hành thí nghiệm."
         ],
         1,
-        "Sai số tỉ đối $0{,}002/0{,}118\\times100\\%\\approx1{,}7\\%$."
+        "Đọc kĩ kí hiệu và thông số trước khi dùng giúp lựa chọn đúng chức năng và giới hạn làm việc của thiết bị."
       ],
       [
-        "Bạn An đi từ nhà (N) tới trường (T) và từ trường về siêu thị (S) như hình dưới. Độ lớn độ dịch chuyển của bạn An trong cả chuyến đi trên là<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M20 90H240M20 84v12M93 84v12M167 84v12M240 84v12M20 57H240M240 57l-8-5m8 5-8 5M240 70H167l8-5m-8 5 8 5\"/><text fill=\"currentColor\" font-size=\"13\" x=\"14\" y=\"40\">N</text><text fill=\"currentColor\" font-size=\"13\" x=\"87\" y=\"40\">X</text><text fill=\"currentColor\" font-size=\"13\" x=\"161\" y=\"40\">S</text><text fill=\"currentColor\" font-size=\"13\" x=\"234\" y=\"40\">T</text><text fill=\"currentColor\" font-size=\"13\" x=\"13\" y=\"112\">0</text><text fill=\"currentColor\" font-size=\"13\" x=\"73\" y=\"112\">400 m</text><text fill=\"currentColor\" font-size=\"13\" x=\"147\" y=\"112\">800 m</text><text fill=\"currentColor\" font-size=\"13\" x=\"209\" y=\"112\">1200 m</text></svg></div>",
+        "Một vật được ném xiên lên từ mặt đất với vận tốc $v_0$ và góc ném $\\alpha$ thì tầm bay xa có biểu thức nào khi ném xiên vật hợp với phương ngang một góc $\\alpha$ từ mặt đất ?",
         [
-          "$1200\\,\\mathrm{m}$.",
-          "$1600\\,\\mathrm{m}$.",
-          "$800\\,\\mathrm{m}$.",
-          "$400\\,\\mathrm{m}$."
+          "$L=\\frac{v_0^2\\sin\\alpha}{g}$.",
+          "$L=\\frac{2v_0^2\\sin2\\alpha}{g}$.",
+          "$L=\\frac{v_0^2\\sin2\\alpha}{g}$.",
+          "$L=\\frac{2v_0^2\\sin\\alpha}{g}$."
         ],
         2,
-        "Vị trí đầu là N, cuối là S nên độ dịch chuyển là $800-0=800\\,\\mathrm m$."
+        "Thời gian bay $2v_0\\sin\\alpha/g$ nhân với vận tốc ngang $v_0\\cos\\alpha$ cho $v_0^2\\sin(2\\alpha)/g$."
       ],
       [
-        "Hình bên là đồ thị độ dịch chuyển – thời gian của bốn vật chuyển động thẳng theo một hướng xác định. Vật có tốc độ chuyển động lớn nhất là<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M30 10V140H230M30 140L85 20M30 140L142 25M30 140L192 52M30 140L215 95\"/><text fill=\"currentColor\" font-size=\"13\" x=\"15\" y=\"16\">d</text><text fill=\"currentColor\" font-size=\"13\" x=\"235\" y=\"150\">t</text><text fill=\"currentColor\" font-size=\"13\" x=\"84\" y=\"17\">2</text><text fill=\"currentColor\" font-size=\"13\" x=\"146\" y=\"24\">4</text><text fill=\"currentColor\" font-size=\"13\" x=\"195\" y=\"52\">1</text><text fill=\"currentColor\" font-size=\"13\" x=\"218\" y=\"95\">3</text></svg></div>",
+        "Điều nào sau đây sai khi nói về lực và phản lực?",
         [
-          "vật 1.",
-          "vật 2.",
-          "vật 3.",
-          "vật 4."
-        ],
-        1,
-        "Độ dốc lớn nhất thuộc đường 2 nên tốc độ lớn nhất."
-      ],
-      [
-        "Đại lượng được xác định bằng thương số giữa quãng đường đi được với thời gian chuyển động gọi là",
-        [
-          "tốc độ trung bình.",
-          "vận tốc trung bình.",
-          "gia tốc.",
-          "độ dịch chuyển."
-        ],
-        0,
-        "Theo định nghĩa, tốc độ trung bình bằng tổng đường đi chia tổng thời gian."
-      ],
-      [
-        "Công thức liên hệ giữa độ dịch chuyển, vận tốc và gia tốc của chuyển động thẳng biến đổi đều là",
-        [
-          "$v_t+v_0=2ad$",
-          "$v_t^2+v_0^2=2ad$",
-          "$v_t-v_0=2ad$",
-          "$v_t^2-v_0^2=2ad$"
+          "Lực và phản lực là hai lực cùng loại.",
+          "Lực và phản lực luôn xuất hiện và mất đi đồng thời",
+          "Những lực tương tác giữa hai vật là lực trực đối.",
+          "Lực và phản lực là hai lực trực đối nên cân bằng nhau."
         ],
         3,
-        "Khử thời gian từ hai phương trình vận tốc và dịch chuyển được $v_t^2-v_0^2=2ad$."
+        "Lực và phản lực đặt trên hai vật khác nhau nên không thể cân bằng nhau."
       ],
       [
-        "Một xe máy đang đứng yên, sau đó khởi động và bắt đầu tăng tốc. Nếu chọn chiều dương là chiều chuyển động của xe, nhận xét nào sau đây về gia tốc a và vận tốc v của xe là đúng?",
+        "Theo đồ thị $(d-t)$ ở hình dưới đây. Kết luận nào sau đây là đúng?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M25 12V126H239M20 20l5 -8 5 8M232 121l7 5 -7 5M25 126L78 38H166L215 126\"/><text fill=\"currentColor\" font-size=\"13\" x=\"7\" y=\"17\">d</text><text fill=\"currentColor\" font-size=\"13\" x=\"12\" y=\"143\">O</text><text fill=\"currentColor\" font-size=\"13\" x=\"72\" y=\"145\">t₁</text><text fill=\"currentColor\" font-size=\"13\" x=\"160\" y=\"145\">t₂</text><text fill=\"currentColor\" font-size=\"13\" x=\"209\" y=\"145\">t₃</text><text fill=\"currentColor\" font-size=\"13\" x=\"239\" y=\"145\">t</text><path stroke=\"currentColor\" stroke-dasharray=\"3 3\" d=\"M78 38V126M166 38V126\"/></svg></div>",
         [
-          "$a\\lt0,v\\lt0$",
-          "$a\\gt0,v\\gt0$",
-          "$a\\gt0,v\\lt0$",
-          "$a\\lt0,v\\gt0$"
+          "Trong khoảng thời gian từ 0 đến $t_1$ vật chuyển động thẳng đều theo chiều âm.",
+          "Trong khoảng thời gian từ $t_2$ đến $t_3$ vật chuyển động chậm dần đều.",
+          "Trong khoảng thời gian từ $t_1$ đến $t_2$ vật chuyển động thẳng đều theo chiều dương.",
+          "Trong khoảng thời gian từ $t_2$ đến $t_3$ vật chuyển động thẳng đều theo chiều âm."
         ],
-        1,
-        "Xe tăng tốc theo chiều dương nên vận tốc và gia tốc đều dương."
+        3,
+        "Từ $t_2$ tới $t_3$ độ dốc là hằng số âm nên vận tốc âm không đổi."
       ],
       [
-        "Một vật được ném theo phương ngang từ độ cao H với vận tốc ban đầu $v_0$ tại nơi có gia tốc trọng trường là g. Tầm xa vật đạt được là",
+        "Vận tốc trong chuyển động thẳng biến đổi đều có biểu thức",
         [
-          "$L=v_0\\sqrt{\\frac{2H}{g}}$",
-          "$L=v_0\\frac{2H}{g}$",
-          "$L=v_0\\sqrt{\\frac{H}{2{}g}}$",
-          "$L=v_0\\sqrt{\\frac{H}{g}}$"
-        ],
-        0,
-        "Thời gian rơi $t=\\sqrt{2H/g}$ nên $L=v_0\\sqrt{2H/g}$."
-      ],
-      [
-        "Trong thí nghiệm về chuyển động ném ngang, dùng búa đập nhẹ vào thanh thép khi đó bi B sẽ rơi tự do, đồng thời đẩy bi A theo phương ngang với vận tốc $v_0$. Theo thí nghiệm thì<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M25 140H239M85 35V134M110 35Q173 35 212 134M52 25h20V5h24v20h24\"/><text fill=\"currentColor\" font-size=\"13\" x=\"65\" y=\"49\">B</text><text fill=\"currentColor\" font-size=\"13\" x=\"119\" y=\"29\">A</text><circle cx=\"85\" cy=\"35\" r=\"5\" fill=\"currentColor\"/><circle cx=\"110\" cy=\"35\" r=\"5\" fill=\"currentColor\"/><circle cx=\"85\" cy=\"134\" r=\"5\" fill=\"currentColor\"/><circle cx=\"212\" cy=\"134\" r=\"5\" fill=\"currentColor\"/></svg></div>",
-        [
-          "thời gian rơi của bi A tăng lên nếu gõ búa mạnh hơn.",
-          "bi A rơi chạm sàn trước bi $B$.",
-          "hai bi chạm đất cùng lúc.",
-          "bi B rơi chạm sàn trước bi $A$."
+          "$V=a-V_0t$.",
+          "$V=at-d$.",
+          "$V=V_0+at$.",
+          "$V_0=V^2-2ad$."
         ],
         2,
-        "Cả hai có vận tốc đầu thẳng đứng bằng không và cùng độ cao nên thời gian rơi như nhau."
+        "Gia tốc không đổi cho $V-V_0=at$, tức $V=V_0+at$."
       ],
       [
-        "Chuyển động rơi tự do không có đặc điểm nào sau đây?",
+        "Theo định luật II Newtơn thì",
         [
-          "Là chuyển động thẳng đều.",
-          "Có gia tốc không đổi.",
-          "Có chiều từ trên xuống.",
-          "Có phương thẳng đứng."
+          "lực tác dụng vào vật tỉ lệ thuận với khối lượng của vật và được tính bởi công thức $\\vec F=m\\vec a$.",
+          "khối lượng của vật tỉ lệ thuận với lực tác dụng vào vật và được tính bởi công thức $m=\\frac{\\vec F}{\\vec a}$.",
+          "lực tác dụng vào vật tỉ lệ thuận với gia tốc của vật và được tính bởi công thức $\\vec F=m\\vec a$.",
+          "gia tốc của vật tỉ lệ thuận với lực tác dụng vào vật và tỉ lệ nghịch với khối lượng của vật và được tính bởi công thức $\\vec a=\\frac{\\vec F}m$."
+        ],
+        3,
+        "D nêu đầy đủ quan hệ giữa gia tốc, hợp lực và khối lượng. C chỉ nêu một hệ quả khi khối lượng không đổi."
+      ],
+      [
+        "Biểu thức nào sau đây đúng để tính tốc độ trung bình của chuyển động?",
+        [
+          "$v=\\frac st$.",
+          "$v=st$.",
+          "$v=\\frac s{2t}$.",
+          "$v=\\frac dt$."
         ],
         0,
-        "Gia tốc rơi tự do khác không nên tốc độ thay đổi."
+        "Tốc độ trung bình bằng tổng quãng đường chia thời gian đi hết quãng đường đó."
       ],
       [
-        "Lực và phản lực không có tính chất nào sau đây?",
+        "Khi một xe buýt đang chạy thì bất ngờ hãm phanh đột ngột, các hành khách ngồi trên xe sẽ",
         [
-          "Luôn xuất hiện cùng lúc.",
-          "Luôn cùng loại.",
-          "Luôn cân bằng nhau.",
-          "Luôn cùng giá và ngược chiều."
+          "ngã người sang phải.",
+          "ngã người sang trái.",
+          "ngã người về phía sau.",
+          "chúi người về phía trước."
+        ],
+        3,
+        "Do quán tính, phần thân trên tiếp tục chuyển động về phía trước khi xe giảm tốc."
+      ],
+      [
+        "Độ dịch chuyển của một vật là",
+        [
+          "quỹ đạo chuyển động của vật.",
+          "đại lượng vô hướng.",
+          "đại lượng vecto nối vị tri điểm đầu đến điểm cuối của chuyển động.",
+          "đại lượng vecto hoặc vô hướng."
         ],
         2,
-        "Hai lực tác dụng vào hai vật khác nhau nên không cân bằng nhau."
+        "Độ dịch chuyển là vectơ có gốc tại vị trí đầu, ngọn tại vị trí cuối."
       ],
       [
-        "Một ô tô đang chuyển động thẳng nếu đột ngột phanh gấp thì người ngồi trong xe",
+        "Gia tốc là một đại lượng",
         [
-          "ngả về phía trước.",
-          "ngả về phía sau.",
-          "ngả sang bên cạnh.",
-          "không có hiện tượng gì."
+          "đại số, đặc trưng cho sự biến đổi nhanh hay chậm của chuyển động.",
+          "vectơ, đặc trưng cho sự biến đổi nhanh hay chậm của chuyển động.",
+          "đại số, đặc trưng cho tính không đổi của vận tốc.",
+          "vectơ, đặc trưng cho sự biến đổi nhanh hay chậm của vận tốc."
+        ],
+        3,
+        "Gia tốc $\\vec a=\\Delta\\vec v/\\Delta t$ đặc trưng cho sự thay đổi của vận tốc theo thời gian."
+      ],
+      [
+        "Muốn cho một chất điểm cân bằng thì hợp lực của các lực tác dụng lên nó phải",
+        [
+          "bằng không.",
+          "khác không.",
+          "thay đổi.",
+          "không đổi."
         ],
         0,
-        "Quán tính khiến người tiếp tục chuyển động về trước khi xe giảm tốc."
+        "Chất điểm cân bằng có gia tốc bằng không nên tổng vectơ lực bằng không."
       ],
       [
-        "Một vật đứng cân bằng dưới tác dụng của ba lực đồng quy có độ lớn $F_1=10\\,\\mathrm{N}$; $F_2=15\\,\\mathrm{N}$ và $F_3=20\\,\\mathrm N$. Hợp lực của hai lực $\\vec F_1$ và $\\vec F_3$ có độ lớn",
+        "Một chất điểm chuyển động nhanh dần đều với gia tốc $2\\,\\mathrm{m/s^2}$. Sau khoảng thời gian $3\\,\\mathrm{s}$ tốc độ của vật",
         [
-          "$10\\,\\mathrm{N}$.",
-          "$15\\,\\mathrm{N}$.",
-          "$30\\,\\mathrm{N}$.",
-          "$25\\,\\mathrm{N}$."
+          "giảm đi $1{,}5\\,\\mathrm{m/s}$.",
+          "tăng thêm $6\\,\\mathrm{m/s}$.",
+          "giảm đi $6\\,\\mathrm{m/s}$.",
+          "tăng thêm $1{,}5\\,\\mathrm{m/s}$."
         ],
         1,
-        "Hợp lực hai lực phải cân bằng lực còn lại nên có độ lớn $15\\,\\mathrm N$."
+        "Tốc độ tăng $\\Delta v=at=2\\cdot3=6\\,\\mathrm{m/s}$."
       ],
       [
-        "Một vật có khối lượng $20\\,\\mathrm{kg}$ chịu tác dụng của một lực có độ lớn $15\\,\\mathrm{N}$. Độ lớn gia tốc của vật thu được là",
+        "Một vật di chuyển theo quỹ đạo giống hình bên dưới. phát biểu nào sau đây sai?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M35 90V25H165V129H217V90M31 31l4 -6 4 6M159 21l6 4 -6 4M161 123l4 6 4 -6M211 125l6 4 -6 4M213 96l4 -6 4 6\"/><text fill=\"currentColor\" font-size=\"13\" x=\"17\" y=\"99\">A</text><text fill=\"currentColor\" font-size=\"13\" x=\"19\" y=\"23\">B</text><text fill=\"currentColor\" font-size=\"13\" x=\"172\" y=\"23\">C</text><text fill=\"currentColor\" font-size=\"13\" x=\"148\" y=\"146\">D</text><text fill=\"currentColor\" font-size=\"13\" x=\"222\" y=\"142\">E</text><text fill=\"currentColor\" font-size=\"13\" x=\"224\" y=\"89\">F</text><text fill=\"currentColor\" font-size=\"13\" x=\"6\" y=\"59\">5 m</text><text fill=\"currentColor\" font-size=\"13\" x=\"84\" y=\"19\">10 m</text><text fill=\"currentColor\" font-size=\"13\" x=\"172\" y=\"68\">8 m</text><text fill=\"currentColor\" font-size=\"13\" x=\"177\" y=\"145\">4 m</text><text fill=\"currentColor\" font-size=\"13\" x=\"223\" y=\"114\">3 m</text><path stroke=\"currentColor\" stroke-dasharray=\"5 4\" d=\"M35 90H217\"/></svg></div>",
         [
-          "$0{,}75\\,\\mathrm{m/s^2}$.",
-          "$1{,}5\\,\\mathrm{m/s^2}$.",
-          "$2\\,\\mathrm{m/s^2}$.",
-          "$0{,}2\\,\\mathrm{m/s^2}$."
+          "Độ dịch chuyển của vật từ A đến F là $14\\,\\mathrm{m}$.",
+          "Quãng đường vật đi được từ A đến F là $30\\,\\mathrm{m}$.",
+          "Quãng đường của vật từ A đến D bằng $23\\,\\mathrm{m}$.",
+          "Độ dịch chuyển của vật từ A đến F là $30\\,\\mathrm{m}$."
+        ],
+        3,
+        "Quãng đường là $5+10+8+4+3=30$ m nhưng độ dịch chuyển chỉ bằng $AF=10+4=14$ m."
+      ],
+      [
+        "Một chất điểm đồng thời chịu 2 lực tác dụng có độ lớn lần lượt $F_1=10\\,\\mathrm{N}$; $F_2=5\\,\\mathrm{N}$. Hợp lực của hai lực có thể nhận giá trị nào sau đây?",
+        [
+          "$7\\,\\mathrm{N}$.",
+          "$4\\,\\mathrm{N}$.",
+          "$20\\,\\mathrm{N}$.",
+          "$16\\,\\mathrm{N}$."
         ],
         0,
-        "Định luật II Newton cho $a=15/20=0{,}75\\,\\mathrm{m/s^2}$."
+        "Độ lớn hợp lực thỏa $5\\le F\\le15$ N nên chỉ 7 N phù hợp."
       ]
     ],
-    "tf": [
-      {
-        "stem": "Thầy Nam muốn đi từ Quảng trường Ba Đình Hà Nội đến phường Bắc Giang (TP Bắc Giang cũ) bằng ôtô. Theo chỉ đường của Google Maps thầy Nam có thể đi theo CT09 hoặc CT01.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M24 130L15 53L65 30L200 35L235 15M24 130L144 110L235 15\"/><text fill=\"currentColor\" font-size=\"13\" x=\"17\" y=\"149\">Quảng trường Ba Đình</text><text fill=\"currentColor\" font-size=\"13\" x=\"140\" y=\"12\">TP Bắc Giang</text><text fill=\"currentColor\" font-size=\"13\" x=\"27\" y=\"55\">CT09 · 71,3 km</text><text fill=\"currentColor\" font-size=\"13\" x=\"27\" y=\"71\">1 giờ 25 phút</text><text fill=\"currentColor\" font-size=\"13\" x=\"142\" y=\"123\">CT01 · 57,8 km</text><text fill=\"currentColor\" font-size=\"13\" x=\"142\" y=\"138\">1 giờ 29 phút</text></svg></div>",
-        "items": [
-          [
-            "Đi theo CT09 thì chiều dài quãng đường đi là $71{,}3\\,\\mathrm{km}$.",
-            true,
-            "Đọc nhãn tuyến CT09 được $71{,}3\\,\\mathrm{km}$."
-          ],
-          [
-            "Độ lớn độ dịch chuyển là $71{,}3\\,\\mathrm{km}$.",
-            false,
-            "Đường đi gấp khúc dài hơn độ dịch chuyển thẳng giữa hai điểm."
-          ],
-          [
-            "Đi theo CT01 thì thời gian đi là 1 giờ 29 phút.",
-            true,
-            "Tuyến CT01 ghi 89 phút tức 1 giờ 29 phút."
-          ],
-          [
-            "Đi theo CT01 có tốc độ trung bình lớn hơn khi đi theo CT09.",
-            false,
-            "CT01 ngắn hơn nhưng mất nhiều thời gian hơn nên tốc độ trung bình nhỏ hơn."
-          ]
-        ]
-      },
-      {
-        "stem": "Hình bên dưới là đồ thị độ dịch chuyển - thời gian của xe (1) và xe (2) cùng chuyển động trên một đường thẳng.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M42 16V135H240M42 135L192 27L92 135M42 27H192V135\"/><text fill=\"currentColor\" font-size=\"13\" x=\"1\" y=\"13\">d (km)</text><text fill=\"currentColor\" font-size=\"13\" x=\"228\" y=\"151\">t (h)</text><text fill=\"currentColor\" font-size=\"13\" x=\"26\" y=\"149\">0</text><text fill=\"currentColor\" font-size=\"13\" x=\"84\" y=\"149\">0,5</text><text fill=\"currentColor\" font-size=\"13\" x=\"184\" y=\"149\">1,5</text><text fill=\"currentColor\" font-size=\"13\" x=\"16\" y=\"31\">60</text><text fill=\"currentColor\" font-size=\"13\" x=\"69\" y=\"94\">(1)</text><text fill=\"currentColor\" font-size=\"13\" x=\"140\" y=\"103\">(2)</text></svg></div>",
-        "items": [
-          [
-            "Khi hai xe có độ dịch chuyển bằng nhau thì thời gian chuyển động của xe (2) là 1,5 h.",
-            false,
-            "Xe 2 đi trong $1{,}5-0{,}5=1$ giờ."
-          ],
-          [
-            "Xe (1) chuyển động nhanh hơn xe (2).",
-            false,
-            "Xe 1 đi 60 km trong 1,5 giờ còn xe 2 chỉ cần 1 giờ."
-          ],
-          [
-            "Tốc độ của xe (2) là $60\\,\\mathrm{km/h}$.",
-            true,
-            "Tốc độ xe 2 là $60/1=60\\,\\mathrm{km/h}$."
-          ],
-          [
-            "Hai xe cùng chuyển động thẳng đều theo chiều dương.",
-            true,
-            "Hai đường thẳng có độ dốc dương không đổi, ứng với vận tốc dương không đổi."
-          ]
-        ]
-      }
-    ],
-    "short": [
-      {
-        "question": "Treo một vật nặng vào một lực kế. Biết lực kế chỉ $5\\,\\mathrm{N}$, lấy $g=9{,}8\\,\\mathrm{m/s^2}$. Khối lượng của vật bằng bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần trăm)?<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M130 10V25M110 25h40v75h-40ZM130 100v24M118 124h24v24h-24ZM112 45h30M112 55h15M112 65h30M112 75h15\"/><text fill=\"currentColor\" font-size=\"13\" x=\"155\" y=\"69\">5 N</text></svg></div>",
-        "answer": "0.51",
-        "unit": "kg",
-        "explanation": "$m=P/g=5/9{,}8\\approx0{,}51\\,\\mathrm{kg}$."
-      },
-      {
-        "question": "Hai lực đồng quy có phương vuông góc với nhau có độ lớn lần lượt là $9\\,\\mathrm{N}$ và $12\\,\\mathrm{N}$. Hợp lực của hai lực này có độ lớn bằng bao nhiêu Newton?",
-        "answer": "15",
-        "unit": "N",
-        "explanation": "Hai lực vuông góc nên $F=\\sqrt{9^2+12^2}=15\\,\\mathrm N$."
-      }
-    ],
+    "tf": [],
+    "short": [],
     "essay": [
       {
         "title": "Câu 1",
         "points": 1,
-        "question": "Một vật rơi tự do từ độ cao $44{,}1\\,\\mathrm{m}$ so với mặt đất. Lấy $g=9{,}8\\,\\mathrm{m/s^2}$. Hãy tính: a) Thời gian vật rơi đến khi chạm đất. b) Độ lớn vận tốc của vật lúc chạm đất.",
-        "solution": "$t=\\sqrt{2h/g}=\\sqrt{88{,}2/9{,}8}=3\\,\\mathrm s$. Vận tốc chạm đất có độ lớn $v=gt=29{,}4\\,\\mathrm{m/s}$."
+        "question": "Một cano chạy trong hồ nước yên lặng có vận tốc tối đa $28{,}8\\,\\mathrm{km/h}$. Nếu cano chạy theo hướng từ Tây sang Đông ngang qua con sông có dòng chảy theo hướng Bắc – Nam với vận tốc lên tới $6\\,\\mathrm{m/s}$ so với bờ. Hãy xác định vận tốc tối đa cano có thể đạt được so với bờ sông ?",
+        "solution": "Đổi $28{,}8\\,\\mathrm{km/h}=8\\,\\mathrm{m/s}$. Vận tốc so với bờ bằng tổng vận tốc ca nô đối với nước và nước đối với bờ. Hai thành phần vuông góc nên $v=\\sqrt{8^2+6^2}=10\\,\\mathrm{m/s}$ hướng Đông Nam, lệch về Nam $\\arctan(6/8)\\approx36{,}87^\\circ$ so với hướng Đông."
       },
       {
         "title": "Câu 2",
         "points": 2,
-        "question": "Một vật chuyển động thẳng có đồ thị vận tốc - thời gian như hình vẽ. a) Mô tả chuyển động của vật (không cần tính toán). b) Tính gia tốc của vật trong $10\\,\\mathrm{s}$ đầu. c) Tính tốc độ trung bình của vật trong $30\\,\\mathrm{s}$ đầu.<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Minh họa bài tập Vật lý\" viewBox=\"0 0 260 160\" width=\"260\"><path stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" d=\"M40 20V133H240M40 133L72 33H136L200 133M40 33H72V133M136 33V133\"/><text fill=\"currentColor\" font-size=\"13\" x=\"3\" y=\"15\">v (m/s)</text><text fill=\"currentColor\" font-size=\"13\" x=\"227\" y=\"150\">t (s)</text><text fill=\"currentColor\" font-size=\"13\" x=\"22\" y=\"144\">0</text><text fill=\"currentColor\" font-size=\"13\" x=\"15\" y=\"37\">10</text><text fill=\"currentColor\" font-size=\"13\" x=\"64\" y=\"150\">10</text><text fill=\"currentColor\" font-size=\"13\" x=\"128\" y=\"150\">30</text><text fill=\"currentColor\" font-size=\"13\" x=\"192\" y=\"150\">50</text></svg></div>",
-        "solution": "Trong 10 giây đầu vật nhanh dần đều, sau đó đi đều đến giây 30 rồi chậm dần đều đến khi dừng ở giây 50. Gia tốc ban đầu $a=10/10=1\\,\\mathrm{m/s^2}$. Diện tích dưới đồ thị trong 30 giây đầu là $10\\cdot10/2+20\\cdot10=250\\,\\mathrm m$. Tốc độ trung bình $250/30\\approx8{,}33\\,\\mathrm{m/s}$."
+        "question": "Một vật được thả rơi tự do từ đỉnh tòa nhà chung cư có độ cao h xuống đất mất 8 giây. Lấy $g=10\\,\\mathrm{m/s^2}$. a. Tìm độ cao nơi thả vật vật? b. Khi vật ở độ cao $140\\,\\mathrm{m}$ thì vật có vận tốc bằng bao nhiêu?",
+        "solution": "a) Từ trạng thái nghỉ, $h=gt^2/2=10\\cdot8^2/2=320\\,\\mathrm m$.<br>b) Vật đã rơi $320-140=180\\,\\mathrm m$. Từ $v^2=2gs$ suy ra $v=60\\,\\mathrm{m/s}$ hướng xuống."
+      },
+      {
+        "title": "Câu 3",
+        "points": 2,
+        "question": "Một vật có khối lượng $25\\,\\mathrm{kg}$ đang chuyển động với vận tốc $5\\,\\mathrm{m/s}$ trên mặt sàn nằm ngang. Vật chịu tác dụng của lực kéo theo phương ngang có độ lớn $32\\,\\mathrm{N}$, lực cản không đổi ngược chiều chuyển động có độ lớn $12\\,\\mathrm{N}$. a. Tính gia tốc của vật. b. Tính tốc độ trung bình của vật trong khoảng thời gian từ giây thứ 5 đến hết giây thứ 6.",
+        "solution": "a) Chọn chiều chuyển động là chiều dương. Phản lực và trọng lực cân bằng. Theo phương ngang, $a=(32-12)/25=0{,}8\\,\\mathrm{m/s^2}$.<br>b) Trong giây thứ năm và thứ sáu, $4\\le t\\le6$. Vận tốc luôn dương, $v(4)=8{,}2$ và $v(6)=9{,}8$ m/s. Trung bình là $(8{,}2+9{,}8)/2=9\\,\\mathrm{m/s}$. Hướng dẫn chấm in 6 m/s nhưng dùng mốc 3 và 5 giây, không khớp yêu cầu và dữ kiện đề."
       }
     ]
   },

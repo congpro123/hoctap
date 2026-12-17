@@ -3694,6 +3694,11 @@ details[open] .handbook-item-chevron {
   text-align: center;
 }
 
+.option .exam-figure svg,
+.review-option-row .exam-figure svg {
+  width: 160px;
+}
+
 .exam-figure svg {
   display: block;
   max-width: 100%;

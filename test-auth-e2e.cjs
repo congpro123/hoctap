@@ -1,3 +1,4 @@
+const assert = require('node:assert/strict');
 const fs = require('fs');
 const vm = require('vm');
 
@@ -109,6 +110,9 @@ const context = {
   window: mockWindow,
   global: mockWindow,
   document: mockDoc,
+  location: {hash:''},
+  sessionStorage: {getItem(){return null}, setItem(){}, removeItem(){}},
+  fetch: async () => ({ok:false, status:401, json:async()=>({})}),
   localStorage: mockLocalStorage,
   console,
   setTimeout,
@@ -132,17 +136,7 @@ mockWindow.window = mockWindow;
 vm.createContext(context);
 
 // Load files in production order
-const files = [
-  'dist/extra-exams.js',
-  'dist/math-exams.js',
-  'dist/supplied_exams.js',
-  'dist/handbook.js',
-  'dist/auth.js',
-  'dist/app.js',
-  'dist/ui-upgrades.js',
-  'dist/scoring.js',
-  'dist/dedup.js'
-];
+const files = ['exams-math-10','exams-physics-10','exams-chemistry-10','handbook','auth','app','ui-upgrades','scoring'].map(file => 'dist/' + file + '.js');
 
 files.forEach(f => {
   const code = fs.readFileSync(f, 'utf8');
@@ -152,83 +146,46 @@ files.forEach(f => {
 console.log('✅ All files loaded into context without error.');
 const exams = vm.runInContext('exams', context);
 console.log('Total exams loaded:', exams.length);
-console.assert(exams.length === 38, 'Should have 38 exams');
+assert.equal(exams.length, 30);
 
 const auth = context.window.auth;
 const card = vm.runInContext('card', context);
 const submitExam = vm.runInContext('submitExam', context);
 
-// 1. Check default user and status
-const curUser = auth.getCurrentUser();
-console.log('Initial user:', curUser.name, '(' + curUser.role + ')');
-console.assert(curUser.username === 'nguyenvanan', 'Default user should be nguyenvanan');
 
-// 2. Check card rendering for completed exam
-const cardAnDone = card(exams.find(e => e.id === 'toan-10-de-01'));
-console.log('Card HTML includes "ĐÃ LÀM":', cardAnDone.includes('ĐÃ LÀM'));
-console.log('Card HTML includes "6,75 / 7":', cardAnDone.includes('6,75 / 7') || cardAnDone.includes('6.75 / 7'));
-console.assert(cardAnDone.includes('ĐÃ LÀM'), 'Card should indicate exam is completed');
-console.assert(cardAnDone.includes('card-completed'), 'Card should have card-completed class');
-console.assert(cardAnDone.includes('btn-card-review'), 'Card should have review button');
-
-// 3. Check card rendering for uncompleted exam
-const cardAnPending = card(exams.find(e => e.id === 'hoahoc-10-de-16'));
-console.log('Pending card includes "Chưa làm":', cardAnPending.includes('Chưa làm'));
-console.assert(cardAnPending.includes('Chưa làm'), 'Card should indicate uncompleted');
-console.assert(!cardAnPending.includes('card-completed'), 'Pending card should not have completed class');
-
-// 4. Test account registration and taking an exam
-const reg = auth.register('Hồ Bảo Ngọc', 'baongoc', '123456', 'student');
-console.assert(reg.success, 'Registration should succeed');
-auth.setCurrentUser(reg.user);
-console.log('Switched to new user:', auth.getCurrentUser().name);
-
-// Check that for Bảo Ngọc, toan-10-de-01 is pending
-const cardNgoc = card(exams.find(e => e.id === 'toan-10-de-01'));
-console.log('For Bao Ngoc, toan-10-de-01 is "Chưa làm":', cardNgoc.includes('Chưa làm'));
-console.assert(cardNgoc.includes('Chưa làm'), 'Should be pending for new user');
-
-// 5. Submit an exam as Bảo Ngọc
-const targetExam = exams.find(e => e.id === 'hoahoc-10-de-16');
-vm.runInContext('activeExam = exams.find(e => e.id === "hoahoc-10-de-16")', context);
-vm.runInContext('answers = { m0: 1, m1: 2, "t0-0": true, s0: "12" }', context);
-submitExam('manual');
-
-// Check that result was recorded with Bao Ngoc's info
-const ngocResults = auth.getUserResults(reg.user.id);
-console.log('Bao Ngoc completed exams count:', ngocResults.length);
-console.assert(ngocResults.length === 1, 'Bao Ngoc should have 1 result');
-console.assert(ngocResults[0].studentName === 'Hồ Bảo Ngọc', 'Student name matches');
-console.assert(ngocResults[0].id === 'hoahoc-10-de-16', 'Exam ID matches');
-
-// Check that card for hoahoc-10-de-16 now shows completed for Bao Ngoc
-const cardNgocChem = card(targetExam);
-console.log('Now hoahoc-10-de-16 for Bao Ngoc is "ĐÃ LÀM":', cardNgocChem.includes('ĐÃ LÀM'));
-console.assert(cardNgocChem.includes('ĐÃ LÀM'), 'Card should update to completed');
-
-// 6. Test Teacher View and Stats Dashboard
-const teacherUser = auth.getUsers().find(u => u.role === 'teacher');
-auth.setCurrentUser(teacherUser);
-console.log('Switched to Teacher:', auth.getCurrentUser().name);
-
-// Render stats view
-auth.renderStatsView();
-const statsHtml = capturedHTML['app'];
-console.log('Stats view rendered. HTML length:', statsHtml.length);
-console.assert(statsHtml.includes('Thống kê lớp học'), 'Should contain title');
-console.assert(statsHtml.includes('Hồ Bảo Ngọc'), 'Should list newly registered student Bao Ngoc');
-console.assert(statsHtml.includes('Nguyễn Văn An'), 'Should list student An');
-console.assert(statsHtml.includes('Trần Thị Bình'), 'Should list student Binh');
-
-// 7. Test Drilldown & Review of Bao Ngoc's submission by Teacher
-const ngocExamResult = ngocResults[0];
-auth.renderStudentReview(ngocExamResult, reg.user);
-const reviewHtml = capturedHTML['app'];
-console.log('Review HTML rendered. Length:', reviewHtml.length);
-console.assert(reviewHtml.includes('Bài làm của: Hồ Bảo Ngọc'), 'Should show Bao Ngoc name');
-console.assert(reviewHtml.includes('Phần I'), 'Should show Part I');
-console.assert(reviewHtml.includes('Phần II'), 'Should show Part II');
-console.assert(reviewHtml.includes('Phần III'), 'Should show Part III');
-console.assert(reviewHtml.includes('Quay lại Bảng thống kê'), 'Should have back to stats button');
-
-console.log('🎉 ALL END-TO-END TESTS FOR AUTH, STATUS BADGES & STATS PASSED 100%!');
+async function verify() {
+  assert.equal(auth.isLoggedIn(), false);
+  const first = auth.register('Nguyễn Văn An','an10','123456','123456',false);
+  assert.ok(first.success);
+  const math = exams.find(e=>e.id==='toan-10-de-01');
+  assert.match(card(math), /Chưa làm/);
+  auth.saveExamResult({id:math.id,title:math.title,subject:math.subject,studentName:first.user.name,
+    userId:first.user.id,date:new Date().toISOString(),points:6.75,maxPoints:7,answers:{},total:24,correct:23});
+  assert.match(card(math), /Đã làm/);
+  assert.match(card(math), /6,75 \/ 7/);
+  assert.match(card(math), /btn-card-review/);
+  assert.match(card(exams[1]), /Chưa làm/);
+  auth.logout();
+  const reg = auth.register('Hồ Bảo Ngọc','baongoc','123456','123456',false);
+  assert.ok(reg.success);
+  assert.match(card(math), /Chưa làm/);
+  const chem = exams.find(e=>e.id==='hoahoc-10-de-03');
+  vm.runInContext('activeExam = exams.find(e => e.id === "hoahoc-10-de-03"); answers={m0:1,m1:2,"t0-0":true,s0:"12"};',context);
+  await submitExam('manual');
+  const results = auth.getUserResults(reg.user.id);
+  assert.equal(results.length,1);
+  assert.equal(results[0].studentName,reg.user.name);
+  assert.equal(results[0].id,chem.id);
+  assert.equal(results[0].historyEpoch, auth.HISTORY_EPOCH);
+  assert.match(card(chem), /Đã làm/);
+  await auth.renderStatsView();
+  assert.match(capturedHTML.app,/access-denied-card/);
+  auth.logout();
+  assert.ok(auth.login('admin','123').success);
+  await auth.renderStatsView();
+  for(const label of ['Thống kê lớp học',reg.user.name,first.user.name]) assert.ok(capturedHTML.app.includes(label), label);
+  auth.renderStudentReview(results[0],reg.user);
+  for(const label of ['Bài làm của: Hồ Bảo Ngọc','Phần I','Phần II','Phần III','Quay lại Bảng thống kê']) assert.ok(capturedHTML.app.includes(label),label);
+  console.log('Auth E2E PASS');
+}
+verify().catch(error=>{console.error(error);process.exitCode=1});

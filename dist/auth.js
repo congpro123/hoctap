@@ -281,7 +281,7 @@
             this.status = 'online';
             this.engine = 'firebase';
             auth.saveLocalResults(trimmed);
-            return;
+            return true;
           }
         } catch (err) {
           console.warn('Firebase pushResult err:', err);
@@ -305,6 +305,7 @@
           if (res.ok) {
             this.status = 'online';
             this.engine = 'rest';
+            return true;
           } else if (res.status === 429) {
             this.status = 'limited';
           }
@@ -312,6 +313,7 @@
       } catch (err) {
         console.warn('Lỗi lưu Cloud Result:', err);
       }
+      return false;
     },
 
     async updateResult(updatedResult) {
@@ -713,9 +715,13 @@
       this.saveLocalResults(all);
 
       // Đẩy lên Cloud Database trong nền (không làm gián đoạn người dùng)
-      CloudDB.pushResult(result).then(() => {
-        console.log('✅ Đã lưu và đồng bộ bài làm lên Cloud Database:', result.id);
-      }).catch(err => console.warn('Lỗi đồng bộ Cloud Result:', err));
+      return CloudDB.pushResult(result).then(synced => {
+        if (!synced) console.warn('Chưa đồng bộ được kết quả với máy chủ:', result.id);
+        return synced;
+      }).catch(err => {
+        console.warn('Lỗi đồng bộ Cloud Result:', err);
+        return false;
+      });
     },
 
     async replaceAllResults(results) {
@@ -1886,7 +1892,7 @@
           reviewCards.push(`
             <div class="review-item">
               <div class="review-item-header">
-                <span class="review-part-tag">Phần IV · Tự luận</span>
+                <span class="review-part-tag">Phần ${essaySection(e)} · Tự luận</span>
                 <span class="review-item-number">${escapeHtml(essay.title || `Câu ${i + 1}`)}</span>
               </div>
               <div class="review-q-text"><b>${escapeHtml(essay.title || `Câu ${i + 1}.`)}</b> ${essay.question}</div>
@@ -1915,7 +1921,7 @@
         breakdownPills.push(`<span>Phần III <b>${pointText(score.short)} / ${pointText(e.short.length * ((e.shortUnit !== undefined) ? e.shortUnit : (e.subject === 'chemistry' ? 0.25 : 0.5)))}</b></span>`);
       }
       if (Array.isArray(e.essay) && e.essay.length > 0) {
-        breakdownPills.push(`<span>Phần IV <b>${e.essay.length} câu tự luận</b></span>`);
+        breakdownPills.push(`<span>Phần ${essaySection(e)} <b>${e.essay.length} câu tự luận</b></span>`);
       }
 
       appEl.innerHTML = `

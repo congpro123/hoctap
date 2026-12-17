@@ -153,10 +153,13 @@ const sampleResult = {
   date: new Date().toISOString()
 };
 
-window.auth.saveExamResult(sampleResult);
+const sync = window.auth.saveExamResult(sampleResult);
 const savedResults = window.auth.getUserResults(sampleResult.userId);
 assert.strictEqual(savedResults.length, 1, 'Bài làm đã được lưu vào database');
 assert.strictEqual(savedResults[0].points, 6.75, 'Điểm số bài làm được lưu chính xác');
-console.log('✓ TEST 5 ĐẠT: Bài làm và điểm số được lưu tự động lên Database');
-
-console.log('\n=== TẤT CẢ 5 BÀI TEST BẢO MẬT ADMIN & DATABASE ĐỀU ĐẠT 100%! ===');
+sync.then(synced => {
+  assert.equal(synced, false, 'Không được báo đồng bộ thành công khi máy chủ trả HTTP 503');
+  assert.equal(window.auth.getUserResults(sampleResult.userId).length, 1);
+  console.log('✓ TEST 5 ĐẠT. Máy chủ giả lập trả 503, kết quả lưu cục bộ và chưa đồng bộ.');
+  console.log('5/5 kiểm thử tài khoản và quản trị đạt.');
+}).catch(error => { console.error(error); process.exitCode = 1; });

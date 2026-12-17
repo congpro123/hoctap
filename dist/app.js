@@ -9,6 +9,11 @@ function examUiIcon(name, size = 16) {
 }
 
 // Hàm lọc bỏ tiền tố trùng lặp 'A.', 'B.', 'C.', 'D.' hoặc 'a)', 'b)', 'c)', 'd)'
+function optionBadgeText(option) {
+  // A diagram already appears in the option row. Only repeat its letter in badges.
+  return /<svg\b/i.test(option) ? '' : cleanOptionText(option);
+}
+
 function cleanOptionText(text) {
   if (!text) return '';
   const value = String(text).trim();
@@ -907,6 +912,11 @@ function renderFlagButton(key) {
   return `<button type="button" class="q-flag-btn${flagged ? ' flagged' : ''}" data-flag="${key}" aria-pressed="${flagged}" title="${flagged ? 'Bỏ đánh dấu xem lại' : 'Đánh dấu xem lại'}">${examUiIcon('flag', 14)}<span>${flagged ? 'Đã đánh dấu' : 'Đánh dấu xem lại'}</span></button>`;
 }
 
+function essaySection(exam) {
+  const preceding = [exam.questions, exam.tf, exam.short].filter(part => part?.length).length;
+  return ['I', 'II', 'III', 'IV'][preceding];
+}
+
 function renderExam() {
   const e = activeExam;
   const sm = getSubjectMeta(e.subject);
@@ -919,10 +929,10 @@ function renderExam() {
   const essayPoints = typeof e.essayPoints === 'number' ? e.essayPoints : 3;
   const fmtPt = n => typeof pointText === 'function' ? pointText(n) : Number(n).toLocaleString('vi-VN', { maximumFractionDigits: 2 });
   const summaryParts = [
-    qLen ? `Phần I: ${qLen} ${e.wordBank ? 'câu/ô (gồm bài kéo thả từ)' : 'câu trắc nghiệm'} (${fmtPt(mcUnit)}đ/câu)` : null,
-    tfLen ? `Phần II: ${tfLen} câu đúng/sai` : null,
+    qLen ? `Phần I: ${qLen} ${e.wordBank ? 'câu/ô (gồm bài kéo thả từ)' : 'câu trắc nghiệm'} (${mcUnit === 1/3 ? '1/3' : fmtPt(mcUnit)}đ/câu)` : null,
+    tfLen ? `Phần II: ${tfLen} câu đúng/sai${e.tfScoring === 'per-item' ? ' (0,25đ/ý)' : ''}` : null,
     shortLen ? `Phần III: ${shortLen} câu trả lời ngắn (${fmtPt(shortUnit)}đ/câu)` : null,
-    essayLen ? `Phần ${shortLen ? 'IV' : 'III'}: ${essayLen} câu tự luận${essayPoints > 0 ? ` (${fmtPt(essayPoints)} điểm)` : ''}` : null
+    essayLen ? `Phần ${essaySection(e)}: ${essayLen} câu tự luận${essayPoints > 0 ? ` (${fmtPt(essayPoints)} điểm)` : ''}` : null
   ].filter(Boolean);
 
   app.innerHTML = `<div class="content">
@@ -997,7 +1007,7 @@ function renderExam() {
         </div>`).join('')}
 
         ${essayLen ? `
-        <h2 class="part-heading">Phần ${shortLen ? 'IV' : 'III'} · Tự luận (${essayLen} câu${essayPoints > 0 ? ` · ${fmtPt(essayPoints)} điểm` : ''})</h2>
+        <h2 class="part-heading">Phần ${essaySection(e)} · Tự luận (${essayLen} câu${essayPoints > 0 ? ` · ${fmtPt(essayPoints)} điểm` : ''})</h2>
         <div class="essay-guide-banner">
           <b>Chọn cách làm cho từng câu tự luận:</b>
           <span class="essay-guide-legend">
@@ -1060,7 +1070,7 @@ function renderExam() {
         </div>
         ` : ''}
         ${essayLen ? `
-        <div class="aside-label" style="margin-top:12px;">PHẦN ${shortLen ? 'IV' : 'III'} · TỰ LUẬN</div>
+        <div class="aside-label" style="margin-top:12px;">PHẦN ${essaySection(e)} · TỰ LUẬN</div>
         <div class="q-grid">
           ${e.essay.map((_, i) => `<button type="button" class="q-jump essay-jump" data-jump="essay-${i}" data-jump-essay="${i}" data-qkey="tl${i}" aria-label="Tự luận Câu ${i + 1}, chưa làm">TL${i + 1}</button>`).join('')}
         </div>
@@ -1354,8 +1364,8 @@ function renderResult(r) {
         }).join('')}
       </div>` : ''}
       <div class="review-status-row">
-        ${ok ? `<span class="badge-user-ans correct">✓ Bạn đã chọn: ${'ABCD'[user]} (Đúng)</span>` : user === undefined ? `<span class="badge-user-ans unanswered">Chưa trả lời câu này</span>` : `<span class="badge-user-ans wrong">✗ Bạn chọn: ${'ABCD'[user]}. ${cleanOptionText(q[1][user])}</span>`}
-        <span class="badge-correct-ans">✓ Đáp án chuẩn: ${'ABCD'[q[2]]}. ${cleanOptionText(q[1][q[2]])}</span>
+        ${ok ? `<span class="badge-user-ans correct">✓ Bạn đã chọn: ${'ABCD'[user]} (Đúng)</span>` : user === undefined ? `<span class="badge-user-ans unanswered">Chưa trả lời câu này</span>` : `<span class="badge-user-ans wrong">✗ Bạn chọn: ${'ABCD'[user]}. ${optionBadgeText(q[1][user])}</span>`}
+        <span class="badge-correct-ans">✓ Đáp án chuẩn: ${'ABCD'[q[2]]}. ${optionBadgeText(q[1][q[2]])}</span>
       </div>
       <div class="solution-box theme-study">
         <div class="solution-header">💡 HƯỚNG DẪN GIẢI CHI TIẾT (KIẾN THỨC LỚP 10):</div>
@@ -1424,13 +1434,13 @@ function renderResult(r) {
 
   const essaySectionHtml = (e.essay && e.essay.length > 0) ? `
     <div class="review-essay-section">
-      <h3>Phần ${e.short?.length ? 'IV' : 'III'} · Tự luận (${e.essay.length} câu)</h3>
+      <h3>Phần ${essaySection(e)} · Tự luận (${e.essay.length} câu)</h3>
       ${e.essay.map((q, i) => {
         const userWork = r.answers['tl' + i];
         const mode = r.answers['tlMode' + i] === 'draft' ? 'draft' : 'ai';
         return `<div class="review-item">
           <div class="review-item-header">
-            <span class="review-part-tag">Phần ${e.short?.length ? 'IV' : 'III'} · Tự luận</span>
+            <span class="review-part-tag">Phần ${essaySection(e)} · Tự luận</span>
             <span class="review-item-number">${esc(q.title || `Câu ${i + 1}`)}</span>
           </div>
           <div class="review-q-text"><b>${esc(q.title || `Câu ${i + 1}.`)}</b> ${questionText(q.question)}</div>

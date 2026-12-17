@@ -221,300 +221,235 @@ const examsChemistry10 = [
     ]
   },
   {
-    "school": "Sở GD&ĐT Bắc Ninh",
-    "year": "2025–2026",
-    "province": "Bắc Ninh",
+    "school": "THPT Bình Chiểu",
+    "year": "2024–2025",
+    "province": "TP.HCM",
     "id": "hoahoc-10-de-02",
-    "title": "Hóa học 10 · Cuối học kì I · Sở GD&ĐT Bắc Ninh (2025–2026)",
+    "title": "Hóa học 10 · Cuối học kì I · THPT Bình Chiểu (2024–2025)",
     "subject": "chemistry",
     "minutes": 45,
     "mcUnit": 0.25,
     "shortUnit": 0.25,
-    "essayPoints": 3,
-    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2025–2026, Sở GD&ĐT Bắc Ninh.",
+    "essayPoints": 5,
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2024–2025, THPT Bình Chiểu.",
     "source": {
-      "school": "Sở GD&ĐT Bắc Ninh",
-      "year": "2025–2026",
-      "province": "Bắc Ninh",
-      "url": "https://vndethi.com/de-cuoi-ki-1-hoa-hoc-10-nam-hoc-2025-2026-so-gddt-bac-ninh/",
-      "note": "Đề cuối học kì I và hướng dẫn chấm."
+      "school": "THPT Bình Chiểu",
+      "year": "2024–2025",
+      "province": "TP.HCM",
+      "url": "https://vndethi.com/de-cuoi-hoc-ki-1-hoa-hoc-10-nam-2024-2025-truong-thpt-binh-chieu-tp-hcm/",
+      "note": "Đề kiểm tra học kì I ngày 23/12/2024, mã đề 104. Đáp án ở trang 9–10, mỗi ý đúng sai 0,25 điểm."
     },
     "questions": [
       [
-        "Nội dung nào dưới đây không phải là đối tượng nghiên cứu của hóa học?",
+        "Các hạt cấu tạo nên hạt nhân của hầu hết nguyên tử là",
         [
-          "Ứng dụng của chất.",
-          "Sự lớn lên và sinh sản của tế bào.",
-          "Thành phần, cấu trúc của chất.",
-          "Tính chất và sự biến đổi của chất."
+          "electron và neutron.",
+          "neutron và proton.",
+          "proton và electron.",
+          "proton, electron và neutron."
         ],
         1,
-        "Sự sinh sản của tế bào thuộc lĩnh vực sinh học. Hóa học nghiên cứu chất, sự biến đổi của chất và ứng dụng."
+        "Proton và neutron nằm trong hạt nhân. Electron tạo nên lớp vỏ nguyên tử."
       ],
       [
-        "Trong nguyên tử, hạt không mang điện là",
+        "Gold (Au) và hợp kim của nó thường được dùng nhiều nhất trong ngành trang sức, tiền kim loại và là một chuẩn trong trao đổi tiền tệ ở nhiều nước. Nguyên tử nguyên tố gold có 79 proton và 118 neutron. Kí hiệu nguyên tử gold là",
         [
-          "electron.",
-          "proton và electron.",
-          "neutron.",
-          "proton."
+          "$^{118}_{79}\\mathrm{Au}$.",
+          "$^{197}_{118}\\mathrm{Au}$.",
+          "$^{197}_{79}\\mathrm{Au}$.",
+          "$^{79}_{39}\\mathrm{Au}$."
         ],
         2,
-        "Electron mang điện âm, proton mang điện dương, neutron trung hòa điện."
+        "Số hiệu nguyên tử bằng 79. Số khối bằng $79+118=197$, viết ở phía trên bên trái kí hiệu Au."
       ],
       [
-        "Orbital có dạng hình cầu là",
+        "Số phân lớp electron có trong lớp N là",
         [
-          "orbital s.",
-          "orbital p.",
-          "orbital d.",
-          "orbital f."
-        ],
-        0,
-        "Orbital s có đối xứng cầu quanh hạt nhân. Orbital p có hai thùy."
-      ],
-      [
-        "Số electron tối đa trong phân lớp p là",
-        [
-          "2.",
-          "6.",
-          "10.",
-          "14."
-        ],
-        1,
-        "Phân lớp p gồm ba orbital, mỗi orbital tối đa hai electron nên tổng cộng có thể chứa sáu electron."
-      ],
-      [
-        "Trong nguyên tử, số khối (A) bằng",
-        [
-          "số neutron.",
-          "tổng số proton và neutron.",
-          "số proton.",
-          "tổng proton, neutron và electron."
-        ],
-        1,
-        "Số khối là số nucleon trong hạt nhân, bằng $A=Z+N$."
-      ],
-      [
-        "Cấu hình electron của một nguyên tử được biểu diễn dưới dạng các ô orbital như sau: <div class=\"exam-figure\"><svg viewBox=\"0 0 250 48\" role=\"img\" aria-label=\"Sơ đồ phân bố electron trong các orbital\"><rect x=\"5\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"25\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑↓</text><rect x=\"65\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"85\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑↓</text><rect x=\"125\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"145\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑</text><rect x=\"165\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"185\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑</text><rect x=\"205\" y=\"4\" width=\"40\" height=\"40\" stroke=\"currentColor\" fill=\"none\"/><text x=\"225\" y=\"31\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"22\">↑</text></svg></div>Số electron độc thân trong nguyên tử của nguyên tố hóa học này là",
-        [
-          "9.",
-          "5.",
-          "4.",
-          "3."
-        ],
-        3,
-        "Hai ô đầu đã ghép đôi. Ba ô cuối mỗi ô có một electron riêng lẻ nên có ba electron độc thân."
-      ],
-      [
-        "Nguyên tử của các nguyên tố trong cùng một nhóm A (trừ He) có cùng",
-        [
-          "số electron.",
-          "số proton.",
-          "số lớp electron.",
-          "số electron ở lớp ngoài cùng."
-        ],
-        3,
-        "Các nguyên tố cùng nhóm A trừ He có cùng số electron lớp ngoài cùng, do đó có tính chất gần nhau."
-      ],
-      [
-        "Cấu hình electron nào sau đây là của nguyên tử nguyên tố thuộc nhóm A trong bảng tuần hoàn các nguyên tố hóa học?",
-        [
-          "$[Ne]3s^{2}3p^{3}$.",
-          "$[Ar]3d^{1}4s^{2}$.",
-          "$[Ar]3d^{7}4s^{2}$.",
-          "$[Ar]3d^{5}4s^{2}$."
-        ],
-        0,
-        "Phương án A có electron cuối vào phân lớp p, còn các trường hợp khác có phân lớp d chưa bão hòa của kim loại chuyển tiếp."
-      ],
-      [
-        "Nguyên tố X ở chu kì 3, nhóm IIIA, cấu hình electron nguyên tử của nguyên tố X là",
-        [
-          "$1s^{2}2s^{2}2p^{3}$.",
-          "$1s^{2}2s^{2}2p^{6}3s^{2}3p^{1}$.",
-          "$1s^{2}2s^{2}2p^{1}$.",
-          "$1s^{2}2s^{2}2p^{6}3s^{2}3p^{3}$."
-        ],
-        1,
-        "Chu kì 3 và nhóm IIIA ứng với ba lớp electron và ba electron ở lớp ngoài cùng, tức $3s^23p^1$."
-      ],
-      [
-        "Nguyên tử của nguyên tố X có cấu hình electron $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}4s^{2}$. Trong bảng tuần hoàn, nguyên tố X thuộc chu kì",
-        [
-          "3.",
           "1.",
-          "19.",
+          "2.",
+          "3.",
           "4."
         ],
         3,
-        "Số lượng tử chính lớn nhất có electron bằng 4 nên X nằm ở chu kì 4."
+        "Lớp N có $n=4$ nên có bốn phân lớp $4s,4p,4d,4f$."
       ],
       [
-        "Nguyên tử của nguyên tố X có cấu hình electron là $1s^{2}2s^{2}2p^{6}3s^{2}3p^{3}$. Hãy cho biết X thuộc khối nguyên tố nào sau đây?",
+        "A và B là hai nguyên tố ở cùng một chu kỳ nhỏ và thuộc hai nhóm A liên tiếp trong bảng tuần hoàn (ZA < ZB). Tổng số proton trong hai hạt nhân nguyên tử của A và B bằng 15. Cấu hình electron nguyên tử của A là",
         [
-          "Nguyên tố s.",
-          "Nguyên tố p.",
-          "Nguyên tố d.",
-          "Nguyên tố f."
-        ],
-        1,
-        "Electron cuối điền vào phân lớp $3p$ nên nguyên tố thuộc khối p."
-      ],
-      [
-        "Độ âm điện là đại lượng đặc trưng cho khả năng hút electron liên kết của một nguyên tử trong phân tử. Nguyên tố có độ âm điện lớn nhất là",
-        [
-          "oxygen (O).",
-          "fluorine (F).",
-          "chlorine ($\\mathrm{Cl}$).",
-          "sodium ($\\mathrm{Na}$)."
-        ],
-        1,
-        "Fluorine hút electron liên kết mạnh nhất trong bảng tuần hoàn với độ âm điện Pauling bằng 3,98."
-      ],
-      [
-        "\"Liên kết ion được hình thành bởi ….(1)… giữa các …(2)….mang điện tích trái dấu\". Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
-        [
-          "lực hút tĩnh điện, ion.",
-          "lực hút tĩnh điện, nguyên tử.",
-          "góp chung electron, ion.",
-          "góp chung electron, nguyên tử."
-        ],
-        0,
-        "Các ion trái dấu hút nhau bằng lực tĩnh điện tạo nên liên kết ion."
-      ],
-      [
-        "Theo quy tắc octet, khi hình thành liên kết hóa học các nguyên tử có xu hướng nhường, nhận hoặc góp chung electron để đạt tới cấu hình electron bền vững giống như",
-        [
-          "kim loại kiềm gần nhất.",
-          "kim loại kiềm thổ gần nhất.",
-          "nguyên tử halogen gần nhất.",
-          "nguyên tử khí hiếm gần nhất."
+          "$1s^{2}2s^{2}2p^{6}$.",
+          "$1s^{2}2s^{2}2p^{5}$.",
+          "$1s^{2}2s^{2}2p^{4}$.",
+          "$1s^{2}2s^{2}2p^{3}$."
         ],
         3,
-        "Cấu hình bền của khí hiếm có lớp ngoài cùng bão hòa với tám electron, riêng helium có hai."
+        "Hai số liên tiếp có tổng 15 là 7 và 8. A có bảy electron, cấu hình $1s^22s^22p^3$."
       ],
       [
-        "Để đạt quy tắc octet khi tham gia liên kết, nguyên tử của nguyên tố potassium (cấu hình electron nguyên tử là $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}4s^{1}$) phải nhường đi",
+        "Trong cùng một nhóm A (trừ nhóm VIIIA), theo chiều tăng của điện tích hạt nhân nguyên tử thì",
         [
-          "2 electron.",
-          "3 electron.",
-          "1 electron.",
-          "4 electron."
+          "bán kính nguyên tử và độ âm điện đều giảm.",
+          "bán kính nguyên tử và độ âm điện đều tăng.",
+          "bán kính nguyên tử tăng dần, độ âm điện giảm dần.",
+          "bán kính nguyên tử giảm dần, độ âm điện tăng dần."
         ],
         2,
-        "K mất electron ở phân lớp $4s$ để đạt cấu hình bền của argon."
+        "Càng xuống dưới nhóm, số lớp electron càng lớn nên bán kính tăng, khả năng hút cặp electron liên kết giảm."
       ],
       [
-        "Liên kết hóa học trong chất nào sau đây là liên kết ion?",
+        "Fluorine có nhiều ứng dụng quan trọng trong đời sống như: thuốc chống sâu răng, sản xuất chất dẻo có tính bền cơ học, công nghiệp hạt nhân, … Nguyên tử fluorine có khuynh hướng nhường hay nhận bao nhiêu electron để đạt lớp vỏ thỏa mãn quy tắc octet?",
         [
-          "$\\mathrm{H_2}$.",
-          "$\\mathrm{Cl_2}$.",
-          "$\\mathrm{KCl}$.",
-          "$\\mathrm{NH_3}$."
+          "Nhường 1 electron.",
+          "Nhận 1 electron.",
+          "Nhường 2 electron.",
+          "Nhận 2 electron."
         ],
-        2,
-        "K nhường một electron, Cl nhận một electron. Hai ion trái dấu liên kết bằng lực hút tĩnh điện."
+        1,
+        "F có bảy electron ngoài cùng. Nhận một electron giúp F đạt cấu hình neon."
       ],
       [
-        "Liên kết hóa học giữa các nguyên tử trong phân tử $\\mathrm{N_2}$ thuộc loại liên kết",
+        "Rubidium (Rb) được sử dụng trong nhiều lĩnh vực công nghiệp và khoa học. Chẳng hạn, nó là một thành phần quan trọng trong pin lithium-ion, được sử dụng rộng rãi trong các thiết bị điện tử như điện thoại di động và máy tính xách tay. Ngoài ra, rubidium còn được sử dụng trong các thiết bị quang học và các phương tiện kiểm tra định vị toàn cầu. Rubidium nằm ở nhóm IA trong bảng tuần hoàn các nguyên tố hóa học. Công thức hydroxide của rubidium là",
         [
-          "cộng hóa trị có cực.",
-          "hydrogen.",
-          "cộng hóa trị không cực.",
-          "ion."
+          "$\\mathrm{RbOH}$.",
+          "$\\mathrm{Rb(OH)_2}$.",
+          "$\\mathrm{Rb(OH)_3}$.",
+          "$\\mathrm{Rb(OH)_4}$."
         ],
-        2,
-        "Hai nguyên tử N có độ âm điện như nhau nên các cặp electron dùng chung không lệch về bên nào."
+        0,
+        "Rb ở nhóm IA, tạo ion có điện tích dương một đơn vị, kết hợp với một ion hydroxide để trung hòa điện."
       ],
       [
-        "Nguyên tử của nguyên tố X có cấu hình electron $1s^{2}2s^{2}2p^{6}3s^{2}$, nguyên tử của nguyên tố Y có cấu hình electron $1s^{2}2s^{2}2p^{5}$. Liên kết hoá học giữa X và Y thuộc loại liên kết",
+        "Hợp chất nào sau đây không tạo được liên kết hydrogen liên phân tử?",
         [
-          "kim loại.",
-          "cộng hoá trị.",
-          "ion.",
-          "cho nhận."
+          "$\\mathrm{HF}$.",
+          "$\\mathrm{H_2O}$.",
+          "$\\mathrm{NH_3}$.",
+          "$\\mathrm{CH_4}$."
         ],
-        2,
-        "X là Mg nhường hai electron và mỗi Y là F nhận một electron. Các ion tạo muối $\\mathrm{MgF_2}$."
+        3,
+        "Trong methane, H gắn với C thay vì F, O hoặc N, nên không có liên kết hydrogen giữa các phân tử."
+      ],
+      [
+        "Tính chất nào sau đây là tính chất của hợp chất ion?",
+        [
+          "Hợp chất ion có nhiệt độ nóng chảy cao.",
+          "Hợp chất ion dễ hóa lỏng.",
+          "Hợp chất ion dẫn điện ở trạng thái rắn.",
+          "Hợp chất ion có nhiệt độ sôi không xác định."
+        ],
+        0,
+        "Lực hút tĩnh điện mạnh giữa các cation và anion khiến mạng tinh thể bền và thường cần nhiệt độ cao để nóng chảy."
+      ],
+      [
+        "Ethylene được ứng dụng rộng rãi trong việc sản xuất bao bì, dệt may, điện tử; là nguyên liệu tổng hợp các chất hữu cơ; … Ethylene có công thức cấu tạo như hình dưới. <div class=\"exam-figure\"><svg viewBox=\"0 0 200 112\" role=\"img\" aria-label=\"Công thức cấu tạo ethylene\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><path d=\"M38 23L70 48M38 89L70 64M88 53H112M88 59H112M130 48L162 23M130 64L162 89\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"30\" y=\"24\">H</text><text x=\"30\" y=\"98\">H</text><text x=\"79\" y=\"62\">C</text><text x=\"121\" y=\"62\">C</text><text x=\"170\" y=\"24\">H</text><text x=\"170\" y=\"98\">H</text></svg></div>Cho bảng năng lượng liên kết của một số liên kết cộng hóa trị sau <table class=\"source-exam-table\"><tr><th>Liên kết</th><th>C–C</th><th>C=C</th><th>C≡C</th><th>C–H</th></tr><tr><td>$E_b$ (kJ/mol)</td><td>347</td><td>614</td><td>839</td><td>413</td></tr></table> Tổng năng lượng liên kết trong phân tử ethylene là",
+        [
+          "1999 kJ/mol.",
+          "2266 kJ/mol.",
+          "2346 kJ/mol.",
+          "2491 kJ/mol."
+        ],
+        1,
+        "Có một liên kết đôi C=C và bốn liên kết C–H. Tổng năng lượng theo bảng là $614+4\\times413=2266$ kJ/mol."
+      ],
+      [
+        "Liên kết giữa guanine và cytosine được biểu diễn bằng các đường nét đứt (hình bên) có vai trò quan trọng trong việc làm bền chuỗi xoắn đôi DNA. Đó là loại liên kết nào?<div class=\"exam-figure\"><svg viewBox=\"-10 -10 532 271\" role=\"img\" aria-label=\"Cặp guanine và cytosine trên hai mạch DNA\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><path d=\"M39 27V220M28 208L39 223L50 208M471 220V27M460 39L471 24L482 39\" fill=\"none\" stroke=\"#c3404f\" stroke-width=\"13\"/><text transform=\"translate(19,121) rotate(-90)\">Sugar-phosphate backbone</text><text x=\"39\" y=\"15\">5′</text><text x=\"39\" y=\"245\">3′</text><text x=\"471\" y=\"15\">3′</text><text x=\"471\" y=\"245\">5′</text><text x=\"132\" y=\"32\">Guanine</text><text x=\"388\" y=\"32\">Cytosine</text><path d=\"M88 89L135 76L162 105L141 142L96 132ZM141 142L162 105H201L223 141L201 180H162ZM366 105H408L429 141L408 180H366L344 141Z\" fill=\"#74ac76\" fill-opacity=\".65\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M94 133L45 184M88 89L83 65M202 105L218 77M207 106L223 78M232 141H267M201 180L217 206M230 209H264M217 217L207 234M366 105L347 74M345 67V48M335 69H304M353 141H388M364 181L351 203M368 184L355 206M409 180L465 207M429 141H448M407 105L420 82\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"81\" y=\"59\">H</text><text x=\"136\" y=\"81\">N</text><text x=\"95\" y=\"139\">N</text><text x=\"161\" y=\"184\">N</text><text x=\"223\" y=\"75\">O</text><text x=\"224\" y=\"146\">N</text><text x=\"274\" y=\"146\">H</text><text x=\"222\" y=\"214\">N</text><text x=\"271\" y=\"214\">H</text><text x=\"202\" y=\"244\">H</text><text x=\"294\" y=\"74\">H</text><text x=\"345\" y=\"74\">N</text><text x=\"345\" y=\"44\">H</text><text x=\"344\" y=\"146\">N</text><text x=\"349\" y=\"216\">O</text><text x=\"408\" y=\"185\">N</text><text x=\"455\" y=\"146\">H</text><text x=\"423\" y=\"78\">H</text><path d=\"M234 69H284M284 141H334M281 210H339\" stroke=\"#b68d14\" stroke-dasharray=\"5 4\" stroke-width=\"3\"/></svg></div>",
+        [
+          "Liên kết ion.",
+          "Liên kết cộng hóa trị không phân cực.",
+          "Liên kết cộng hóa trị phân cực.",
+          "Liên kết hydrogen."
+        ],
+        3,
+        "Các đường đứt nối H gắn với N của một base với O hoặc N của base kia. Đó là ba liên kết hydrogen."
+      ],
+      [
+        "Cho nguyên tử khối trung bình của các khí hiếm: Ne = 20; Ar = 40; Kr = 84; Xe=131. Khí hiếm có nhiệt độ sôi cao nhất là",
+        [
+          "Xe.",
+          "Ne.",
+          "Kr.",
+          "Ar."
+        ],
+        0,
+        "Xe có nhiều electron nhất, đám mây electron dễ bị biến dạng nhất. Lực phân tán London mạnh hơn làm tăng nhiệt độ sôi."
       ]
     ],
     "tf": [
       {
-        "stem": "Chlorine ($\\mathrm{Cl}$) là nguyên tố hóa học có trong thành phần của nhiều chất sát khuẩn. Đơn chất chlorine và một số hợp chất của nguyên tố này ở liều lượng phù hợp thường được sử dụng với mục đích khử trùng và tẩy trắng trong nhiều lĩnh vực như: thủy sản, dệt nhuộm, xử lí nước cấp, nước thải, nước bể bơi,.... Ở trạng thái cơ bản, cấu hình electron của nguyên tử $\\mathrm{Cl}$ là $1s^{2}2s^{2}2p^{6}3s^{2}3p^{5}$.",
+        "stem": "Muối sodium sulfate ($\\mathrm{Na_2SO_4}$) được ứng dụng trong sản xuất giấy, thủy tinh, chất tẩy rửa. Muối sodium sulfate được cấu thành từ 3 nguyên tố: sodium, sulfur và oxygen.",
         "items": [
           [
-            "Lớp vỏ nguyên tử của $\\mathrm{Cl}$ có 17 electron.",
-            true,
-            "Cộng số electron được $2+2+6+2+5=17$."
-          ],
-          [
-            "Chlorine thuộc chu kì 3 trong bảng tuần hoàn.",
-            true,
-            "Lớp electron ngoài cùng có $n=3$, tương ứng chu kì 3."
-          ],
-          [
-            "Chlorine thuộc nhóm VA trong bảng tuần hoàn.",
+            "Nguyên tử nguyên tố oxygen có 4 electron lớp ngoài cùng.",
             false,
-            "Có bảy electron ngoài cùng nên chlorine thuộc nhóm VIIA."
+            "O có phân lớp $2s^22p^4$ nên có sáu electron ngoài cùng."
           ],
           [
-            "Ở trạng thái cơ bản, nguyên tử chlorine có 2 electron độc thân.",
+            "Trong bảng tuần hoàn các nguyên tố hóa học, sodium ở chu kì 3, nhóm IA.",
+            true,
+            "Cấu hình $[Ne]3s^1$ cho thấy Na ở chu kì 3, nhóm IA."
+          ],
+          [
+            "Trong 3 nguyên tố trên, sodium có độ âm điện lớn nhất.",
             false,
-            "Phân lớp $3p^5$ gồm hai cặp và một electron độc thân."
+            "Oxygen có độ âm điện lớn nhất vì ở trên sulfur trong nhóm VIA và ở bên phải sodium trong bảng tuần hoàn."
+          ],
+          [
+            "Bán kính nguyên tử tăng dần theo chiều: oxygen, sulfur, sodium.",
+            true,
+            "O có ít lớp electron hơn S. Trong chu kì 3, S ở bên phải Na nên nhỏ hơn Na."
           ]
         ]
       },
       {
-        "stem": "Sodium chloride có rất nhiều ứng dụng trong đời sống như: làm gia vị, bảo quản thực phẩm,... và trong y tế như: pha chế dung dịch truyền tĩnh mạch, sát trùng, rửa vết thương,... Sodium chloride có công thức là $\\mathrm{NaCl}$.",
+        "stem": "Các hợp chất của chlorine như hydrochloric acid ($\\mathrm{HCl}$), dichlorine oxide ($\\mathrm{Cl_2O}$), sodium chloride ($\\mathrm{NaCl}$) có nhiều ứng dụng trong đời sống. Có thể dựa vào hiệu độ âm điện ($\\Delta\\chi$) giữa hai nguyên tử tham gia liên kết để dự đoán liên kết giữa các phân tử trên. Cho độ âm điện của các nguyên tố: $\\mathrm{Na}$ (0,93); O (3,44); H (2,20); $\\mathrm{Cl}$ (3,16).",
         "items": [
           [
-            "Liên kết hoá học trong $\\mathrm{NaCl}$ là liên kết ion.",
-            true,
-            "Ion sodium và ion chloride hút nhau do điện tích trái dấu."
-          ],
-          [
-            "Ở điều kiện thường, $\\mathrm{NaCl}$ là chất lỏng.",
+            "Liên kết trong phân tử sodium chloride là liên kết cộng hóa trị phân cực.",
             false,
-            "Mạng tinh thể ion bền khiến muối ở thể rắn ở nhiệt độ phòng."
+            "Hiệu độ âm điện bằng $3{,}16-0{,}93=2{,}23$ nên sodium chloride là hợp chất ion."
           ],
           [
-            "Hợp chất $\\mathrm{NaCl}$ tan tốt trong nước.",
-            true,
-            "Nước phân cực bao quanh và ổn định các ion tách khỏi mạng tinh thể."
-          ],
-          [
-            "Trong tinh thể $\\mathrm{NaCl}$, xung quanh mỗi ion có tối đa 3 ion ngược dấu gần nhất.",
+            "Liên kết trong phân tử chlorine dioxide là liên kết ion.",
             false,
-            "Mỗi ion có sáu ion trái dấu gần nhất theo ba trục vuông góc."
+            "Liên kết giữa hai phi kim O và Cl là cộng hóa trị. Lưu ý đề dùng tên chlorine dioxide ở ý này nhưng phần dẫn nêu dichlorine oxide."
+          ],
+          [
+            "Trong phân tử hydrochloric acid, cặp electron chung bị lệch về nguyên tử chlorine.",
+            true,
+            "Cl có độ âm điện 3,16 lớn hơn 2,20 của H nên hút cặp electron chung mạnh hơn."
+          ],
+          [
+            "Thứ tự độ phân cực của các phân tử trên tăng dần theo chiều: $\\mathrm{Cl_2O}$, $\\mathrm{HCl}$, $\\mathrm{NaCl}$.",
+            true,
+            "Theo tiêu chí hiệu độ âm điện của đề, các liên kết O–Cl, H–Cl và Na–Cl có giá trị lần lượt là 0,28, 0,96 và 2,23."
           ]
         ]
       }
     ],
-    "short": [
-      {
-        "question": "Cho 4 nguyên tố X, Y, Z, T có cấu hình electron nguyên tử tương ứng là X ($1s^{2}2s^{2}2p^{1}$), Y ($1s^{2}2s^{2}2p^{3}$), Z ($1s^{2}2s^{2}2p^{6}$), T ($1s^{2}2s^{2}2p^{6}3s^{2}3p^{1}$). Có bao nhiêu nguyên tố thuộc chu kì 2 trong bảng tuần hoàn các nguyên tố hoá học?",
-        "answer": "3",
-        "explain": "X, Y, Z có lớp ngoài cùng ứng với $n=2$. T có ba lớp electron nên thuộc chu kì 3."
-      },
-      {
-        "question": "Cho các chất sau: $\\mathrm{Cl_2}$, $\\mathrm{CO_2}$, $\\mathrm{MgO}$, $\\mathrm{HCl}$, $\\mathrm{CH_4}$, $\\mathrm{NaNO_3}$, $\\mathrm{H_2O}$. Có bao nhiêu chất chứa liên kết cộng hoá trị?",
-        "answer": "6",
-        "explain": "Chỉ $\\mathrm{MgO}$ là hợp chất ion không có liên kết cộng hóa trị. Trong $\\mathrm{NaNO_3}$, ion nitrate có các liên kết cộng hóa trị N–O. Vậy có $7-1=6$ chất."
-      }
-    ],
+    "short": [],
     "essay": [
       {
-        "title": "Câu 23",
-        "points": 1.5,
-        "question": "Trong tự nhiên, nguyên tố nitrogen (N) có đồng vị bền $^{15}_7\\mathrm{N}$ . a) Xác định số hạt proton, neutron và electron của đồng vị trên? b) Viết cấu hình electron nguyên tử của nguyên tố nitrogen (N). Cho biết vị trí của nguyên tố N trong bảng tuần hoàn (ô nguyên tố, chu kì, nhóm). c) Viết công thức phân tử hợp chất oxide cao nhất của nguyên tố N.",
-        "solution": "a) Số proton và số electron cùng bằng $Z=7$. Số neutron là $15-7=8$.<br>b) Cấu hình $1s^22s^22p^3$ có hai lớp, năm electron ngoài cùng nên N ở ô 7, chu kì 2, nhóm VA.<br>c) Hóa trị cao nhất của N với oxygen là V nên oxide cao nhất là $\\mathrm{N_2O_5}$."
+        "title": "Câu 1",
+        "points": 1,
+        "question": "Viết phương trình hoá học của các phản ứng (kèm mũi tên biểu diễn sự di chuyển electron) để hình thành các phân tử từ các đơn chất tương ứng trong $\\mathrm{LiF}$ và $\\mathrm{CaCl_2}$.",
+        "solution": "Mỗi Li nhường một electron cho một F, $\\mathrm{2Li\\to2Li^+}+2e$ và $\\mathrm{F_2}+2e\\to\\mathrm{2F^-}$. Tổng hợp được $\\mathrm{2Li+F_2\\to2LiF}$.<br>Ca nhường hai electron, mỗi Cl nhận một electron. $\\mathrm{Ca\\to Ca^{2+}}+2e$, $\\mathrm{Cl_2}+2e\\to\\mathrm{2Cl^-}$, nên $\\mathrm{Ca+Cl_2\\to CaCl_2}$."
       },
       {
-        "title": "Câu 24",
+        "title": "Câu 2",
         "points": 1.5,
-        "question": "Cho các hợp chất ion: $\\mathrm{Na_2O, MgO, MgCl_2}$<br>a) Hoàn thành các phương trình biểu diễn sự hình thành các ion sau:<br>(1) $\\mathrm{Na\\to Na^+}+\\ldots e$; (2) $\\mathrm{Mg}\\to\\ldots+2e$;<br>(3) $\\mathrm{Cl}+1e\\to\\ldots$; (4) $\\mathrm O+\\ldots e\\to\\mathrm{O^{2-}}$.<br>b) Giải thích vì sao nhiệt độ nóng chảy của $\\mathrm{MgO}$ ($2852^\\circ C$) cao hơn rất nhiều so với $\\mathrm{Na_2O}$ ($1132^\\circ C$)?",
-        "solution": "a) Bảo toàn điện tích, điền lần lượt $1$, $\\mathrm{Mg^{2+}}$, $\\mathrm{Cl^-}$ và $2$.<br>b) Ion $\\mathrm{Mg^{2+}}$ nhỏ hơn và mang điện tích lớn hơn $\\mathrm{Na^+}$ nên hút ion oxide mạnh hơn. Phá vỡ trật tự mạng tinh thể MgO cần nhiều năng lượng hơn."
+        "question": "Viết công thức electron, công thức Lewis và công thức cấu tạo của các phân tử: $\\mathrm{NH_3}$ và $\\mathrm{CS_2}$.",
+        "solution": "Với ammonia, N góp ba cặp chung và còn một cặp riêng. Công thức electron $\\mathrm{H{:}\\overset{..}{\\underset{{:}H}{N}}{:}H}$, Lewis $\\mathrm{H{-}\\overset{..}{\\underset{|H}{N}}{-}H}$, cấu tạo $\\mathrm{H{-}N(H){-}H}$.<br>Với carbon disulfide, C tạo hai liên kết đôi. Công thức electron $\\mathrm{\\overset{..}{\\underset{..}{S}}{::}C{::}\\overset{..}{\\underset{..}{S}}}$, Lewis $\\mathrm{\\overset{..}{\\underset{..}{S}}{=}C{=}\\overset{..}{\\underset{..}{S}}}$, cấu tạo $\\mathrm{S{=}C{=}S}$."
+      },
+      {
+        "title": "Câu 3",
+        "points": 2,
+        "question": "Cân bằng phản ứng sau bằng phương pháp thăng bằng electron, xác định chất khử, chất oxi hoá, quá trình khử, quá trình oxi hoá trong mỗi trường hợp <br>a) $\\mathrm{S+HNO_3\\to H_2SO_4+NO_2+H_2O}$.<br>b) $\\mathrm{Mg+H_2SO_4\\to MgSO_4+H_2S+H_2O}$.",
+        "solution": "a) S là chất khử, số oxi hóa từ 0 lên +6, nhường 6 electron. Nitric acid là chất oxi hóa, N từ +5 xuống +4, nhận một electron. Tỉ lệ 1:6 cho $\\mathrm{S+6HNO_3\\to H_2SO_4+6NO_2+2H_2O}$.<br>b) Mg là chất khử, từ 0 lên +2 nhường hai electron. Sulfuric acid là chất oxi hóa, S từ +6 xuống −2 nhận tám electron. Cần bốn Mg, bốn nhóm sulfate còn lại tạo muối. $\\mathrm{4Mg+5H_2SO_4\\to4MgSO_4+H_2S+4H_2O}$."
+      },
+      {
+        "title": "Câu 4",
+        "points": 0.5,
+        "question": "Cho bảng nhiệt độ sôi và độ tan trong nước của các chất: <table class=\"source-exam-table\"><tr><th>Chất</th><th>Ammonia ($\\mathrm{NH_3}$)</th><th>Phosphine ($\\mathrm{PH_3}$)</th></tr><tr><td>Nhiệt độ sôi ($^\\circ C$)</td><td>−33,3</td><td>−87,7</td></tr><tr><td>Độ tan trong nước ở $20^\\circ C$ (mg/100 mL nước)</td><td>$702\\cdot10^3$</td><td>31,2</td></tr></table> Từ bảng trên, em hãy so sánh nhiệt độ sôi, độ tan trong nước của ammonia và phosphine. Giải thích kết quả trên. Cho số hiệu nguyên tử của các nguyên tố: H (Z=1); Li (Z=3); C(Z=6); N (Z=7); O (Z=8); F (Z=9); $\\mathrm{Na}$ (Z=11); $\\mathrm{Mg}$ (Z=12); Al(Z=13); P (Z=15); S (Z=16); $\\mathrm{Cl}$ (Z=17); K (Z=19); Ca (Z=20).",
+        "solution": "Ammonia có nhiệt độ sôi cao hơn vì các phân tử ammonia tạo liên kết hydrogen với nhau. Ammonia còn tạo liên kết hydrogen với nước nên tan tốt hơn phosphine."
       }
     ],
     "tfScoring": "per-item"
@@ -762,332 +697,258 @@ const examsChemistry10 = [
       {
         "title": "Câu 3",
         "points": 1,
-        "question": "Bác sĩ khuyên: \"Vitamin C cần uống hàng ngày vì cơ thể đào thải rất nhanh. Ngược lại, Vitamin A không nên uống quá liều vì nó tích tụ trong gan và mô mỡ, có thể gây ngộ độc.\" Cho biết công thức cấu tạo thu gọn: Vitamin C (Ascorbic acid): $\\mathrm{C_6H_8O_6}$ (có 4 nhóm -OH trên mạch vòng 5 cạnh và nhánh). Vitamin A: $\\mathrm{C_{20}H_{30}O}$ (một chuỗi dài Carbon và chỉ có 1 nhóm –OH ở cuối). a) Dựa vào cấu trúc, hãy giải thích tại sao Vitamin C tan trong nước còn Vitamin A tan trong dầu ? b) Tại sao việc chế biến cà rốt (giàu β-carotene là tiền chất của Vitamin A) bằng cách luộc (nước sôi) không hiệu quả bằng việc xào (với dầu mỡ)?",
+        "question": "Bác sĩ khuyên: \"Vitamin C cần uống hàng ngày vì cơ thể đào thải rất nhanh. Ngược lại, Vitamin A không nên uống quá liều vì nó tích tụ trong gan và mô mỡ, có thể gây ngộ độc.\" Cho biết công thức cấu tạo thu gọn: Vitamin C (Ascorbic acid): $\\mathrm{C_6H_8O_6}$ (có 4 nhóm -OH trên mạch vòng 5 cạnh và nhánh).<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vitamin C, vòng lactone năm cạnh với hai nhóm OH trên liên kết đôi và hai nhóm OH ở nhánh\" viewBox=\"20 0 385 232\" width=\"305\"><g stroke=\"currentColor\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\"><path d=\"M88 89L125 111 174 82 229 99 263 76M289 76L322 99 305 154 247 154 229 99M253 145H299M247 154L222 189M305 154L329 189M318 95L360 82M321 105L363 92\"/><path d=\"M160 47L173 45M161 52L173 50M163 57L174 55M165 62L174 60M167 67L174 65M169 72L175 70M171 77L175 76M224 61L237 63M224 66L236 68M225 71L235 73M225 76L234 78M226 81L233 83M227 86L232 87M227 91L231 92M228 96L230 96\" stroke-width=\"1.9\"/></g><g fill=\"currentColor\" font-family=\"Arial,sans-serif\" font-size=\"33\"><text x=\"35\" y=\"96\">HO</text><text x=\"124\" y=\"42\">HO</text><text x=\"218\" y=\"57\">H</text><text x=\"263\" y=\"78\">O</text><text x=\"364\" y=\"95\">O</text><text x=\"179\" y=\"217\">HO</text><text x=\"324\" y=\"217\">OH</text></g></svg></div>Vitamin A: $\\mathrm{C_{20}H_{30}O}$ (một chuỗi dài Carbon và chỉ có 1 nhóm –OH ở cuối).<div class=\"exam-figure\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vitamin A, vòng sáu cạnh có một liên kết đôi, chuỗi bên có bốn liên kết đôi và nhóm OH tận cùng\" viewBox=\"24 265 762 250\" width=\"490\"><g stroke=\"currentColor\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\"><path d=\"M134 355L81 386V447L134 478 187 447V386ZM178 391V442M112 318L134 355 155 318M187 447L227 470M187 386L241 355 294 386 347 355 400 386 454 355 507 386 560 355 613 386 667 355 706 377M245 347L294 375M347 355V312M356 350L400 375M458 347L507 375M560 355V312M569 350L613 375\"/></g><g fill=\"currentColor\" font-family=\"Arial,sans-serif\" font-size=\"36\"><text x=\"47\" y=\"315\">H₃C</text><text x=\"151\" y=\"315\">CH₃</text><text x=\"333\" y=\"306\">CH₃</text><text x=\"546\" y=\"306\">CH₃</text><text x=\"227\" y=\"492\">CH₃</text><text x=\"706\" y=\"400\">OH</text></g></svg></div>a) Dựa vào cấu trúc, hãy giải thích tại sao Vitamin C tan trong nước còn Vitamin A tan trong dầu ? b) Tại sao việc chế biến cà rốt (giàu β-carotene là tiền chất của Vitamin A) bằng cách luộc (nước sôi) không hiệu quả bằng việc xào (với dầu mỡ)?",
         "solution": "a) Bốn nhóm hydroxyl của vitamin C tạo được nhiều liên kết hydrogen với nước. Ở vitamin A, mạch hydrocarbon dài chi phối tính tan nên phân tử tan tốt hơn trong dầu.<br>b) Beta-carotene ít phân cực, dễ hòa tan trong chất béo hơn trong nước. Chất béo trong bữa ăn hỗ trợ quá trình hấp thu chất này."
       }
     ]
   },
   {
-    "school": "THPT số 1 Lê Hồng Phong",
-    "year": "2025–2026",
-    "province": "Đắk Lắk",
+    "school": "THPT Nguyễn Huệ",
+    "year": "2024–2025",
+    "province": "Quảng Nam",
     "id": "hoahoc-10-de-04",
-    "title": "Hóa học 10 · Cuối học kì I · THPT số 1 Lê Hồng Phong (2025–2026)",
+    "title": "Hóa học 10 · Cuối học kì I · THPT Nguyễn Huệ (2024–2025)",
     "subject": "chemistry",
     "minutes": 45,
-    "mcUnit": 0.2,
-    "shortUnit": 0.5,
-    "essayPoints": 0,
-    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2025–2026, THPT số 1 Lê Hồng Phong.",
+    "mcUnit": 0.3333333333333333,
+    "shortUnit": 0.25,
+    "essayPoints": 3,
+    "description": "Đề kiểm tra cuối học kì I Hóa học 10 năm học 2024–2025, THPT Nguyễn Huệ.",
     "source": {
-      "school": "THPT số 1 Lê Hồng Phong",
-      "year": "2025–2026",
-      "province": "Đắk Lắk",
-      "url": "https://vndethi.com/de-cuoi-hoc-ki-1-hoa-hoc-10-nam-2025-2026-truong-thpt-so-1-le-hong-phong-dak-lak/",
-      "note": "Đề cuối học kì I và hướng dẫn chấm. Mã đề 0101. PDF không ghi trọng số. Quy đổi 15 câu chọn đáp án thành 3 điểm, 4 câu đúng sai thành 4 điểm và 6 câu ngắn thành 3 điểm."
+      "school": "THPT Nguyễn Huệ",
+      "year": "2024–2025",
+      "province": "Quảng Nam",
+      "url": "https://vndethi.com/de-cuoi-ki-1-hoa-hoc-10-nam-2024-2025-truong-thpt-nguyen-hue-quang-nam/",
+      "note": "Đề kiểm tra cuối học kỳ 1, mã đề 301. Phần I gồm 12 câu, tổng 4 điểm. Phần II gồm 2 câu, tổng 2 điểm. Phần III gồm 4 câu, tổng 1 điểm. Tự luận 3 điểm."
     },
     "questions": [
       [
-        "Hai nguyên tố A và B ở 2 nhóm A liên tiếp nhau trong một chu kì, biết A đứng trước B trong bảng tuần hoàn. Tổng điện tích hạt nhân của A và B là 23. Cấu hình e của B là",
+        "Nhóm nguyên tố là tập hợp các nguyên tố mà nguyên tử của nó có",
         [
-          "$[Ne]3s^{1}$.",
-          "$[Ne]3s^{2}$.",
-          "$[Ne]3s^{2}3p^{5}$.",
-          "$[Ne]3s^{2}3p^{2}$."
+          "số electron ở lớp ngoài cùng bằng nhau.",
+          "cấu hình electron tương tự nhau.",
+          "cùng số electron.",
+          "cùng số lớp eletron."
         ],
         1,
-        "Ở chu kì đầu phù hợp, hai số hiệu liên tiếp có tổng 23 là 11 và 12. Nguyên tố B là Mg có cấu hình $[Ne]3s^2$."
+        "Các nguyên tố cùng nhóm có cấu hình electron hóa trị tương tự nhau nên thường có tính chất hóa học tương tự."
       ],
       [
-        "Trong phân tử nào chỉ tồn tại liên kết đơn?",
+        "Ở điều kiện thường, tinh thể ion có đặc điểm là",
         [
-          "$\\mathrm{N_2}$.",
-          "$\\mathrm{CO_2}$.",
-          "$\\mathrm{F_2}$.",
-          "$\\mathrm{O_2}$."
-        ],
-        2,
-        "Mỗi nguyên tử F cần thêm một electron nên chỉ góp chung một cặp. Nitrogen có liên kết ba, hai phân tử còn lại có liên kết đôi."
-      ],
-      [
-        "Theo dữ liệu về năng lượng liên kết (năng lượng giải phóng hoặc hấp thụ để hình thành hoặc phá vỡ 1 mol liên kết hóa học) được liệt kê trong bảng dưới đây, hãy xác định phân tử bền nhất trong số các phân tử sau? <table class=\"source-exam-table\"><tr><th>Liên kết hoá học</th><th>H–H</th><th>H–$\\mathrm{Cl}$</th><th>$\\mathrm{Cl}^-$$\\mathrm{Cl}$</th><th>Br–Br</th></tr><tr><td>NL chính kJ</td><td>436</td><td>431</td><td>247</td><td>193</td></tr></table>Bảng 3.23. Năng lượng liên kết của một số liên kết",
-        [
-          "$\\mathrm{HBr}$.",
-          "$\\mathrm{HCl}$.",
-          "$\\mathrm{H_2}$.",
-          "$\\mathrm{Br_2}$."
-        ],
-        2,
-        "H–H có năng lượng liên kết 436 kJ/mol, cao nhất trong bảng và cũng lớn hơn H–Br. Phá vỡ liên kết này cần nhiều năng lượng nhất."
-      ],
-      [
-        "Cho các nguyên tố và độ âm điện như sau: <table class=\"source-exam-table\"><tr><th>Nguyên tố</th><th>H</th><th>C</th><th>N</th><th>$\\mathrm{Cl}$</th><th>O</th></tr><tr><td>Độ âm điện</td><td>2,20</td><td>2,55</td><td>3,04</td><td>3,16</td><td>3,44</td></tr></table> Các chất: $\\mathrm{C_2H_2}$, $\\mathrm{H_2O}$, $\\mathrm{Cl_2}$, $\\mathrm{HCl}$, $\\mathrm{NH_3}$. Số chất có liên kết cộng hóa trị phân cực là",
-        [
-          "4.",
-          "3.",
-          "1.",
-          "2."
+          "nhiệt độ nóng chảy thấp.",
+          "thường dễ tan trong nước.",
+          "dẫn điện ở mọi trạng thái.",
+          "thường tồn tại ở trạng thái khí."
         ],
         1,
-        "Các liên kết O–H, H–Cl, N–H có hiệu độ âm điện lần lượt là 1,24, 0,96 và 0,84. C–H chỉ có hiệu 0,35, còn Cl–Cl bằng 0."
+        "Phân tử nước phân cực, có thể ổn định các ion dương và âm tách ra từ nhiều tinh thể ion. Mạng ion rắn không có ion di động tự do."
       ],
       [
-        "Cho các nguyên tố: $_8X, {}_{11}R, {}_6Y$. Bán kính nguyên tử của các nguyên tố tăng dần theo thứ tự",
+        "Hình ảnh nào dưới đây là hình dạng của $AO_{p_z}$?",
         [
-          "Y < X< R.",
-          "R < X< Y.",
-          "R < Y< X.",
-          "X < Y < R."
-        ],
-        3,
-        "X là O, Y là C cùng chu kì 2 nên O nhỏ hơn C. R là Na ở đầu chu kì 3 nên lớn nhất."
-      ],
-      [
-        "Cho sơ đồ liên kết giữa các phân tử $\\mathrm{NH_3}$: Trong sơ đồ trên, đường nét đứt( …) đại diện cho:<div class=\"exam-figure\"><svg viewBox=\"0 0 354 124\" role=\"img\" aria-label=\"Sơ đồ tương tác giữa ba phân tử ammonia\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(70,60)\"><path d=\"M-70 0H-46 M10 0H40\" stroke=\"#d65395\" stroke-width=\"3\" stroke-dasharray=\"3 6\"/><path d=\"M-30 0H-8M-4 -9L-16 -32M-4 9L-16 32\" stroke=\"currentColor\"/><text y=\"5\">N</text><text x=\"-38\" y=\"5\">H</text><text x=\"-20\" y=\"-36\">H</text><text x=\"-20\" y=\"46\">H</text><g font-size=\"11\"><text x=\"8\" y=\"-12\">δ⁻</text><text x=\"-26\" y=\"-10\">δ⁺</text><text x=\"-5\" y=\"-45\">δ⁺</text><text x=\"-5\" y=\"39\">δ⁺</text></g></g><g transform=\"translate(178,60)\"><path d=\"M-70 0H-46 M10 0H40\" stroke=\"#d65395\" stroke-width=\"3\" stroke-dasharray=\"3 6\"/><path d=\"M-30 0H-8M-4 -9L-16 -32M-4 9L-16 32\" stroke=\"currentColor\"/><text y=\"5\">N</text><text x=\"-38\" y=\"5\">H</text><text x=\"-20\" y=\"-36\">H</text><text x=\"-20\" y=\"46\">H</text><g font-size=\"11\"><text x=\"8\" y=\"-12\">δ⁻</text><text x=\"-26\" y=\"-10\">δ⁺</text><text x=\"-5\" y=\"-45\">δ⁺</text><text x=\"-5\" y=\"39\">δ⁺</text></g></g><g transform=\"translate(286,60)\"><path d=\"M-70 0H-46 M10 0H40\" stroke=\"#d65395\" stroke-width=\"3\" stroke-dasharray=\"3 6\"/><path d=\"M-30 0H-8M-4 -9L-16 -32M-4 9L-16 32\" stroke=\"currentColor\"/><text y=\"5\">N</text><text x=\"-38\" y=\"5\">H</text><text x=\"-20\" y=\"-36\">H</text><text x=\"-20\" y=\"46\">H</text><g font-size=\"11\"><text x=\"8\" y=\"-12\">δ⁻</text><text x=\"-26\" y=\"-10\">δ⁺</text><text x=\"-5\" y=\"-45\">δ⁺</text><text x=\"-5\" y=\"39\">δ⁺</text></g></g></svg></div>",
-        [
-          "liên kết cho – nhận.",
-          "liên kết hydrogen.",
-          "liên kết ion.",
-          "liên kết cộng hóa trị có cực."
-        ],
-        1,
-        "Đường đứt nối H mang điện tích riêng phần dương với N của phân tử khác, đặc trưng cho liên kết hydrogen."
-      ],
-      [
-        "Dãy chứa các phân tử được sắp xếp theo thứ tự giảm dần từ trái sang phải mức độ phân cực của liên kết hoá học trong các phân tử HX là (Biết độ âm điện của các nguyên tố như sau: H (2,2); $\\mathrm{Cl}$ (3,16); Br (2,96) và I (2,66)).",
-        [
-          "$\\mathrm{HBr}$, $\\mathrm{HI}$, $\\mathrm{HCl}$.",
-          "$\\mathrm{HI}$, $\\mathrm{HBr}$, $\\mathrm{HCl}$.",
-          "$\\mathrm{HI}$, $\\mathrm{HCl}$, $\\mathrm{HBr}$",
-          "$\\mathrm{HCl}$, $\\mathrm{HBr}$, $\\mathrm{HI}$."
-        ],
-        3,
-        "Hiệu độ âm điện lần lượt là 0,96, 0,76 và 0,46 cho HCl, HBr và HI nên độ phân cực giảm theo thứ tự đó."
-      ],
-      [
-        "Bảng tuần hoàn gồm có",
-        [
-          "7 chu kì có 3 chu kì nhỏ và 4 chu kì lớn.",
-          "8 chu kì có 4 chu kì nhỏ và 4 chu kì lớn.",
-          "18 chu kì có 8 chu kì nhỏ và 10 chu kì lớn.",
-          "7 chu kì có 4 chu kì nhỏ và 3 chu kì lớn."
+          "<div class=\"exam-figure\"><svg viewBox=\"-8 -8 154 132\" role=\"img\" aria-label=\"Các trục tọa độ và hình dạng orbital\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(65,57)\"><path d=\"M-47 0H47l-6 -3m6 3l-6 3M0 48V-47l-3 6m3 -6l3 6M31 -24L-43 33l7 -1m-7 1l2 -6\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><g transform=\"rotate(90)\"><path d=\"M0 0 C44 -32 44 32 0 0 C-44 -32 -44 32 0 0\" fill=\"#638bca\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><text x=\"56\" y=\"8\">x</text><text x=\"12\" y=\"-41\">z</text><text x=\"-33\" y=\"47\">y</text></g></svg></div>",
+          "<div class=\"exam-figure\"><svg viewBox=\"-8 -8 154 132\" role=\"img\" aria-label=\"Các trục tọa độ và hình dạng orbital\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(65,57)\"><path d=\"M-47 0H47l-6 -3m6 3l-6 3M0 48V-47l-3 6m3 -6l3 6M31 -24L-43 33l7 -1m-7 1l2 -6\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><g transform=\"rotate(-37)\"><path d=\"M0 0 C44 -32 44 32 0 0 C-44 -32 -44 32 0 0\" fill=\"#638bca\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><text x=\"56\" y=\"8\">x</text><text x=\"12\" y=\"-41\">z</text><text x=\"-33\" y=\"47\">y</text></g></svg></div>",
+          "<div class=\"exam-figure\"><svg viewBox=\"-8 -8 154 132\" role=\"img\" aria-label=\"Các trục tọa độ và hình dạng orbital\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(65,57)\"><path d=\"M-47 0H47l-6 -3m6 3l-6 3M0 48V-47l-3 6m3 -6l3 6M31 -24L-43 33l7 -1m-7 1l2 -6\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><g transform=\"rotate(0)\"><path d=\"M0 0 C44 -32 44 32 0 0 C-44 -32 -44 32 0 0\" fill=\"#638bca\" stroke=\"currentColor\" stroke-width=\"1.2\"/></g><text x=\"56\" y=\"8\">x</text><text x=\"12\" y=\"-41\">z</text><text x=\"-33\" y=\"47\">y</text></g></svg></div>",
+          "<div class=\"exam-figure\"><svg viewBox=\"-8 -8 154 132\" role=\"img\" aria-label=\"Các trục tọa độ và hình dạng orbital\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(65,57)\"><path d=\"M-47 0H47l-6 -3m6 3l-6 3M0 48V-47l-3 6m3 -6l3 6M31 -24L-43 33l7 -1m-7 1l2 -6\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"0.00\" cy=\"0.00\" r=\"19\" fill=\"#d24d51\"/><text x=\"56\" y=\"8\">x</text><text x=\"12\" y=\"-41\">z</text><text x=\"-33\" y=\"47\">y</text></g></svg></div>"
         ],
         0,
-        "Ba chu kì đầu là chu kì nhỏ, bốn chu kì còn lại từ 4 đến 7 là chu kì lớn."
+        "Orbital p có hai thùy đối xứng qua hạt nhân. Kí hiệu $p_z$ nghĩa là hai thùy nằm dọc trục z, ứng với hình A."
       ],
       [
-        "Trong nguyên tử, loại hạt có khối lượng không đáng kể so với các hạt còn lại là",
+        "Để đạt quy tắc octet, nguyên tử của nguyên tố potassium (Z = 19) phải",
         [
-          "neutron.",
+          "nhận thêm 1 electron để trở thành ion $\\mathrm{K^-}$ .",
+          "nhận thêm 1 electron để trở thành ion $\\mathrm{K^+}$.",
+          "nhường đi 1 electron để trở thành ion $\\mathrm{K^+}$.",
+          "nhường đi 1 electron để trở thành ion $\\mathrm{K^-}$."
+        ],
+        2,
+        "Nguyên tử potassium có cấu hình $[Ar]4s^1$. Nhường một electron để lại cấu hình argon và điện tích dương một đơn vị."
+      ],
+      [
+        "Nội dung nào dưới đây thuộc đối tượng nghiên cứu của hóa học?",
+        [
+          "Sự phá hủy tầng ozone bởi freon-12.",
+          "Sự vận chuyển của máu trong hệ tuần hoàn.",
+          "Sự ra đời và phát triển của nền văn minh lúa nước.",
+          "Sự tự quay của Trái Đất quanh trục riêng."
+        ],
+        0,
+        "Freon phân hủy dưới ánh sáng, tạo ra các gốc làm biến đổi ozone. Đây là quá trình biến đổi hóa học của chất."
+      ],
+      [
+        "Bảng tuần hoàn hiện nay có số cột, số nhóm A và số nhóm B lần lượt là",
+        [
+          "18, 8, 8.",
+          "18, 8, 10.",
+          "18, 10, 8.",
+          "16, 8, 8."
+        ],
+        0,
+        "Bảng tuần hoàn có 18 cột. Theo cách phân nhóm A và B, nhóm VIIIB trải trên ba cột nên có tám nhóm A và tám nhóm B."
+      ],
+      [
+        "Nguyên tử nguyên tố X có cấu hình electron $1s^{2}2s^{2}2p^{6}3s^{2}3p^{3}$. Trong bảng tuần hoàn, nguyên tố X thuộc nhóm",
+        [
+          "IA.",
+          "IIIA.",
+          "VIIA.",
+          "VA."
+        ],
+        3,
+        "Lớp ngoài cùng có $3s^23p^3$, tổng cộng năm electron hóa trị nên thuộc nhóm VA."
+      ],
+      [
+        "X là nguyên tố nhóm IIIA. Công thức oxide ứng với hóa trị cao nhất của X là",
+        [
+          "$\\mathrm{X_2O_3}$.",
+          "$\\mathrm{XO_3}$.",
+          "$\\mathrm{XO_2}$.",
+          "$\\mathrm{X_2O}$."
+        ],
+        0,
+        "Hóa trị cao nhất là III. Cân bằng với hóa trị II của oxygen cho tỉ lệ X và O là 2:3."
+      ],
+      [
+        "Năng lượng liên kết (Eb) của các hydrogen halide được liệt kê trong bảng sau: <table class=\"source-exam-table\"><tr><th>Hydrogen halide</th><th>$\\mathrm{HF}$</th><th>$\\mathrm{HCl}$</th><th>$\\mathrm{HBr}$</th><th>$\\mathrm{HI}$</th></tr><tr><td>$E_b$ (kJ/mol)</td><td>565</td><td>427</td><td>363</td><td>295</td></tr></table> Phân tử nào sau đây kém bền nhất?",
+        [
+          "$\\mathrm{HF}$.",
+          "$\\mathrm{HCl}$.",
+          "$\\mathrm{HBr}$.",
+          "$\\mathrm{HI}$."
+        ],
+        3,
+        "Năng lượng cần phá vỡ liên kết H–I là 295 kJ/mol, nhỏ nhất trong bốn giá trị, nên liên kết này kém bền nhất."
+      ],
+      [
+        "Trong nguyên tử, hạt mang điện âm là",
+        [
           "proton.",
           "electron.",
-          "neutron và electron."
-        ],
-        2,
-        "Khối lượng electron chỉ khoảng $1/1836$ khối lượng proton, còn neutron gần bằng proton."
-      ],
-      [
-        "Hãy cho biết trong các phân tử sau đây, phân tử nào có độ phân cực của liên kết cao nhất: $\\mathrm{CaO}$; $\\mathrm{MgO}$; $\\mathrm{AlCl_3}$; $\\mathrm{BCl_3}$. Cho biết độ âm điện: O (3,44); Ca (1,0); $\\mathrm{Mg}$ (1,2); $\\mathrm{Cl}$ (3,16) ; Al (1,61) và B (2,84).",
-        [
-          "$\\mathrm{BCl_3}$.",
-          "$\\mathrm{CaO}$.",
-          "$\\mathrm{AlCl_3}$.",
-          "$\\mathrm{MgO}$."
+          "proton và electron.",
+          "neutron."
         ],
         1,
-        "Hiệu độ âm điện của Ca và O là $3{,}44-1=2{,}44$, lớn hơn Mg–O và hai liên kết với chlorine theo số liệu đề."
+        "Electron mang điện tích âm, proton mang điện tích dương và neutron không mang điện."
       ],
       [
-        "Nguyên tử N có 7 proton, nguyên tử H có 1 proton. Số lượng hạt proton và electron trong ion $\\mathrm{NH_4^+}$ là:",
+        "Liên kết ion được hình thành bởi lực hút tĩnh điện giữa",
         [
-          "11 proton và 10 electron.",
-          "10 proton và 10 electron.",
-          "11 proton và 11 electron.",
-          "10 proton và 11 electron."
-        ],
-        0,
-        "Có $7+4=11$ proton. Điện tích dương một đơn vị cho thấy số electron bằng $11-1=10$."
-      ],
-      [
-        "Trong tự nhiên, oxygen có 3 đồng vị $^{16}_8O$ (99,757%), $^{17}_8O$ (0,039%) và $^{18}_8O$ . Tính nguyên tử khối trung bình của oxygen?",
-        [
-          "15,75.",
-          "16,09.",
-          "14,72.",
-          "16,00."
+          "nguyên tử và ion mang điện tích dương.",
+          "các nguyên tử trung hòa.",
+          "nguyên tử và ion mang điện tích âm.",
+          "các ion mang điện tích trái dấu."
         ],
         3,
-        "Đồng vị 18 chiếm 0,204%. Trung bình bằng $16+0{,}00039+2\\times0{,}00204=16{,}00447$, làm tròn thành 16,00."
+        "Sau khi electron chuyển từ nguyên tử này sang nguyên tử khác, cation và anion trái dấu hút nhau tạo liên kết ion."
       ],
       [
-        "Cặp nguyên tử nào sau đây có cùng số neutron?",
+        "Nguyên tử $^{35}_{17}\\mathrm{Cl}$ có",
         [
-          "$^{14}_7N$ và $^{16}_8O$.",
-          "$^7_3\\mathrm{Li}$ và $^9_4\\mathrm{Be}$.",
-          "$^{11}_5B$ và $^{12}_6C$.",
-          "$^{24}_{12}\\mathrm{Mg}$ và $^{24}_{18}\\mathrm{Si}$."
+          "18 electron.",
+          "35 neutron.",
+          "17 electron.",
+          "35 proton."
         ],
         2,
-        "Lấy số khối trừ số proton. Hai nguyên tử ở C có $11-5=12-6=6$ neutron. Kí hiệu Si ở D in sai số hiệu nguyên tử, Si có 14 proton."
-      ],
-      [
-        "Chu kì là dãy các nguyên tố mà nguyên tử của chúng có cùng",
-        [
-          "số e lớp ngoài cùng.",
-          "số lớp electron.",
-          "số electron.",
-          "số electron hóa trị."
-        ],
-        1,
-        "Số thứ tự chu kì bằng số lớp electron đang có electron ở trạng thái cơ bản."
-      ],
-      [
-        "Lớp electron thứ 3 có bao nhiêu phân lớp",
-        [
-          "4.",
-          "1.",
-          "3.",
-          "2."
-        ],
-        2,
-        "Với $n=3$ có ba phân lớp là $3s,3p,3d$."
+        "Số hiệu nguyên tử 17 cho biết có 17 proton. Nguyên tử trung hòa có 17 electron và $35-17=18$ neutron."
       ]
     ],
     "tf": [
       {
-        "stem": "Sodium ( $_{11}\\mathrm{Na}$); Magiesium ($_{12}\\mathrm{Mg}$) và chlorine ($_{17}\\mathrm{Cl}$) đều thuộc chu kì 3 trong bảng tuần hoàn và có độ âm điện lần lược là 0,92; 1,2; 3,16.",
+        "stem": "Cho các thông tin về nguyên tố magnesium ($\\mathrm{Mg}$) trong tự nhiên như sau: <table class=\"source-exam-table\"><tr><th>Nguyên tử</th><th>$^{24}\\mathrm{Mg}$</th><th>$^{25}\\mathrm{Mg}$</th><th>$^{26}\\mathrm{Mg}$</th></tr><tr><td>% số nguyên tử</td><td>78,6%</td><td>10,1%</td><td>11,3%</td></tr></table>",
         "items": [
           [
-            "$\\mathrm{Na}$ và $\\mathrm{Mg}$ đều có 3 electron hóa trị.",
+            "Đồng vị $^{25}\\mathrm{Mg}$ phổ biến nhất so với các đồng vị còn lại.",
             false,
-            "Na có một electron hóa trị, Mg có hai."
+            "Đồng vị 24 chiếm 78,6% là phổ biến nhất. Đồng vị 25 chỉ chiếm 10,1%."
           ],
           [
-            "Khi phản ứng với $\\mathrm{Cl_2}$, $\\mathrm{Na}$ và $\\mathrm{Mg}$ đều tạo ra hợp chất ion.",
+            "Dựa vào công thức, tính được nguyên tử khối trung bình của $\\mathrm{Mg}$ bằng 24,327",
             true,
-            "Na và Mg nhường electron cho chlorine tạo các ion trái dấu."
+            "Giá trị trung bình bằng $24(0{,}786)+25(0{,}101)+26(0{,}113)=24{,}327$."
           ],
           [
-            "Tính kim loại của sodium yếu hơn tính kim loại của magiesium.",
+            "Ba đồng vị bền trên đều ở cùng 1 ô thứ 24 trong bảng tuần hoàn.",
             false,
-            "Na đứng trước Mg trong chu kì 3 nên tính kim loại mạnh hơn."
+            "Cả ba đồng vị có cùng số proton là 12 nên cùng thuộc ô 12. Số khối không phải số thứ tự ô."
           ],
           [
-            "Tính base của sodium hydroxide mạnh hơn tính base của magnesium hydroxide.",
+            "Trong tự nhiên nguyên tố magnesium có ba đồng vị bền.",
             true,
-            "Tính base hydroxide giảm từ Na đến Mg trong cùng chu kì."
+            "Bảng cho ba đồng vị bền với các số khối 24, 25 và 26."
           ]
         ]
       },
       {
-        "stem": "Chlorine (Z = 17) là một trong những phi kim điển hình thuộc vào nhóm halogen. Với tính chất oxi hóa mạnh, Chlorine được dùng trong khử trùng nước sinh hoạt, tẩy trắng sợi vải. Bên cạnh đó, là chất khí độc, Chlorine cũng đã từng được sử dụng làm bom vũ khí hóa học. Cho các khẳng định sau về Chlorine.",
+        "stem": "Cho các nguyên tố X, Y, T, R cùng một chu kỳ và thuộc nhóm A trong bảng tuần hoàn hóa học. Bán kính nguyên tử như hình vẽ sau:<div class=\"exam-figure\"><svg viewBox=\"0 0 322 110\" role=\"img\" aria-label=\"Bán kính tương đối của bốn nguyên tử\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><circle cx=\"45.00\" cy=\"36.00\" r=\"30\" fill=\"#d94a51\"/><text x=\"45\" y=\"95\">(Y)</text><circle cx=\"137.00\" cy=\"42.00\" r=\"24\" fill=\"#d94a51\"/><text x=\"137\" y=\"95\">(R)</text><circle cx=\"220.00\" cy=\"48.00\" r=\"18\" fill=\"#d94a51\"/><text x=\"220\" y=\"95\">(X)</text><circle cx=\"286.00\" cy=\"54.00\" r=\"12\" fill=\"#d94a51\"/><text x=\"286\" y=\"95\">(T)</text></svg></div>",
         "items": [
           [
-            "Chlorine có 11 electron trên phân lớp p.",
-            true,
-            "Hai phân lớp $2p^6,3p^5$ có tổng 11 electron."
-          ],
-          [
-            "Công thức oxide cao nhất của Chlorine có dạng $\\mathrm{Cl_2O_5}$.",
+            "Nguyên tử có giá trị độ âm điện lớn nhất là Y.",
             false,
-            "Chlorine có hóa trị cao nhất VII nên oxide là $\\mathrm{Cl_2O_7}$."
+            "Trong cùng chu kì, bán kính nhỏ hơn thường ứng với độ âm điện lớn hơn. T có bán kính nhỏ nhất."
           ],
           [
-            "Chlorine có 5 electron lớp ngoài cùng.",
+            "Nguyên tử của các nguyên tố này đều có cùng số electron ở lớp ngoài cùng.",
             false,
-            "Cộng cả hai electron $3s$ với năm electron $3p$ được bảy."
+            "Các nguyên tố nhóm A khác nhau trong cùng một chu kì có số electron ngoài cùng khác nhau."
           ],
           [
-            "Công thức hydroxide cao nhất của Chlorine là $\\mathrm{HClO_4}$ và có tính acid mạnh.",
+            "Hydroxide của X có tính lưỡng tính thì hydroxide của T có tính acid.",
             true,
-            "Perchloric acid ứng với hóa trị VII và là acid mạnh."
-          ]
-        ]
-      },
-      {
-        "stem": "Cấu hình electron của: - Nguyên tử X: $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}4s^{1}$ - Nguyên tử Y: $1s^{2}2s^{2}2p^{6}3s^{2}3p^{4}$",
-        "items": [
+            "T ở bên phải X vì có bán kính nhỏ hơn. Tính acid của hydroxide cao nhất tăng từ trái sang phải qua miền lưỡng tính."
+          ],
           [
-            "Trong nguyên tử X lớp electron ở mức năng lượng cao nhất là lớp M (n=3).",
+            "Nguyên tố có tính kim loại mạnh nhất là T.",
             false,
-            "Electron cuối ở $4s$ thuộc lớp N, ứng với $n=4$."
-          ],
-          [
-            "Nguyên tử X chứa 19 electron.",
-            true,
-            "Tổng số electron là $2+2+6+2+6+1=19$."
-          ],
-          [
-            "Số electron độc thân trong nguyên tử Y bằng 2.",
-            true,
-            "Bốn electron ở ba orbital p gồm một cặp và hai electron riêng lẻ."
-          ],
-          [
-            "Số hiệu nguyên tử của Y là ZY = 16.",
-            true,
-            "Nguyên tử Y có $2+2+6+2+4=16$ electron và 16 proton."
-          ]
-        ]
-      },
-      {
-        "stem": "Cho sơ đồ biểu diễn sự hình thành liên kết trong phân tử khí carbon dioxide ($\\mathrm{CO_2}$).<div class=\"exam-figure\"><svg viewBox=\"0 0 500 110\" role=\"img\" aria-label=\"Hai nguyên tử oxygen chia sẻ electron với một nguyên tử carbon\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(40,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+8</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"17.0\" cy=\"29.4\" r=\"3\"/><circle cx=\"-17.0\" cy=\"29.4\" r=\"3\"/><circle cx=\"-34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"-17.0\" cy=\"-29.4\" r=\"3\"/><circle cx=\"17.0\" cy=\"-29.4\" r=\"3\"/></g><g transform=\"translate(125,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+6</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"0.0\" cy=\"34.0\" r=\"3\"/><circle cx=\"-34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"-0.0\" cy=\"-34.0\" r=\"3\"/></g><g transform=\"translate(210,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+8</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"17.0\" cy=\"29.4\" r=\"3\"/><circle cx=\"-17.0\" cy=\"29.4\" r=\"3\"/><circle cx=\"-34.0\" cy=\"0.0\" r=\"3\"/><circle cx=\"-17.0\" cy=\"-29.4\" r=\"3\"/><circle cx=\"17.0\" cy=\"-29.4\" r=\"3\"/></g><g transform=\"translate(339,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+8</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"0.0\" cy=\"34.0\" r=\"3\"/><circle cx=\"-29.4\" cy=\"17.0\" r=\"3\"/><circle cx=\"-29.4\" cy=\"-17.0\" r=\"3\"/><circle cx=\"-0.0\" cy=\"-34.0\" r=\"3\"/></g><g transform=\"translate(397,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+6</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/></g><g transform=\"translate(455,45)\"><circle r=\"13\" fill=\"#d77642\"/><text fill=\"white\" y=\"4\" font-size=\"12\">+8</text><circle r=\"21\" fill=\"none\" stroke=\"currentColor\" opacity=\".4\"/><circle r=\"34\" fill=\"none\" stroke=\"currentColor\" opacity=\".5\"/><circle cy=\"-21\" r=\"2.7\"/><circle cy=\"21\" r=\"2.7\"/><circle cx=\"0.0\" cy=\"-34.0\" r=\"3\"/><circle cx=\"29.4\" cy=\"-17.0\" r=\"3\"/><circle cx=\"29.4\" cy=\"17.0\" r=\"3\"/><circle cx=\"0.0\" cy=\"34.0\" r=\"3\"/></g><circle cx=\"364\" cy=\"40\" r=\"3\" fill=\"#589be4\"/><circle cx=\"372\" cy=\"40\" r=\"3\" fill=\"#589be4\"/><circle cx=\"364\" cy=\"50\" r=\"3\" fill=\"#589be4\"/><circle cx=\"372\" cy=\"50\" r=\"3\" fill=\"#589be4\"/><circle cx=\"422\" cy=\"40\" r=\"3\" fill=\"#589be4\"/><circle cx=\"430\" cy=\"40\" r=\"3\" fill=\"#589be4\"/><circle cx=\"422\" cy=\"50\" r=\"3\" fill=\"#589be4\"/><circle cx=\"430\" cy=\"50\" r=\"3\" fill=\"#589be4\"/><text x=\"83\" y=\"49\">+</text><text x=\"167\" y=\"49\">+</text><text x=\"275\" y=\"50\" font-size=\"28\">→</text><text x=\"40\" y=\"102\">O</text><text x=\"125\" y=\"102\">C</text><text x=\"210\" y=\"102\">O</text><text x=\"397\" y=\"102\">O=C=O</text></svg></div>",
-        "items": [
-          [
-            "Liên kết giữa nguyên tử oxygen và carbon là liên kết không phân cực.",
-            false,
-            "O hút cặp electron chung mạnh hơn C nên liên kết phân cực."
-          ],
-          [
-            "Phân tử carbon dioxide số liên kết σ và liên kết π lần lượt là 2 và 2.",
-            true,
-            "Mỗi liên kết đôi có một liên kết sigma và một liên kết pi."
-          ],
-          [
-            "Phân tử $\\mathrm{CO_2}$ không phân cực do tổng momen lưỡng cực trong phân tử bằng không.",
-            true,
-            "Phân tử thẳng và đối xứng nên hai moment liên kết triệt tiêu."
-          ],
-          [
-            "Giữa nguyên tử C với mỗi nguyên tử O có 4 cặp electron chung.",
-            false,
-            "Mỗi liên kết đôi có hai cặp electron chung. Bốn cặp là tổng của cả phân tử."
+            "Y có bán kính lớn nhất, dễ nhường electron nhất trong bốn nguyên tố."
           ]
         ]
       }
     ],
     "short": [
       {
-        "question": "Nguyên tử của nguyên tố X có cấu hình electron lớp ngoài cùng là $ns^2np^4$. Trong hợp chất khí của nguyên tố X với hiđro, X chiếm 94,12% khối lượng. Tính phần trăm khối lượng của nguyên tố X trong ion $XO_3^{2-}$ (cho biết $M_O = 16$).",
-        "answer": "40",
-        "explain": "Hợp chất khí là $H_2X$. Từ $M/(M+2)=0{,}9412$ suy ra $M\\approx32$. Trong ion, phần trăm khối lượng là $32/(32+48)\\times100=40$."
+        "question": "Công thức cấu tạo của phân tử caffeine, một chất gây đắng tìm thấy nhiều trong cafe và trà được biểu diễn ở hình bên: <div class=\"exam-figure\"><svg viewBox=\"0 0 262 203\" role=\"img\" aria-label=\"Công thức cấu tạo của caffeine\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><path d=\"M57 68L76 79M85 94V121L111 135M133 135L158 121V82L122 62L96 77M118 64V39M125 64V39M84 117L61 130M88 123L65 136M122 153V170M158 82L185 72M164 85V117M158 121L186 131M202 124L221 100L202 78M197 119L213 99M200 56L207 37\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"34\" y=\"69\">H₃C</text><text x=\"85\" y=\"89\">N</text><text x=\"122\" y=\"32\">O</text><text x=\"52\" y=\"144\">O</text><text x=\"122\" y=\"146\">N</text><text x=\"130\" y=\"188\">CH₃</text><text x=\"195\" y=\"74\">N</text><text x=\"195\" y=\"139\">N</text><text x=\"220\" y=\"30\">CH₃</text></svg></div>Thứ tự giảm dần tính phi kim của 4 nguyên tố trong hợp chất trên được sắp xếp theo thứ tự từ 1 đến 4 như sau: <table class=\"source-exam-table\"><tr><td>1</td><td>2</td><td>3</td><td>4</td></tr></table> Nguyên tố oxygen ở ô thứ mấy?",
+        "answer": "1",
+        "explain": "Caffeine chứa C, H, N và O. Oxygen có độ âm điện lớn nhất trong bốn nguyên tố nên đứng đầu dãy."
       },
       {
-        "question": "Nguyên tử của nguyên tố potassium có 19 electron. Ở trạng thái cơ bản, potassium có bao nhiêu số orbital chứa electron?",
-        "answer": "10",
-        "explain": "Các phân lớp $1s,2s,2p,3s,3p,4s$ lần lượt có 1, 1, 3, 1, 3, 1 orbital chứa electron, tổng bằng 10."
+        "question": "Ion $X^{2-}$ có cấu hình electron phân lớp ngoài cùng là $3p^{6}$ . Số electron của nguyên tử X là bao nhiêu?",
+        "answer": "16",
+        "explain": "Ion đạt cấu hình argon với 18 electron sau khi nhận hai electron. Nguyên tử ban đầu có $18-2=16$ electron."
       },
       {
-        "question": "Cho 6 nguyên tố có số hiệu nguyên tử lần lượt là 9, 11, 17, 18, 19 và 20. Trong số các nguyên tố trên có bao nhiêu nguyên tố phi kim?",
+        "question": "Cho biết cấu hình electron của nguyên tử các nguyên tố X, Y, Q, M lần lượt là: $1s^{2}2s^{2}2p^{6}$; $1s^{2}2s^{2}2p^{6}3s^{2}3p^{3}$ ; $1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}3d^{6}4s^{2}$ ; $1s^{2}2s^{2}2p^{6}3s^{2}3p^{1}$. Có bao nhiêu nguyên tố kim loại?",
         "answer": "2",
-        "explain": "F và Cl là hai phi kim. Ar thuộc nhóm khí hiếm, còn Na, K và Ca là kim loại."
+        "explain": "X là Ne, Y là P, Q là Fe và M là Al. Chỉ Fe và Al là kim loại."
       },
       {
-        "question": "R thuộc chu kì 3 nhóm VA của bảng tuần hoàn. Cho biết cấu hình electron của R có bao nhiêu electron p?",
-        "answer": "9",
-        "explain": "R là P có các phân lớp $2p^6$ và $3p^3$ chứa tổng cộng chín electron."
-      },
-      {
-        "question": "Cho dãy các ion: $\\mathrm{K^+, S^{2-}, Al^{3+}, SO_4^{2-}, NH_4^+, CO_3^{2-}, Na^+, NO_3^-, Cl^-, Cu^{2+}, Fe^{3+}}$. Hỏi có bao nhiêu cation trong dãy trên?",
-        "answer": "6",
-        "explain": "Các ion dương là $\\mathrm{K^+,Al^{3+},NH_4^+,Na^+,Cu^{2+},Fe^{3+}}$, đếm được sáu."
-      },
-      {
-        "question": "Cho các nguyên tố: $\\mathrm{Mg}$ (Z =12); Al (Z= 13); Si (Z= 14); P (Z =15); Ca (Z = 20). Số nguyên tố thuộc cùng một chu kì?",
-        "answer": "4",
-        "explain": "Mg, Al, Si, P cùng có ba lớp electron. Ca thuộc chu kì 4."
+        "question": "Nguyên tử A ở chu kì 3, nhóm IVA. Hãy cho biết số electron có trong nguyên tử của nguyên tố A là bao nhiêu?",
+        "answer": "14",
+        "explain": "Nguyên tố thuộc chu kì 3 và nhóm IVA có ba lớp với số electron lần lượt 2, 8 và 4. Tổng bằng 14."
       }
     ],
-    "essay": []
+    "essay": [
+      {
+        "title": "Câu 1",
+        "points": 1,
+        "question": "Cho kí hiệu nguyên tử $^{31}_{15}\\mathrm{P}$ . a) Xác định số electron, số proton, số neutron, số khối và điện tích hạt nhân của P? b) Cho biết P là kim loại hay phi kim. Vì sao? c) Khi tham gia liên kết hóa học, P sẽ đạt cấu hình electron của khí hiếm nào?",
+        "solution": "a) Có $Z=15$ nên có 15 electron và 15 proton. Số khối là 31, số neutron $31-15=16$ và điện tích hạt nhân $+15e$.<br>b) Lớp ngoài cùng $3s^23p^3$ có năm electron. P là phi kim, có xu hướng nhận thêm hoặc dùng chung electron.<br>c) Khi đủ tám electron ngoài cùng, P có cấu hình bền tương ứng argon."
+      },
+      {
+        "title": "Câu 2",
+        "points": 1,
+        "question": "a) Tính hiệu độ âm điện ($\\Delta\\chi$) và dự đoán loại liên kết trong các phân tử sau: <table class=\"source-exam-table\"><tr><th>Phân tử</th><th>Hiệu độ âm điện ($\\Delta\\chi$)</th><th>Loại liên kết</th></tr><tr><td>$\\mathrm{NH_3}$</td><td></td><td></td></tr><tr><td>$\\mathrm{Al_2O_3}$</td><td></td><td></td></tr></table> b) Từ kết quả ở câu a) hãy viết quá trình hình thành nếu là hợp chất ion và viết công thức electron, công thức Lewis, công thức cấu tạo nếu là hợp chất cộng hóa trị.",
+        "solution": "a) Với N–H có $\\Delta\\chi=3{,}04-2{,}20=0{,}84$ nên liên kết cộng hóa trị phân cực. Với Al–O có $\\Delta\\chi=3{,}44-1{,}61=1{,}83$ nên xếp vào liên kết ion theo tiêu chí đề.<br>b) Hai Al nhường sáu electron, ba O nhận sáu electron. Các ion $\\mathrm{Al^{3+}}$ và $\\mathrm{O^{2-}}$ kết hợp theo tỉ lệ 2:3 thành $\\mathrm{Al_2O_3}$. Trong ammonia, công thức electron $\\mathrm{H{:}\\overset{..}{\\underset{{:}H}{N}}{:}H}$, Lewis $\\mathrm{H{-}\\overset{..}{\\underset{|H}{N}}{-}H}$ và cấu tạo $\\mathrm{H{-}N(H){-}H}$."
+      },
+      {
+        "title": "Câu 3",
+        "points": 1,
+        "question": "Trong sản xuất thịt chế biến sẵn, người ta thường bổ sung một hợp chất có công thức dạng $X_2Y$ để ức chế sự sinh sôi phát triển của vi khuẩn trong thịt, giúp thịt lâu hư, tránh các trường hợp ngộ độc thực phẩm do thịt bị ôi thiu. Phân tử $X_2Y$ có tổng số hạt mang điện là 46. Biết X, Y ở hai nhóm A liên tiếp trong cùng một chu kì. Tính thành phần phần trăm khối lượng của Y trong oxide cao nhất của Y?",
+        "solution": "Vì số proton bằng số electron, $2Z_X+Z_Y=23$. Hai nguyên tố ở nhóm A liên tiếp, cùng chu kì nhỏ, nên số hiệu chênh nhau một đơn vị. Thay $Z_Y=Z_X+1$ được $Z_X=22/3$, loại. Thay $Z_Y=Z_X-1$ được $Z_X=8,Z_Y=7$. Y là nitrogen, oxide cao nhất là $\\mathrm{N_2O_5}$. Phần trăm khối lượng nitrogen bằng $28/108\\times100\\%\\approx25{,}93\\%$."
+      }
+    ]
   },
   {
     "school": "THPT Gio Linh",
@@ -1674,7 +1535,7 @@ const examsChemistry10 = [
         "title": "Câu 1",
         "points": 2,
         "question": "Nguyên tố R là một phi kim, có cấu hình electron ở lớp ngoài cùng là $ns^2np^3$. Trong công thức oxide cao nhất của R, có chứa 56,338% oxygen về khối lượng. a) Xác định kí hiệu hóa học của nguyên tố R?(Cho nguyên tử khối: C=12, N=14, O=16, F=19, Si=28, P=31, S=32, $\\mathrm{Cl}$=35,5) b) So sánh tính phi kim của R với các nguyên tố X (Z=7) và Y (Z=14). Giải thích?",
-        "solution": "a) Có năm electron lớp ngoài cùng, oxide cao nhất là $\\mathrm{R_2O_5}$. Giải $80/(2M+80)=0{,}56338$ được $M\\approx31$, nên R là P.<br>b) Y là Si, X là N. Trong chu kì 3, P đứng sau Si nên tính phi kim mạnh hơn. Trong nhóm VA, P ở dưới N nên yếu hơn N. Vậy $Y\\lt P<X$."
+        "solution": "a) Có năm electron lớp ngoài cùng, oxide cao nhất là $\\mathrm{R_2O_5}$. Giải $80/(2M+80)=0{,}56338$ được $M\\approx31$, nên R là P.<br>b) Y là Si, X là N. Trong chu kì 3, P đứng sau Si nên tính phi kim mạnh hơn. Trong nhóm VA, P ở dưới N nên yếu hơn N. Vậy $Y\\lt P\\lt X$."
       },
       {
         "title": "Câu 2",
@@ -2607,7 +2468,7 @@ const examsChemistry10 = [
         "explain": "Chỉ $\\mathrm{Cl_2}$ và $\\mathrm{N_2}$ có hai nguyên tử giống nhau, dùng chung electron cân bằng."
       },
       {
-        "question": "Tụ điện phẳng là thiết bị gồm 2 vật dẫn điện phẳng (ví dụ hai tấm kim loại), được ngăn cách với nhau bởi vật liệu cách điện (ví dụ chân không). Khi được tích điện, hai vật dẫn có thể mang điện tích ngược dấu nhau. Hình ảnh tụ điện được mô tả như hình 1. Phóng các chùm hạt electron (1), neutron (2), hạt nhân nguyên tử helium (3) qua tụ điện, nhận thấy dòng hạt di chuyển mô tả như Hình 2: Gán số thứ tự các loại hạt tương ứng với chùm hạt (a), chùm hạt (b) và chùm hạt (c) và sắp xếp theo trình tự thành dãy ba số (ví dụ: 123, 231, …).<div class=\"exam-figure\"><svg viewBox=\"0 0 582 147\" role=\"img\" aria-label=\"Tụ điện và quỹ đạo ba chùm hạt\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(75,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(220,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(220,67)\"><path d=\"M-66 0Q-8 0 27 -14l-9 8m9 -8l-8 4\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"0\" y=\"-53\">Chùm hạt (a)</text></g><g transform=\"translate(365,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(365,67)\"><path d=\"M-66 0Q-8 0 27 14l-9 -4m9 4l-8 -9\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"0\" y=\"-53\">Chùm hạt (b)</text></g><g transform=\"translate(510,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(510,67)\"><path d=\"M-66 0Q-8 0 27 0l-9 -4m9 4l-8 4\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"0\" y=\"-53\">Chùm hạt (c)</text></g><text x=\"75\" y=\"72\">Chân không</text><text x=\"75\" y=\"138\">Hình 1</text><text x=\"366\" y=\"138\">Hình 2</text></svg></div>",
+        "question": "Tụ điện phẳng là thiết bị gồm 2 vật dẫn điện phẳng (ví dụ hai tấm kim loại), được ngăn cách với nhau bởi vật liệu cách điện (ví dụ chân không). Khi được tích điện, hai vật dẫn có thể mang điện tích ngược dấu nhau. Hình ảnh tụ điện được mô tả như hình 1. Phóng các chùm hạt electron (1), neutron (2), hạt nhân nguyên tử helium (3) qua tụ điện, nhận thấy dòng hạt di chuyển mô tả như Hình 2: Gán số thứ tự các loại hạt tương ứng với chùm hạt (a), chùm hạt (b) và chùm hạt (c) và sắp xếp theo trình tự thành dãy ba số (ví dụ: 123, 231, …).<div class=\"exam-figure\"><svg viewBox=\"-8 -8 598 163\" role=\"img\" aria-label=\"Tụ điện và quỹ đạo ba chùm hạt\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\"><g transform=\"translate(75,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(220,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(220,67)\"><path d=\"M-66 0Q-8 0 27 -14l-9 8m9 -8l-8 4\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"0\" y=\"-53\">Chùm hạt (a)</text></g><g transform=\"translate(365,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(365,67)\"><path d=\"M-66 0Q-8 0 27 14l-9 -4m9 4l-8 -9\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"0\" y=\"-53\">Chùm hạt (b)</text></g><g transform=\"translate(510,67)\"><path d=\"M-48 -45H48V-22H-48ZM-48 22H48V45H-48Z\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"-34\" y=\"-28\">−</text><text x=\"0\" y=\"-28\">−</text><text x=\"34\" y=\"-28\">−</text><text x=\"-34\" y=\"39\">+</text><text x=\"0\" y=\"39\">+</text><text x=\"34\" y=\"39\">+</text></g><g transform=\"translate(510,67)\"><path d=\"M-66 0Q-8 0 27 0l-9 -4m9 4l-8 4\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"0\" y=\"-53\">Chùm hạt (c)</text></g><text x=\"75\" y=\"72\">Chân không</text><text x=\"75\" y=\"138\">Hình 1</text><text x=\"366\" y=\"138\">Hình 2</text></svg></div>",
         "answer": "312",
         "explain": "Chùm a lệch về bản âm là hạt nhân helium (3). Chùm b lệch về bản dương là electron (1). Chùm c đi thẳng là neutron (2)."
       },

@@ -260,7 +260,7 @@ const examsMath10 = [
       "province": "Hải Phòng",
       "year": "2025–2026",
       "url": "https://toanmath.com/2026/01/de-cuoi-ki-1-toan-10-nam-2025-2026-truong-thpt-doan-thuong-hai-phong.html",
-      "note": "Kiểm tra cuối học kì I Toán 10, mã đề 1001."
+      "note": "Kiểm tra cuối học kì I Toán 10, mã đề 1001. Bảng đáp án in mã 101. Đã giải độc lập các câu khách quan của mã 1001 và đối chiếu với dòng 101."
     },
     "minutes": 90,
     "mcUnit": 0.25,
@@ -531,268 +531,255 @@ const examsMath10 = [
   },
   {
     "id": "toan-10-de-03",
-    "title": "Đề 03 · THPT Số 1 Ngô Gia Tự (Đắk Lắk)",
+    "title": "Đề 03 · THPT Lê Trọng Tấn (TP.HCM)",
     "subject": "math",
-    "school": "THPT Số 1 Ngô Gia Tự",
-    "province": "Đắk Lắk",
-    "year": "2025–2026",
-    "description": "Kiểm tra cuối học kì I Toán 10, mã đề 101.",
-    "source": {
-      "school": "THPT Số 1 Ngô Gia Tự",
-      "province": "Đắk Lắk",
-      "year": "2025–2026",
-      "url": "https://toanmath.com/2026/01/de-cuoi-hoc-ki-1-toan-10-nam-2025-2026-truong-thpt-ngo-gia-tu-1-dak-lak.html",
-      "note": "Kiểm tra cuối học kì I Toán 10, mã đề 101."
-    },
     "minutes": 90,
     "mcUnit": 0.25,
     "shortUnit": 0.5,
-    "essayPoints": 2,
+    "essayPoints": 3,
+    "school": "THPT Lê Trọng Tấn",
+    "province": "TP.HCM",
+    "year": "2025–2026",
+    "description": "Đề kiểm tra cuối học kì I Toán 10 năm học 2025–2026, THPT Lê Trọng Tấn, mã đề 102.",
+    "source": {
+      "school": "THPT Lê Trọng Tấn",
+      "province": "TP.HCM",
+      "year": "2025–2026",
+      "url": "https://toanmath.com/2026/01/de-hoc-ky-1-toan-10-nam-2025-2026-truong-thpt-le-trong-tan-tp-hcm.html",
+      "note": "Kiểm tra cuối học kì I bộ A, mã đề 102, trang 4–6. Đáp án và hướng dẫn chấm ở trang 7–9."
+    },
     "questions": [
       [
-        "Khi sử dụng máy tính bỏ túi với 10 chữ số thập phân ta được: $\\sqrt[3]7=1{,}912931183\\ldots$ Giá trị gần đúng của $\\sqrt[3]7$ chính xác đến hàng phần nghìn là:",
+        "Hệ bất phương trình nào sau đây là hệ bất phương trình bậc nhất hai ẩn?",
         [
-          "$1{,}920$",
-          "$1{,}922$",
-          "$1{,}912$",
-          "$1{,}913$"
+          "$\\begin{cases}x+5y\\le7\\\\\\frac4x-3y>2\\end{cases}$",
+          "$\\begin{cases}2xy-3y\\ge6\\\\x-7y\\le21\\end{cases}$",
+          "$\\begin{cases}x+3y^2>2\\\\-x-2y\\le-5\\end{cases}$",
+          "$\\begin{cases}3x-y\\le-2\\\\x-6y>5\\end{cases}$"
         ],
         3,
-        "Chữ số thứ tư sau dấu phẩy là 9 nên tăng chữ số thứ ba từ 2 lên 3."
+        "A có ẩn ở mẫu, B chứa tích $xy$, C chứa $y^2$. Chỉ D gồm hai bất phương trình bậc nhất theo $x,y$."
       ],
       [
-        "Trong mặt phẳng tọa độ $Oxy$, cho $\\vec{u}=-2\\vec{i}+\\vec{j}$. Tìm tọa độ của vectơ $\\vec{u}$.",
+        "Cặp số $(x;y)$ nào sau đây là nghiệm của bất phương trình $x-5y<2$?",
         [
-          "$\\vec{u}=(-2;-1)$",
-          "$\\vec{u}=(-2;1)$",
-          "$\\vec{u}=(2;-1)$",
-          "$\\vec{u}=(2;1)$"
-        ],
-        1,
-        "Theo thứ tự hai vectơ cơ sở, các hệ số là $-2$ và $1$."
-      ],
-      [
-        "Cho 3 điểm phân biệt $A,B,C$. Trong các khẳng định sau, khẳng định nào sai?",
-        [
-          "$\\overrightarrow{CA}-\\overrightarrow{CB}=\\overrightarrow{BA}$",
-          "$\\overrightarrow{CB}+\\overrightarrow{AC}=\\overrightarrow{BA}$",
-          "$\\overrightarrow{CA}+\\overrightarrow{BC}=\\overrightarrow{BA}$",
-          "$\\overrightarrow{AC}+\\overrightarrow{CB}=\\overrightarrow{AB}$"
-        ],
-        1,
-        "Đổi thứ tự hai số hạng ở B được $\\overrightarrow{AC}+\\overrightarrow{CB}=\\overrightarrow{AB}$, ngược hướng với $\\overrightarrow{BA}$."
-      ],
-      [
-        "Cho lục giác đều $ABCDEF$ có tâm $O$. Véctơ $\\overrightarrow{OB}$ bằng véctơ nào sau đây?<div class=\"exam-figure\"><svg viewBox=\"0 0 240 200\" role=\"img\" aria-label=\"Lục giác đều ABCDEF tâm O và ba đường chéo AD, BE, CF\"><path fill=\"none\" stroke=\"#29495f\" stroke-width=\"1.6\" d=\"M75 22H165L210 100L165 178H75L30 100Z M75 22L165 178M75 178L165 22M30 100H210\"/><g fill=\"#162e48\" font-size=\"15\"><text x=\"63\" y=\"17\">A</text><text x=\"164\" y=\"17\">B</text><text x=\"214\" y=\"105\">C</text><text x=\"165\" y=\"194\">D</text><text x=\"64\" y=\"194\">E</text><text x=\"16\" y=\"105\">F</text><text x=\"102\" y=\"96\">O</text></g></svg></div>",
-        [
-          "$\\overrightarrow{DE}$",
-          "$\\overrightarrow{AB}$",
-          "$\\overrightarrow{DO}$",
-          "$\\overrightarrow{FA}$"
+          "$(x;y)=(0;-1)$",
+          "$(x;y)=(0;-2)$",
+          "$(x;y)=(-2;-1)$",
+          "$(x;y)=(-4;-1)$"
         ],
         3,
-        "Tứ giác $FOBA$ là hình bình hành nên $\\overrightarrow{OB}=\\overrightarrow{FA}$."
+        "Thế lần lượt vào $x-5y$ được $5,10,3,1$. Chỉ có $1<2$."
       ],
       [
-        "Cho hai tập hợp $X=\\{1;2;3;6;8;9\\}$ và $Y=\\{1;2;4;5;6\\}$. Mệnh đề nào sau đây đúng?",
+        "Mệnh đề phủ định của mệnh đề: “$\\exists x\\in\\mathbb Z:3x+1\\le1$” là",
         [
-          "$X\\cup Y=\\{1;2;6\\}$",
-          "$X\\cup Y=\\{1;2;3;4;6;8;9\\}$",
-          "$X\\cup Y=\\{1;2;3;4;5;6;8;9\\}$",
-          "$X\\cup Y=\\{1;2;3;6\\}$"
+          "$\\exists x\\in\\mathbb Z:3x+1>1$",
+          "$\\forall x\\in\\mathbb Z:3x+1>1$",
+          "$\\forall x\\in\\mathbb Z:3x+1>0$",
+          "$\\forall x\\in\\mathbb Z:3x+1\\le0$"
+        ],
+        1,
+        "Đổi $\\exists$ thành $\\forall$, giữ miền số nguyên và đổi $\\le1$ thành $>1$."
+      ],
+      [
+        "Cho bảng thống kê điểm tra số lớp và số học sinh theo từng khối ở một trường THPT như sau: $$\\begin{array}{crrr}\\text{Khối}&10&11&12\\\\\\text{Số lớp}&15&16&15\\\\\\text{Số học sinh}&613&639&672\\end{array}$$ Biết rằng các lớp đều có số lượng học sinh từ 40 đến 45 học sinh. Hỏi khối nào trong 3 khối kể trên đã thống kê sai?",
+        [
+          "Khối 10.",
+          "Khối 12.",
+          "Khối 11.",
+          "Không khối nào."
         ],
         2,
-        "Thêm hai phần tử 4 và 5 của $Y$ chưa thuộc $X$ vào $X$ được hợp."
+        "Khối 11 có 16 lớp, ít nhất $16\\cdot40=640$ học sinh, nhiều hơn số đã ghi là 639. Hai khối kia có 15 lớp nên số học sinh từ 600 đến 675, phù hợp bảng."
       ],
       [
-        "Xác định mốt của mẫu số liệu sau: $76\\quad94\\quad78\\quad82\\quad78\\quad86\\quad90\\quad90\\quad78$.",
+        "Cho hai tập hợp $A=\\{-2;1;5;7\\},B=\\{-3;5;7;13\\}$. Tìm tập hợp $A\\cap B$.",
         [
-          "$82$",
-          "$78$",
-          "$86$",
-          "$90$"
-        ],
-        1,
-        "Giá trị 78 có tần số 3 lớn nhất, còn 90 có tần số 2."
-      ],
-      [
-        "Điểm nào sau đây thuộc miền nghiệm của hệ bất phương trình $\\begin{cases}2x-5y-1>0\\\\2x+y+5>0\\\\x+y+1<0\\end{cases}$?",
-        [
-          "$(0;2)$",
-          "$(0;0)$",
-          "$(0;-2)$",
-          "$(1;0)$"
-        ],
-        2,
-        "Chỉ $(0;-2)$ thỏa bất phương trình cuối. Hai vế trái đầu lần lượt là $9,3$ đều dương."
-      ],
-      [
-        "Cặp vec-tơ nào sau đây là cặp vec-tơ cùng hướng<div class=\"exam-figure\"><svg viewBox=\"0 0 250 160\" role=\"img\" aria-label=\"Tam giác ABC có M trên AB, N trên AC và MN song song BC\"><path fill=\"none\" stroke=\"#234765\" stroke-width=\"2\" d=\"M135 20L25 135H225Z M80 77.5H180\"/><g fill=\"#13324c\" font-size=\"15\"><text x=\"130\" y=\"16\">A</text><text x=\"11\" y=\"142\">B</text><text x=\"228\" y=\"142\">C</text><text x=\"62\" y=\"75\">M</text><text x=\"183\" y=\"75\">N</text></g></svg></div>",
-        [
-          "$\\overrightarrow{MA},\\overrightarrow{AB}$",
-          "$\\overrightarrow{MN},\\overrightarrow{CB}$",
-          "$\\overrightarrow{AB},\\overrightarrow{AC}$",
-          "$\\overrightarrow{MN},\\overrightarrow{BC}$"
-        ],
-        3,
-        "Hai đoạn $MN,BC$ song song và cả hai mũi tên đều hướng từ trái sang phải."
-      ],
-      [
-        "Tam giác ABC có $\\widehat B=60^\\circ,\\widehat C=45^\\circ$ và $AB=5$. Tính độ dài cạnh $AC$.",
-        [
-          "$AC=\\frac{5\\sqrt6}2$",
-          "$AC=5\\sqrt2$",
-          "$AC=5\\sqrt3$",
-          "$AC=10$"
+          "$\\{5;7\\}$",
+          "$\\{-7;1\\}$",
+          "$\\{1;5;7\\}$",
+          "$\\{-2;-3;1;5;7;13\\}$"
         ],
         0,
-        "Định lí sin cho $AC=5\\sin60^\\circ/\\sin45^\\circ=5\\sqrt6/2$."
+        "Hai phần tử duy nhất cùng thuộc cả hai tập là 5 và 7."
       ],
       [
-        "Giá trị của $B=\\cos0^\\circ+\\cos20^\\circ+\\cos40^\\circ+\\ldots+\\cos160^\\circ+\\cos180^\\circ$ bằng:",
+        "Cho tam giác $ABC$ với $BC=a,AC=b,AB=c$. Đẳng thức nào đúng?",
         [
-          "$-1$",
+          "$a^2=b^2+c^2-2bc\\sin A$",
+          "$a^2=b^2+c^2-2bc\\cos A$",
+          "$a^2=b^2+c^2-bc\\cos A$",
+          "$a^2=b^2+c^2+2bc\\cos A$"
+        ],
+        1,
+        "Theo định lí cosin cho cạnh $BC$ đối diện góc $A$, lấy tổng bình phương hai cạnh còn lại trừ $2bc\\cos A$."
+      ],
+      [
+        "Cho tam giác $ABC$ có $a=4;b=2,\\widehat C=60^\\circ$. Tính độ dài cạnh $c$ của tam giác $ABC$.",
+        [
+          "$c=2\\sqrt3$",
+          "$c=3\\sqrt2$",
+          "$c=3$",
+          "$c=12$"
+        ],
+        0,
+        "Ta có $c^2=4^2+2^2-2\\cdot4\\cdot2\\cos60^\\circ=12$, suy ra $c=2\\sqrt3$."
+      ],
+      [
+        "Tập xác định của hàm số $y=\\frac5{x-1}$ là:",
+        [
+          "$\\mathbb R\\setminus\\{-1\\}$",
+          "$\\mathbb R\\setminus\\{-1;1\\}$",
+          "$\\mathbb R\\setminus\\{1\\}$",
+          "$\\mathbb R$"
+        ],
+        2,
+        "Điều kiện xác định là $x-1\\ne0$, tương đương $x\\ne1$."
+      ],
+      [
+        "Cho hàm số $y=x^2-4x+3$ có đồ thị là parabol $(P)$. Tìm tọa độ đỉnh $S$ của $(P)$",
+        [
+          "$S(-2;1)$",
+          "$S(2;-1)$",
+          "$S(-2;-1)$",
+          "$S(2;3)$"
+        ],
+        1,
+        "Viết $y=(x-2)^2-1$. Tung độ nhỏ nhất là $-1$ tại $x=2$, đỉnh là $S(2;-1)$."
+      ],
+      [
+        "Từ đoạn thẳng AB cho trước có thể tạo ra được bao nhiêu véctơ khác $\\vec0$?",
+        [
+          "$0$",
           "$1$",
           "$2$",
-          "$0$"
-        ],
-        3,
-        "Ghép mỗi góc với góc bù, mỗi cặp có tổng cos bằng 0."
-      ],
-      [
-        "Mệnh đề nào sau đây là mệnh đề sai.",
-        [
-          "17 là số nguyên tố.",
-          "$\\sqrt5$ là số thực.",
-          "7 chia hết cho 2.",
-          "2024 là số chẵn."
+          "$3$"
         ],
         2,
-        "Chia 7 cho 2 được thương 3 dư 1 nên mệnh đề C sai."
+        "Chọn mỗi đầu mút làm điểm đầu một lần, được hai vectơ đối nhau $\\overrightarrow{AB}$ và $\\overrightarrow{BA}$."
       ],
       [
-        "Cho hai véctơ $\\vec{a}$ và $\\vec{b}$ đều khác véctơ $\\vec0$. Khẳng định nào sau đây đúng?",
+        "Sải cánh (tính theo đơn vị cm) của 90 con chim Sẻ được thống kê và ghi lại trong bảng dưới đây: $$\\begin{array}{crrrrrrr}\\text{Sải cánh}&18&19&20&21&22&23&24\\\\\\text{Số lượng}&6&11&19&20&15&12&7\\end{array}$$ Khoảng biến thiên của mẫu số liệu là",
         [
-          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\rvert\\cdot\\lvert\\vec{b}\\rvert\\cdot\\cos(\\vec{a},\\vec{b})$",
-          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\cdot\\vec{b}\\rvert\\cdot\\cos(\\vec{a},\\vec{b})$",
-          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\rvert\\cdot\\lvert\\vec{b}\\rvert$",
-          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\rvert\\cdot\\lvert\\vec{b}\\rvert\\cdot\\sin(\\vec{a},\\vec{b})$"
+          "$8$",
+          "$7$",
+          "$6$",
+          "$5$"
+        ],
+        2,
+        "Sải cánh lớn nhất là 24 cm, nhỏ nhất là 18 cm, nên khoảng biến thiên là $24-18=6$ cm."
+      ],
+      [
+        "Cho tam giác đều $ABC$ với độ dài cạnh bằng 2. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ bằng",
+        [
+          "$2$",
+          "$-2$",
+          "$4$",
+          "$2\\sqrt3$"
         ],
         0,
-        "Theo định nghĩa, nhân hai độ dài với cosin của góc giữa hai vectơ."
+        "Góc giữa hai vectơ là $60^\\circ$. Tích vô hướng bằng $2\\cdot2\\cos60^\\circ=2$."
       ]
     ],
     "tf": [
       {
-        "stem": "Mẫu số liệu sau cho biết chiều cao (đơn vị cm) của các bạn trong tổ: $$163\\quad159\\quad172\\quad167\\quad165\\quad160\\quad168\\quad170\\quad161\\quad162$$",
+        "stem": "Cho hình vuông $ABCD$ với độ dài cạnh bằng $a$. Các khẳng định sau đây đúng hay sai?",
         "items": [
           [
-            "Phương sai là $s^2=17{,}6$",
+            "Độ dài của vectơ $\\overrightarrow{BD}$ bằng $2a$.",
             false,
-            "Trung bình $164{,}7$, tổng bình phương độ lệch $176{,}1$ nên phương sai chính xác là $17{,}61$."
+            "Áp dụng định lí Pythagore, $BD=\\sqrt{a^2+a^2}=a\\sqrt2$."
           ],
           [
-            "Khoảng tứ phân vị là $\\Delta_Q=7$",
+            "$\\overrightarrow{BC}+\\overrightarrow{BA}=\\overrightarrow{BD}$.",
             true,
-            "Các tứ phân vị ngoài là 161 và 168, hiệu là 7."
+            "Dùng quy tắc hình bình hành cho hai cạnh chung gốc B, tổng bằng vectơ đường chéo $\\overrightarrow{BD}$."
           ],
           [
-            "Số trung vị là $M_e=164$",
-            true,
-            "Hai giá trị giữa sau sắp xếp là 163 và 165, trung bình bằng 164."
-          ],
-          [
-            "Khoảng biến thiên là $R=12$",
+            "$\\overrightarrow{BA}\\cdot\\overrightarrow{DB}=a^2$.",
             false,
-            "Hiệu lớn nhất và nhỏ nhất là $172-159=13$."
+            "Vì $\\overrightarrow{DB}=\\overrightarrow{DA}+\\overrightarrow{AB}$ nên $\\overrightarrow{BA}\\cdot\\overrightarrow{DB}=0-a^2=-a^2$."
+          ],
+          [
+            "Với điểm $M$ bất kỳ, gọi $T=\\lvert\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}+\\overrightarrow{MD}\\rvert$. Giá trị nhỏ nhất của $T$ là $2025a$.",
+            false,
+            "Gọi $O$ là tâm hình vuông. Ghép hai cặp đỉnh đối diện, ta có $T=4MO$. Tại $M=O$ giá trị nhỏ nhất bằng 0."
           ]
         ]
       },
       {
-        "stem": "Cho tam giác vuông $ABC$ có các cạnh góc vuông là $AB=1,AC=2$; $I$ là trung điểm của đoạn thẳng $AB$.",
+        "stem": "Cho hàm số $y=ax^2+bx+2$ với $a\\ne0$, có đồ thị là $(P)$. Các mệnh đề sau đúng hay sai?",
         "items": [
           [
-            "$\\lvert\\overrightarrow{CA}+\\overrightarrow{CB}+\\overrightarrow{IC}\\rvert=\\frac{\\sqrt{17}}2$.",
+            "Tập xác định của hàm số: $D=\\mathbb R$.",
             true,
-            "Tổng bằng $2\\overrightarrow{CI}+\\overrightarrow{IC}=\\overrightarrow{CI}$, có độ dài $\\sqrt{4+1/4}$."
+            "Đa thức bậc hai có giá trị tại mọi số thực."
           ],
           [
-            "$\\overrightarrow{IA}+\\overrightarrow{IB}=\\vec0$.",
+            "Biết $(P)$ đi qua hai điểm $M(1;0)$ và $N(-1;0)$, khi đó $a+2024b=-2$.",
             true,
-            "Hai vectơ đối nhau vì $I$ là trung điểm."
+            "Thay hai điểm được $a+b=-2$ và $a-b=-2$. Suy ra $a=-2,b=0$ và $a+2024b=-2$."
           ],
           [
-            "$\\overrightarrow{IA}$ và $\\overrightarrow{AB}$ ngược hướng.",
-            true,
-            "Vì $\\overrightarrow{IA}=-\\overrightarrow{AB}/2$ nên chúng ngược hướng."
-          ],
-          [
-            "$\\overrightarrow{CA}+\\overrightarrow{CB}=2\\overrightarrow{IC}$.",
+            "Biết $(P)$ đi qua điểm $E(-1;4)$. Khi đó $a-b=4$.",
             false,
-            "Quy tắc trung điểm cho $2\\overrightarrow{CI}$, đối với vế phải."
-          ]
-        ]
-      },
-      {
-        "stem": "Cho tam giác $ABC$ với $A(-2;5),B(-4;-2),C(1;5)$.",
-        "items": [
+            "Thay tọa độ E được $a-b+2=4$ nên $a-b=2$."
+          ],
           [
-            "Đoạn $AB=\\sqrt{53}$.",
+            "Biết $(P)$ có đỉnh là điểm $S(-1;-\\frac32)$. Khi đó $(2a+b)\\mathbin{\\vdots}14$.",
             true,
-            "Tính $\\sqrt{(-2)^2+(-7)^2}=\\sqrt{53}$."
-          ],
-          [
-            "Tọa độ véc tơ $\\vec{u}=2\\overrightarrow{AB}+\\overrightarrow{AC}$ là $(-1;14)$.",
-            false,
-            "Cộng $(-4;-14)+(3;0)=(-1;-14)$."
-          ],
-          [
-            "Gọi $G$ là trọng tâm của tam giác $ABC$. Khi đó $\\cos(\\overrightarrow{AB};\\overrightarrow{CG})>0{,}84$.",
-            false,
-            "Ta có $3\\overrightarrow{CG}=(-8;-7)$ nên cosin bằng $65/\\sqrt{53\\cdot113}\\approx0{,}839917<0{,}84$."
-          ],
-          [
-            "Gọi M là trung điểm BC, khi đó $M(-\\frac32;\\frac32)$.",
-            true,
-            "Trung bình tọa độ của $B,C$ là $((-4+1)/2;(-2+5)/2)$."
+            "Viết $y=a(x+1)^2-3/2$. So hệ số tự do được $a=7/2$ và $b=2a=7$. Do đó $2a+b=14$, chia hết cho 14."
           ]
         ]
       }
     ],
     "short": [
       {
-        "question": "Thống kê số cuốn sách mỗi bạn đã đọc trong năm 2024, An thu được kết quả như bảng sau: $$\\begin{array}{crrrrrrr}\\text{Số cuốn sách}&1&2&3&4&5&6&7\\\\\\text{Số bạn}&3&5&15&10&7&3&8\\end{array}$$ Hỏi trong năm 2024, trung bình mỗi bạn đọc bao nhiêu cuốn sách? (Kết quả làm tròn đến hàng phần trăm)",
-        "answer": "4.06",
-        "explanation": "Có 51 bạn, tổng số sách là $3+10+45+40+35+18+56=207$. Trung bình $207/51\\approx4{,}06$."
+        "question": "Hàm lượng Natri (đơn vị mg) trong 100g một số loại ngũ cốc được cho như sau: $$\\begin{array}{rrrrrrrrrr}0&340&70&140&200&180&210&150&100&130\\\\140&180&190&160&290&50&220&180&200&210\\end{array}$$ Gọi T là tổng các giá trị bất thường của mẫu số liệu. Giá trị T = ?",
+        "answer": "340",
+        "explanation": "Sắp tăng dần, $Q_1=(130+140)/2=135$, $Q_3=(200+210)/2=205$. Khoảng tứ phân vị là 70, hai ngưỡng là $135-105=30$ và $205+105=310$. Giá trị bất thường là 0 và 340 nên $T=340$."
       },
       {
-        "question": "Cho các tập hợp $A=\\{x\\in\\mathbb Q:(x-2)(3x-4)(x-\\sqrt5)=0\\}$ và $B=\\{x\\in\\mathbb R:(2-x)(3x^2-2x-1)=0\\}$. Tính số phần tử của tập $A\\cup B$",
+        "question": "Một lớp học thể thao có 30 học sinh biết chơi cầu lông, 24 học sinh biết chơi đá cầu, 12 học sinh biết chơi cả hai môn cầu lông và đá cầu và 8 học sinh không biết chơi môn nào. Hỏi lớp đó có bao nhiêu học sinh?",
+        "answer": "50",
+        "explanation": "Biết ít nhất một môn gồm $30+24-12=42$ học sinh. Cộng thêm 8 học sinh không biết môn nào được 50."
+      },
+      {
+        "question": "Miền tam giác $ABC$ trong hình vẽ dưới đây (là tam giác $ABC$ và cả phần nằm trong tam giác $ABC$) là miền nghiệm của một hệ bất phương trình bậc nhất hai ẩn. Hỏi hệ bất phương trình có bao nhiêu nghiệm $(x;y)$ sao cho $x$ và $y$ là các số nguyên dương?<div class=\"exam-figure\"><svg viewBox=\"0 0 300 265\" role=\"img\" aria-label=\"Miền tam giác ABC gồm cả biên trên hệ trục Oxy\" width=\"300\"><g stroke=\"#14344b\" stroke-width=\"1.6\" fill=\"none\"><defs><pattern id=\"lttHatch\" width=\"12\" height=\"12\" patternUnits=\"userSpaceOnUse\"><path stroke=\"#ad6940\" stroke-width=\"1\" d=\"M0 12L12 0\"/></pattern></defs><rect x=\"20\" y=\"20\" width=\"260\" height=\"220\" fill=\"url(#lttHatch)\"/><path fill=\"#fff\" d=\"M120 100H200V180Z\"/><path d=\"M20 180H280M120 240V20M20 100H280M200 20V240M40 20L260 240M272 176L280 180L272 184M116 28L120 20L124 28\"/><path d=\"M40 176v8\"/><path d=\"M80 176v8\"/><path d=\"M120 176v8\"/><path d=\"M160 176v8\"/><path d=\"M200 176v8\"/><path d=\"M240 176v8\"/><path d=\"M116 20h8\"/><path d=\"M116 60h8\"/><path d=\"M116 100h8\"/><path d=\"M116 140h8\"/><path d=\"M116 180h8\"/><path d=\"M116 220h8\"/></g><g fill=\"#12344a\" font-size=\"15\" text-anchor=\"middle\"><text x=\"40\" y=\"197\">-2</text><text x=\"80\" y=\"197\">-1</text><text x=\"160\" y=\"197\">1</text><text x=\"200\" y=\"197\">2</text><text x=\"240\" y=\"197\">3</text><text x=\"107\" y=\"225\">-1</text><text x=\"107\" y=\"145\">1</text><text x=\"107\" y=\"105\">2</text><text x=\"107\" y=\"65\">3</text><text x=\"107\" y=\"25\">4</text><text x=\"109\" y=\"196\">O</text><text x=\"272\" y=\"197\">x</text><text x=\"135\" y=\"25\">y</text><text x=\"131\" y=\"94\">A</text><text x=\"187\" y=\"94\">B</text><text x=\"211\" y=\"175\">C</text></g></svg></div>",
         "answer": "4",
-        "explanation": "Loại nghiệm vô tỉ của A được $A=\\{2;4/3\\}$. Phân tích $(3x+1)(x-1)$ được $B=\\{2;1;-1/3\\}$. Hợp có 4 phần tử."
+        "explanation": "Miền nghiệm có $x\\le2$, $y\\le2$, $x+y\\ge2$. Các cặp nguyên dương là $(1;1),(1;2),(2;1),(2;2)$, được bốn cặp."
       },
       {
-        "question": "Cho ba lực $\\vec F_1,\\vec F_2,\\vec F$ cùng tác động đến vật tại vị trí M. Hãy tìm cường độ của lực $\\vec F$ biết $\\lvert\\vec F_1\\rvert=20N$, $\\lvert\\vec F_2\\rvert=30N$ và $\\vec F_1$ hợp với $\\vec F_2$ một góc $120^\\circ$; vật ở trạng thái cân bằng. (Kết quả làm tròn đến hàng phần chục)",
-        "answer": "26.5",
-        "explanation": "Lực cân bằng có độ lớn bằng hợp lực hai lực còn lại, $\\sqrt{400+900+1200\\cos120^\\circ}=\\sqrt{700}\\approx26{,}5$ N."
-      },
-      {
-        "question": "Trong mặt phẳng tọa độ $Oxy$ cho hai vectơ $\\vec{a}=(-4;3)$ và $\\vec{b}=(-1;7)$. Tính cosin góc giữa hai vectơ $\\vec{a}$ và $\\vec{b}$ (làm tròn kết quả đến hàng phần trăm)",
-        "answer": "0.71",
-        "explanation": "Tích vô hướng là $4+21=25$, tích độ dài là $5\\sqrt{50}$. Thương bằng $1/\\sqrt2\\approx0{,}71$."
+        "question": "Một hồ nước có dạng hình tròn, người ta tiến hành đo đạc tại ba vị trí $A,B,C$ trên bờ hồ. Kết quả đo được như sau: $AC=3m$, $\\widehat{ABC}=60^\\circ$. Biết chu vi của hồ nước bằng $a\\pi\\sqrt b$ (m), trong đó $a$ và $b$ là các số nguyên và $1\\lt b<8$. Tính $a+b$.<div class=\"exam-figure\"><svg viewBox=\"0 0 230 226\" role=\"img\" aria-label=\"Hồ tròn có A, B, C trên bờ, góc ABC bằng 60 độ\" width=\"230\"><g stroke=\"#14344b\" stroke-width=\"1.6\" fill=\"none\"><circle cx=\"115\" cy=\"115\" r=\"90\" fill=\"#eaf7fc\"/><path d=\"M37.06 160L70 37.06L160 37.06Z\"/></g><g fill=\"#12344a\" font-size=\"15\" text-anchor=\"middle\"><text x=\"59\" y=\"34\">A</text><text x=\"26\" y=\"172\">B</text><text x=\"172\" y=\"34\">C</text></g></svg></div>",
+        "answer": "5",
+        "explanation": "Theo định lí sin, $2R=AC/\\sin60^\\circ=2\\sqrt3$. Chu vi $2\\pi R=2\\pi\\sqrt3$ m nên $a+b=2+3=5$."
       }
     ],
     "essay": [
       {
         "title": "Câu 1",
         "points": 1,
-        "question": "Sự chuyển động của máy bay được thể hiện trên mặt phẳng tọa độ như sau: Máy bay khởi hành với vận tốc và hướng không đổi từ vị trí điểm $A(4;8)$ đến vị trí điểm $B$ trong 2 giờ. Biết rằng 30 phút tiếp theo vị trí của máy bay ở vị trí điểm $C(-11;13)$. Tìm tọa độ điểm $B$.",
-        "solution": "Thời gian bay từ A đến C là $2{,}5$ giờ. Suy ra $\\overrightarrow{AB}=\\frac45\\overrightarrow{AC}=\\frac45(-15;5)=(-12;4)$, do đó $B(-8;12)$."
+        "question": "Hai chiếc tàu thủy cùng xuất phát từ vị trí $A$, đi thẳng theo hai hướng tạo với nhau một góc $60^\\circ$. Tàu thứ nhất chạy với tốc độ $20\\,\\mathrm{km/h}$, tàu thứ hai chạy với tốc độ $10\\,\\mathrm{km/h}$. Hỏi sau 2 giờ hai tàu cách nhau bao nhiêu km? (Kết quả làm tròn đến hàng phần chục).",
+        "solution": "Tàu thứ nhất đi được 40 km, tàu thứ hai đi được 20 km. Theo định lí cosin, bình phương khoảng cách bằng $40^2+20^2-2\\cdot40\\cdot20\\cos60^\\circ=1200$. Khoảng cách bằng $20\\sqrt3\\approx34{,}6$ km."
       },
       {
         "title": "Câu 2",
+        "points": 0.5,
+        "question": "Cho 2 điểm A, B cố định như hình vẽ. Biểu diễn điểm K sao cho: $\\overrightarrow{KA}-3\\overrightarrow{KB}=\\vec0$. (Vẽ và giải thích).<div class=\"exam-figure\"><svg viewBox=\"0 0 190 60\" role=\"img\" aria-label=\"Đoạn AB\" width=\"190\"><g stroke=\"#14344b\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M20 35H160\"/><circle cx=\"20\" cy=\"35\" r=\"3\" fill=\"#4576b0\"/><circle cx=\"160\" cy=\"35\" r=\"3\" fill=\"#4576b0\"/></g><g fill=\"#12344a\" font-size=\"15\" text-anchor=\"middle\"><text x=\"20\" y=\"24\">A</text><text x=\"160\" y=\"24\">B</text></g></svg></div>",
+        "solution": "Vì $\\overrightarrow{KA}=\\overrightarrow{KB}+\\overrightarrow{BA}=3\\overrightarrow{KB}$ nên $\\overrightarrow{BK}=\\overrightarrow{AB}/2$. Trên tia $AB$ lấy K ngoài đoạn AB sao cho $BK=AB/2$. Khi đó hai vectơ $\\overrightarrow{KA},\\overrightarrow{KB}$ cùng hướng và $KA=3KB$.<div class=\"exam-figure\"><svg viewBox=\"0 0 260 60\" role=\"img\" aria-label=\"Đoạn AB với K nằm ngoài B\" width=\"260\"><g stroke=\"#14344b\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M20 35H230\"/><circle cx=\"20\" cy=\"35\" r=\"3\" fill=\"#4576b0\"/><circle cx=\"90\" cy=\"35\" r=\"3\" fill=\"#4576b0\"/><circle cx=\"160\" cy=\"35\" r=\"3\" fill=\"#4576b0\"/><circle cx=\"230\" cy=\"35\" r=\"3\" fill=\"#4576b0\"/></g><g fill=\"#12344a\" font-size=\"15\" text-anchor=\"middle\"><text x=\"20\" y=\"24\">A</text><text x=\"160\" y=\"24\">B</text><text x=\"230\" y=\"24\">K</text></g></svg></div>"
+      },
+      {
+        "title": "Câu 3",
+        "points": 0.5,
+        "question": "Cho đoạn $AB=40$. Tồn tại điểm $M$ sao cho $T=3MA^2+5MB^2$ đạt giá trị bé nhất $T_{\\min}$. Tính giá trị $T_{\\min}$?",
+        "solution": "Lấy $I$ trên đoạn $AB$ với $AI=25$, $IB=15$ thì $3\\overrightarrow{IA}+5\\overrightarrow{IB}=\\vec0$. Khai triển $\\overrightarrow{MA}=\\overrightarrow{MI}+\\overrightarrow{IA}$ và $\\overrightarrow{MB}=\\overrightarrow{MI}+\\overrightarrow{IB}$ được $T=8MI^2+3IA^2+5IB^2=8MI^2+3000$. Vậy $T_{\\min}=3000$ khi $M=I$."
+      },
+      {
+        "title": "Câu 4",
         "points": 1,
-        "question": "Trong mặt phẳng với hệ trục tọa độ $Oxy$, cho tam giác $ABC$ có $A(-1;5),B(2;3)$ và trọng tâm $G(\\frac13;2)$.<br>a) Tìm tọa độ chân đường cao H hạ từ A xuống BC.<br>b) Tìm tọa độ điểm M trên trục hoành sao cho chu vi tam giác AMB nhỏ nhất.",
-        "solution": "a) Từ tọa độ trọng tâm được $C(0;-2)$. Đặt $H=(2-2t;3-5t)$. Điều kiện $\\overrightarrow{AH}\\cdot\\overrightarrow{BC}=0$ cho $4+29t=0$, vậy $H(66/29;107/29)$.<br>b) Phản chiếu $A$ qua trục hoành được $A'(-1;-5)$. Vì $AM+MB=A'M+MB\\ge A'B$, cực tiểu khi $M$ là giao điểm $A'B$ với trục hoành. Suy ra $M(-1+3\\cdot5/8;0)=(7/8;0)$."
+        "question": "Trên mảnh đất hình chữ nhật $ABCD$ có diện tích $25\\,\\mathrm{m^2}$, người chủ lấy một phần đất để trồng cỏ. Biết phần đất trồng cỏ này có dạng hình chữ nhật với hai đỉnh đối diện là $A$ và $H$, với $H$ thuộc cạnh $BD$. Hỏi số tiền lớn nhất người chủ cần chuẩn bị để trồng cỏ (miền tô đậm) là bao nhiêu với chi phí trồng cỏ là 100.000 đồng/$\\mathrm{m^2}$?<div class=\"exam-figure\"><svg viewBox=\"0 0 260 175\" role=\"img\" aria-label=\"Hình chữ nhật ABCD với miền tô đậm ANHM và H trên đường chéo BD\" width=\"260\"><g stroke=\"#14344b\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M25 25H145V75H25Z\" fill=\"#bacad4\"/><path d=\"M25 25H225V150H25Z M25 150L225 25\"/></g><g fill=\"#12344a\" font-size=\"15\" text-anchor=\"middle\"><text x=\"21\" y=\"19\">A</text><text x=\"21\" y=\"167\">B</text><text x=\"229\" y=\"167\">C</text><text x=\"229\" y=\"19\">D</text><text x=\"145\" y=\"19\">N</text><text x=\"13\" y=\"81\">M</text><text x=\"154\" y=\"90\">H</text></g></svg></div>",
+        "solution": "Đặt $x=NH/AB$. Do tam giác $DNH$ đồng dạng với $DAB$, $DN/DA=x$ nên $AN=(1-x)AD$. Diện tích trồng cỏ bằng $25x(1-x)=25/4-25(x-1/2)^2$, đạt lớn nhất $25/4$ m² khi H là trung điểm BD. Số tiền cần chuẩn bị nhiều nhất là $100000\\cdot25/4=625000$ đồng."
       }
     ]
   },
@@ -1046,288 +1033,292 @@ const examsMath10 = [
   },
   {
     "id": "toan-10-de-05",
-    "title": "Đề 05 · THPT Lương Thế Vinh (TP.HCM)",
+    "title": "Đề 05 · Sở GD&ĐT Hưng Yên",
     "subject": "math",
-    "school": "THPT Lương Thế Vinh",
-    "province": "TP.HCM",
+    "school": "Sở GD&ĐT Hưng Yên",
+    "province": "Hưng Yên",
     "year": "2025–2026",
-    "description": "Kiểm tra cuối học kì I Toán 10, mã đề 100.",
+    "description": "Khảo sát chất lượng cuối học kì I lớp 10, mã đề 0101.",
     "source": {
-      "school": "THPT Lương Thế Vinh",
-      "province": "TP.HCM",
+      "school": "Sở GD&ĐT Hưng Yên",
+      "province": "Hưng Yên",
       "year": "2025–2026",
-      "url": "https://toanmath.com/2026/01/de-cuoi-ky-1-toan-10-nam-2025-2026-truong-thpt-luong-the-vinh-tp-hcm.html",
-      "note": "Kiểm tra cuối học kì I Toán 10, mã đề 100."
+      "url": "https://toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-10-nam-2025-2026-so-gddt-hung-yen.html",
+      "note": "Khảo sát chất lượng cuối học kì I lớp 10, mã đề 0101."
     },
     "minutes": 90,
-    "mcUnit": 0.2,
+    "mcUnit": 0.25,
     "shortUnit": 0.5,
-    "essayPoints": 4,
+    "essayPoints": 0,
     "questions": [
       [
-        "Mệnh đề “$\\forall x\\in\\mathbb R,x^2>2$” có mệnh đề phủ định là",
+        "Cho $A=[-2;5)$ và $B=(1;7]$. Tìm $A\\cap B$.",
         [
-          "$\\exists x\\in\\mathbb R,x^2\\le2$",
-          "$\\exists x\\in\\mathbb R,x^2>2$",
-          "$\\forall x\\in\\mathbb R,x^2\\le2$",
-          "$\\exists x\\in\\mathbb R,x^2<2$"
-        ],
-        0,
-        "Đổi $\\forall$ thành $\\exists$ và thay $>$ bằng $\\le$."
-      ],
-      [
-        "Tìm $P\\cap Q$ với $P=[-2;5)$ và $Q=(-1;+\\infty)$.",
-        [
-          "$P\\cap Q=(-1;5)$",
-          "$P\\cap Q=(-2;+\\infty)$",
-          "$P\\cap Q=[-1;5)$",
-          "$P\\cap Q=[-2;+\\infty)$"
-        ],
-        0,
-        "Điểm chung thỏa $x>-1$ và $x<5$, cả hai đầu mút đều bị loại."
-      ],
-      [
-        "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn $x,y$?",
-        [
-          "$3x-y^2-2\\ge0$",
-          "$x-2y>0$",
-          "$-x^2+3x-4<0$",
-          "$3x^2-5y<-3$"
-        ],
-        1,
-        "Chỉ $x-2y>0$ không chứa ẩn bậc hai."
-      ],
-      [
-        "Hệ bất phương trình nào sau đây có miền nghiệm là phần mặt phẳng không bị gạch sọc (kể cả bờ) như hình bên dưới?<div class=\"exam-figure\"><svg viewBox=\"0 0 400 270\" role=\"img\" aria-label=\"Hai đường thẳng x trừ 2y bằng 0 và x cộng 3y bằng âm 2 với phần gạch chéo ở dưới\"><defs><pattern id=\"ltva\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\"><path stroke=\"#a85624\" d=\"M0 0L8 8\"/></pattern><pattern id=\"ltvb\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\"><path stroke=\"#a85624\" d=\"M0 8L8 0\"/></pattern></defs><path fill=\"url(#ltva)\" d=\"M20 185L380 5V255H20Z\"/><path fill=\"url(#ltvb)\" d=\"M20 61.67L380 181.67V255H20Z\"/><path fill=\"none\" stroke=\"#263948\" stroke-width=\"1.5\" d=\"M15 95H385L377 91M200 258V8L196 16M20 185L380 5M20 61.67L380 181.67\"/><path fill=\"none\" stroke=\"#375369\" stroke-dasharray=\"5 4\" d=\"M200 55H280V95\"/><g font-size=\"14\" fill=\"#142b38\"><text x=\"18\" y=\"43\">x + 3y + 2 = 0</text><text x=\"247\" y=\"28\">x − 2y = 0</text><text x=\"113\" y=\"90\">−2</text><text x=\"183\" y=\"91\">O</text><text x=\"207\" y=\"17\">y</text><text x=\"383\" y=\"110\">x</text><text x=\"181\" y=\"59\">1</text><text x=\"277\" y=\"111\">2</text></g></svg></div>",
-        [
-          "$\\begin{cases}x-2y\\le0\\\\x+3y\\le-2\\end{cases}$",
-          "$\\begin{cases}x-2y\\ge0\\\\x+3y\\ge-2\\end{cases}$",
-          "$\\begin{cases}x-2y\\le0\\\\x+3y\\ge-2\\end{cases}$",
-          "$\\begin{cases}x-2y<0\\\\x+3y>-2\\end{cases}$"
+          "$[-2;7]$",
+          "$(5;7]$",
+          "$(1;5)$",
+          "$[-2;1]$"
         ],
         2,
-        "Miền trắng nằm trên cả hai đường thẳng, gồm cả bờ, nên $y\\ge x/2$ và $y\\ge(-2-x)/3$."
+        "Các số thuộc cả hai khoảng phải lớn hơn 1 và nhỏ hơn 5, hai đầu mút đều bị loại."
       ],
       [
-        "Tập xác định $D$ của hàm số $y=\\sqrt{2-x}$ là",
+        "Cặp số $(x;y)$ nào sau đây là nghiệm của hệ bất phương trình $\\begin{cases}x+3y\\le0\\\\x-2y\\ge1\\end{cases}$?",
         [
-          "$D=(2;+\\infty)$",
-          "$D=[2;+\\infty)$",
-          "$D=(-\\infty;2]$",
-          "$D=(-\\infty;2)$"
-        ],
-        2,
-        "Căn thức có nghĩa khi $2-x\\ge0$, tức là $x\\le2$."
-      ],
-      [
-        "Tọa độ đỉnh $S$ của parabol $(P):y=3x^2-2x+1$ là",
-        [
-          "$S(-\\tfrac13;\\tfrac23)$",
-          "$S(\\tfrac13;-\\tfrac23)$",
-          "$S(\\tfrac13;\\tfrac23)$",
-          "$S(\\tfrac23;1)$"
-        ],
-        2,
-        "Viết $y=3(x-1/3)^2+2/3$ nên đỉnh là $(1/3;2/3)$."
-      ],
-      [
-        "Giá trị lớn nhất của hàm số $y=-x^2+4x-3$ là",
-        [
-          "$1$",
-          "$2$",
-          "$-3$",
-          "$-1$"
-        ],
-        0,
-        "Ta có $y=1-(x-2)^2\\le1$, đạt bằng khi $x=2$."
-      ],
-      [
-        "Cho góc $\\alpha$ thỏa $0^\\circ<\\alpha<90^\\circ$. Phát biểu nào sau đây là đúng?",
-        [
-          "$\\sin(90^\\circ-\\alpha)=-\\cos\\alpha$",
-          "$\\sin(90^\\circ-\\alpha)=\\sin\\alpha$",
-          "$\\cos(90^\\circ-\\alpha)=-\\cos\\alpha$",
-          "$\\cos(90^\\circ-\\alpha)=\\sin\\alpha$"
+          "$(-2;3)$",
+          "$(1;0)$",
+          "$(3;1)$",
+          "$(1;-3)$"
         ],
         3,
-        "Hai góc phụ nhau có cosin góc này bằng sin góc kia."
+        "Ba cặp đầu có $x+3y$ lần lượt bằng $7,1,6$ đều dương. Với cặp cuối hai vế trái bằng $-8$ và $7$, thỏa cả hai điều kiện."
       ],
       [
-        "Cho tam giác $ABC$ có $BC=10,\\widehat A=30^\\circ$. Tính bán kính $R$ của đường tròn ngoại tiếp tam giác $ABC$.",
+        "Cho hai véctơ $\\vec{a}$ và $\\vec{b}$ đều khác véctơ $\\vec0$. Khẳng định nào sau đây đúng?",
         [
-          "$R=10$",
-          "$R=\\frac{10\\sqrt3}3$",
-          "$R=10\\sqrt3$",
-          "$R=5$"
-        ],
-        0,
-        "Theo định lí sin, $R=10/(2\\sin30^\\circ)=10$."
-      ],
-      [
-        "Cho hình vuông $ABCD$. Phát biểu nào sau đây là đúng?",
-        [
-          "$\\overrightarrow{AB}=\\overrightarrow{DC}$",
-          "$\\overrightarrow{AB}=\\overrightarrow{CD}$",
-          "$\\overrightarrow{AB}=\\overrightarrow{AD}$",
-          "$\\overrightarrow{AB}=\\overrightarrow{BC}$"
-        ],
-        0,
-        "Hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$ cùng hướng và cùng độ dài bằng cạnh hình vuông."
-      ],
-      [
-        "Hình bên dưới có bao nhiêu cặp vectơ cùng hướng?<div class=\"exam-figure\"><svg viewBox=\"0 0 340 166\" role=\"img\" aria-label=\"Bảy vectơ a, b, c, d, e, f, g trên lưới ô vuông\"><defs><pattern id=\"ltvc\" width=\"30\" height=\"30\" x=\"20\" y=\"20\" patternUnits=\"userSpaceOnUse\"><path fill=\"none\" stroke=\"#8bbfc7\" d=\"M0 30V0H30\"/></pattern><marker id=\"ltvd\" viewBox=\"0 0 8 8\" refX=\"8\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path fill=\"#213347\" d=\"M0 0L8 4L0 8Z\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"300\" height=\"120\" fill=\"url(#ltvc)\" stroke=\"#8bbfc7\"/><g stroke=\"#213347\" stroke-width=\"2\" marker-end=\"url(#ltvd)\"><path d=\"M20 140L80 80\"/><path d=\"M200 140L170 50\"/><path d=\"M20 20H110\"/><path d=\"M80 140H140\"/><path d=\"M290 20L320 110\"/><path d=\"M230 140L260 110\"/><path d=\"M200 20L260 50\"/></g><g font-size=\"17\" fill=\"#223d52\"><text x=\"39\" y=\"99\">a</text><text x=\"200\" y=\"103\">b</text><text x=\"52\" y=\"41\">c</text><text x=\"102\" y=\"132\">d</text><text x=\"289\" y=\"78\">e</text><text x=\"264\" y=\"128\">f</text><text x=\"224\" y=\"61\">g</text></g></svg></div>",
-        [
-          "$0$",
-          "$2$",
-          "$3$",
-          "$1$"
+          "$\\vec{a}\\cdot\\vec{b}=-\\lvert\\vec{a}\\rvert\\cdot\\lvert\\vec{b}\\rvert$",
+          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\rvert\\cdot\\lvert\\vec{b}\\rvert\\cdot\\cos(\\vec{a},\\vec{b})$",
+          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\rvert\\cdot\\lvert\\vec{b}\\rvert$",
+          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\rvert\\cdot\\lvert\\vec{b}\\rvert\\cdot\\sin(\\vec{a},\\vec{b})$"
         ],
         1,
-        "Hai cặp là $(\\vec{a},\\vec{f})$ và $(\\vec{c},\\vec{d})$. Cặp $\\vec{b},\\vec{e}$ ngược hướng."
+        "Theo định nghĩa tích vô hướng, nhân độ dài hai vectơ với cosin góc giữa chúng."
       ],
       [
-        "Cho hình bình hành $ABCD$. Phát biểu nào sau đây là đúng?",
+        "Mệnh đề phủ định của mệnh đề “$\\exists x\\in\\mathbb R:3x-x^2=0$” là",
         [
-          "$\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{CA}$",
-          "$\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{BD}$",
-          "$\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$",
-          "$\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{BC}$"
+          "$\\exists x\\in\\mathbb R:3x-x^2>0$",
+          "$\\exists x\\in\\mathbb R:3x-x^2<0$",
+          "$\\forall x\\in\\mathbb R:3x-x^2=0$",
+          "$\\forall x\\in\\mathbb R:3x-x^2\\ne0$"
         ],
-        2,
-        "Thay $\\overrightarrow{AD}$ bằng $\\overrightarrow{BC}$, rồi dùng quy tắc ba điểm được $\\overrightarrow{AC}$."
+        3,
+        "Đổi lượng từ tồn tại thành với mọi và phủ định dấu bằng bằng dấu khác."
       ],
       [
-        "Cho tam giác $ABC$ có trọng tâm $G$. Phát biểu nào sau đây là đúng?",
+        "Cho tam giác $ABC$. Gọi $I$ là trung điểm cạnh $BC$, $G$ là trọng tâm tam giác $ABC$ và $M$ là một điểm tùy ý. Xét các mệnh đề sau:<br>(1) $\\overrightarrow{IB}=\\frac12\\overrightarrow{BC}$.<br>(2) $\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{AI}$.<br>(3) $\\overrightarrow{GA}=2\\overrightarrow{GI}$.<br>(4) $\\overrightarrow{MG}=\\frac13(\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC})$.<br>Trong các mệnh đề trên, số mệnh đề đúng là",
         [
-          "$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\vec0$",
-          "$\\overrightarrow{GA}+\\overrightarrow{GB}+2\\overrightarrow{GC}=\\vec0$",
-          "$\\overrightarrow{GA}+\\overrightarrow{GB}-\\overrightarrow{GC}=\\vec0$",
-          "$\\overrightarrow{GA}-\\overrightarrow{GB}-\\overrightarrow{GC}=\\vec0$"
+          "$3$",
+          "$1$",
+          "$2$",
+          "$0$"
+        ],
+        1,
+        "Các đẳng thức đúng tương ứng là $\\overrightarrow{IB}=-\\overrightarrow{BC}/2$, $\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AI}$, $\\overrightarrow{GA}=-2\\overrightarrow{GI}$. Chỉ (4) đúng theo tính chất trọng tâm."
+      ],
+      [
+        "Cho tam giác $ABC$ có $BC=8,AC=10,\\widehat{ACB}=60^\\circ$. Độ dài cạnh $AB$ là",
+        [
+          "$AB=2\\sqrt{21}$",
+          "$AB=7\\sqrt2$",
+          "$AB=2\\sqrt{11}$",
+          "$AB=3\\sqrt{21}$"
         ],
         0,
-        "Vì tổng các vectơ vị trí ba đỉnh bằng ba lần vectơ vị trí trọng tâm, chuyển gốc về $G$ được tổng bằng $\\vec0$."
+        "Áp dụng định lí cosin, $AB^2=64+100-160\\cos60^\\circ=84$ nên $AB=2\\sqrt{21}$."
       ],
       [
-        "Cho hai vectơ $\\vec{a}$ và $\\vec{b}$ đều khác $\\vec0$. Phát biểu nào sau đây là đúng?",
+        "Miền nghiệm của bất phương trình $2x+y\\ge1$ là nửa mặt phẳng (kể cả đường thẳng $d$ có phương trình $2x+y=1$) không chứa điểm nào sau đây?",
         [
-          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\rvert\\lvert\\vec{b}\\rvert\\cos(\\vec{a},\\vec{b})$",
-          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\rvert\\lvert\\vec{b}\\rvert\\sin(\\vec{a},\\vec{b})$",
-          "$\\vec{a}\\cdot\\vec{b}=\\lvert\\vec{a}\\rvert\\lvert\\vec{b}\\rvert$",
-          "$\\vec{a}\\cdot\\vec{b}=-\\lvert\\vec{a}\\rvert\\lvert\\vec{b}\\rvert$"
+          "$C(3;3)$",
+          "$B(2;2)$",
+          "$A(1;1)$",
+          "$D(-1;-1)$"
         ],
-        0,
-        "Công thức tổng quát là tích hai độ dài nhân cosin của góc giữa hai vectơ."
+        3,
+        "Thay lần lượt vào vế trái được $9,6,3,-3$, chỉ giá trị cuối nhỏ hơn 1."
       ],
       [
-        "Cho tam giác $ABC$ có $AB=10,AC=12$, góc $\\widehat{BAC}=120^\\circ$. Khi đó, $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ bằng",
+        "Cho tam giác $ABC$, khẳng định nào sau đây là đúng?",
         [
-          "$30$",
-          "$60$",
-          "$-60$",
-          "$-30$"
+          "$\\overrightarrow{AB}-\\overrightarrow{AC}=\\overrightarrow{BC}$",
+          "$\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{BC}$",
+          "$\\overrightarrow{BC}+\\overrightarrow{AB}=\\overrightarrow{AC}$",
+          "$\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{CB}$"
         ],
         2,
-        "Tích vô hướng bằng $10\\cdot12\\cos120^\\circ=-60$."
+        "Đổi thứ tự cộng rồi áp dụng quy tắc ba điểm, $\\overrightarrow{BC}+\\overrightarrow{AB}=\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$."
+      ],
+      [
+        "Cho hình thoi $ABCD$ tâm $O$, cạnh $AB=2a$ và $\\widehat{ABC}=60^\\circ$. Kết luận nào sau đây là đúng?",
+        [
+          "$\\lvert\\overrightarrow{OA}\\rvert=\\lvert\\overrightarrow{OB}\\rvert$",
+          "$\\lvert\\overrightarrow{OB}\\rvert=a$",
+          "$\\lvert\\overrightarrow{OB}\\rvert=a\\sqrt3$",
+          "$\\lvert\\overrightarrow{BO}\\rvert=\\frac{a\\sqrt3}2$"
+        ],
+        2,
+        "Tam giác $ABC$ đều cạnh $2a$. Trung tuyến $BO$ là đường cao nên $BO=\\sqrt{4a^2-a^2}=a\\sqrt3$."
+      ],
+      [
+        "Cho $A,B,C$ là ba góc của tam giác $ABC$, mệnh đề nào sau đây đúng?",
+        [
+          "$\\tan(A+B)+\\tan C=0$",
+          "$\\cos(A+B)=\\cos C$",
+          "$\\sin(A+B)+\\sin C=0$",
+          "$\\cot(A+B)=\\cot C$"
+        ],
+        0,
+        "Vì $A+B=180^\\circ-C$ nên khi tang xác định, $\\tan(A+B)=-\\tan C$. Đề ngầm loại $C=90^\\circ$."
+      ],
+      [
+        "Cho tam giác $ABC$ có độ dài ba cạnh là $BC=a,AC=b,AB=c,p=\\frac{a+b+c}{2}$. Gọi $R$ là bán kính đường tròn ngoại tiếp và $S$ là diện tích tam giác đó. Mệnh đề nào sau đây sai?",
+        [
+          "$\\frac a{\\sin A}=\\frac b{\\sin B}=\\frac c{\\sin C}=R$",
+          "$S=\\sqrt{p(p-a)(p-b)(p-c)}$",
+          "$a^2=b^2+c^2-2bc\\cos A$",
+          "$S=\\frac12bc\\sin A$"
+        ],
+        0,
+        "Theo định lí sin, ba tỉ số bằng đường kính $2R$, nên A thiếu hệ số 2."
+      ],
+      [
+        "Cho hình vuông $ABCD$ có cạnh bằng $a$. Khi đó $\\overrightarrow{BA}\\cdot\\overrightarrow{CA}$ bằng",
+        [
+          "$a^2\\sqrt2$",
+          "$a^2$",
+          "$-a^2$",
+          "$-a^2\\sqrt2$"
+        ],
+        1,
+        "Đổi hướng cả hai vectơ giữ nguyên tích. Vậy $\\overrightarrow{BA}\\cdot\\overrightarrow{CA}=\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=a\\cdot a\\sqrt2\\cos45^\\circ=a^2$."
       ]
     ],
     "tf": [
       {
-        "stem": "Cho hàm số $f(x)=\\begin{cases}-2x+1&\\text{khi }x\\ge2\\\\\\frac1{x-2}&\\text{khi }x<2\\end{cases}$.",
+        "stem": "Cho tam giác $ABC$ có $AB=2a,AC=3a,\\widehat{BAC}=60^\\circ$. Gọi $I$ là trung điểm đoạn thẳng $BC$. Điểm $J$ thuộc đoạn $AC$ thỏa mãn: $12AJ-7AC=0$. Khi đó:",
         "items": [
           [
-            "Tập xác định của hàm số $y=f(x)$ là $D=\\mathbb R$.",
+            "$AI\\perp BJ$.",
             true,
-            "Nhánh phân thức chỉ dùng khi $x<2$, khi đó mẫu luôn khác 0. Hai nhánh phủ trục số."
+            "Đặt $\\vec{u}=\\overrightarrow{AB},\\vec{v}=\\overrightarrow{AC}$. Khi đó $\\vec{u}\\cdot\\vec{v}=3a^2$ và $2\\overrightarrow{AI}\\cdot\\overrightarrow{BJ}=(\\vec{u}+\\vec{v})\\cdot(-\\vec{u}+7\\vec{v}/12)=(-4-3+7)a^2=0$."
           ],
           [
-            "$f(2)=-3$.",
-            true,
-            "Tại 2 dùng nhánh thứ nhất, $-2\\cdot2+1=-3$."
-          ],
-          [
-            "$f(0)=1$.",
+            "$\\overrightarrow{AI}=\\frac32\\overrightarrow{AB}+\\frac32\\overrightarrow{AC}$.",
             false,
-            "Thay 0 vào nhánh thứ hai được $-1/2$."
+            "Trung điểm cho $\\overrightarrow{AI}=(\\overrightarrow{AB}+\\overrightarrow{AC})/2$."
           ],
           [
-            "Hàm số $y=f(x)$ nghịch biến trên $(2;+\\infty)$.",
+            "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=4a^2$.",
+            false,
+            "Tính $2a\\cdot3a\\cos60^\\circ=3a^2$."
+          ],
+          [
+            "$\\overrightarrow{BJ}=-\\overrightarrow{AB}+\\frac7{12}\\overrightarrow{AC}$.",
             true,
-            "Trên khoảng này hàm bậc nhất có hệ số góc $-2<0$."
+            "Vì $\\overrightarrow{AJ}=7\\overrightarrow{AC}/12$, cộng thêm $\\overrightarrow{BA}$ được đẳng thức."
           ]
         ]
       },
       {
-        "stem": "Cho parabol $(P):y=-2x^2+x-1$.",
+        "stem": "Lớp 10A có tất cả 40 học sinh trong đó có 13 học sinh chỉ thích chơi bóng đá, 18 học sinh chỉ thích chơi cầu lông và số học sinh còn lại thích chơi cả hai môn thể thao nói trên. Khi đó:",
         "items": [
           [
-            "Đỉnh $S$ của parabol $(P)$ có tọa độ là $S(\\frac14;-\\frac78)$.",
+            "Có 22 học sinh thích chơi bóng đá.",
             true,
-            "Dạng đỉnh là $y=-2(x-1/4)^2-7/8$."
+            "Có $40-18=22$ bạn thích bóng đá, kể cả các bạn thích cả hai."
           ],
           [
-            "Phương trình trục đối xứng của parabol $(P)$ là $x=\\frac12$.",
+            "Có 26 học sinh thích chơi cầu lông.",
             false,
-            "Trục đi qua đỉnh nên có phương trình $x=1/4$."
+            "Có $40-13=27$ học sinh thích cầu lông."
           ],
           [
-            "Giá trị lớn nhất của hàm số $y=-2x^2+x-1$ là $-\\frac78$.",
+            "Có 30 học sinh chỉ thích chơi một trong hai môn: cầu lông, bóng đá.",
+            false,
+            "Cộng hai nhóm riêng được $13+18=31$."
+          ],
+          [
+            "Có 9 học sinh thích chơi cả hai môn cầu lông và bóng đá.",
             true,
-            "Parabol quay xuống nên tung độ đỉnh là giá trị lớn nhất."
-          ],
-          [
-            "Parabol $(P')$ đi qua điểm $A(1;2)$ và có đỉnh trùng với đỉnh của parabol $(P)$. Phương trình của parabol $(P')$ là $y=-2x^2+x+3$.",
-            false,
-            "Đồ thị đề xuất là đồ thị cũ tịnh tiến lên 4 đơn vị nên đỉnh thay đổi."
+            "Trừ hai nhóm riêng còn $40-31=9$."
           ]
         ]
       },
       {
-        "stem": "Cho tam giác $ABC$ có $AB=4\\sqrt2,AC=6,\\widehat{BAC}=45^\\circ$. Gọi $D$ là trung điểm của đoạn thẳng $BC$ và $E$ là điểm trên cạnh $AC$ sao cho $AE=\\frac56AC$.",
+        "stem": "Cho $\\triangle ABC$ có $AB=3,AC=4$, diện tích $S=3\\sqrt3$. Khi đó:",
         "items": [
           [
-            "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=20$.",
-            false,
-            "Tích bằng $4\\sqrt2\\cdot6\\cos45^\\circ=24$."
-          ],
-          [
-            "$\\overrightarrow{AD}=\\frac12\\overrightarrow{AB}+\\frac12\\overrightarrow{AC}$.",
+            "$\\cos^2 A=\\frac14$.",
             true,
-            "Cộng hai vectơ xuất phát từ A đến B và C được hai lần vectơ đến trung điểm D."
+            "Vì $\\sin A=2S/(AB\\cdot AC)=\\sqrt3/2$ nên $\\cos^2 A=1-3/4$."
           ],
           [
-            "$\\overrightarrow{BE}=\\overrightarrow{AB}+\\frac56\\overrightarrow{AC}$.",
+            "$\\sin A=-\\frac{\\sqrt3}2$.",
             false,
-            "Phải dùng $\\overrightarrow{BA}$, vậy $\\overrightarrow{BE}=-\\overrightarrow{AB}+\\frac56\\overrightarrow{AC}$."
+            "Góc trong tam giác có sin dương, bằng $\\sqrt3/2$."
           ],
           [
-            "$AD\\perp BE$.",
+            "$BC^2=AB^2+AC^2-2AB\\cdot AC\\cdot\\cos A$.",
+            true,
+            "Đây là định lí cosin cho cạnh đối diện góc A."
+          ],
+          [
+            "$2\\cos^2 A+\\sqrt3\\sin A=1$.",
             false,
-            "Khai triển tích vô hướng được $\\overrightarrow{AD}\\cdot\\overrightarrow{BE}=(-32+20-24+30)/2=-3\\ne0$."
+            "Thay số được $2/4+3/2=2$."
+          ]
+        ]
+      },
+      {
+        "stem": "Một trò chơi chọn ô chữ mà kết quả gồm một trong hai khả năng: Nếu người chơi chọn được chữ $X$ thì người ấy được cộng 3 điểm, nếu người chơi chọn được chữ $Y$ thì người ấy bị trừ 1 điểm. Người chơi chiến thắng khi đạt được số điểm tối thiểu là 20. Gọi $x,y$ theo thứ tự là số lần người chơi chọn được chữ $X$ và chữ $Y$. Khi đó:",
+        "items": [
+          [
+            "Người chơi chọn được chữ $X$ 8 lần và chọn được chữ $Y$ 3 lần thì người đó không đủ điểm giành chiến thắng trò chơi.",
+            false,
+            "Được $3\\cdot8-3=21$ điểm, đủ thắng."
+          ],
+          [
+            "Tổng số điểm người chơi đạt được khi chọn chữ $X$ là $3x$, tổng số điểm người chơi bị trừ khi chọn chữ $Y$ là $y$.",
+            true,
+            "Mỗi lần chọn X cộng 3 điểm, mỗi lần chọn Y trừ 1 điểm."
+          ],
+          [
+            "Người chơi chọn được chữ $X$ 7 lần và chọn được chữ $Y$ 1 lần thì người đó vừa đủ điểm giành chiến thắng trò chơi.",
+            true,
+            "Tổng điểm là $21-1=20$ đúng ngưỡng."
+          ],
+          [
+            "Bất phương trình bậc nhất hai ẩn $x,y$ trong tình huống người chơi chiến thắng là $3x-y\\ge19$.",
+            false,
+            "Ngưỡng đúng là $3x-y\\ge20$. Chẳng hạn $x=7,y=2$ chỉ được 19 điểm."
           ]
         ]
       }
     ],
-    "short": [],
-    "essay": [
+    "short": [
       {
-        "title": "Câu 1",
-        "points": 1,
-        "question": "Vẽ đồ thị hàm số $y=x^2+2x-3$.",
-        "solution": "Ta có $y=(x+1)^2-4$. Parabol mở lên, đỉnh $(-1;-4)$, trục $x=-1$, qua $(-3;0),(1;0),(0;-3)$.<div class=\"exam-figure\"><svg viewBox=\"0 0 300 240\" role=\"img\" aria-label=\"Đồ thị parabol đỉnh âm một, âm bốn\"><path stroke=\"#405465\" d=\"M10 90H290M180 10V230\"/><path d=\"M180 210H150M150 90V210\" stroke=\"#809398\" stroke-dasharray=\"4 4\" fill=\"none\"/><path stroke=\"#156e92\" stroke-width=\"2.5\" fill=\"none\" d=\"M75 22.5Q150 397.5 225 22.5\"/><g fill=\"#243945\" font-size=\"13\"><text x=\"79\" y=\"106\">−3</text><text x=\"204\" y=\"106\">1</text><text x=\"184\" y=\"104\">O</text><text x=\"184\" y=\"215\">−4</text><text x=\"130\" y=\"106\">−1</text><text x=\"280\" y=\"84\">x</text><text x=\"186\" y=\"18\">y</text></g></svg></div>"
+        "question": "Lúc 6 giờ sáng bạn Trí đi từ nhà (điểm $A$) đến trường (điểm $B$) phải leo lên và xuống dốc như hình vẽ dưới.<div class=\"exam-figure\"><svg viewBox=\"0 0 420 152\" role=\"img\" aria-label=\"Đường leo dốc AC và xuống dốc CB, chân dốc A và B cách nhau 800 mét\"><path fill=\"#d8e9d5\" d=\"M20 108L178 88.6L400 108Z\"/><path fill=\"none\" stroke=\"#234459\" stroke-width=\"2\" d=\"M20 108L178 88.6L400 108ZM92 108A72 72 0 0 0 91.5 99.2M320 108A80 80 0 0 1 320.3 101\"/><path stroke=\"#567c93\" fill=\"none\" d=\"M20 116V127H400V116\"/><g fill=\"#16344d\" font-size=\"17\"><text x=\"8\" y=\"100\">A</text><text x=\"172\" y=\"78\">C</text><text x=\"396\" y=\"100\">B</text><text x=\"85\" y=\"85\">7&#176;</text><text x=\"308\" y=\"88\">5&#176;</text><text x=\"180\" y=\"146\">800 m</text></g></svg></div>Cho biết đoạn $AB$ dài 800 m, góc $\\widehat A=7^\\circ$ và $\\widehat B=5^\\circ$. Biết rằng tốc độ lên dốc $4\\,\\mathrm{km/h}$ và tốc độ xuống dốc $19\\,\\mathrm{km/h}$. Trí đến trường lúc 6 giờ $a$ phút $b$ giây (với $0\\le a;b<60$). Tính $a+b$.",
+        "answer": "37",
+        "explanation": "Góc $C=168^\\circ$. Theo định lí sin, $AC=0{,}8\\sin5^\\circ/\\sin168^\\circ$ km và $CB=0{,}8\\sin7^\\circ/\\sin168^\\circ$ km. Thời gian $3600(AC/4+CB/19)\\approx390{,}67$ giây. Làm tròn đến giây được 6 phút 31 giây nên $a+b=37$."
       },
       {
-        "title": "Câu 2",
-        "points": 1,
-        "question": "Bác Ba xây một chiếc cổng hình Parabol và gắn cửa hình chữ nhật bên dưới cổng (như hình vẽ). Biết chiều cao của cổng là 3 mét và biết cánh cửa có chiều cao 2 mét, chiều rộng 3 mét. Hỏi khoảng cách giữa 2 chân cổng (độ dài đoạn AB) bằng bao nhiêu mét? (làm tròn kết quả đến hàng phần mười).<div class=\"exam-figure\"><svg viewBox=\"0 0 350 225\" role=\"img\" aria-label=\"Cổng parabol cao 3 mét bao quanh cửa rộng 3 mét cao 2 mét\"><path fill=\"#eef6fb\" stroke=\"#264355\" stroke-width=\"2\" d=\"M45.1 170Q175 -130 304.9 170Z\"/><path fill=\"white\" stroke=\"#264355\" d=\"M100 170V70H250V170Z M175 70V170\"/><g fill=\"none\" stroke=\"#45566a\" stroke-dasharray=\"4 3\"><path d=\"M175 20H35V170H45M250 70H316V170H305M100 170V197H250V170\"/></g><g fill=\"#193c54\" font-size=\"15\"><text x=\"3\" y=\"100\">3 m</text><text x=\"318\" y=\"122\">2 m</text><text x=\"163\" y=\"216\">3 m</text><text x=\"38\" y=\"188\">A</text><text x=\"299\" y=\"188\">B</text></g></svg></div>",
-        "solution": "Lấy gốc tại trung điểm $AB$, trục tung hướng lên. Parabol có dạng $y=3+ax^2$. Điểm $(1{,}5;2)$ cho $a=-4/9$. Giải $3-4x^2/9=0$ được $x=\\pm3\\sqrt3/2$. Vậy $AB=3\\sqrt3\\approx5{,}2$ m."
+        "question": "Cho hình vuông $ABCD$ cạnh $3\\sqrt2$. Độ dài của vectơ $\\overrightarrow{BA}+\\overrightarrow{BC}$ bằng bao nhiêu?",
+        "answer": "6",
+        "explanation": "Quy tắc hình bình hành cho $\\overrightarrow{BA}+\\overrightarrow{BC}=\\overrightarrow{BD}$. Độ dài đường chéo bằng $3\\sqrt2\\cdot\\sqrt2=6$."
       },
       {
-        "title": "Câu 3",
-        "points": 2,
-        "question": "Cho tam giác đều $ABC$ có cạnh bằng $2a$. Gọi $K$ là trung điểm của cạnh $AC$, các điểm $H$ và $I$ được định bởi $\\overrightarrow{BC}=5\\overrightarrow{BH}$ và $\\overrightarrow{BK}=3\\overrightarrow{BI}$.<br>a) Tính độ dài của vectơ $\\vec{a}=\\overrightarrow{BA}+\\overrightarrow{AC}$.<br>b) Chứng minh rằng ba điểm $A,I,H$ thẳng hàng.",
-        "solution": "a) Theo quy tắc ba điểm $\\vec{a}=\\overrightarrow{BC}$ nên độ dài bằng $2a$.<br>b) Có $\\overrightarrow{BI}=(\\overrightarrow{BA}+\\overrightarrow{BC})/6$, do đó $\\overrightarrow{AI}=-5\\overrightarrow{BA}/6+\\overrightarrow{BC}/6$. Mặt khác $\\overrightarrow{AH}=-\\overrightarrow{BA}+\\overrightarrow{BC}/5$ nên $\\overrightarrow{AI}=5\\overrightarrow{AH}/6$. Vậy $A,I,H$ thẳng hàng."
+        "question": "Bác Minh dự định trồng ngô và khoai lang trên một mảnh đất có diện tích 5 nghìn $m^2$. Nếu trồng 1 nghìn $m^2$ ngô thì cần 4 ngày công và thu được 3 triệu đồng. Nếu trồng 1 nghìn $m^2$ khoai lang thì cần 6 ngày công và thu được 4 triệu đồng. Biết rằng, bác Minh chỉ có thể sử dụng không quá 24 ngày công cho việc trồng ngô và khoai lang. Tính số tiền (triệu đồng) mà bác Minh thu được nhiều nhất.",
+        "answer": "17",
+        "explanation": "Gọi $x,y$ là diện tích ngô, khoai theo nghìn mét vuông. Với $x,y\\ge0$, $x+y\\le5$ và $4x+6y\\le24$, miền nghiệm có các đỉnh $(0;0),(5;0),(3;2),(0;4)$. Giá trị $3x+4y$ tương ứng $0,15,17,16$, lớn nhất là 17."
+      },
+      {
+        "question": "Cho tam giác $ABC$ vuông cân tại $A$ có $AB=5$. Tập hợp các điểm $M$ trong mặt phẳng thỏa mãn hệ thức: $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}+\\overrightarrow{MA}\\cdot\\overrightarrow{MC}=25$ là đường tròn có bán kính $R=\\frac{a\\sqrt{10}}b$, với $a,b$ là hai số nguyên dương tố cùng nhau. Tính giá trị biểu thức $T=25a+2026b$.",
+        "answer": "8229",
+        "explanation": "Chọn $A(0;0),B(5;0),C(0;5),M(x;y)$. Khi đó $2x^2+2y^2-5x-5y=25$. Hoàn thành bình phương được $(x-5/4)^2+(y-5/4)^2=125/8$. Do đó $R=5\\sqrt{10}/4$ và $T=125+8104=8229$."
+      },
+      {
+        "question": "Cho tam giác $ABC$ vuông cân tại $B$ có $AB=2026$. Gọi $d$ là đường thẳng qua $A$ và song song $BC$, điểm $M$ di động trên $d$. Tìm giá trị nhỏ nhất của $\\lvert\\overrightarrow{MA}+2\\overrightarrow{MB}-\\overrightarrow{MC}\\rvert$.",
+        "answer": "2026",
+        "explanation": "Đặt $B(0;0),A(0;2026),C(2026;0),M(t;2026)$. Tổng vectơ bằng $(-2t-2026;-2026)$, có độ dài ít nhất 2026. Dấu bằng xảy ra khi $t=-1013$."
+      },
+      {
+        "question": "Cho $A=[-3;5]$ và $B=(-1;7)$; biết $A\\cap B=(a;b]$. Khi đó giá trị biểu thức $T=a+b$ bằng bao nhiêu?",
+        "answer": "4",
+        "explanation": "Giao gồm các số lớn hơn $-1$ và không vượt quá 5. Vậy $a=-1,b=5$ nên $T=4$."
       }
-    ]
+    ],
+    "essay": []
   },
   {
     "id": "toan-10-de-06",
@@ -1427,7 +1418,7 @@ const examsMath10 = [
         "Phương sai đo trung bình bình phương độ lệch so với số trung bình. Khi độ phân tán tăng, phương sai và căn bậc hai của nó đều tăng."
       ],
       [
-        "Miền nghiệm được cho bởi hình bên dưới (phần không bị gạch), kể cả đường thẳng $d$, là miền nghiệm của bất phương trình nào sau đây?<div class=\"exam-figure\"><svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Đường thẳng qua âm tám trên trục hoành và bốn trên trục tung, gạch phía dưới\"><defs><pattern id=\"mt06h\" width=\"9\" height=\"9\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 9L9 0\" stroke=\"currentColor\" opacity=\".6\"/></pattern></defs><path d=\"M0 180L360 0V220H0Z\" fill=\"url(#mt06h)\"/><path d=\"M0 150H355l-7 -4m7 4 -7 4M220 220V5l-4 7m4 -7 4 7\" stroke=\"currentColor\" fill=\"none\"/><path d=\"M0 180L360 0\" stroke=\"#587df7\" stroke-width=\"2\"/><g fill=\"currentColor\" font-size=\"15\"><text x=\"38\" y=\"144\">−8</text><text x=\"206\" y=\"65\">4</text><text x=\"204\" y=\"168\">O</text><text x=\"346\" y=\"170\">x</text><text x=\"205\" y=\"14\">y</text></g></svg></div>",
+        "Miền nghiệm được cho bởi hình bên dưới (phần không bị gạch), kể cả đường thẳng $d$, là miền nghiệm của bất phương trình nào sau đây?<div class=\"exam-figure\"><svg viewBox=\"-8 -8 376 236\" role=\"img\" aria-label=\"Đường thẳng qua âm tám trên trục hoành và bốn trên trục tung, gạch phía dưới\"><defs><pattern id=\"mt06h\" width=\"9\" height=\"9\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 9L9 0\" stroke=\"currentColor\" opacity=\".6\"/></pattern></defs><path d=\"M0 180L360 0V220H0Z\" fill=\"url(#mt06h)\"/><path d=\"M0 150H355l-7 -4m7 4 -7 4M220 220V5l-4 7m4 -7 4 7\" stroke=\"currentColor\" fill=\"none\"/><path d=\"M0 180L360 0\" stroke=\"#587df7\" stroke-width=\"2\"/><g fill=\"currentColor\" font-size=\"15\"><text x=\"38\" y=\"144\">−8</text><text x=\"206\" y=\"65\">4</text><text x=\"204\" y=\"168\">O</text><text x=\"346\" y=\"170\">x</text><text x=\"205\" y=\"14\">y</text></g></svg></div>",
         [
           "$-x+2y-8>0$",
           "$x-2y-8\\le0$",
@@ -1541,7 +1532,7 @@ const examsMath10 = [
         "explanation": "Hiệu bằng $\\overrightarrow{CA}$, độ dài $CA=\\sqrt{4^2+3^2}=5\\,cm$."
       },
       {
-        "question": "Một chiếc xe được kéo bởi một lực $\\vec F$ có độ lớn $50\\,N$, di chuyển theo quãng đường từ $A$ đến $B$ có chiều dài $150\\,m$. Cho biết góc hợp bởi lực $\\vec F$ và $\\overrightarrow{AB}$ bằng $30^\\circ$ và lực $\\vec F$ được phân tích thành hai lực $\\vec F_1,\\vec F_2$ (tham khảo hình vẽ bên dưới).<div class=\"exam-figure\"><svg viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"Xe chuyển động ngang từ A tới B, lực kéo nghiêng 30 độ\"><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"><path d=\"M4 117H356M46 105V73H126V105ZM126 105V12l-4 8m4 -8 4 8M126 105H276l-8 -4m8 4 -8 4M126 105L256 30l-9 1m9 -1 -5 8M163 105A37 37 0 0 0 158 86\"/><circle cx=\"66\" cy=\"105\" r=\"11\"/><circle cx=\"106\" cy=\"105\" r=\"11\"/></g><g fill=\"currentColor\" font-size=\"15\"><text x=\"101\" y=\"22\">F₁</text><text x=\"246\" y=\"98\">F₂</text><text x=\"233\" y=\"31\">F</text><text x=\"131\" y=\"91\">A</text><text x=\"170\" y=\"99\">30^\\circ</text><circle cx=\"325\" cy=\"105\" r=\"3\"/><text x=\"332\" y=\"106\">B</text></g></svg></div>Gọi $m;n;k$ lần lượt là các công sinh ra bởi các lực $\\vec F,\\vec F_1,\\vec F_2$. Khi đó tính $S=\\frac m{15}+\\frac n{10}-\\frac k{16}$ (kết quả làm tròn đến hàng phần mười).",
+        "question": "Một chiếc xe được kéo bởi một lực $\\vec F$ có độ lớn $50\\,N$, di chuyển theo quãng đường từ $A$ đến $B$ có chiều dài $150\\,m$. Cho biết góc hợp bởi lực $\\vec F$ và $\\overrightarrow{AB}$ bằng $30^\\circ$ và lực $\\vec F$ được phân tích thành hai lực $\\vec F_1,\\vec F_2$ (tham khảo hình vẽ bên dưới).<div class=\"exam-figure\"><svg viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"Xe chuyển động ngang từ A tới B, lực kéo nghiêng 30 độ\"><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"><path d=\"M4 117H356M46 105V73H126V105ZM126 105V12l-4 8m4 -8 4 8M126 105H276l-8 -4m8 4 -8 4M126 105L256 30l-9 1m9 -1 -5 8M163 105A37 37 0 0 0 158 86\"/><circle cx=\"66\" cy=\"105\" r=\"11\"/><circle cx=\"106\" cy=\"105\" r=\"11\"/></g><g fill=\"currentColor\" font-size=\"15\"><text x=\"101\" y=\"22\">F₁</text><text x=\"246\" y=\"98\">F₂</text><text x=\"233\" y=\"31\">F</text><text x=\"131\" y=\"91\">A</text><text x=\"170\" y=\"99\">30°</text><circle cx=\"325\" cy=\"105\" r=\"3\"/><text x=\"332\" y=\"106\">B</text></g></svg></div>Gọi $m;n;k$ lần lượt là các công sinh ra bởi các lực $\\vec F,\\vec F_1,\\vec F_2$. Khi đó tính $S=\\frac m{15}+\\frac n{10}-\\frac k{16}$ (kết quả làm tròn đến hàng phần mười).",
         "answer": "27,1",
         "explanation": "Lực đứng vuông góc dịch chuyển nên $n=0$. Ta có $k=m=50\\cdot150\\cos30^\\circ=3750\\sqrt3$. Do đó $S=3750\\sqrt3/240\\approx27{,}1$."
       },
@@ -2341,249 +2332,173 @@ const examsMath10 = [
   },
   {
     "id": "toan-10-de-10",
-    "title": "Đề 10 · THPT Nguyễn Du (Đồng Nai)",
+    "title": "Đề 10 · THPT Bình Chiểu (TP.HCM)",
     "subject": "math",
-    "school": "THPT Nguyễn Du",
-    "province": "Đồng Nai",
-    "year": "2025–2026",
-    "description": "Kiểm tra cuối học kì I Toán 10, mã đề 1010.",
-    "source": {
-      "school": "THPT Nguyễn Du",
-      "province": "Đồng Nai",
-      "year": "2025–2026",
-      "url": "https://toanmath.com/2026/01/de-cuoi-hoc-ky-1-toan-10-nam-2025-2026-truong-thpt-nguyen-du-dong-nai.html",
-      "note": "Kiểm tra cuối học kì I Toán 10, mã đề 1010."
-    },
     "minutes": 90,
-    "mcUnit": 0.25,
-    "shortUnit": 0.5,
+    "mcUnit": 0.5,
+    "shortUnit": 1,
     "essayPoints": 3,
+    "school": "THPT Bình Chiểu",
+    "province": "TP.HCM",
+    "year": "2025–2026",
+    "description": "Đề kiểm tra cuối học kì I Toán 10 năm học 2025–2026, THPT Bình Chiểu, mã đề 102.",
+    "source": {
+      "school": "THPT Bình Chiểu",
+      "province": "TP.HCM",
+      "year": "2025–2026",
+      "url": "https://toanmath.com/2026/01/de-hoc-ky-1-toan-10-nam-2025-2026-truong-thpt-binh-chieu-tp-hcm.html",
+      "note": "Kiểm tra cuối học kì I ngày 30/12/2025, mã đề 102. Bảng chấm phần 3 in mã 104. Hai kết quả đã được tính lại theo dữ kiện của mã 102."
+    },
     "questions": [
       [
-        "Gọi $O$ là giao điểm hai đường chéo $AC$ và $BD$ của hình bình hành $ABCD$. Đẳng thức nào sau đây sai?",
+        "Cho tam giác $ABC$ có $R$ là bán kính đường tròn ngoại tiếp tam giác, mệnh đề nào sau đây sai?",
         [
-          "$\\overrightarrow{AB}=\\overrightarrow{DC}$",
+          "$\\frac{AB}{\\sin C}=2R$",
+          "$\\frac{AC}{\\sin B}=2R$",
+          "$\\frac{BC}{\\sin A}=2R$",
+          "$\\frac{BC}{\\sin A}=\\frac{AC}{\\sin B}=\\frac{AB}{\\sin C}=R$"
+        ],
+        3,
+        "Theo định lí sin, tỉ số giữa độ dài một cạnh và sin của góc đối diện bằng đường kính $2R$. Phương án D ghi bán kính $R$ nên sai."
+      ],
+      [
+        "Cho $\\triangle ABC$ có $AB=c,BC=a,AC=b$. Gọi $S$ là diện tích tam giác, $R$ là bán kính đường tròn ngoại tiếp tam giác. Mệnh đề nào dưới đây là đúng?",
+        [
+          "$S=\\frac{a+b+c}{4R}$",
+          "$S=\\frac{abc}{R}$",
+          "$S=\\frac{abc}{4R}$",
+          "$S=\\frac{4R}{abc}$"
+        ],
+        2,
+        "Từ $\\sin A=a/(2R)$ suy ra $S=\\frac12bc\\sin A=\\frac{abc}{4R}$."
+      ],
+      [
+        "Cho hình bình hành $ABCD$, mệnh đề nào dưới đây là đúng?<div class=\"exam-figure\"><svg viewBox=\"0 0 210 125\" role=\"img\" aria-label=\"Hình bình hành ABCD\" width=\"210\"><g stroke=\"#14344b\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M58 25H190L150 100H18Z\"/></g><g fill=\"#12344a\" font-size=\"15\" text-anchor=\"middle\"><text x=\"55\" y=\"19\">A</text><text x=\"192\" y=\"19\">B</text><text x=\"154\" y=\"116\">C</text><text x=\"16\" y=\"116\">D</text></g></svg></div>",
+        [
+          "$\\overrightarrow{AC}=\\overrightarrow{BD}$",
           "$\\overrightarrow{AD}=\\overrightarrow{BC}$",
-          "$\\overrightarrow{AO}=\\overrightarrow{OC}$",
-          "$\\overrightarrow{OB}=\\overrightarrow{OD}$"
-        ],
-        3,
-        "Vì $O$ là trung điểm $BD$ nên $\\overrightarrow{OB}=-\\overrightarrow{OD}$. Hai vectơ này ngược hướng."
-      ],
-      [
-        "Parabol $(P):y=x^2+4x+3$ có đỉnh là:",
-        [
-          "$I(-2;1)$",
-          "$I(0;1)$",
-          "$I(2;-1)$",
-          "$I(-2;-1)$"
-        ],
-        3,
-        "Hoàn thành bình phương $y=(x+2)^2-1$ nên đỉnh là $I(-2;-1)$."
-      ],
-      [
-        "Cho tam giác $ABC$ có $AB=10,AC=6,\\widehat A=45^\\circ$. Diện tích tam giác $ABC$ bằng",
-        [
-          "$30\\sqrt2$",
-          "$15\\sqrt2$",
-          "$15$",
-          "$15\\sqrt3$"
+          "$\\overrightarrow{AB}=\\overrightarrow{CD}$",
+          "$\\overrightarrow{BA}=\\overrightarrow{DC}$"
         ],
         1,
-        "Ta có $S=\\frac12 AB\\cdot AC\\sin A=30\\cdot\\frac{\\sqrt2}{2}=15\\sqrt2$."
+        "Hai cạnh đối $AD$ và $BC$ bằng nhau và hai vectơ $\\overrightarrow{AD},\\overrightarrow{BC}$ cùng hướng nên $\\overrightarrow{AD}=\\overrightarrow{BC}$."
       ],
       [
-        "Cho biết $\\tan\\alpha=\\frac12$. Tính $\\cot\\alpha$.",
+        "Cho hai vectơ $\\vec a$ và $\\vec b$. Biết $\\lvert\\vec a\\rvert=8$, $\\lvert\\vec b\\rvert=9$ và $(\\vec a;\\vec b)=150^\\circ$. Tính tích vô hướng của hai vectơ?",
         [
-          "$\\cot\\alpha=\\sqrt2$",
-          "$\\cot\\alpha=2$",
-          "$\\cot\\alpha=\\frac14$",
-          "$\\cot\\alpha=\\frac12$"
-        ],
-        1,
-        "Vì $\\tan\\alpha\\ne0$ nên $\\cot\\alpha=1/\\tan\\alpha=2$."
-      ],
-      [
-        "Cho $A=(-\\infty;2],B=[2;+\\infty),C=(0;3)$. Chọn phát biểu sai.",
-        [
-          "$A\\cup B=\\mathbb R\\setminus\\{2\\}$",
-          "$A\\cap C=(0;2]$",
-          "$B\\cap C=[2;3)$",
-          "$B\\cup C=(0;+\\infty)$"
-        ],
-        0,
-        "Cả $A$ và $B$ đều chứa $2$, hợp của chúng bao phủ toàn bộ $\\mathbb R$."
-      ],
-      [
-        "Điểm $A(1;-1)$ là nghiệm của bất phương trình nào sau đây?",
-        [
-          "$x+y-3>0$",
-          "$-x-3y-1<0$",
-          "$x+3y+1<0$",
-          "$-x-y<0$"
-        ],
-        2,
-        "Thay $(1;-1)$ vào các vế trái lần lượt được $-3,1,-1,0$. Chỉ mệnh đề $-1<0$ ở C đúng."
-      ],
-      [
-        "Miền nghiệm của hệ bất phương trình $\\begin{cases}3-y<0\\\\2x-3y+1>0\\end{cases}$ chứa điểm nào sau đây?",
-        [
-          "$A(3;4)$",
-          "$B(4;3)$",
-          "$C(7;4)$",
-          "$D(4;4)$"
-        ],
-        2,
-        "Cần $y>3$ nên loại B. Khi $y=4$, cần $2x>11$. Chỉ $C(7;4)$ thỏa mãn."
-      ],
-      [
-        "Cho mẫu số liệu: $1\\quad3\\quad6\\quad8\\quad9\\quad12$. Số trung vị của mẫu số liệu trên là:",
-        [
-          "$6{,}5$",
-          "$6$",
-          "$8$",
-          "$7$"
+          "$\\vec a\\cdot\\vec b=36\\sqrt3$",
+          "$\\vec a\\cdot\\vec b=-36\\sqrt2$",
+          "$\\vec a\\cdot\\vec b=36\\sqrt2$",
+          "$\\vec a\\cdot\\vec b=-36\\sqrt3$"
         ],
         3,
-        "Dãy tăng có sáu phần tử nên trung vị bằng $(6+8)/2=7$."
+        "Áp dụng định nghĩa, $\\vec a\\cdot\\vec b=8\\cdot9\\cos150^\\circ=72(-\\sqrt3/2)=-36\\sqrt3$."
       ],
       [
-        "Viết số quy tròn của số gần đúng $a=213516$ với độ chính xác $d=2000$.",
+        "Cho hình chữ nhật $ABCD$ có cạnh $AB=8,AD=6$. Tính độ dài của vectơ $\\lvert\\overrightarrow{AC}\\rvert$ bằng:",
         [
-          "$210000$",
-          "$214000$",
-          "$213516$",
-          "$200000$"
+          "$10$",
+          "$14$",
+          "$12$",
+          "$13$"
         ],
         0,
-        "Độ chính xác ở hàng nghìn, ta quy tròn đến hàng chục nghìn. Chữ số hàng nghìn là $3<5$ nên được $210000$."
+        "Theo định lí Pythagore trong tam giác vuông $ABC$, $AC=\\sqrt{8^2+6^2}=10$."
       ],
       [
-        "Cho tập hợp $A=\\{x\\in\\mathbb N\\mid x\\le5\\}$. Tập hợp A được viết dưới dạng liệt kê các phần tử là",
+        "Một cửa hàng giày thể thao thống kê cỡ giày của các khách hàng nữ bán ra trong buổi sáng như sau: $$\\begin{array}{crrrrr}\\text{Cỡ giày}&35&36&37&38&39\\\\\\text{Số lượng}&2&12&9&6&4\\end{array}$$ Cỡ mẫu của mẫu số liệu trên là?",
         [
-          "$A=\\{1;2;3;4;5\\}$",
-          "$A=\\{0;1;2;3;4\\}$",
-          "$A=\\{0;1;2;3;4;5\\}$",
-          "$A=\\{1;2;3;4\\}$"
-        ],
-        2,
-        "Tập số tự nhiên bắt đầu từ $0$ và điều kiện cho phép lấy cả $5$."
-      ],
-      [
-        "Tập xác định của hàm số $y=\\frac{x-3}{2x-2}$ là",
-        [
-          "$(1;+\\infty)$",
-          "$\\mathbb R\\setminus\\{2\\}$",
-          "$\\mathbb R\\setminus\\{3\\}$",
-          "$\\mathbb R\\setminus\\{1\\}$"
+          "$30$",
+          "$31$",
+          "$32$",
+          "$33$"
         ],
         3,
-        "Mẫu phải khác không, tức $2x-2\\ne0$ hay $x\\ne1$."
-      ],
-      [
-        "Trong các câu sau, câu nào là mệnh đề?",
-        [
-          "Các bạn có chăm học không?",
-          "An học lớp mấy?",
-          "12 là số tự nhiên lẻ.",
-          "Các bạn hãy làm bài đi!"
-        ],
-        2,
-        "C là khẳng định sai vì $12$ chẵn. Một khẳng định có giá trị sai vẫn là mệnh đề, còn các câu hỏi và mệnh lệnh không phải mệnh đề."
+        "Tổng các tần số là $2+12+9+6+4=33$."
       ]
     ],
     "tf": [
       {
-        "stem": "Mẫu số liệu khi cho bảng tần số dưới đây: $\\begin{array}{lrrrrr}\\text{Giá trị }x_i&10&20&30&40&50\\\\\\text{Tần số }n_i&3&4&7&9&1\\end{array}$. Khi đó:",
+        "stem": "Cho hình vuông $ABCD$ cạnh $a$, có tâm $O$. Xét tính đúng sai của các khẳng định sau:",
         "items": [
           [
-            "Mốt của mẫu số liệu: $M_o=9$.",
+            "$\\overrightarrow{OB}+\\overrightarrow{OD}=\\vec0$.",
+            true,
+            "Vì $O$ là trung điểm của $BD$, hai vectơ $\\overrightarrow{OB}$ và $\\overrightarrow{OD}$ đối nhau."
+          ],
+          [
+            "$\\overrightarrow{DA}+\\overrightarrow{AB}=\\overrightarrow{BD}$.",
             false,
-            "Tần số lớn nhất là $9$ nhưng giá trị tương ứng là $40$, nên mốt là $40$."
+            "Theo quy tắc ba điểm $\\overrightarrow{DA}+\\overrightarrow{AB}=\\overrightarrow{DB}$, ngược hướng với $\\overrightarrow{BD}$."
           ],
           [
-            "Độ lệch chuẩn của mẫu số liệu là $S\\approx10{,}98$.",
+            "$(\\overrightarrow{CA},\\overrightarrow{CB})=45^\\circ$.",
             true,
-            "Tổng bình phương có trọng số là $25100$, do đó $S=\\sqrt{25100/24-(730/24)^2}\\approx10{,}98$."
+            "Đường chéo $CA$ chia đôi góc vuông tại $C$ nên góc cần tìm bằng $45^\\circ$."
           ],
           [
-            "Khoảng tứ phân vị của mẫu số liệu: $\\Delta_Q=20$.",
-            true,
-            "Vị trí thứ 6, 7 đều có giá trị $20$, thứ 18, 19 đều bằng $40$. Vậy $Q_3-Q_1=40-20=20$."
-          ],
-          [
-            "Số trung bình: $\\bar x\\approx30{,}4167$.",
-            true,
-            "Tổng có trọng số $30+80+210+360+50=730$. Chia cho $24$ được $30{,}4167$ khi làm tròn."
+            "$\\lvert\\overrightarrow{AB}+\\overrightarrow{AD}\\rvert=2a$.",
+            false,
+            "Tổng bằng $\\overrightarrow{AC}$, có độ dài bằng đường chéo $a\\sqrt2$."
           ]
         ]
       },
       {
-        "stem": "Cho tam giác đều $ABC$ có $AB=2\\,cm,G$ là trọng tâm tam giác, $I$ là trung điểm của đoạn thẳng $BC$.",
+        "stem": "Mẫu số liệu sau thống kê số tiền thưởng Tết Nguyên Đán 2026 của 13 nhân viên của một công ty X (đơn vị: triệu đồng). Xét tính đúng sai của các khẳng định sau: $$10\\quad10\\quad11\\quad12\\quad12\\quad13\\quad14{,}5\\quad15\\quad18\\quad20\\quad20\\quad21\\quad28$$",
         "items": [
           [
-            "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$.",
-            true,
-            "Đây là quy tắc ba điểm."
-          ],
-          [
-            "$\\overrightarrow{GB}+\\overrightarrow{GC}=2\\overrightarrow{GI}$.",
-            true,
-            "Viết hai vectơ qua $I$, dùng $\\overrightarrow{IB}+\\overrightarrow{IC}=\\vec0$."
-          ],
-          [
-            "$\\overrightarrow{IB}=\\overrightarrow{IC}$.",
+            "Trung vị của mẫu số liệu là $M_e=20$.",
             false,
-            "Hai vectơ cùng độ dài nhưng ngược hướng."
+            "Mẫu đã sắp tăng có 13 số. Trung vị là số thứ 7, bằng $14{,}5$."
           ],
           [
-            "$\\overrightarrow{AB}\\cdot\\overrightarrow{AI}=\\sqrt3\\,cm^2$.",
+            "Giá trị trung bình của mẫu số liệu là $\\bar x\\approx15{,}73$ (làm tròn đến hàng phần trăm).",
+            true,
+            "Tổng tiền thưởng là $204{,}5$ triệu đồng. Chia cho 13 được $15{,}730769\\ldots$."
+          ],
+          [
+            "Khoảng biến thiên của mẫu số liệu là $R=18$.",
+            true,
+            "Lấy giá trị lớn nhất trừ giá trị nhỏ nhất được $28-10=18$."
+          ],
+          [
+            "Phương sai của mẫu số liệu là $S^2\\approx26{,}65$ (làm tròn đến hàng phần trăm).",
             false,
-            "Do $AI\\perp BC$, ta có $\\overrightarrow{AB}\\cdot\\overrightarrow{AI}=AI^2=AB^2-BI^2=4-1=3\\,cm^2$."
+            "Tổng bình phương là $3562{,}25$. Suy ra $S^2=3562{,}25/13-(204{,}5/13)^2\\approx26{,}56$."
           ]
         ]
       }
     ],
     "short": [
       {
-        "question": "Muốn đo chiều cao của tháp chàm Por Klong Garai ở Ninh Thuận người ta lấy hai điểm $A$ và $B$ trên mặt đất có khoảng cách $AB=12\\,m$ cùng thẳng hàng với chân $C$ của tháp để đặt hai giác kế. Chân của giác kế có chiều cao $h=1{,}3\\,m$. Gọi $D$ là đỉnh tháp và hai điểm $A_1,B_1$ cùng thẳng hàng với $C_1$ thuộc chiều cao $CD$ của tháp. Người ta đo được góc $\\widehat{DA_1C_1}=49^\\circ$ và $\\widehat{DB_1C_1}=35^\\circ$. Chiều cao $CD$ của tháp bao nhiêu mét (kết quả làm tròn đến hàng phần mười)?<div class=\"exam-figure\"><svg viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Đo chiều cao tháp bằng hai giác kế cách nhau 12 mét ở độ cao 1,3 mét\"><path d=\"M15 268H390M42 268V30L237 254H42M42 30L362 254H237M225 268L237 254L249 268M350 268L362 254L374 268M237 254V268M362 254V268\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M28 268V100H21L42 30L63 100H56V268Z\" fill=\"#be6b31\" opacity=\".66\"/><path d=\"M209 254A28 28 0 0 1 218.6 232.9M334 254A28 28 0 0 1 339 238\" fill=\"none\" stroke=\"#d6513c\" stroke-width=\"2\"/><g fill=\"currentColor\" font-size=\"15\"><text x=\"28\" y=\"22\">D</text><text x=\"10\" y=\"251\">C₁</text><text x=\"29\" y=\"286\">C</text><text x=\"232\" y=\"285\">A</text><text x=\"358\" y=\"285\">B</text><text x=\"241\" y=\"249\">A₁</text><text x=\"365\" y=\"248\">B₁</text><text x=\"179\" y=\"238\">49^\\circ</text><text x=\"302\" y=\"245\">35^\\circ</text><text x=\"280\" y=\"286\">12 m</text><text x=\"66\" y=\"268\">1,3 m</text></g></svg></div>",
-        "answer": "22,8",
-        "explanation": "Đặt $z=C_1D$. Khi đó $C_1A_1=z\\cot49^\\circ$ và $C_1B_1=z\\cot35^\\circ$. Lấy hiệu hai đoạn bằng $12$ nên $CD=1{,}3+\\frac{12}{\\cot35^\\circ-\\cot49^\\circ}\\approx22{,}8\\,m$."
+        "question": "Cho tam giác $ABC$ có góc $\\widehat{ACB}=60^\\circ$, cạnh $AC=8,BC=12$. Tính độ dài cạnh $AB$. (làm tròn kết quả đến hàng phần mười).",
+        "answer": "10.6",
+        "explanation": "Định lí cosin cho $AB^2=8^2+12^2-2\\cdot8\\cdot12\\cos60^\\circ=112$. Vậy $AB=\\sqrt{112}\\approx10{,}6$."
       },
       {
-        "question": "Một cửa hàng bán gạo thống kê khối lượng gạo (đơn vị: kg) đã bán mỗi ngày trong 30 ngày được ghi lại trong bảng số liệu sau đây: $\\begin{array}{lrrrrrrr}\\text{Số kg gạo}&120&135&150&180&200&225&250\\\\\\text{Số ngày}&7&4&2&8&3&2&4\\end{array}$. Tìm số trung vị của mẫu số liệu?",
-        "answer": "180",
-        "explanation": "Có $13$ ngày bán dưới $180$ kg và $8$ ngày bán đúng $180$ kg. Hai vị trí thứ $15,16$ cùng là $180$ nên trung vị bằng $180$."
-      },
-      {
-        "question": "Cho tam giác $ABC$ vuông tại $A$ có $AB=1;AC=\\sqrt3$ và $AM$ là trung tuyến. Tính tích vô hướng $\\overrightarrow{BA}\\cdot\\overrightarrow{AM}$.",
-        "answer": "-0,5",
-        "explanation": "Vì $\\overrightarrow{AM}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})$ và $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=0$, ta có $\\overrightarrow{BA}\\cdot\\overrightarrow{AM}=-AB^2/2=-0{,}5$."
-      },
-      {
-        "question": "Một công ty bán ra thị trường $x$ (đơn vị: nghìn) sản phẩm với giá mỗi sản phẩm là $T(x)=-200x+560$ (triệu đồng). Doanh thu lớn nhất của công ty bằng bao nhiêu triệu đồng?",
-        "answer": "392",
-        "explanation": "Theo quy ước đơn vị trong đáp án trường, doanh thu $xT(x)=-200(x-1{,}4)^2+392$ đạt lớn nhất $392$ tại $x=1{,}4$. Đề ghi $x$ theo nghìn sản phẩm nhưng giá theo triệu đồng mỗi sản phẩm, nên nếu quy đổi đúng hai đơn vị này thì kết quả phải nhân thêm $1000$."
+        "question": "Mảnh vườn hình tam giác $DEF$ của nhà bạn Nam có chiều dài các cạnh là $DE=30$ m, $DF=28$ m, $EF=26$ m. Hỏi diện tích mảnh vườn của gia đình bạn Nam là bao nhiêu mét vuông?",
+        "answer": "336",
+        "explanation": "Nửa chu vi là $p=(30+28+26)/2=42$ m. Theo công thức Heron, $S=\\sqrt{42\\cdot12\\cdot14\\cdot16}=336$ m²."
       }
     ],
     "essay": [
       {
         "title": "Câu 1",
         "points": 1,
-        "question": "Tìm tập xác định của hàm số $y=\\frac{x-1}{x^2-5x+4}-\\sqrt{x-2}$",
-        "solution": "Điều kiện xác định là $x\\ge2$ và $(x-1)(x-4)\\ne0$. Vậy $D=[2;+\\infty)\\setminus\\{4\\}$."
+        "question": "Cho 4 điểm $M,N,P,K$ bất kì. Chứng minh rằng: $\\overrightarrow{MN}+\\overrightarrow{KM}+\\overrightarrow{NP}=\\overrightarrow{KP}$.",
+        "solution": "Đổi thứ tự các số hạng rồi dùng quy tắc ba điểm hai lần, ta có $\\overrightarrow{MN}+\\overrightarrow{KM}+\\overrightarrow{NP}=\\overrightarrow{KM}+\\overrightarrow{MN}+\\overrightarrow{NP}=\\overrightarrow{KN}+\\overrightarrow{NP}=\\overrightarrow{KP}$."
       },
       {
         "title": "Câu 2",
         "points": 1,
-        "question": "Lập bảng biến thiên và vẽ đồ thị của hàm số $y=-\\frac12 x^2+2x-2$.",
-        "solution": "Ta có $y=-\\frac12(x-2)^2$. Đỉnh $I(2;0)$, trục đối xứng $x=2$. Bảng biến thiên $\\begin{array}{cclclc}x&-\\infty&&2&&+\\infty\\\\y&-\\infty&\\nearrow&0&\\searrow&-\\infty\\end{array}$. Đồ thị đi qua $(0;-2),(4;-2),(-2;-8),(6;-8)$.<div class=\"exam-figure\"><svg viewBox=\"0 0 310 290\" role=\"img\" aria-label=\"Parabol quay xuống đỉnh I(2,0)\"><path d=\"M8 40H300l-8 -4m8 4 -8 4M100 280V7l-4 8m4 -8 4 8\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M50 40V240H250V40M100 90H200V40\" stroke=\"currentColor\" stroke-dasharray=\"4 4\" fill=\"none\"/><path d=\"M42.5 271.125Q150 -191.125 257.5 271.125\" fill=\"none\" stroke=\"#6372ec\" stroke-width=\"2.5\"/><g font-size=\"15\" fill=\"currentColor\"><text x=\"37\" y=\"31\">−2</text><text x=\"86\" y=\"31\">0</text><text x=\"145\" y=\"31\">2</text><text x=\"196\" y=\"31\">4</text><text x=\"246\" y=\"31\">6</text><text x=\"76\" y=\"94\">−2</text><text x=\"76\" y=\"244\">−8</text><text x=\"287\" y=\"58\">x</text><text x=\"111\" y=\"15\">y</text></g></svg></div>"
+        "question": "Biểu đồ bên dưới ghi lại nhiệt độ (đơn vị: °C) lúc 12 giờ trưa tại một trạm quan trắc trong 10 ngày liên tiếp.<div class=\"exam-figure\"><svg viewBox=\"0 0 380 228\" role=\"img\" aria-label=\"Nhiệt độ lúc 12 giờ theo ngày, đơn vị độ C. 23, 24, 24, 32, 29, 25, 24, 23, 24, 25\" width=\"380\"><g stroke=\"#14344b\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M35 50H340\" stroke=\"#cdd9df\"/><path d=\"M35 90H340\" stroke=\"#cdd9df\"/><path d=\"M35 130H340\" stroke=\"#cdd9df\"/><path d=\"M35 170H340\" stroke=\"#cdd9df\"/><path d=\"M35 205V26l-4 9m4-9 4 9M35 201H354l-9-4m9 4-9 4\"/><polyline stroke=\"#186284\" stroke-width=\"2.5\" points=\"49,146 79,138 109,138 139,74 169,98 199,130 229,138 259,146 289,138 319,130\"/><circle cx=\"49\" cy=\"146\" r=\"2\" fill=\"#186284\"/><path d=\"M49 197v8\"/><circle cx=\"79\" cy=\"138\" r=\"2\" fill=\"#186284\"/><path d=\"M79 197v8\"/><circle cx=\"109\" cy=\"138\" r=\"2\" fill=\"#186284\"/><path d=\"M109 197v8\"/><circle cx=\"139\" cy=\"74\" r=\"2\" fill=\"#186284\"/><path d=\"M139 197v8\"/><circle cx=\"169\" cy=\"98\" r=\"2\" fill=\"#186284\"/><path d=\"M169 197v8\"/><circle cx=\"199\" cy=\"130\" r=\"2\" fill=\"#186284\"/><path d=\"M199 197v8\"/><circle cx=\"229\" cy=\"138\" r=\"2\" fill=\"#186284\"/><path d=\"M229 197v8\"/><circle cx=\"259\" cy=\"146\" r=\"2\" fill=\"#186284\"/><path d=\"M259 197v8\"/><circle cx=\"289\" cy=\"138\" r=\"2\" fill=\"#186284\"/><path d=\"M289 197v8\"/><circle cx=\"319\" cy=\"130\" r=\"2\" fill=\"#186284\"/><path d=\"M319 197v8\"/></g><g fill=\"#12344a\" font-size=\"15\" text-anchor=\"middle\"><text x=\"48\" y=\"18\">Nhiệt độ</text><text x=\"356\" y=\"221\">Ngày</text><text x=\"17\" y=\"175\">20</text><text x=\"17\" y=\"135\">25</text><text x=\"17\" y=\"95\">30</text><text x=\"17\" y=\"55\">35</text><text x=\"49\" y=\"137\">23</text><text x=\"79\" y=\"129\">24</text><text x=\"109\" y=\"129\">24</text><text x=\"139\" y=\"65\">32</text><text x=\"169\" y=\"89\">29</text><text x=\"199\" y=\"121\">25</text><text x=\"229\" y=\"129\">24</text><text x=\"259\" y=\"137\">23</text><text x=\"289\" y=\"129\">24</text><text x=\"319\" y=\"121\">25</text><text x=\"49\" y=\"221\">1</text><text x=\"79\" y=\"221\">2</text><text x=\"109\" y=\"221\">3</text><text x=\"139\" y=\"221\">4</text><text x=\"169\" y=\"221\">5</text><text x=\"199\" y=\"221\">6</text><text x=\"229\" y=\"221\">7</text><text x=\"259\" y=\"221\">8</text><text x=\"289\" y=\"221\">9</text><text x=\"319\" y=\"221\">10</text></g></svg></div>Tìm khoảng tứ phân vị của mẫu số liệu trên.",
+        "solution": "Sắp xếp tăng dần được $23,23,24,24,24,24,25,25,29,32$. Hai nửa có trung vị lần lượt là $Q_1=24$ và $Q_3=25$. Khoảng tứ phân vị bằng $25-24=1$ °C."
       },
       {
         "title": "Câu 3",
         "points": 1,
-        "question": "Hai người cùng kéo một con thuyền với hai lực $\\vec F_1=\\overrightarrow{OA},\\vec F_2=\\overrightarrow{OB}$ có độ lớn lần lượt là 400 N, 600 N (Hình 8). Cho biết góc giữa hai vectơ là $60^\\circ$. Tìm độ lớn của vectơ hợp lực $\\vec F$ là tổng của hai lực $\\vec F_1$ và $\\vec F_2$.<div class=\"exam-figure\"><svg viewBox=\"0 0 360 225\" role=\"img\" aria-label=\"Hình 8, hai lực kéo thuyền tạo góc 60 độ, OC là đường chéo hình bình hành\"><defs><marker id=\"m10arr\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0 0L6 3L0 6Z\" fill=\"#5f80df\"/></marker></defs><path d=\"M10 98H75L59 116H23ZM38 90V36L66 90Z\" fill=\"#d48242\"/><g stroke=\"#5f80df\" stroke-width=\"2.5\" marker-end=\"url(#m10arr)\"><path d=\"M75 98L161.6 48\"/><path d=\"M75 98L204.9 173\"/></g><path d=\"M161.6 48L291.5 123L204.9 173\" stroke=\"currentColor\" stroke-dasharray=\"5 4\" fill=\"none\"/><path d=\"M75 98L291.5 123\" stroke=\"#d75a35\" stroke-width=\"3\"/><path d=\"M291.5 123L279 116L278 127Z\" fill=\"#d75a35\"/><path d=\"M101 83A30 30 0 0 1 101 113\" stroke=\"currentColor\" fill=\"none\"/><g fill=\"currentColor\" font-size=\"16\"><text x=\"64\" y=\"91\">O</text><text x=\"158\" y=\"38\">A</text><text x=\"203\" y=\"192\">B</text><text x=\"300\" y=\"130\">C</text><text x=\"95\" y=\"65\">F₁</text><text x=\"120\" y=\"152\">F₂</text><text x=\"108\" y=\"97\">60^\\circ</text><text x=\"193\" y=\"105\">F</text><text x=\"153\" y=\"218\">Hình 8</text></g></svg></div>",
-        "solution": "Dùng quy tắc hình bình hành, $\\vec F=\\overrightarrow{OC}$. Bình phương độ lớn bằng $400^2+600^2+2\\cdot400\\cdot600\\cos60^\\circ=760000$. Vậy độ lớn hợp lực là $200\\sqrt{19}\\approx871{,}78\\,N$."
+        "question": "Cho hai tia $Ax,By$ với $AB=120$ (cm), $\\widehat{xAB}=60^\\circ$ và $By\\perp AB$. Chất điểm $X$ chuyển động trên tia $Ax$ bắt đầu từ $A$ với vận tốc 5 (cm/s), cùng lúc đó chất điểm $Y$ chuyển động trên tia $By$ bắt đầu từ $B$ với vận tốc $3\\sqrt3$ (cm/s). Sau $t$ (giây) chất điểm $X$ di chuyển được đoạn đường $AM$, chất điểm $Y$ di chuyển được đoạn đường $BN$. Tìm giá trị nhỏ nhất của đoạn $MN$. (làm tròn kết quả đến hàng đơn vị).<div class=\"exam-figure\"><svg viewBox=\"0 0 260 320\" role=\"img\" aria-label=\"Hai tia Ax và By, góc xAB bằng 60 độ và By vuông góc AB. M thuộc Ax, N thuộc By.\" width=\"260\"><g stroke=\"#14344b\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M26 284H206V20M26 284L177 22.46M196 284V274H206M63 284A37 37 0 0 0 44.5 251.96M101 154.1L206 128.12\"/><circle cx=\"26\" cy=\"284\" fill=\"#2e6bba\" r=\"3\"/><circle cx=\"206\" cy=\"284\" fill=\"#2e6bba\" r=\"3\"/><circle cx=\"101\" cy=\"154.1\" fill=\"#2e6bba\" r=\"3\"/><circle cx=\"206\" cy=\"128.12\" fill=\"#2e6bba\" r=\"3\"/></g><g fill=\"#12344a\" font-size=\"15\" text-anchor=\"middle\"><text x=\"16\" y=\"301\">A</text><text x=\"210\" y=\"302\">B</text><text x=\"88\" y=\"149\">M</text><text x=\"222\" y=\"132\">N</text><text x=\"181\" y=\"18\">x</text><text x=\"220\" y=\"25\">y</text><text x=\"76\" y=\"266\">60°</text></g></svg></div>",
+        "solution": "Chọn $A(0;0)$, $B(120;0)$. Tại thời điểm $t\\ge0$ ta có $M(5t/2;5\\sqrt3t/2)$ và $N(120;3\\sqrt3t)$. Khi đó $MN^2=(120-5t/2)^2+3t^2/4=7(t-300/7)^2+10800/7$. Dấu bằng khi $t=300/7$ giây. Giá trị nhỏ nhất của $MN$ là $60\\sqrt{21}/7\\approx39$ cm."
       }
     ]
   }

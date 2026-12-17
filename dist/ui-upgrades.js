@@ -53,7 +53,7 @@ function card(e) {
     e.essay?.length ? `<span>${e.essay.length} tự luận</span>` : ''
   ].filter(Boolean).join('');
 
-  return `<article class="exam-card" data-subject="${esc(e.subject)}"><div class="exam-body"><div class="card-top"><span class="subject-pill">${labels[e.subject] || 'Lớp 10'}</span><span class="card-code">${esc(e.id)}</span></div><h3>${esc(e.title)}</h3><div class="meta"><span>${uiIcon('clock')} ${e.minutes} phút</span>${partSpans}<span class="exam-total-attempts" title="Tổng số lượt đã nộp bài của đề này">${uiIcon('users')} ${totalAttempts} lượt làm</span></div>${sourceLine(e)}</div><div class="exam-actions">${status}${action}</div></article>`;
+  return `<article class="exam-card" data-subject="${esc(e.subject)}"><div class="exam-body"><div class="card-top"><span class="subject-pill">${labels[e.subject] || 'Lớp 10'}</span><span class="card-code">${esc(e.id)}</span></div><h3>${esc(e.title)}</h3><div class="meta"><span>Cuối học kì I</span><span>${uiIcon('clock')} ${e.minutes} phút</span>${partSpans}<span class="exam-total-attempts" title="Tổng số lượt đã nộp bài của đề này">${uiIcon('users')} ${totalAttempts} lượt làm</span></div>${sourceLine(e)}</div><div class="exam-actions">${status}${action}</div></article>`;
 }
 
 function tiles() {
@@ -107,7 +107,7 @@ function home() {
     <div class="workspace-heading">
       <div>
         <h1>Không gian ôn tập lớp 10</h1>
-        <p>Chọn môn học, tra cứu kiến thức trọng tâm và luyện đề theo đúng cấu trúc kiểm tra Học kì I.</p>
+        <p>Chọn môn học, tra cứu kiến thức trọng tâm và luyện đề cuối học kì I.</p>
       </div>
       <button class="btn btn-primary" data-viewto="subjects">Vào kho đề thi ${uiIcon('arrow-right', 'button-icon')}</button>
     </div>
@@ -150,7 +150,7 @@ function home() {
     <section class="recent-section">
       <div class="section-head">
         <div>
-          <h2>Đề luyện theo môn</h2>
+          <h2>Đề cuối học kì I theo môn</h2>
           <p>Mỗi môn một đề tiêu biểu để bắt đầu nhanh. Xem toàn bộ kho đề khi cần luyện thêm.</p>
         </div>
         <button class="text-link" data-viewto="subjects">Tất cả ${exams.length} đề ${uiIcon('arrow-right')}</button>
@@ -177,7 +177,7 @@ function catalog(index) {
     <div class="page-heading">
       <div>
         <h1>${name}</h1>
-        <p>${list.length ? `${list.length} bài luyện lớp 10 · Xem cấu trúc từng bài trên thẻ đề và lời giải sau khi nộp.` : 'Môn học này đang được cập nhật đề thi.'}</p>
+        <p>${list.length ? `${list.length} đề cuối học kì I lớp 10 · Xem lời giải sau khi nộp bài.` : 'Môn học này đang được cập nhật đề thi.'}</p>
       </div>
       ${subjectKey ? `<a href="#handbook-${subjectKey}" class="secondary handbook-quick-btn">${uiIcon('book-2')} Xem sổ tay kiến thức ${name} ${uiIcon('arrow-right')}</a>` : ''}
     </div>
@@ -249,8 +249,8 @@ function reviewPast(index) {
       return `<div class="${cls}"><b>${'ABCD'[idx]}.</b> <span>${cleanOptionText(opt)}</span> <span style="margin-left:auto;">${mark}</span></div>`;
     }).join('')}</div>` : '';
     const statusHtml = `<div class="review-status-row">
-      ${ok ? `<span class="badge-user-ans correct">${uiIcon('check')} Bạn đã chọn đúng (${'ABCD'[chosen]})</span>` : chosen === undefined ? `<span class="badge-user-ans unanswered">${uiIcon('alert-circle')} Bạn chưa chọn câu này (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">${uiIcon('x')} Bạn đã chọn: ${'ABCD'[chosen]}. ${cleanOptionText(q[1][chosen])}</span>`}
-      <span class="badge-correct-ans">${uiIcon('check')} Đáp án chuẩn: ${'ABCD'[q[2]]}. ${cleanOptionText(q[1][q[2]])}</span>
+      ${ok ? `<span class="badge-user-ans correct">${uiIcon('check')} Bạn đã chọn đúng (${'ABCD'[chosen]})</span>` : chosen === undefined ? `<span class="badge-user-ans unanswered">${uiIcon('alert-circle')} Bạn chưa chọn câu này (Bỏ trống · 0 điểm)</span>` : `<span class="badge-user-ans wrong">${uiIcon('x')} Bạn đã chọn: ${'ABCD'[chosen]}. ${optionBadgeText(q[1][chosen])}</span>`}
+      <span class="badge-correct-ans">${uiIcon('check')} Đáp án chuẩn: ${'ABCD'[q[2]]}. ${optionBadgeText(q[1][q[2]])}</span>
     </div>`;
     const explainText = q[3] || 'Áp dụng định nghĩa và kiến thức chuẩn trong chương trình SGK Lớp 10 để giải ra đáp án đúng.';
     const solutionHtml = `<div class="solution-box theme-study">
@@ -339,7 +339,7 @@ function reviewPast(index) {
       essayCards.push(`
         <div class="review-item" id="review-essay-${i}">
           <div class="review-item-header">
-            <span class="review-part-tag">Phần ${e.short?.length ? 'IV' : 'III'} · Tự luận</span>
+            <span class="review-part-tag">Phần ${essaySection(e)} · Tự luận</span>
             <span class="review-item-number">${esc(essay.title || `Câu ${i + 1}`)}</span>
           </div>
           <div class="review-q-text"><b>${esc(essay.title || `Câu ${i + 1}.`)}</b> ${essay.question}</div>
@@ -361,7 +361,7 @@ function reviewPast(index) {
     <div class="review-essay-section">
       <div class="section-head">
         <div>
-          <h2>Phần IV · Tự luận (${essayCards.length} câu)</h2>
+          <h2>Phần ${essaySection(e)} · Tự luận (${essayCards.length} câu)</h2>
           <p>Xem nhận xét của Gemini cho các câu đã chọn chấm AI, hoặc tự đối chiếu barem với những câu làm ra giấy.</p>
         </div>
       </div>

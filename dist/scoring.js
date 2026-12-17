@@ -86,8 +86,8 @@ renderExam=function(){
     const mcUnit = typeof activeExam.mcUnit === 'number' ? activeExam.mcUnit : 0.25;
     const sUnit = typeof activeExam.shortUnit === 'number' ? activeExam.shortUnit : (activeExam.subject === 'chemistry' ? 0.25 : 0.5);
     const essayPoints = typeof activeExam.essayPoints === 'number' ? activeExam.essayPoints : 3.0;
-    const graded=[activeExam.questions.length?`Phần I ${pointText(mcUnit)} điểm/câu`:null,activeExam.tf.length?'Phần II tối đa 1 điểm/câu':null,activeExam.short.length?`Phần III ${pointText(sUnit)} điểm/câu`:null].filter(Boolean);
-    line.insertAdjacentHTML('afterend',`<p class="grading-note">${graded.length?`Thang điểm tự chấm: ${graded.join(' · ')}.`:'Bài tự luyện.'}${activeExam.essay?.length && essayPoints>0?` Phần ${activeExam.short?.length ? 'IV' : 'III'} tối đa ${pointText(essayPoints)} điểm; chỉ các câu chọn AI mới được Gemini chấm tự động.`:''}</p>`);
+    const graded=[activeExam.questions.length?`Phần I ${mcUnit === 1/3 ? '1/3' : pointText(mcUnit)} điểm/câu`:null,activeExam.tf.length ? (activeExam.tfScoring === 'per-item' ? 'Phần II 0,25 điểm/ý' : 'Phần II tối đa 1 điểm/câu') : null,activeExam.short.length?`Phần III ${pointText(sUnit)} điểm/câu`:null].filter(Boolean);
+    line.insertAdjacentHTML('afterend',`<p class="grading-note">${graded.length?`Thang điểm tự chấm: ${graded.join(' · ')}.`:'Bài tự luyện.'}${activeExam.essay?.length && essayPoints>0?` Phần ${essaySection(activeExam)} tối đa ${pointText(essayPoints)} điểm; chỉ các câu chọn AI mới được Gemini chấm tự động.`:''}</p>`);
   }
 };
 function resultBadgeHtml(iconName) {
@@ -110,7 +110,7 @@ function buildScoreBreakdownHtml(e, score, r) {
     pills.push(`<span>Phần III <b>${pointText(score.short)} / ${pointText(e.short.length * sUnit)}</b></span>`);
   }
   if (Array.isArray(e.essay) && e.essay.length > 0) {
-    const partLabel = e.short?.length ? 'IV' : 'III';
+    const partLabel = essaySection(e);
     pills.push(score.essayMax > 0
       ? `<span>Phần ${partLabel} <b>${pointText(score.essay || 0)} / ${pointText(score.essayMax)}</b></span>`
       : `<span>Phần ${partLabel} <b>${e.essay.length} câu tự luận</b></span>`);

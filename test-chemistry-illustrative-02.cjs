@@ -1,28 +1,35 @@
 const assert = require('node:assert/strict');
-global.window = {};
-require('./dist/chemistry-illustrative-02.js');
-const exam = window.chemistryIllustrative02[0];
+const path = require('node:path');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const katex = require('katex');
+const source = fs.readFileSync(path.join(__dirname, 'dist/exams-chemistry-10.js'), 'utf8');
+const context = vm.createContext({window:{}});
+vm.runInContext(source, context);
+const exam = context.window.examsChemistry10.find(e => e.id === 'hoahoc-10-de-02');
 assert.equal(exam.subject, 'chemistry');
-assert.equal(exam.questions.length, 16);
+assert.match(exam.source.school, /Bình Chiểu/);
+assert.match(exam.source.year, /2024.2025/);
+assert.match(exam.source.note, /104/);
+assert.equal(exam.questions.length, 12);
+assert.equal(exam.tfScoring, 'per-item');
 assert.equal(exam.tf.length, 2);
-assert.deepEqual(exam.tf.map(group => group.items.length), [4, 4]);
-assert.equal(exam.short.length, 4);
-assert.equal(exam.essay.length, 3);
-assert.deepEqual(exam.questions.map(q => q[2]), [2,1,0,1,1,2,1,0,1,1,3,2,2,1,0,1]);
-assert.deepEqual(exam.tf.map(q => q.items.map(item => item[1])), [[true,true,false,true],[true,true,false,true]]);
-assert.deepEqual(exam.short.map(q => q.answer), ['5','12','9','3']);
+assert.equal(exam.short.length, 0);
+assert.deepEqual(Array.from(exam.essay, q => q.points), [1, 1.5, 2, 0.5]);
+assert.equal(Array.from(exam.questions, q => 'ABCD'[q[2]]).join(''), 'BCDDCBADABDA');
+assert.equal(Array.from(exam.tf, group => Array.from(group.items, it => it[1] ? 'Đ' : 'S').join('')).join(' '), 'SĐSĐ SSĐĐ');
 for (const [index, q] of exam.questions.entries()) {
-  assert.equal(q.length, 4, `MC ${index+1}`);
-  assert.equal(q[1].length, 4, `MC ${index+1} choices`);
-  assert(q[0].length > 35, `MC ${index+1} stem`);
-  assert(q[1].every(option => option.length > 1), `MC ${index+1} option`);
+  assert.equal(q.length, 4);
+  assert.equal(q[1].length, 4);
+  assert.ok(q[0].length > 35, 'MC ' + (index+1));
+  assert.ok(q[1].every(opt => opt.length > 1));
 }
-const math = [
-  ...exam.questions.flatMap(q => [q[0], ...q[1], q[3]]),
-  ...exam.tf.flatMap(g => [g.stem, ...g.items.map(item => item[0])]),
-  ...exam.short.map(q => q.question),
-  ...exam.essay.map(q => q.question)
-];
-for (const text of math) assert.equal((text.match(/\$/g) || []).length % 2, 0, `unbalanced math: ${text}`);
-assert(math.join(' ').includes('\\cdot10^{-19}'), 'electron charge formula');
-console.log('Chemistry PDF exam structure, keys, and math delimiters: OK');
+for (const i of [9,10]) assert.match(exam.questions[i][0], /<svg\b[^>]*viewBox=/);
+JSON.stringify(exam, (key,value) => {
+  if (typeof value === 'string') {
+    assert.equal((value.match(/\$/g) || []).length % 2, 0, key);
+    for (const [,math] of value.matchAll(/\$([^$]+)\$/g)) katex.renderToString(math, {throwOnError:true,strict:false});
+  }
+  return value;
+});
+console.log('Hóa 02, mã đề 104, câu hỏi, đáp án, thang điểm và hình vẽ đạt.');

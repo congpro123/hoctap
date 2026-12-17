@@ -60,64 +60,41 @@ const context = vm.createContext({
   console
 });
 
-for (const file of [
-  'supplied_exams.js',
-  'extra-exams.js',
-  'math-exams.js',
-  'app.js',
-  'ui-upgrades.js',
-  'scoring.js',
-  'dedup.js'
-]) {
-  vm.runInContext(fs.readFileSync(`dist/${file}`, 'utf8'), context, { filename: file });
+for (const file of ['exams-math-10.js', 'exams-physics-10.js', 'exams-chemistry-10.js',
+  'app.js', 'ui-upgrades.js', 'scoring.js']) {
+  vm.runInContext(fs.readFileSync('dist/' + file, 'utf8'), context, {filename: file});
 }
 
+// Keep the reference keys separate from the bank used by scoreExam.
+const keys = require('./tests/final-hk1-keys.json');
 const exams = vm.runInContext('exams', context);
-assert.equal(exams.length, 38, 'Tổng số đề thi phải là 38');
-
-for (const examId of ['toan-10-de-11', 'toan-10-de-12']) {
-  const e = exams.find(x => x.id === examId);
-  assert.ok(e, `Tìm thấy ${examId}`);
-  assert.equal(e.questions.length, 12, '12 câu trắc nghiệm');
-  assert.equal(e.tf.length, 2, '2 câu đúng sai');
-  assert.equal(e.short.length, 4, '4 câu trả lời ngắn');
-
-  // Kiểm tra đáp án chuẩn và điểm số tối đa
-  const perfectAnswers = {};
-  e.questions.forEach((q, i) => { perfectAnswers['m' + i] = q[2]; });
-  e.tf.forEach((q, i) => { q.items.forEach((it, j) => { perfectAnswers['t' + i + '-' + j] = it[1]; }); });
-  e.short.forEach((q, i) => { perfectAnswers['s' + i] = String(q.answer); });
-
-  const score = vm.runInContext(`scoreExam(exams.find(x => x.id === '${examId}'), ${JSON.stringify(perfectAnswers)}, false)`, context);
-  console.log(`Điểm số tối đa của ${examId}:`, score);
-  assert.equal(score.points, 7, 'Điểm đạt tối đa phải là 7/7');
-  assert.equal(score.correct, 24, '24/24 ý đúng');
-  assert.equal(score.total, 24, 'Tổng 24 ý');
+assert.equal(exams.length, 30);
+assert.deepEqual(Array.from(exams, e => e.id).sort(), Object.keys(keys).sort());
+for (const e of exams) {
+  const {mc, tf, short} = keys[e.id];
+  assert.equal(e.questions.length, mc.length, e.id);
+  assert.equal(e.tf.length * 4, tf.length, e.id);
+  assert.equal(e.short.length, short.length, e.id);
+  const answers = {};
+  Array.from(mc).forEach((letter, i) => {
+    const option = 'ABCD'.indexOf(letter);
+    assert.equal(e.questions[i][2], option, e.id + ' MC ' + (i + 1));
+    answers['m' + i] = option;
+  });
+  Array.from(tf).forEach((letter, i) => {
+    const group = Math.floor(i / 4);
+    assert.match(letter, /^[ĐS]$/);
+    assert.equal(e.tf[group].items[i % 4][1], letter === 'Đ', e.id + ' ĐS ' + (i + 1));
+    answers['t' + group + '-' + i % 4] = letter === 'Đ';
+  });
+  short.forEach((value, i) => {
+    assert.equal(Number(String(e.short[i].answer).replace(',', '.')), value, e.id + ' TLN ' + (i + 1));
+    answers['s' + i] = String(value).replace('.', ',');
+  });
+  const score = context.scoreExam(e, answers);
+  assert.equal(score.points, 10 - e.essayPoints, e.id);
+  assert.equal(score.points, score.max, e.id);
+  assert.equal(score.correct, mc.length + tf.length + short.length, e.id);
+  assert.equal(score.correct, score.total, e.id);
 }
-
-for (const examId of [
-  'hoahoc-10-de-11',
-  'hoahoc-10-de-12',
-  'hoahoc-10-de-13',
-  'hoahoc-10-de-14',
-  'hoahoc-10-de-15',
-  'hoahoc-10-de-16'
-]) {
-  const e = exams.find(x => x.id === examId);
-  assert.ok(e, `Tìm thấy ${examId}`);
-  assert.ok(e.questions.length >= 10, 'Ít nhất 10 câu trắc nghiệm');
-  assert.ok(e.tf.length >= 2, 'Ít nhất 2 câu đúng sai');
-  assert.ok(e.short.length >= 4, 'Ít nhất 4 câu trả lời ngắn');
-
-  const perfectAnswers = {};
-  e.questions.forEach((q, i) => { perfectAnswers['m' + i] = q[2]; });
-  e.tf.forEach((q, i) => { q.items.forEach((it, j) => { perfectAnswers['t' + i + '-' + j] = it[1]; }); });
-  e.short.forEach((q, i) => { perfectAnswers['s' + i] = String(q.answer); });
-
-  const score = vm.runInContext(`scoreExam(exams.find(x => x.id === '${examId}'), ${JSON.stringify(perfectAnswers)}, false)`, context);
-  console.log(`Điểm số tối đa của ${examId}:`, score);
-  assert.equal(score.points, score.max, 'Điểm trắc nghiệm tự động đạt tối đa');
-  assert.equal(score.correct, score.total, 'Tất cả các ý trả lời đúng');
-}
-
-console.log('✅ ĐÃ KIỂM TRA THÀNH CÔNG TẤT CẢ CÁC BỘ ĐỀ MỚI BỔ SUNG (Toán 11, 12 & Hóa học 11, 12, 13, 14, 15, 16)!');
+console.log('Đã đối chiếu đáp án khách quan và điểm của cả 30 đề.');

@@ -71,16 +71,14 @@ function createBrowserEnv(initialHash = '') {
   });
 
   // Nạp các script đúng theo thứ tự trong index.html:
-  // extra-exams.js -> math-exams.js -> supplied_exams.js -> handbook.js -> app.js -> ui-upgrades.js -> scoring.js -> dedup.js -> analytics.js
   const scriptOrder = [
-    'extra-exams.js',
-    'math-exams.js',
-    'supplied_exams.js',
+    'exams-chemistry-10.js',
+    'exams-math-10.js',
+    'exams-physics-10.js',
     'handbook.js',
     'app.js',
     'ui-upgrades.js',
     'scoring.js',
-    'dedup.js',
     'analytics.js'
   ];
 
@@ -101,7 +99,7 @@ assert.ok(appHtml1.includes('Sổ tay Công thức & Lý thuyết'), 'Tự độ
 console.log('Case 2: Người dùng mở trang chủ bình thường');
 const env2 = createBrowserEnv('');
 let appHtml2 = env2.elements.get('app').innerHTML;
-assert.ok(appHtml2.includes('Sổ tay Công thức & Lý thuyết Giữa kì I'), 'Trang chủ có banner Sổ tay');
+assert.ok(appHtml2.includes('Sổ tay kiến thức &amp; Thi đua'), 'Trang chủ có banner Sổ tay');
 
 // 3. Người dùng bấm nút mở sổ tay trên Sidebar:
 console.log('Case 3: Người dùng bấm vào nút Sổ tay kiến thức trên sidebar');
