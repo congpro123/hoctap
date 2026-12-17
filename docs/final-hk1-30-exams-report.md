@@ -1,6 +1,6 @@
 # 30 đề cuối học kì I lớp 10 · 17/12/2026
 
-**Chưa phát hành.** Nhánh final-hk1-30-exams tách từ b90927e, giữ worktree riêng. Chưa merge vào main, chưa push. Dự án cũ từ chối quyền xóa lịch sử. Website đã chuyển cấu hình sang KHKT.
+**Chưa phát hành.** Nhánh final-hk1-30-exams tách từ b90927e, giữ worktree riêng. Đã push [nhánh riêng](https://github.com/congpro123/hoctap/tree/final-hk1-30-exams) và đối chiếu commit 29d4ef0 với GitHub. Chưa merge vào main. Dự án cũ từ chối quyền xóa lịch sử. Website đã chuyển cấu hình sang KHKT.
 
 ## Lịch sử và tài khoản
 
@@ -47,7 +47,7 @@ HISTORY_EPOCH mới là 2026-12-16-final-hk1-30. Khi tải bản mới, ứng d�
 
 ## Kiểm thử trên nhánh riêng
 
-- npm run check, git diff --check và 13/13 tệp kiểm thử (test-*.cjs và tests/*.cjs) đều đạt, gồm test-30-exams-integrity.cjs và test-auth-and-admin.cjs. Kiểm thử đăng nhập và quản trị dùng môi trường giả lập.
+- npm run check, git diff --check và 15/15 tệp kiểm thử (test-*.cjs và tests/*.cjs) đều đạt, gồm test-30-exams-integrity.cjs và test-auth-and-admin.cjs. Kiểm thử đăng nhập và quản trị dùng môi trường giả lập.
 - 10 đề mỗi môn. Giao diện dùng “Cuối học kì I”. Kiểm tra loại các nhãn giữa kì trong tiêu đề, mô tả và ghi chú nguồn. Không phát hiện câu trùng toàn bộ khi xét cả lựa chọn và hình. Một số câu cùng lời dẫn có phương án hoặc đồ thị khác nhau.
 - 438 câu trắc nghiệm, 55 nhóm đúng sai và 64 câu trả lời ngắn. Bỏ trống được 0, điền đúng đạt tối đa phần khách quan. Toán 05 chấm tự động đủ 10 điểm. 29 đề còn lại có tổng cộng 88 câu tự luận. Mô phỏng tự luận đạt toàn bộ điểm cho tổng 10/10 khi phần khách quan đúng hết. Chưa gọi Gemini thật.
 - Chrome chạy không giao diện qua Playwright ở 375 và 1440 px, mỗi cỡ đều thử sáng và tối. Cả bốn lượt đều đạt trên 30 đề, 2.291 biểu thức KaTeX, 91 SVG trong đề và 4 SVG bổ sung khi xem lời giải. Không thấy lỗi phân tích công thức, tràn ngang hoặc nhãn vượt khung theo phép đo tự động. Không dùng ảnh chụp trang đề.
