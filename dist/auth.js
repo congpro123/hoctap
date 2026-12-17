@@ -78,6 +78,10 @@
   const DEFAULT_USERS = [DEFAULT_ADMIN, DEFAULT_STUDENT_CONGPRO, DEFAULT_STUDENT_CONG];
 
   // 1. Adapter Đồng bộ Cơ sở Dữ liệu Đám mây (Google Firebase Realtime Database)
+  function publicProfile({ id, username, name, role, createdAt }) {
+    return { id, username, name, role, createdAt };
+  }
+
   const CloudDB = {
     isSyncing: false,
     status: 'unknown', // 'online' | 'limited' | 'offline' | 'unknown'
@@ -116,8 +120,7 @@
               this.status = 'online';
               this.engine = 'firebase';
               this.statusMessage = 'Đã kết nối và đồng bộ Google Firebase Realtime Database.';
-              if (Array.isArray(data)) return data;
-              if (typeof data === 'object') return Object.values(data);
+              if (typeof data === 'object') return Object.values(data).filter(u => u && typeof u.username === 'string').map(publicProfile);
             }
           }
         } catch (err) {
@@ -150,7 +153,7 @@
           const res = await fetch(`${fbUrl}/users.json`, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(merged)
+            body: JSON.stringify(merged.map(publicProfile))
           });
           if (res.ok) {
             this.status = 'online';
@@ -352,7 +355,7 @@
       }
 
       const users = this.getLocalUsers();
-      let found = users.find(x => x.username.toLowerCase() === u && String(x.password) === p);
+      let found = users.find(x => x.username.toLowerCase() === u && x.password != null && String(x.password) === p);
 
       if (!found) {
         return { success: false, message: 'Tên đăng nhập hoặc mật khẩu không chính xác. Vui lòng thử lại.' };
@@ -1181,7 +1184,7 @@
           }
           target.password = newPass;
           this.saveLocalUsers(users);
-          CloudDB.pushUser(target);
+          // Đổi mật khẩu cục bộ không cần ghi hồ sơ lên Firebase.
           this.closeModal();
         };
       }

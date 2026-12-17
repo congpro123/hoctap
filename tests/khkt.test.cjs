@@ -29,4 +29,16 @@ for (const file of ['auth','leaderboard','exam-presence']) {
   ctx.fetch = async () => ({ok:true,json:async()=>null});
   assert.equal((await db.fetchUsers()).length,0);
   assert.equal((await db.fetchResults()).length,0);
+  let payload;
+  ctx.fetch = async (url, opts) => {
+    if (opts.method === 'PUT') payload = JSON.parse(opts.body);
+    return {ok:true, json:async()=>null};
+  };
+  const demo = {id:'u-demo', username:'demo', name:'Demo', role:'student', password:'local-only', token:'private'};
+  ctx.window.auth.getLocalUsers = () => [demo];
+  await db.pushUser(demo);
+  assert.deepEqual(payload, [{id:'u-demo',username:'demo',name:'Demo',role:'student'}]);
+  assert.equal(demo.password,'local-only');
+  ctx.window.auth.getLocalUsers = () => payload;
+  assert.equal(ctx.window.auth.login('demo','undefined').success,false);
 })().catch(err=>{console.error(err);process.exitCode=1});
