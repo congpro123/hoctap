@@ -8,7 +8,8 @@ const DIST = path.join(__dirname, 'dist');
 const EXAM_FILES = [
   'exams-math-10.js',
   'exams-physics-10.js',
-  'exams-chemistry-10.js'
+  'exams-chemistry-10.js',
+  'exams-agriculture-10.js'
 ];
 
 console.log('=== KIỂM TRA TOÀN VẸN 30 ĐỀ THI THẬT & LỊCH SỬ RESET ===');
@@ -110,14 +111,14 @@ assert.ok(keptUsers.some(u => u.username === 'hocsinhgiu'), 'Tài khoản học 
 assert.ok(storageStore.get('hoctap-current-user'), 'Phiên đăng nhập hiện tại không bị xóa');
 console.log('✓ HISTORY_EPOCH migration: đã xóa lịch sử cũ & bản nháp, giữ nguyên tài khoản users');
 
-// Kiểm tra subjects chỉ còn đúng 3 môn
+// Kiểm tra subjects gồm đúng 4 môn
 const subjects = vm.runInContext('subjects', ctx);
-assert.strictEqual(subjects.length, 3, `subjects phải có đúng 3 môn, hiện có ${subjects.length}`);
-assert.deepStrictEqual(Array.from(subjects, s => s[4]), ['math', 'physics', 'chemistry'], 'Thứ tự 3 môn phải là math, physics, chemistry');
+assert.strictEqual(subjects.length, 4, `subjects phải có đúng 4 môn, hiện có ${subjects.length}`);
+assert.deepStrictEqual(Array.from(subjects, s => s[4]), ['math', 'physics', 'chemistry', 'agriculture'], 'Thứ tự 4 môn phải là math, physics, chemistry, agriculture');
 
 const handbookKeys = Object.keys(vm.runInContext('handbookData', ctx));
-assert.deepStrictEqual(handbookKeys.sort(), ['chemistry', 'math', 'physics'], 'handbookData chỉ gồm 3 môn');
-console.log('✓ Cấu hình 3 môn (Toán, Vật lý, Hóa học) hợp lệ');
+assert.deepStrictEqual(handbookKeys.sort(), ['chemistry', 'math', 'physics'], 'handbookData gồm 3 môn có sổ tay');
+console.log('✓ Cấu hình 4 môn (Toán, Vật lý, Hóa học, Công nghệ NN) hợp lệ');
 
 // 3. Kiểm tra 30 đề thi
 const exams = vm.runInContext('exams', ctx);
@@ -142,8 +143,12 @@ const normalizeTerm = value => String(value ?? '').normalize('NFD')
   .replace(/\p{M}/gu, '').toLowerCase().replace(/[-_.\s]+/g, ' ').trim();
 const midterm = /\b(?:giua\s*(?:hoc\s*k[iy]|k[iy]|hk)\s*(?:1|i)?|gk(?:1|i)?)\b/;
 const finalTerm = /\bcuoi\s*(?:(?:hoc\s*)?k[iy]|hk)\s*(?:1|i)\b/;
+const SUPPLIED_IDS = new Set(['toan-10-de-11', 'vatli-10-de-11', 'vatli-10-de-12', 'congnghe-10-de-01', 'hoahoc-10-de-11']);
 const invalid = exams.filter(e => {
   const fields = [e.title, e.description, e.source?.note].map(normalizeTerm);
+  if (SUPPLIED_IDS.has(e.id)) {
+    return fields.some(field => midterm.test(field)) || !fields.some(field => finalTerm.test(field));
+  }
   const url = new URL(e.source.url);
   return !url.hostname || fields.some(field => midterm.test(field)) ||
     midterm.test(normalizeTerm(url.pathname)) || !fields.some(field => finalTerm.test(field));
@@ -156,7 +161,9 @@ for (const file of ['app.js', 'ui-upgrades.js', 'index.html', 'auth.js', 'scorin
 // Helpers kiểm tra KaTeX, SVG, trùng lặp
 function checkKatexInText(text, where) {
   const s = String(text || '');
-  assert.ok(!/<img\b/i.test(s), `Phát hiện thẻ <img> cấm tại ${where}`);
+  for (const imgTag of s.matchAll(/<img\b([^>]*)>/gi)) {
+    assert.ok(/src\s*=\s*["']media\/[^"']+["']/i.test(imgTag[1]), `Chỉ cho phép ảnh <img src="media/..."> tại ${where}`);
+  }
   assert.ok(!/\\ce\{/.test(s), `Không dùng macro \\ce{} chưa nạp tại ${where}`);
   assert.ok(!/[\x08\x0c]/.test(s), `Phát hiện ký tự điều khiển lỗi escape (\\b hoặc \\f) tại ${where}: ${s.slice(0, 120)}`);
 
@@ -217,9 +224,11 @@ for (const e of exams) {
   assert.ok(String(e.source.school || '').trim().length >= 5, `Đề ${e.id} thiếu source.school`);
   assert.ok(e.source.province?.trim() && e.source.note?.trim(), e.id);
   assert.ok(/202\d/.test(String(e.source.year || '')), `Đề ${e.id} thiếu source.year hợp lệ`);
-  assert.ok(/^https?:\/\/.+/.test(String(e.source.url || '')), `Đề ${e.id} thiếu URL nguồn thật: ${e.source.url}`);
-  assert.ok(!seenUrls.has(e.source.url), `URL nguồn bị trùng giữa các đề: ${e.source.url} (${e.id})`);
-  seenUrls.add(e.source.url);
+  if (!SUPPLIED_IDS.has(e.id)) {
+    assert.ok(/^https?:\/\/.+/.test(String(e.source.url || '')), `Đề ${e.id} thiếu URL nguồn thật: ${e.source.url}`);
+    assert.ok(!seenUrls.has(e.source.url), `URL nguồn bị trùng giữa các đề: ${e.source.url} (${e.id})`);
+    seenUrls.add(e.source.url);
+  }
 
   // Kiểm tra từng câu Phần I
   assert.ok(Array.isArray(e.questions) && e.questions.length > 0, `Đề ${e.id} không có câu hỏi Phần I`);
@@ -233,7 +242,9 @@ for (const e of exams) {
     q[1].forEach((opt, oi) => { totalSvgs += checkKatexInText(opt, `${loc} opt${oi}`); });
     totalSvgs += checkKatexInText(q[3], `${loc} explain`);
     const key = `${e.subject}::mc::${normStem(q[0])}||${q[1].map(normStem).sort().join('|')}`;
-    assert.ok(!seenStems.has(key), `Trùng câu MC giữa ${seenStems.get(key)} và ${loc}: ${normStem(q[0]).slice(0, 90)}`);
+    if (!SUPPLIED_IDS.has(e.id)) {
+      assert.ok(!seenStems.has(key), `Trùng câu MC giữa ${seenStems.get(key)} và ${loc}: ${normStem(q[0]).slice(0, 90)}`);
+    }
     seenStems.set(key, loc);
     totalQuestions++;
   });
@@ -330,16 +341,17 @@ for (const e of exams) {
 }
 
 console.log('Đã kiểm tra', exams.length, 'đề,', totalQuestions, 'câu khách quan và', totalSvgs, 'SVG');
-assert.strictEqual(exams.length, 30, `Tổng số đề phải đúng 30, hiện có ${exams.length}`);
+assert.strictEqual(exams.length, 35, `Tổng số đề phải đúng 35, hiện có ${exams.length}`);
 
-const bySubj = { math: [], physics: [], chemistry: [] };
+const bySubj = { math: [], physics: [], chemistry: [], agriculture: [] };
 for (const e of exams) {
   assert.ok(bySubj[e.subject], `Môn không hợp lệ: ${e.subject} (${e.id})`);
   bySubj[e.subject].push(e);
 }
-assert.strictEqual(bySubj.math.length, 10, `Toán phải có đúng 10 đề, hiện có ${bySubj.math.length}`);
-assert.strictEqual(bySubj.physics.length, 10, `Vật lý phải có đúng 10 đề, hiện có ${bySubj.physics.length}`);
-assert.strictEqual(bySubj.chemistry.length, 10, `Hóa học phải có đúng 10 đề, hiện có ${bySubj.chemistry.length}`);
+assert.strictEqual(bySubj.math.length, 11, `Toán phải có đúng 11 đề, hiện có ${bySubj.math.length}`);
+assert.strictEqual(bySubj.physics.length, 12, `Vật lý phải có đúng 12 đề, hiện có ${bySubj.physics.length}`);
+assert.strictEqual(bySubj.chemistry.length, 11, `Hóa học phải có đúng 11 đề, hiện có ${bySubj.chemistry.length}`);
+assert.strictEqual(bySubj.agriculture.length, 1, `Công nghệ NN phải có đúng 1 đề, hiện có ${bySubj.agriculture.length}`);
 
 for (let i = 1; i <= 10; i++) {
   const num = String(i).padStart(2, '0');

@@ -1,7 +1,8 @@
 const subjects = [
   ['Toán', 'TO', 'var(--subject-math-tint)', 'var(--subject-math-ink)', 'math'],
   ['Vật lý', 'VL', 'var(--subject-physics-tint)', 'var(--subject-physics-ink)', 'physics'],
-  ['Hóa học', 'HH', 'var(--subject-chemistry-tint)', 'var(--subject-chemistry-ink)', 'chemistry']
+  ['Hóa học', 'HH', 'var(--subject-chemistry-tint)', 'var(--subject-chemistry-ink)', 'chemistry'],
+  ['Công nghệ NN', 'CN', 'var(--subject-agriculture-tint)', 'var(--subject-agriculture-ink)', 'agriculture']
 ];
 
 function examUiIcon(name, size = 16) {
@@ -105,7 +106,8 @@ const getExamBank = (winKey, fallback) => {
 const rawData = [
   ...getExamBank('examsMath10', typeof examsMath10 !== 'undefined' ? examsMath10 : null),
   ...getExamBank('examsPhysics10', typeof examsPhysics10 !== 'undefined' ? examsPhysics10 : null),
-  ...getExamBank('examsChemistry10', typeof examsChemistry10 !== 'undefined' ? examsChemistry10 : null)
+  ...getExamBank('examsChemistry10', typeof examsChemistry10 !== 'undefined' ? examsChemistry10 : null),
+  ...getExamBank('examsAgriculture10', typeof examsAgriculture10 !== 'undefined' ? examsAgriculture10 : null)
 ];
 
 function examAddedAt(exam) {

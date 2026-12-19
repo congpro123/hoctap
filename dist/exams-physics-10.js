@@ -2639,9 +2639,754 @@ const examsPhysics10 = [
         "solution": "Đổi thể tích $V = 2{,}5\\text{ dm}^3 = 2{,}5 \\times 10^{-3}\\text{ m}^3$.<br>a) (0,5 điểm) Lực đẩy Archimedes tác dụng lên quả cầu khi nhúng chìm hoàn toàn:<br>$$F_A = \\rho \\cdot g \\cdot V = 1000 \\cdot 10 \\cdot 2{,}5 \\times 10^{-3} = 25\\text{ N}$$<br>b) (0,5 điểm) Trọng lượng của quả cầu là $P = mg = 0{,}5 \\cdot 10 = 5\\text{ N}$. Vì $F_A \\gt P$ ($25\\text{ N} \\gt 5\\text{ N}$) nên khi thả ra quả cầu sẽ <b>nổi lên trên mặt nước</b>."
       }
     ]
-  }
-];
-
-if (typeof window !== 'undefined') {
-  window.examsPhysics10 = examsPhysics10;
+  },
+{
+  "id": "vatli-10-de-11",
+  "title": "Đề 11 · THPT chuyên Lê Quý Đôn",
+  "subject": "physics",
+  "school": "Trường THPT chuyên Lê Quý Đôn",
+  "province": "Việt Nam",
+  "year": "2025–2026",
+  "description": "Đề kiểm tra cuối học kì I Vật lý 10 · Trường THPT chuyên Lê Quý Đôn (18 câu nhiều lựa chọn, 4 câu Đúng/Sai, 6 câu trả lời ngắn · 45 phút).",
+  "source": {
+    "school": "Trường THPT chuyên Lê Quý Đôn",
+    "province": "Việt Nam",
+    "year": "2025–2026",
+    "note": "Đề kiểm tra cuối học kì I Vật lý 10 (ảnh chụp đề do người dùng cung cấp)."
+  },
+  "minutes": 45,
+  "mcUnit": 0.25,
+  "shortUnit": 0.25,
+  "questions": [
+    [
+      "Trong các biển báo sau, biển báo nào cảnh báo nơi nguy hiểm về điện?",
+      [
+        "<svg viewBox=\"0 0 80 72\" width=\"76\" height=\"68\" role=\"img\" aria-label=\"Biển báo dấu chấm than\" style=\"display:inline-block;vertical-align:middle;color:var(--text-primary,currentColor)\"><polygon points=\"40,6 74,64 6,64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><line x1=\"40\" y1=\"26\" x2=\"40\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"55\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+        "<svg viewBox=\"0 0 80 72\" width=\"76\" height=\"68\" role=\"img\" aria-label=\"Biển báo hóa chất ăn mòn\" style=\"display:inline-block;vertical-align:middle;color:var(--text-primary,currentColor)\"><polygon points=\"40,6 74,64 6,64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M24,56 h32 v4 H24 z\" fill=\"currentColor\"/><path d=\"M28,36 l10,-8 l4,5 l-10,8 z\" fill=\"currentColor\"/><circle cx=\"34\" cy=\"48\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"46\" cy=\"46\" r=\"2.5\" fill=\"currentColor\"/></svg>",
+        "<svg viewBox=\"0 0 80 72\" width=\"76\" height=\"68\" role=\"img\" aria-label=\"Biển báo nguy hiểm về điện\" style=\"display:inline-block;vertical-align:middle;color:var(--text-primary,currentColor)\"><polygon points=\"40,6 74,64 6,64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"43,21 33,40 43,40 37,57\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "<svg viewBox=\"0 0 80 72\" width=\"76\" height=\"68\" role=\"img\" aria-label=\"Biển báo phóng xạ\" style=\"display:inline-block;vertical-align:middle;color:var(--text-primary,currentColor)\"><polygon points=\"40,6 74,64 6,64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"43\" r=\"3\" fill=\"currentColor\"/><path d=\"M40,43 L31,29 A16,16 0 0 1 49,29 Z\" fill=\"currentColor\"/><path d=\"M40,43 L56,43 A16,16 0 0 1 48,57 Z\" fill=\"currentColor\"/><path d=\"M40,43 L32,57 A16,16 0 0 1 24,43 Z\" fill=\"currentColor\"/></svg>"
+      ],
+      2,
+      "Biển báo hình tam giác có tia sét (C) là biển cảnh báo nguy hiểm về điện."
+    ],
+    [
+      "Trong thí nghiệm để thực hành tính <b>sai</b> số của chiều dài chiếc bút chì như hình bên. Biết <b>sai</b> số dụng cụ lấy bằng một nửa ĐCNN trên dụng cụ đo, kết quả thu được là<svg viewBox=\"0 0 360 110\" width=\"360\" height=\"110\" class=\"exam-diagram\" role=\"img\" aria-label=\"Thước đo chiều dài bút chì từ 0 đến 6,2 cm\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <rect x=\"20\" y=\"14\" width=\"188\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <polygon points=\"208,14 232,21 208,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <polygon points=\"224,18.7 232,21 224,23.3\" fill=\"currentColor\"/>\n  <rect x=\"20\" y=\"34\" width=\"320\" height=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"26\" y1=\"34\" x2=\"26\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"29\" y1=\"34\" x2=\"29\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"32\" y1=\"34\" x2=\"32\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"35\" y1=\"34\" x2=\"35\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"34\" x2=\"38\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"41\" y1=\"34\" x2=\"41\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"44\" y1=\"34\" x2=\"44\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"47\" y1=\"34\" x2=\"47\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"50\" y1=\"34\" x2=\"50\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"53\" y1=\"34\" x2=\"53\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"56\" y1=\"34\" x2=\"56\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"59\" y1=\"34\" x2=\"59\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"62\" y1=\"34\" x2=\"62\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"65\" y1=\"34\" x2=\"65\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"68\" y1=\"34\" x2=\"68\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"71\" y1=\"34\" x2=\"71\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"74\" y1=\"34\" x2=\"74\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"77\" y1=\"34\" x2=\"77\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"80\" y1=\"34\" x2=\"80\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"83\" y1=\"34\" x2=\"83\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"86\" y1=\"34\" x2=\"86\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"89\" y1=\"34\" x2=\"89\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"92\" y1=\"34\" x2=\"92\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"95\" y1=\"34\" x2=\"95\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"98\" y1=\"34\" x2=\"98\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"101\" y1=\"34\" x2=\"101\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"104\" y1=\"34\" x2=\"104\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"107\" y1=\"34\" x2=\"107\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"34\" x2=\"110\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"113\" y1=\"34\" x2=\"113\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"116\" y1=\"34\" x2=\"116\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"119\" y1=\"34\" x2=\"119\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"122\" y1=\"34\" x2=\"122\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"125\" y1=\"34\" x2=\"125\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"128\" y1=\"34\" x2=\"128\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"131\" y1=\"34\" x2=\"131\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"137\" y1=\"34\" x2=\"137\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"140\" y1=\"34\" x2=\"140\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"143\" y1=\"34\" x2=\"143\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"146\" y1=\"34\" x2=\"146\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"149\" y1=\"34\" x2=\"149\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"152\" y1=\"34\" x2=\"152\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"34\" x2=\"155\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"158\" y1=\"34\" x2=\"158\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"161\" y1=\"34\" x2=\"161\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"164\" y1=\"34\" x2=\"164\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"167\" y1=\"34\" x2=\"167\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"170\" y1=\"34\" x2=\"170\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"173\" y1=\"34\" x2=\"173\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"176\" y1=\"34\" x2=\"176\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"179\" y1=\"34\" x2=\"179\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"182\" y1=\"34\" x2=\"182\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"185\" y1=\"34\" x2=\"185\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"188\" y1=\"34\" x2=\"188\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"191\" y1=\"34\" x2=\"191\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"194\" y1=\"34\" x2=\"194\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"197\" y1=\"34\" x2=\"197\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"200\" y1=\"34\" x2=\"200\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"203\" y1=\"34\" x2=\"203\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"206\" y1=\"34\" x2=\"206\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"209\" y1=\"34\" x2=\"209\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"212\" y1=\"34\" x2=\"212\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"215\" y1=\"34\" x2=\"215\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"218\" y1=\"34\" x2=\"218\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"221\" y1=\"34\" x2=\"221\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"224\" y1=\"34\" x2=\"224\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"227\" y1=\"34\" x2=\"227\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"34\" x2=\"230\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"233\" y1=\"34\" x2=\"233\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"236\" y1=\"34\" x2=\"236\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"239\" y1=\"34\" x2=\"239\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"242\" y1=\"34\" x2=\"242\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"245\" y1=\"34\" x2=\"245\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"248\" y1=\"34\" x2=\"248\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"251\" y1=\"34\" x2=\"251\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"254\" y1=\"34\" x2=\"254\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"257\" y1=\"34\" x2=\"257\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"260\" y1=\"34\" x2=\"260\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"263\" y1=\"34\" x2=\"263\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"266\" y1=\"34\" x2=\"266\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"269\" y1=\"34\" x2=\"269\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"272\" y1=\"34\" x2=\"272\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"275\" y1=\"34\" x2=\"275\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"34\" x2=\"278\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"281\" y1=\"34\" x2=\"281\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"284\" y1=\"34\" x2=\"284\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"287\" y1=\"34\" x2=\"287\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"290\" y1=\"34\" x2=\"290\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"293\" y1=\"34\" x2=\"293\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"296\" y1=\"34\" x2=\"296\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"299\" y1=\"34\" x2=\"299\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"302\" y1=\"34\" x2=\"302\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"305\" y1=\"34\" x2=\"305\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"308\" y1=\"34\" x2=\"308\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"311\" y1=\"34\" x2=\"311\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"314\" y1=\"34\" x2=\"314\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"317\" y1=\"34\" x2=\"317\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"320\" y1=\"34\" x2=\"320\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"323\" y1=\"34\" x2=\"323\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.9\"/><line x1=\"326\" y1=\"34\" x2=\"326\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <text x=\"26\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">0</text><text x=\"56\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">1</text><text x=\"86\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">2</text><text x=\"116\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">3</text><text x=\"146\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">4</text><text x=\"176\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">5</text><text x=\"206\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">6</text><text x=\"236\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">7</text><text x=\"266\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">8</text><text x=\"296\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">9</text><text x=\"326\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">10</text>\n  <text x=\"26\" y=\"84\" font-size=\"10\" fill=\"currentColor\">cm</text>\n  <line x1=\"232\" y1=\"21\" x2=\"232\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/>\n</svg>",
+      [
+        "$\\ell = 6{,}1 \\pm 0{,}1\\text{ (cm)}$",
+        "$\\ell = 6{,}2 \\pm 0{,}1\\text{ (cm)}$",
+        "$\\ell = 6{,}2 \\pm 0{,}05\\text{ (cm)}$",
+        "$\\ell = 6{,}1 \\pm 0{,}05\\text{ (cm)}$"
+      ],
+      2,
+      "ĐCNN của thước là $0{,}1\\text{ cm}$, nên sai số dụng cụ $\\Delta\\ell_{dc} = 0{,}05\\text{ cm}$. Đầu bút chì chỉ vạch $6{,}2\\text{ cm}$, do đó $\\ell = 6{,}2 \\pm 0{,}05\\text{ (cm)}$."
+    ],
+    [
+      "Nêu tên các dụng cụ thí nghiệm dùng để xác định gia tốc rơi tự do trong hình vẽ bên theo các gợi ý sau:<br>a – Viên bi thép<br>b – Cổng quang điện<br>c – Nam châm điện<br>d – Giá có gắn thước chia chiều dài<br>e – Đồng hồ đo thời gian<br>f – Công tắc điều khiển<img src=\"media/vl11-roi-tu-do.jpg\" alt=\"Bộ dụng cụ thí nghiệm đo gia tốc rơi tự do\" loading=\"lazy\" style=\"display:block;margin:8px auto;max-width:220px;border-radius:8px;\">",
+      [
+        "(1) – c; (2) – a; (3) – e; (4) – d; (5) – b; (6) – f",
+        "(1) – c; (2) – e; (3) – a; (4) – d; (5) – b; (6) – f",
+        "(1) – c; (2) – a; (3) – b; (4) – d; (5) – e; (6) – f",
+        "(1) – a; (2) – c; (3) – e; (4) – d; (5) – b; (6) – f"
+      ],
+      2,
+      "(1) Nam châm điện (c), (2) Viên bi thép (a), (3) Cổng quang điện (b), (4) Giá có gắn thước chia chiều dài (d), (5) Đồng hồ đo thời gian (e), (6) Công tắc điều khiển (f)."
+    ],
+    [
+      "<i>Sử dụng các thông tin sau cho câu 4 và câu 5:</i> Một người tập thể dục chạy trên một đường thẳng (chỉ theo một chiều). Lúc đầu, người đó chạy với tốc độ trung bình là $5\\text{ m/s}$ trong thời gian $4\\text{ phút}$. Sau đó, người ấy chạy đều với tốc độ trung bình là $4\\text{ m/s}$ trong thời gian $2\\text{ phút}$.<br><b>Câu 4:</b> Hỏi người ấy chạy được quãng đường bằng bao nhiêu?",
+      [
+        "$1920\\text{ m}$",
+        "$1200\\text{ m}$",
+        "$720\\text{ m}$",
+        "$1680\\text{ m}$"
+      ],
+      3,
+      "$s = v_1 t_1 + v_2 t_2 = 5\\cdot(4\\cdot 60) + 4\\cdot(2\\cdot 60) = 1200 + 480 = 1680\\text{ m}$."
+    ],
+    [
+      "<i>Sử dụng các thông tin trên:</i><br><b>Câu 5:</b> Tốc độ trung bình trong toàn bộ thời gian chạy bằng bao nhiêu?",
+      [
+        "$16{,}8\\text{ km/h}$",
+        "$16{,}5\\text{ km/h}$",
+        "$17{,}9\\text{ km/h}$",
+        "$12\\text{ km/h}$"
+      ],
+      0,
+      "$v_{tb} = \\frac{s}{t_1 + t_2} = \\frac{1680}{360} = \\frac{14}{3}\\text{ m/s} = \\frac{14}{3}\\cdot 3{,}6 = 16{,}8\\text{ km/h}$."
+    ],
+    [
+      "Trong thí nghiệm ống Newton để khảo sát sự rơi tự do như hình bên, nhận định nào sau đây là <b>sai</b>?<svg viewBox=\"0 0 320 210\" width=\"320\" height=\"210\" class=\"exam-diagram\" role=\"img\" aria-label=\"Thí nghiệm ống Newton trong không khí và chân không\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <g transform=\"translate(40,10)\">\n    <rect x=\"28\" y=\"16\" width=\"24\" height=\"145\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"40\" cy=\"161\" rx=\"28\" ry=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n    <rect x=\"35\" y=\"6\" width=\"10\" height=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n    <circle cx=\"40\" cy=\"122\" r=\"4\" fill=\"currentColor\"/>\n    <path d=\"M34,48 Q42,40 48,46 Q41,52 34,48 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/>\n    <text x=\"40\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a) Trong ống có</text>\n    <text x=\"40\" y=\"195\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">không khí</text>\n  </g>\n  <g transform=\"translate(185,10)\">\n    <rect x=\"28\" y=\"16\" width=\"24\" height=\"145\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"40\" cy=\"161\" rx=\"28\" ry=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n    <rect x=\"35\" y=\"6\" width=\"10\" height=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n    <circle cx=\"38\" cy=\"122\" r=\"4\" fill=\"currentColor\"/>\n    <path d=\"M40,118 Q47,110 51,116 Q45,123 40,118 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/>\n    <text x=\"40\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">b) Trong ống không</text>\n    <text x=\"40\" y=\"195\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">có không khí</text>\n  </g>\n</svg>",
+      [
+        "Trong không khí các vật có thể rơi nhanh, chậm khác nhau.",
+        "Sự rơi nhanh hay chậm của vật phụ thuộc vào độ lớn của lực cản không khí tác dụng lên vật.",
+        "Lực cản càng lớn so với trọng lực tác dụng lên vật thì vật sẽ rơi càng nhanh và ngược lại.",
+        "Trong ống không có không khí thì các vật sẽ rơi nhanh như nhau."
+      ],
+      2,
+      "Lực cản càng lớn so với trọng lực thì vật rơi càng chậm, không phải càng nhanh."
+    ],
+    [
+      "Đặc điểm nào sau đây cho biết vật chuyển động thẳng biến đổi đều?",
+      [
+        "Gia tốc không đổi.",
+        "Tốc độ không đổi.",
+        "Vận tốc không đổi.",
+        "Gia tốc tăng đều."
+      ],
+      0,
+      "Chuyển động thẳng biến đổi đều có vectơ gia tốc không đổi theo thời gian."
+    ],
+    [
+      "Ở nơi có gia tốc rơi tự do là $g$, từ độ cao $h$ so với mặt đất, một vật được ném ngang với tốc độ ban đầu $v$. Tầm bay của vật là",
+      [
+        "$v\\sqrt{\\dfrac{h}{2g}}$",
+        "$v\\cdot\\dfrac{2h}{g}$",
+        "$v\\cdot\\dfrac{h}{2g}$",
+        "$v\\sqrt{\\dfrac{2h}{g}}$"
+      ],
+      3,
+      "Thời gian rơi $t = \\sqrt{\\frac{2h}{g}}$, tầm ném xa $L = v\\cdot t = v\\sqrt{\\frac{2h}{g}}$."
+    ],
+    [
+      "Một đoàn tàu cao tốc đang chạy thẳng đều thì người lái tàu giảm vận tốc của tàu đến khi dừng hẳn được biểu diễn như đồ thị bên. Quãng đường tàu đi được trong $100\\text{ giây}$ là<svg viewBox=\"0 0 240 175\" width=\"240\" height=\"175\" class=\"exam-diagram\" role=\"img\" aria-label=\"Đồ thị vận tốc theo thời gian từ 100 m/s giảm đều về 0 tại 500 s\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <defs><marker id=\"arrV11\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"currentColor\"/></marker></defs>\n  <line x1=\"45\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"100\" x2=\"200\" y2=\"100\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"80\" x2=\"200\" y2=\"80\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"60\" x2=\"200\" y2=\"60\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"40\" x2=\"200\" y2=\"40\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/>\n  <line x1=\"75\" y1=\"35\" x2=\"75\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/><line x1=\"105\" y1=\"35\" x2=\"105\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/><line x1=\"135\" y1=\"35\" x2=\"135\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/><line x1=\"165\" y1=\"35\" x2=\"165\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/><line x1=\"195\" y1=\"35\" x2=\"195\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1\"/>\n  <line x1=\"45\" y1=\"140\" x2=\"218\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#arrV11)\"/>\n  <line x1=\"45\" y1=\"140\" x2=\"45\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#arrV11)\"/>\n  <line x1=\"45\" y1=\"40\" x2=\"195\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2.4\"/>\n  <text x=\"52\" y=\"22\" font-size=\"12\" fill=\"currentColor\">v(m/s)</text>\n  <text x=\"205\" y=\"132\" font-size=\"12\" fill=\"currentColor\">t(s)</text>\n  <text x=\"20\" y=\"44\" font-size=\"12\" fill=\"currentColor\">100</text>\n  <text x=\"33\" y=\"153\" font-size=\"12\" fill=\"currentColor\">O</text>\n  <text x=\"184\" y=\"156\" font-size=\"12\" fill=\"currentColor\">500</text>\n</svg>",
+      [
+        "$6400\\text{ m}$.",
+        "$9000\\text{ m}$.",
+        "$9000\\text{ km}$.",
+        "$6400\\text{ km}$."
+      ],
+      1,
+      "Từ đồ thị: $v_0 = 100\\text{ m/s}$, tàu dừng lúc $t = 500\\text{ s} \\Rightarrow a = \\frac{0 - 100}{500} = -0{,}2\\text{ m/s}^2$. Trong $100\\text{ s}$ đầu: $s = 100\\cdot 100 + \\frac{1}{2}(-0{,}2)\\cdot 100^2 = 9000\\text{ m}$."
+    ],
+    [
+      "Theo định luật I Newton thì",
+      [
+        "lực là nguyên nhân duy trì chuyển động.",
+        "mọi vật đang chuyển động đều có xu hướng dừng lại do quán tính.",
+        "một vật không thể chuyển động được nếu hợp lực tác dụng lên nó bằng $0$.",
+        "một vật sẽ giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều nếu nó không chịu tác dụng của lực nào hoặc hợp lực tác dụng vào nó bằng $0$."
+      ],
+      3,
+      "Phát biểu đúng định luật I Newton (định luật quán tính) là đáp án D."
+    ],
+    [
+      "Một ô tô đang chuyển động thẳng đều trên đoạn đường nằm ngang, nếu ta tắt máy, xe vẫn tự di chuyển thêm 1 đoạn đường nữa rồi mới dừng lại. Đó là nhờ",
+      [
+        "trọng lượng của xe.",
+        "lực ma sát nhỏ.",
+        "quán tính của xe.",
+        "phản lực của mặt đường."
+      ],
+      2,
+      "Do quán tính nên xe có xu hướng bảo toàn vận tốc trước khi bị lực ma sát làm dừng lại."
+    ],
+    [
+      "Phát biểu nào sau đây về phép tổng hợp lực là <b>sai</b>?",
+      [
+        "Xét về mặt toán học, tổng hợp lực là phép cộng các vectơ lực cùng tác dụng lên một vật.",
+        "Lực tổng hợp có thể xác định bằng quy tắc hình bình hành.",
+        "Độ lớn của lực tổng hợp luôn bằng tổng độ lớn của các lực thành phần tác dụng lên vật.",
+        "Tổng hợp lực là phép thay thế các lực tác dụng đồng thời vào cùng một vật bằng một lực có tác dụng tương đương các lực thành phần."
+      ],
+      2,
+      "Độ lớn hợp lực phụ thuộc góc giữa các lực thành phần ($|F_1 - F_2| \\le F \\le F_1 + F_2$), chỉ bằng tổng độ lớn khi hai lực cùng hướng."
+    ],
+    [
+      "Khi vật treo trên sợi dây nhẹ cân bằng thì trọng lực tác dụng lên vật",
+      [
+        "cùng hướng với lực căng dây.",
+        "cân bằng với lực căng dây.",
+        "hợp với lực căng dây một góc $90^\\circ$.",
+        "bằng không."
+      ],
+      1,
+      "Vật đứng yên cân bằng dưới tác dụng của trọng lực và lực căng dây nên hai lực này cân bằng nhau."
+    ],
+    [
+      "Một khối $10\\text{ kg}$ được treo bằng hai sợi dây. Mỗi sợi dây tạo một góc $30^\\circ$ so với phương ngang. Lấy $g = 10\\text{ m/s}^2$. Độ lớn của lực căng dây trong mỗi sợi dây <b>gần nhất với giá trị nào</b> sau đây?",
+      [
+        "$70\\text{ N}$.",
+        "$90\\text{ N}$.",
+        "$100\\text{ N}$.",
+        "$60\\text{ N}$."
+      ],
+      2,
+      "Cân bằng theo phương thẳng đứng: $2T\\sin 30^\\circ = mg \\Rightarrow 2T\\cdot 0{,}5 = 10\\cdot 10 \\Rightarrow T = 100\\text{ N}$."
+    ],
+    [
+      "Phát biểu nào sau đây là <b>sai</b>? Khi một vật trượt trên một mặt phẳng, độ lớn của lực ma sát trượt",
+      [
+        "phụ thuộc vào diện tích tiếp xúc của vật với mặt phẳng đó.",
+        "không phụ thuộc vào tốc độ của vật.",
+        "tỉ lệ với độ lớn áp lực của vật lên mặt phẳng đó.",
+        "phụ thuộc vào vật liệu và tình trạng của hai mặt tiếp xúc."
+      ],
+      0,
+      "Độ lớn lực ma sát trượt $F_{ms} = \\mu N$ không phụ thuộc vào diện tích tiếp xúc."
+    ],
+    [
+      "Một vật khối lượng $m = 500\\text{ g}$ đặt trên mặt bàn nằm ngang hình vẽ. Hệ số ma sát trượt giữa vật và mặt bàn là $0{,}25$. Vật bắt đầu được kéo đi bằng một lực $F = 2\\text{ N}$ có phương nằm ngang. Cho $g = 10\\text{ m/s}^2$. Quãng đường vật đi được sau $1\\text{ s}$ là<svg viewBox=\"0 0 220 90\" width=\"220\" height=\"90\" class=\"exam-diagram\" role=\"img\" aria-label=\"Vật đặt trên mặt bàn nằm ngang chịu lực kéo F\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <defs><marker id=\"arrF11\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"currentColor\"/></marker></defs>\n  <rect x=\"20\" y=\"64\" width=\"180\" height=\"10\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <rect x=\"65\" y=\"34\" width=\"46\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"111\" y1=\"49\" x2=\"178\" y2=\"49\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#arrF11)\"/>\n  <text x=\"165\" y=\"39\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">F</text>\n</svg>",
+      [
+        "$0{,}5\\text{ m}$.",
+        "$0{,}75\\text{ m}$.",
+        "$1{,}0\\text{ m}$.",
+        "$1{,}15\\text{ m}$."
+      ],
+      1,
+      "$m = 0{,}5\\text{ kg}$, $F_{ms} = \\mu mg = 0{,}25\\cdot 0{,}5\\cdot 10 = 1{,}25\\text{ N}$. Gia tốc $a = \\frac{2 - 1{,}25}{0{,}5} = 1{,}5\\text{ m/s}^2$. Sau $1\\text{ s}$: $s = \\frac{1}{2}\\cdot 1{,}5\\cdot 1^2 = 0{,}75\\text{ m}$."
+    ],
+    [
+      "Hai lực có độ lớn $5\\text{ N}$ và $4\\text{ N}$ cùng tác dụng vào một chất điểm. Độ lớn của hợp lực <b>không thể</b> nhận giá trị nào sau đây?",
+      [
+        "$12\\text{ N}$.",
+        "$9\\text{ N}$.",
+        "$5\\text{ N}$.",
+        "$1\\text{ N}$."
+      ],
+      0,
+      "Độ lớn hợp lực thỏa $|5 - 4| \\le F \\le 5 + 4 \\Rightarrow 1\\text{ N} \\le F \\le 9\\text{ N}$, nên không thể bằng $12\\text{ N}$."
+    ],
+    [
+      "Cho hai lực đồng quy có cùng độ lớn $20\\text{ N}$. Góc giữa hai lực bằng bao nhiêu thì hợp lực cũng có độ lớn bằng $20\\text{ N}$?",
+      [
+        "$90^\\circ$.",
+        "$0^\\circ$.",
+        "$60^\\circ$.",
+        "$120^\\circ$."
+      ],
+      3,
+      "$F^2 = F_1^2 + F_2^2 + 2F_1 F_2\\cos\\alpha \\Rightarrow 20^2 = 20^2 + 20^2 + 2\\cdot 20^2\\cos\\alpha \\Rightarrow \\cos\\alpha = -\\frac{1}{2} \\Rightarrow \\alpha = 120^\\circ$."
+    ]
+  ],
+  "tf": [
+    {
+      "stem": "Trong một phòng thí nghiệm, một bạn học sinh thực hành thí nghiệm đo gia tốc rơi tự do như hình bên (gồm các thiết bị: viên bi thép, cổng quang điện, nam châm điện, giá có gắn thước chia chiều dài, đồng hồ đo thời gian, công tắc điều khiển).<img src=\"media/vl11-roi-tu-do-2.jpg\" alt=\"Bộ dụng cụ thí nghiệm rơi tự do trong phòng thí nghiệm\" loading=\"lazy\" style=\"display:block;margin:8px auto;max-width:200px;border-radius:8px;\"><br><table class=\"data-table\"><tr><th rowspan=\"2\">Quãng đường (m)</th><th colspan=\"5\">Lần đo thời gian (s)</th></tr><tr><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th><th>Lần 4</th><th>Lần 5</th></tr><tr><td>0,4</td><td>0,285</td><td>0,284</td><td>0,285</td><td>0,286</td><td>0,285</td></tr><tr><td>0,8</td><td>0,404</td><td>0,402</td><td>0,406</td><td>0,406</td><td>0,402</td></tr><tr><td>1,2</td><td>0,494</td><td>0,494</td><td>0,495</td><td>0,493</td><td>0,494</td></tr></table>",
+      "items": [
+        [
+          "Các bước thực hành thí nghiệm là Reset đồng hồ đo, gắn viên bi thép vào nam châm điện, điều chỉnh cổng quang điện đến vị trí xác định, ghi lại khoảng cách từ vị trí đó đến viên bi thép, ấn công tắc điều khiển và ghi lại kết quả trên đồng hồ, lặp lại các thao tác.",
+          true,
+          "Đây là đúng trình tự thao tác đo thời gian rơi tự do bằng cổng quang điện."
+        ],
+        [
+          "Đồ thị mô tả mối quan hệ giữa quãng đường và bình phương thời gian rơi là đường thẳng hướng lên đi qua gốc tọa độ.",
+          true,
+          "Vì $s = \\frac{1}{2}gt^2$, nên $s$ tỉ lệ thuận với $t^2$, đồ thị $s - t^2$ là đường thẳng qua gốc tọa độ."
+        ],
+        [
+          "Kết quả tính được theo bảng số liệu khi chọn quãng đường $0{,}8\\text{ m}$ xấp xỉ $g = 9{,}803 \\pm 0{,}097\\text{ m/s}^2$.",
+          true,
+          "Với $s = 0{,}8\\text{ m}$: $\\bar{t} = 0{,}404\\text{ s} \\Rightarrow \\bar{g} = \\frac{2\\cdot 0{,}8}{0{,}404^2} \\approx 9{,}803\\text{ m/s}^2$; $\\overline{\\Delta t} \\approx 0{,}002\\text{ s} \\Rightarrow \\Delta g \\approx 9{,}803\\cdot\\frac{2\\cdot 0{,}002}{0{,}404} \\approx 0{,}097\\text{ m/s}^2$."
+        ],
+        [
+          "Kết quả tính được theo thí nghiệm có thể coi là giá trị gần đúng với gia tốc rơi tự do tại phòng thí nghiệm.",
+          true,
+          "Giá trị $g \\approx 9{,}80\\text{ m/s}^2$ phù hợp với gia tốc rơi tự do thực tế tại phòng thí nghiệm."
+        ]
+      ]
+    },
+    {
+      "stem": "Một nhóm học sinh thực hiện thí nghiệm để tìm thể tích của một vật dựa trên lực đẩy Archimedes như hình bên. Lấy khối lượng riêng của nước là $1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$. Chọn tính đúng sai của các phát biểu sau:<img src=\"media/vl11-archimedes.jpg\" alt=\"Thí nghiệm lực kế đo lực đẩy Archimedes\" loading=\"lazy\" style=\"display:block;margin:8px auto;max-width:260px;border-radius:8px;\">",
+      "items": [
+        [
+          "Số chỉ của lực kế khi để ngoài không khí chính là trọng lượng của vật.",
+          true,
+          "Ở ngoài không khí (hình A), lực kế chỉ $20\\text{ N}$ chính là trọng lượng $P$ của vật."
+        ],
+        [
+          "Nhóm học sinh rút ra được từ thí nghiệm là độ lớn của lực đẩy Archimedes phụ thuộc vào thể tích của phần chất lỏng bị vật chiếm chỗ.",
+          true,
+          "Khi vật chìm một phần (B) lực đẩy là $20 - 14 = 6\\text{ N}$, chìm hoàn toàn (C) lực đẩy là $20 - 10 = 10\\text{ N}$."
+        ],
+        [
+          "Khi nằm cân bằng trong nước thì trọng lượng của vật bằng lực đẩy Archimedes.",
+          false,
+          "Vật được treo trên lực kế nên $P = F_A + F_{kế} \\Rightarrow P > F_A$ ($20\\text{ N} > 10\\text{ N}$)."
+        ],
+        [
+          "Thể tích của vật là $100\\text{ cm}^3$.",
+          false,
+          "Khi chìm hoàn toàn, $F_A = 20 - 10 = 10\\text{ N} = \\rho g V \\Rightarrow V = \\frac{10}{1000\\cdot 10} = 10^{-3}\\text{ m}^3 = 1000\\text{ cm}^3$."
+        ]
+      ]
+    },
+    {
+      "stem": "Cho hệ thống như hình vẽ, biết vật $m_1 = 1\\text{ kg}$; $m_2 = 3\\text{ kg}$, hệ số ma sát trượt giữa $m_2$ và mặt phẳng ngang là $\\mu = 0{,}2$. Lấy $g = 10\\text{ m/s}^2$. Dây không giãn, khối lượng dây và ròng rọc không đáng kể.<svg viewBox=\"0 0 240 185\" width=\"240\" height=\"185\" class=\"exam-diagram\" role=\"img\" aria-label=\"Hệ vật m2 trên mặt ngang nối qua ròng rọc với vật m1 treo thẳng đứng\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <rect x=\"20\" y=\"58\" width=\"142\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/>\n  <rect x=\"148\" y=\"58\" width=\"14\" height=\"112\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/>\n  <rect x=\"35\" y=\"26\" width=\"44\" height=\"32\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <text x=\"57\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">m₂</text>\n  <circle cx=\"170\" cy=\"48\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <circle cx=\"170\" cy=\"48\" r=\"2.5\" fill=\"currentColor\"/>\n  <line x1=\"162\" y1=\"58\" x2=\"170\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <line x1=\"79\" y1=\"38\" x2=\"170\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"180\" y1=\"48\" x2=\"180\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <circle cx=\"180\" cy=\"134\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <text x=\"180\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">m₁</text>\n</svg>",
+      "items": [
+        [
+          "Vật $m_1$ đi xuống và $m_2$ trượt trên mặt phẳng ngang.",
+          true,
+          "Vì $P_1 = 10\\text{ N} > F_{ms2} = \\mu m_2 g = 0{,}2\\cdot 30 = 6\\text{ N}$ nên $m_1$ đi xuống kéo $m_2$ trượt sang phải."
+        ],
+        [
+          "Độ lớn lực căng dây là $10\\text{ N}$.",
+          false,
+          "Gia tốc hệ $a = \\frac{10 - 6}{1 + 3} = 1\\text{ m/s}^2 \\Rightarrow T = m_1(g - a) = 1(10 - 1) = 9\\text{ N}$."
+        ],
+        [
+          "Sau $0{,}5\\text{ s}$ kể từ lúc bắt đầu chuyển động thì vật $m_2$ đi được quãng đường $12{,}5\\text{ cm}$.",
+          true,
+          "Quãng đường $s = \\frac{1}{2}at^2 = \\frac{1}{2}\\cdot 1\\cdot 0{,}5^2 = 0{,}125\\text{ m} = 12{,}5\\text{ cm}$."
+        ],
+        [
+          "Lực nén lên trục ròng rọc là $9\\text{ N}$.",
+          false,
+          "Hai nhánh dây vuông góc nên lực nén lên trục ròng rọc là $F = T\\sqrt{2} = 9\\sqrt{2} \\approx 12{,}73\\text{ N}$."
+        ]
+      ]
+    },
+    {
+      "stem": "Một vật trượt từ trạng thái nghỉ xuống một mặt phẳng nghiêng với góc nghiêng $30^\\circ$ so với phương ngang. Biết hệ số ma sát trượt giữa vật và mặt phẳng nghiêng là $\\dfrac{\\sqrt{3}}{6}$. Lấy $g = 10\\text{ m/s}^2$. Xét tính đúng sai của các phát biểu sau:",
+      "items": [
+        [
+          "Vật chỉ chịu tác dụng của trọng lực và lực ma sát.",
+          false,
+          "Vật còn chịu tác dụng của phản lực vuông góc từ mặt phẳng nghiêng."
+        ],
+        [
+          "Khi không có ma sát, gia tốc của vật bằng gia tốc trọng trường.",
+          false,
+          "Khi không ma sát, $a = g\\sin 30^\\circ = 5\\text{ m/s}^2 \\neq g$."
+        ],
+        [
+          "Khi có ma sát, gia tốc của vật là $5\\text{ m/s}^2$.",
+          false,
+          "Khi có ma sát, $a = g(\\sin 30^\\circ - \\mu\\cos 30^\\circ) = 10\\left(\\frac{1}{2} - \\frac{\\sqrt{3}}{6}\\cdot\\frac{\\sqrt{3}}{2}\\right) = 2{,}5\\text{ m/s}^2$."
+        ],
+        [
+          "Khi có ma sát, vật trượt được quãng đường $1{,}25\\text{ m}$ trong giây đầu tiên.",
+          true,
+          "Trong giây đầu tiên: $s = \\frac{1}{2}at^2 = \\frac{1}{2}\\cdot 2{,}5\\cdot 1^2 = 1{,}25\\text{ m}$."
+        ]
+      ]
+    }
+  ],
+  "short": [
+    {
+      "question": "<i>Sử dụng các thông tin sau cho câu 1 và câu 2:</i> Một vật có khối lượng $30\\text{ kg}$ trượt xuống nhanh dần đều trên một con dốc dài $25\\text{ m}$, vận tốc tại đỉnh dốc bằng $0\\text{ m/s}$. Biết lực cản có độ lớn $90\\text{ N}$ và góc nghiêng của dốc so với mặt phẳng ngang là $30^\\circ$. Lấy $g = 10\\text{ m/s}^2$.<br><b>Câu 1:</b> Tính thời gian vật trượt hết dốc (đơn vị: s).",
+      "answer": "5",
+      "explanation": "Gia tốc trên dốc: $a = g\\sin 30^\\circ - \\frac{F_c}{m} = 10\\cdot 0{,}5 - \\frac{90}{30} = 2\\text{ m/s}^2$. Thời gian trượt hết dốc: $t = \\sqrt{\\frac{2L}{a}} = \\sqrt{\\frac{2\\cdot 25}{2}} = 5\\text{ s}$."
+    },
+    {
+      "question": "<i>Sử dụng các thông tin trên:</i><br><b>Câu 2:</b> Sau khi rời khỏi mặt dốc, vật tiếp tục trượt trên mặt ngang với lực cản không đổi như trên. Quãng đường vật đi được trên mặt ngang này đến khi vật dừng lại là bao nhiêu mét? <i>(kết quả làm tròn đến chữ số thập phân thứ nhất)</i>",
+      "answer": "16.7",
+      "accept": [
+        "16.7",
+        "16,7"
+      ],
+      "explanation": "Vận tốc ở chân dốc: $v = at = 2\\cdot 5 = 10\\text{ m/s}$. Trên mặt ngang, $a' = -\\frac{F_c}{m} = -3\\text{ m/s}^2$, nên quãng đường đi thêm $s = \\frac{0 - v^2}{2a'} = \\frac{-100}{-6} \\approx 16{,}7\\text{ m}$."
+    },
+    {
+      "question": "Một vật có khối lượng $567\\text{ g}$ làm bằng chất có khối lượng riêng $10{,}5\\text{ g/cm}^3$ được nhúng hoàn toàn trong nước. Tìm lực đẩy Archimedes tác dụng lên vật (đơn vị: N), biết khối lượng riêng của nước là $1000\\text{ kg/m}^3$. Lấy $g = 10\\text{ m/s}^2$.",
+      "answer": "0.54",
+      "accept": [
+        "0.54",
+        "0,54"
+      ],
+      "explanation": "Thể tích vật $V = \\frac{m}{D} = \\frac{567}{10{,}5} = 54\\text{ cm}^3 = 54\\cdot 10^{-6}\\text{ m}^3$. Lực đẩy Archimedes $F_A = \\rho g V = 1000\\cdot 10\\cdot 54\\cdot 10^{-6} = 0{,}54\\text{ N}$."
+    },
+    {
+      "question": "Các giọt mưa rơi từ mái nhà cao $11{,}25\\text{ m}$, cách nhau những khoảng thời gian bằng nhau. Giọt thứ nhất rơi đến đất thì giọt thứ tư bắt đầu rơi. Khi đó, giọt thứ hai cách giọt thứ ba một đoạn bằng bao nhiêu mét? Chọn chiều dương là chiều giọt mưa rơi. Lấy $g = 10\\text{ m/s}^2$.",
+      "answer": "3.75",
+      "accept": [
+        "3.75",
+        "3,75"
+      ],
+      "explanation": "Thời gian giọt 1 rơi đến đất: $t = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{22{,}5}{10}} = 1{,}5\\text{ s}$. Có 3 khoảng thời gian giữa 4 giọt nên mỗi khoảng $\\Delta t = 0{,}5\\text{ s}$. Lúc giọt 1 chạm đất, giọt 2 rơi được $1{,}0\\text{ s}$ ($s_2 = 5\\text{ m}$), giọt 3 rơi được $0{,}5\\text{ s}$ ($s_3 = 1{,}25\\text{ m}$). Khoảng cách giữa chúng là $5 - 1{,}25 = 3{,}75\\text{ m}$."
+    },
+    {
+      "question": "<i>Sử dụng các thông tin sau cho câu 5 và câu 6:</i> Cho cơ hệ như hình vẽ. Vật A có khối lượng $m_1 = 200\\text{ g}$, vật B có khối lượng $m_2 = 120\\text{ g}$ nối với nhau bởi một sợi dây nhẹ, không dãn. Biết hệ số ma sát trượt giữa hai vật và mặt phẳng ngang là $\\mu = 0{,}4$. Tác dụng vào B một lực kéo $F = 1{,}5\\text{ N}$ theo phương ngang. Lấy $g = 10\\text{ m/s}^2$.<svg viewBox=\"0 0 260 95\" width=\"260\" height=\"95\" class=\"exam-diagram\" role=\"img\" aria-label=\"Hai vật A và B nối dây đặt trên mặt phẳng ngang chịu lực kéo F\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <defs><marker id=\"arrAB11\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"currentColor\"/></marker></defs>\n  <rect x=\"20\" y=\"66\" width=\"220\" height=\"10\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <rect x=\"35\" y=\"34\" width=\"42\" height=\"32\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <text x=\"56\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text>\n  <line x1=\"77\" y1=\"50\" x2=\"115\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <rect x=\"115\" y=\"34\" width=\"42\" height=\"32\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <text x=\"136\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">B</text>\n  <line x1=\"157\" y1=\"50\" x2=\"225\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#arrAB11)\"/>\n  <text x=\"210\" y=\"39\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">F</text>\n</svg><br><b>Câu 5:</b> Tính gia tốc chuyển động của hệ <i>(đơn vị $\\text{m/s}^2$, kết quả làm tròn đến số thập phân thứ hai)</i>.",
+      "answer": "0.69",
+      "accept": [
+        "0.69",
+        "0,69"
+      ],
+      "explanation": "$a = \\frac{F - \\mu(m_1 + m_2)g}{m_1 + m_2} = \\frac{1{,}5 - 0{,}4\\cdot(0{,}2 + 0{,}12)\\cdot 10}{0{,}32} = \\frac{0{,}22}{0{,}32} = 0{,}6875 \\approx 0{,}69\\text{ m/s}^2$."
+    },
+    {
+      "question": "<i>Sử dụng các thông tin trên:</i><br><b>Câu 6:</b> Tính độ lớn lực căng dây nối hai vật A và B <i>(đơn vị N, kết quả làm tròn đến số thập phân thứ hai)</i>.",
+      "answer": "0.94",
+      "accept": [
+        "0.94",
+        "0,94"
+      ],
+      "explanation": "Xét vật A: $T - \\mu m_1 g = m_1 a \\Rightarrow T = 0{,}2\\cdot(0{,}6875 + 0{,}4\\cdot 10) = 0{,}9375 \\approx 0{,}94\\text{ N}$."
+    }
+  ]
+},
+{
+  "id": "vatli-10-de-12",
+  "title": "Đề 12 · Đề kiểm tra cuối kì I Vật lý 10",
+  "subject": "physics",
+  "school": "Đề kiểm tra cuối kì I (không ghi tên trường)",
+  "province": "Sưu tầm",
+  "year": "2025–2026",
+  "description": "Đề kiểm tra cuối học kì I Vật lý 10 (18 câu nhiều lựa chọn, 4 câu Đúng/Sai, 6 câu trả lời ngắn, 3 câu tự luận · 45 phút).",
+  "source": {
+    "school": "Không ghi tên trường",
+    "province": "Sưu tầm",
+    "year": "2025–2026",
+    "note": "Đề kiểm tra cuối học kì I Vật lý 10 (ảnh chụp đề do người dùng cung cấp)."
+  },
+  "minutes": 45,
+  "mcUnit": 0.25,
+  "shortUnit": 0.25,
+  "essayPoints": 0,
+  "questions": [
+    [
+      "Một vật đang chuyển động với vận tốc $v$ dưới tác dụng của hệ lực cân bằng. Nếu đột nhiên tất cả các lực ngừng tác dụng thì vật sẽ:",
+      [
+        "dừng lại ngay lập tức.",
+        "chuyển động chậm dần rồi dừng lại.",
+        "tiếp tục chuyển động thẳng đều với vận tốc $v$.",
+        "chuyển động nhanh dần đều."
+      ],
+      2,
+      "Theo định luật I Newton, khi không còn lực tác dụng, vật giữ nguyên trạng thái chuyển động thẳng đều với vận tốc $v$."
+    ],
+    [
+      "Hiện tượng nào sau đây thể hiện rõ nhất tính chất quán tính của vật?",
+      [
+        "Chiếc lá rơi từ trên cây xuống đất.",
+        "Vận động viên giật mạnh dây xích để tăng tốc xe đạp.",
+        "Bụi văng ra khỏi thảm khi ta nhịp mạnh thảm.",
+        "Quả bóng bàn bị nảy lên khi thả rơi xuống sàn."
+      ],
+      2,
+      "Khi nhịp mạnh thảm, thảm chuyển động đột ngột còn bụi do quán tính giữ nguyên trạng thái đứng yên nên văng ra khỏi thảm."
+    ],
+    [
+      "Nhận định nào sau đây về mối quan hệ giữa lực và gia tốc là ĐÚNG theo định luật II Newton?",
+      [
+        "Lực tác dụng càng lớn thì gia tốc vật thu được càng nhỏ.",
+        "Gia tốc của vật luôn cùng hướng với lực tác dụng lên vật.",
+        "Gia tốc tỉ lệ thuận với khối lượng của vật.",
+        "Vật không thể có gia tốc nếu hợp lực tác dụng bằng $0$."
+      ],
+      3,
+      "Theo định luật II Newton $\\vec{a} = \\frac{\\vec{F}_{hl}}{m}$, gia tốc cùng hướng với hợp lực (không phải từng lực riêng lẻ), tỉ lệ nghịch với khối lượng; nếu hợp lực bằng $0$ thì $a = 0$."
+    ],
+    [
+      "Khối lượng của một vật đại lượng đặc trưng cho:",
+      [
+        "mức độ hút của Trái Đất lên vật.",
+        "mức quán tính của vật.",
+        "tốc độ chuyển động của vật.",
+        "khả năng sinh công của vật."
+      ],
+      1,
+      "Khối lượng là đại lượng đặc trưng cho mức quán tính của vật."
+    ],
+    [
+      "Phương trình vectơ thể hiện định luật III Newton giữa hai vật tương tác A và B là:",
+      [
+        "$\\vec{F}_{AB} = \\vec{F}_{BA}$",
+        "$\\vec{F}_{AB} = -\\vec{F}_{BA}$",
+        "$F_{AB} = -F_{BA}$",
+        "$\\vec{F}_{AB} + \\vec{F}_{BA} = \\vec{a}$"
+      ],
+      1,
+      "Định luật III Newton: $\\vec{F}_{AB} = -\\vec{F}_{BA}$ (cùng phương, ngược chiều, cùng độ lớn)."
+    ],
+    [
+      "Trong thao tác dùng búa đóng một cây đinh vào gỗ, lực do búa tác dụng vào đinh ($\\vec{F}_1$) và lực do đinh tác dụng vào búa ($\\vec{F}_2$) có đặc điểm:",
+      [
+        "$F_1 > F_2$ làm cho đinh ngập sâu vào gỗ.",
+        "$F_1 < F_2$ vì đinh cứng hơn búa.",
+        "$\\vec{F}_1$ và $\\vec{F}_2$ là hai lực trực đối có cùng độ lớn $F_1 = F_2$.",
+        "Hai lực này triệt tiêu lẫn nhau nên đinh đứng yên trong gỗ."
+      ],
+      2,
+      "Theo định luật III Newton, $\\vec{F}_1$ và $\\vec{F}_2$ là cặp lực – phản lực đặt vào hai vật khác nhau, cùng độ lớn $F_1 = F_2$."
+    ],
+    [
+      "Khi một con chim đậu trên một cành cây nhỏ làm cành cây bị uốn cong, phản lực của cành cây tác dụng lên chân con chim có phương và chiều như thế nào?",
+      [
+        "Phương thẳng đứng, chiều hướng xuống.",
+        "Phương vuông góc với cành cây tại điểm tiếp xúc, chiều hướng lên.",
+        "Phương nằm ngang, chiều cùng chiều gió.",
+        "Phương trùng với trọng lực, chiều hướng xuống."
+      ],
+      1,
+      "Phản lực đàn hồi của mặt tiếp xúc luôn vuông góc với bề mặt tiếp xúc (cành cây) và hướng lên đỡ con chim."
+    ],
+    [
+      "Phát biểu nào sau đây đúng khi nói về lực ma sát trượt?",
+      [
+        "Xuất hiện ở mặt tiếp xúc khi vật có xu hướng chuyển động nhưng chưa trượt.",
+        "Có độ lớn phụ thuộc vào diện tích mặt tiếp xúc.",
+        "Có độ lớn tỉ lệ thuận với áp lực vuông góc lên mặt tiếp xúc.",
+        "Luôn cùng chiều với chiều chuyển động của vật."
+      ],
+      2,
+      "Lực ma sát trượt có độ lớn $F_{ms} = \\mu N$, tỉ lệ thuận với áp lực $N$ vuông góc lên mặt tiếp xúc."
+    ],
+    [
+      "Một em bé ngồi trên xích đu đang đu quay. Khi xích đu đổi hướng chuyển động đột ngột sang phải, em bé sẽ bị nghiêng người sang:",
+      [
+        "phía trước.",
+        "phía sau.",
+        "bên trái.",
+        "bên phải."
+      ],
+      2,
+      "Do quán tính giữ chuyển động cũ, khi xích đu rẽ sang phải thì em bé bị nghiêng sang bên trái."
+    ],
+    [
+      "Lực làm cho người có thể bước tiến về phía trước khi đi bộ trên mặt đất là:",
+      [
+        "lực do cơ chân người đạp về phía sau.",
+        "lực ma sát nghỉ do mặt đất đẩy chân người về phía trước.",
+        "trọng lực tác dụng lên người.",
+        "áp lực của chân người ép xuống mặt đất."
+      ],
+      1,
+      "Chân đạp vào đất về phía sau, theo định luật III Newton mặt đất tác dụng lực ma sát nghỉ đẩy chân người tiến về phía trước."
+    ],
+    [
+      "Động cơ xe máy tạo lực kéo $F$ làm xe chuyển động thẳng đều trên đường ngang. Nhận xét nào sau đây ĐÚNG?",
+      [
+        "Lực kéo $F$ có độ lớn lớn hơn lực ma sát cản trở.",
+        "Lực kéo $F$ có độ lớn cân bằng với lực ma sát cản trở.",
+        "Lực kéo $F$ triệt tiêu hoàn toàn trọng lực tác dụng lên xe.",
+        "Xe chuyển động được là do quán tính chứ không cần lực kéo."
+      ],
+      1,
+      "Xe chuyển động thẳng đều nên hợp lực bằng $0$, tức lực kéo $F$ cân bằng với lực ma sát cản trở."
+    ],
+    [
+      "Tại sao khi lắp phanh (thắng) xe đạp, người ta thường lắp guốc phanh bằng cao su ép vào vành xe bằng kim loại?",
+      [
+        "Để giảm bớt ma sát cản trở bánh xe.",
+        "Vì cao su có hệ số ma sát trượt lớn với kim loại giúp xe dừng nhanh.",
+        "Để vành xe không bị mòn.",
+        "Vì cao su nhẹ hơn kim loại."
+      ],
+      1,
+      "Cao su có hệ số ma sát trượt lớn với kim loại, tăng lực ma sát hãm giúp xe dừng nhanh."
+    ],
+    [
+      "Một vật có khối lượng $m = 2\\text{ kg}$ bắt đầu chuyển động dưới tác dụng của lực kéo $F = 6\\text{ N}$ trên mặt phẳng ngang không ma sát. Gia tốc của vật là:",
+      [
+        "$3\\text{ m/s}^2$",
+        "$12\\text{ m/s}^2$",
+        "$0{,}33\\text{ m/s}^2$",
+        "$1{,}5\\text{ m/s}^2$"
+      ],
+      0,
+      "$a = \\frac{F}{m} = \\frac{6}{2} = 3\\text{ m/s}^2$."
+    ],
+    [
+      "Tác dụng một lực $F = 15\\text{ N}$ vào một vật đang đứng yên làm nó thu được gia tốc $a = 3\\text{ m/s}^2$. Khối lượng của vật là:",
+      [
+        "$45\\text{ kg}$",
+        "$5\\text{ kg}$",
+        "$0{,}2\\text{ kg}$",
+        "$12\\text{ kg}$"
+      ],
+      1,
+      "$m = \\frac{F}{a} = \\frac{15}{3} = 5\\text{ kg}$."
+    ],
+    [
+      "Một ô tô khối lượng $m = 1500\\text{ kg}$ đang hãm phanh với lực cản không đổi $F = 3000\\text{ N}$. Gia tốc của ô tô là:",
+      [
+        "$-2\\text{ m/s}^2$",
+        "$2\\text{ m/s}^2$",
+        "$-0{,}5\\text{ m/s}^2$",
+        "$-4{,}5\\text{ m/s}^2$"
+      ],
+      0,
+      "Lực cản ngược chiều chuyển động nên $a = \\frac{-F}{m} = \\frac{-3000}{1500} = -2\\text{ m/s}^2$."
+    ],
+    [
+      "Một người đẩy một thùng gỗ khối lượng $m = 40\\text{ kg}$ chuyển động thẳng đều trên sàn nhà nằm ngang. Biết hệ số ma sát trượt giữa thùng gỗ và mặt sàn là $\\mu = 0{,}25$. Lấy $g = 10\\text{ m/s}^2$. Lực đẩy của người đó có độ lớn là:",
+      [
+        "$100\\text{ N}$",
+        "$400\\text{ N}$",
+        "$10\\text{ N}$",
+        "$160\\text{ N}$"
+      ],
+      0,
+      "Chuyển động thẳng đều nên $F = F_{ms} = \\mu mg = 0{,}25\\cdot 40\\cdot 10 = 100\\text{ N}$."
+    ],
+    [
+      "Một vật khối lượng $m = 10\\text{ kg}$ chịu tác dụng của hai lực đồng quy $F_1 = 30\\text{ N}$ và $F_2 = 40\\text{ N}$ vuông góc với nhau. Gia tốc mà vật thu được có độ lớn là:",
+      [
+        "$7\\text{ m/s}^2$",
+        "$1\\text{ m/s}^2$",
+        "$5\\text{ m/s}^2$",
+        "$12\\text{ m/s}^2$"
+      ],
+      2,
+      "Hợp lực $F = \\sqrt{30^2 + 40^2} = 50\\text{ N} \\Rightarrow a = \\frac{50}{10} = 5\\text{ m/s}^2$."
+    ],
+    [
+      "Một vật trượt từ đỉnh mặt phẳng nghiêng dài $L = 10\\text{ m}$, góc nghiêng $\\alpha = 30^\\circ$ xuống chân dốc. Bỏ qua ma sát. Lấy $g = 10\\text{ m/s}^2$. Thời gian vật trượt hết mặt phẳng nghiêng là:",
+      [
+        "$2\\text{ s}$",
+        "$1\\text{ s}$",
+        "$\\sqrt{2}\\text{ s}$",
+        "$4\\text{ s}$"
+      ],
+      0,
+      "$a = g\\sin 30^\\circ = 5\\text{ m/s}^2 \\Rightarrow t = \\sqrt{\\frac{2L}{a}} = \\sqrt{\\frac{20}{5}} = 2\\text{ s}$."
+    ]
+  ],
+  "tf": [
+    {
+      "stem": "Xét trường hợp một vận động viên nhảy dù nhảy ra khỏi máy bay và đang rơi trong không khí:",
+      "items": [
+        [
+          "Khi dù chưa mở, lực cản không khí nhỏ hơn trọng lực nên vận động viên chuyển động rơi nhanh dần.",
+          true,
+          "Hợp lực hướng xuống ($P - F_c > 0$) nên vận động viên rơi nhanh dần."
+        ],
+        [
+          "Khi dù mở hoàn toàn, sau một thời gian vận động viên rơi thẳng đều với vận tốc không đổi. Lúc này lực cản không khí cân bằng với trọng lực.",
+          true,
+          "Khi rơi thẳng đều, hợp lực bằng $0$ nên $F_c = P$."
+        ],
+        [
+          "Trạng thái rơi thẳng đều của vận động viên là minh chứng cho thấy định luật I Newton được thỏa mãn.",
+          true,
+          "Hợp lực bằng $0$ thì vật chuyển động thẳng đều — đúng định luật I Newton."
+        ],
+        [
+          "Nếu lực cản không khí triệt tiêu hoàn toàn trọng lực thì vận động viên sẽ ngay lập tức bị đẩy ngược lên trên.",
+          false,
+          "Khi $F_c = P$, hợp lực bằng $0$ nên vận động viên tiếp tục rơi thẳng đều xuống dưới theo quán tính."
+        ]
+      ]
+    },
+    {
+      "stem": "Hai người đẩy một chiếc ô tô chết máy có khối lượng $m = 1000\\text{ kg}$ trên đường nằm ngang:",
+      "items": [
+        [
+          "Người thứ nhất đẩy với lực $F_1 = 300\\text{ N}$, người thứ hai đẩy cùng chiều với lực $F_2 = 200\\text{ N}$. Hợp lực đẩy của hai người có độ lớn là $500\\text{ N}$.",
+          true,
+          "Hai lực cùng chiều nên $F = F_1 + F_2 = 300 + 200 = 500\\text{ N}$."
+        ],
+        [
+          "Nếu lực ma sát cản trở chuyển động có độ lớn là $400\\text{ N}$ thì xe sẽ thu được gia tốc $a = 0{,}1\\text{ m/s}^2$.",
+          true,
+          "$a = \\frac{500 - 400}{1000} = 0{,}1\\text{ m/s}^2$."
+        ],
+        [
+          "Theo định luật III Newton, lực xe ô tô tác dụng đẩy ngược lại tay hai người có tổng độ lớn bằng $500\\text{ N}$.",
+          true,
+          "Theo định luật III Newton, phản lực của xe lên tay hai người có cùng độ lớn $300 + 200 = 500\\text{ N}$."
+        ],
+        [
+          "Nếu hai người ngừng đẩy đột ngột, xe ô tô sẽ ngay lập tức dừng lại do không còn lực đẩy.",
+          false,
+          "Do quán tính, xe tiếp tục chuyển động chậm dần dưới tác dụng của lực ma sát rồi mới dừng lại."
+        ]
+      ]
+    },
+    {
+      "stem": "Một chiếc ca nô khối lượng $m = 800\\text{ kg}$ bắt đầu xuất phát từ bến, động cơ tạo ra lực phát động $F_đ = 2400\\text{ N}$ theo phương ngang. Lực cản của nước tác dụng lên ca nô không đổi là $F_c = 800\\text{ N}$:",
+      "items": [
+        [
+          "Gia tốc tăng tốc của ca nô khi bắt đầu khởi hành là $a = 2\\text{ m/s}^2$.",
+          true,
+          "$a = \\frac{F_đ - F_c}{m} = \\frac{2400 - 800}{800} = 2\\text{ m/s}^2$."
+        ],
+        [
+          "Sau thời gian $t = 5\\text{ s}$ kể từ lúc xuất phát, ca nô đạt tốc độ $v = 10\\text{ m/s}$.",
+          true,
+          "$v = at = 2\\cdot 5 = 10\\text{ m/s}$."
+        ],
+        [
+          "Quãng đường ca nô đi được trong $5\\text{ s}$ đầu tiên là $s = 50\\text{ m}$.",
+          false,
+          "$s = \\frac{1}{2}at^2 = \\frac{1}{2}\\cdot 2\\cdot 5^2 = 25\\text{ m} \\neq 50\\text{ m}$."
+        ],
+        [
+          "Khi ca nô đạt tốc độ $10\\text{ m/s}$, người lái giảm lực phát động xuống còn $800\\text{ N}$ thì ca nô sẽ dừng lại sau $5\\text{ s}$.",
+          false,
+          "Khi $F_đ = F_c = 800\\text{ N}$, hợp lực bằng $0$ nên ca nô chuyển động thẳng đều với tốc độ $10\\text{ m/s}$, không dừng lại."
+        ]
+      ]
+    },
+    {
+      "stem": "Một chiếc thùng hàng khối lượng $m = 20\\text{ kg}$ nằm yên trên mặt phẳng nghiêng góc $\\alpha = 30^\\circ$ so với phương ngang. Lấy $g = 10\\text{ m/s}^2$:",
+      "items": [
+        [
+          "Thành phần của trọng lực kéo thùng hàng trượt xuống dọc theo mặt phẳng nghiêng có độ lớn $P_x = 100\\text{ N}$.",
+          true,
+          "$P_x = mg\\sin 30^\\circ = 20\\cdot 10\\cdot 0{,}5 = 100\\text{ N}$."
+        ],
+        [
+          "Lực ma sát nghỉ giữ cho thùng hàng đứng yên có độ lớn là $100\\text{ N}$ và hướng lên dọc theo mặt phẳng nghiêng.",
+          true,
+          "Thùng hàng đứng yên nên $F_{msn} = P_x = 100\\text{ N}$, hướng lên dọc mặt nghiêng."
+        ],
+        [
+          "Độ lớn của phản lực $\\vec{N}$ do mặt nghiêng tác dụng lên thùng hàng là $N \\approx 173{,}2\\text{ N}$.",
+          true,
+          "$N = mg\\cos 30^\\circ = 200\\cdot\\frac{\\sqrt{3}}{2} \\approx 173{,}2\\text{ N}$."
+        ],
+        [
+          "Nếu ta tăng góc nghiêng $\\alpha$ lên $45^\\circ$, lực ma sát nghỉ tác dụng lên thùng hàng sẽ tăng lên thành $141{,}4\\text{ N}$.",
+          true,
+          "Nếu thùng vẫn đứng yên ở $45^\\circ$, $F_{msn} = mg\\sin 45^\\circ = 200\\cdot\\frac{\\sqrt{2}}{2} \\approx 141{,}4\\text{ N}$."
+        ]
+      ]
+    }
+  ],
+  "short": [
+    {
+      "question": "Một vật rắn chịu tác dụng của 3 lực cân bằng $\\vec{F}_1, \\vec{F}_2, \\vec{F}_3$. Biết $F_1 = 6\\text{ N}, F_2 = 8\\text{ N}$ và $\\vec{F}_1 \\perp \\vec{F}_2$. Độ lớn của lực $F_3$ bằng bao nhiêu Niutơn ($\\text{N}$)?",
+      "answer": "10",
+      "explanation": "Vì hệ lực cân bằng nên $F_3 = F_{12} = \\sqrt{F_1^2 + F_2^2} = \\sqrt{6^2 + 8^2} = 10\\text{ N}$."
+    },
+    {
+      "question": "Một ô tô khối lượng $m = 1200\\text{ kg}$ đang chuyển động thẳng đều. Nếu tổng hợp các lực cản tác dụng lên xe là $600\\text{ N}$ thì độ lớn lực kéo của động cơ ô tô bằng bao nhiêu Niutơn ($\\text{N}$)?",
+      "answer": "600",
+      "explanation": "Xe chuyển động thẳng đều nên $F_k = F_c = 600\\text{ N}$."
+    },
+    {
+      "question": "Tác dụng lực $F = 12\\text{ N}$ nằm ngang vào một thùng gỗ khối lượng $m = 4\\text{ kg}$ đang đứng yên trên sàn ngang. Hệ số ma sát trượt giữa thùng và sàn là $\\mu = 0{,}2$. Lấy $g = 10\\text{ m/s}^2$. Gia tốc của thùng gỗ bằng bao nhiêu $\\text{m/s}^2$?",
+      "answer": "1",
+      "explanation": "$F_{ms} = \\mu mg = 0{,}2\\cdot 4\\cdot 10 = 8\\text{ N}$. Gia tốc $a = \\frac{F - F_{ms}}{m} = \\frac{12 - 8}{4} = 1\\text{ m/s}^2$."
+    },
+    {
+      "question": "Một lực không đổi tác dụng vào vật khối lượng $m = 5\\text{ kg}$ làm vận tốc của nó tăng từ $2\\text{ m/s}$ lên $8\\text{ m/s}$ trong khoảng thời gian $3\\text{ s}$. Độ lớn của lực tác dụng bằng bao nhiêu Niutơn ($\\text{N}$)?",
+      "answer": "10",
+      "explanation": "$a = \\frac{8 - 2}{3} = 2\\text{ m/s}^2 \\Rightarrow F = ma = 5\\cdot 2 = 10\\text{ N}$."
+    },
+    {
+      "question": "Một quả bóng khối lượng $m = 0{,}4\\text{ kg}$ đang đứng yên. Cầu thủ sút bóng với lực trung bình $F = 200\\text{ N}$. Thời gian chân tiếp xúc bóng là $\\Delta t = 0{,}02\\text{ s}$. Tốc độ quả bóng ngay sau khi rời chân cầu thủ bằng bao nhiêu $\\text{m/s}$?",
+      "answer": "10",
+      "explanation": "$v = a\\Delta t = \\frac{F}{m}\\Delta t = \\frac{200}{0{,}4}\\cdot 0{,}02 = 10\\text{ m/s}$."
+    },
+    {
+      "question": "Một người cùng tấm trượt có tổng khối lượng $m = 60\\text{ kg}$ bắt đầu trượt không vận tốc ban đầu từ đỉnh một dốc tuyết dài $s = 50\\text{ m}$, nghiêng góc $\\alpha = 30^\\circ$ so với phương ngang. Biết hệ số ma sát trượt là $\\mu = 0{,}1$. Lấy $g = 10\\text{ m/s}^2$. Tốc độ của người khi đến chân dốc bằng bao nhiêu $\\text{m/s}$? <i>(Làm tròn đến 1 chữ số thập phân)</i>.",
+      "answer": "20.3",
+      "accept": [
+        "20.3",
+        "20,3"
+      ],
+      "explanation": "$a = g(\\sin 30^\\circ - \\mu\\cos 30^\\circ) = 10(0{,}5 - 0{,}1\\cdot\\frac{\\sqrt{3}}{2}) \\approx 4{,}134\\text{ m/s}^2$. Tốc độ tại chân dốc $v = \\sqrt{2as} \\approx \\sqrt{2\\cdot 4{,}134\\cdot 50} \\approx 20{,}3\\text{ m/s}$."
+    }
+  ],
+  "essay": [
+    {
+      "title": "Câu 1",
+      "points": 0,
+      "question": "Một ô tô có khối lượng $m = 1500\\text{ kg}$ bắt đầu khởi hành chuyển động thẳng nhanh dần đều trên đường nằm ngang. Sau $10\\text{ s}$ kể từ lúc xuất phát, ô tô đạt tốc độ $v = 15\\text{ m/s}$. Biết độ lớn lực ma sát cản trở chuyển động là $F_{ms} = 500\\text{ N}$.<br>a) Tính gia tốc chuyển động của ô tô.<br>b) Tính độ lớn lực kéo của động cơ ô tô trong thời gian trên.",
+      "solution": "a) $a = \\frac{v - v_0}{t} = \\frac{15 - 0}{10} = 1{,}5\\text{ m/s}^2$.<br>b) Theo định luật II Newton: $F_k - F_{ms} = ma \\Rightarrow F_k = 1500\\cdot 1{,}5 + 500 = 2750\\text{ N}$."
+    },
+    {
+      "title": "Câu 2",
+      "points": 0,
+      "question": "Một người dùng dây kéo một chiếc hòm gỗ khối lượng $m = 30\\text{ kg}$ trượt trên mặt sàn nằm ngang. Sợi dây nghiêng một góc $\\alpha = 45^\\circ$ so với phương ngang. Lực kéo có độ lớn $F = 100\\sqrt{2}\\text{ N} \\approx 141{,}4\\text{ N}$. Hệ số ma sát trượt giữa hòm và mặt sàn là $\\mu = 0{,}25$. Lấy $g = 10\\text{ m/s}^2$.<br>a) Phân tích các lực tác dụng lên hòm gỗ và tính độ lớn của phản lực $N$ của mặt sàn.<br>b) Tính gia tốc của hòm gỗ và quãng đường hòm gỗ đi được sau $4\\text{ s}$ xuất phát từ trạng thái nghỉ.",
+      "solution": "a) Hòm chịu tác dụng của trọng lực $\\vec{P}$, phản lực $\\vec{N}$, lực kéo $\\vec{F}$ và lực ma sát trượt $\\vec{F}_{ms}$. Chiếu lên phương thẳng đứng: $N + F\\sin 45^\\circ = P \\Rightarrow N = 30\\cdot 10 - 100\\sqrt{2}\\cdot\\frac{\\sqrt{2}}{2} = 200\\text{ N}$.<br>b) $F_{ms} = \\mu N = 0{,}25\\cdot 200 = 50\\text{ N}$; $F_x = F\\cos 45^\\circ = 100\\text{ N}$. Gia tốc $a = \\frac{F_x - F_{ms}}{m} = \\frac{100 - 50}{30} = \\frac{5}{3} \\approx 1{,}67\\text{ m/s}^2$. Quãng đường sau $4\\text{ s}$: $s = \\frac{1}{2}at^2 = \\frac{1}{2}\\cdot\\frac{5}{3}\\cdot 16 = \\frac{40}{3} \\approx 13{,}33\\text{ m}$."
+    },
+    {
+      "title": "Câu 3",
+      "points": 0,
+      "question": "<i>(Vận dụng cao)</i> Cho hệ gồm hai vật $m_1 = 4\\text{ kg}$ và $m_2 = 1\\text{ kg}$ nối với nhau bằng một sợi dây nhẹ, không giãn vắt qua một ròng rọc cố định có khối lượng không đáng kể. Vật $m_1$ nằm trên mặt phẳng nghiêng góc $\\alpha = 30^\\circ$ so với phương ngang. Hệ số ma sát trượt giữa $m_1$ và mặt phẳng nghiêng là $\\mu = 0{,}1$. Vật $m_2$ treo tự do thẳng đứng. Lấy $g = 10\\text{ m/s}^2$.<br>a) Xác định chiều chuyển động của hệ vật và tính gia tốc $a$ của mỗi vật.<br>b) Tính độ lớn lực căng $T$ của dây nối và lực nén tác dụng lên trục của ròng rọc (coi hai nhánh dây song song và vuông góc với các mặt tương ứng).",
+      "solution": "a) $P_{1x} = m_1 g\\sin 30^\\circ = 40\\cdot 0{,}5 = 20\\text{ N} > P_2 = m_2 g = 10\\text{ N}$ và $P_{1x} - P_2 = 10\\text{ N} > F_{ms} = \\mu m_1 g\\cos 30^\\circ = 2\\sqrt{3} \\approx 3{,}46\\text{ N}$, nên $m_1$ trượt xuống dốc, $m_2$ đi lên. Gia tốc $a = \\frac{P_{1x} - P_2 - F_{ms}}{m_1 + m_2} = \\frac{10 - 2\\sqrt{3}}{5} \\approx 1{,}31\\text{ m/s}^2$.<br>b) Lực căng dây $T = m_2(g + a) = 1\\cdot(10 + 1{,}307) \\approx 11{,}31\\text{ N}$. Hai nhánh dây hợp nhau góc $60^\\circ$ nên lực nén lên trục ròng rọc $F_r = 2T\\cos 30^\\circ = T\\sqrt{3} \\approx 19{,}58\\text{ N}$."
+    }
+  ]
 }
+];

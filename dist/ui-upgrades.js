@@ -5,10 +5,11 @@ const uiIcon = (name, cls = 'ui-icon') => `<span class="${cls} nav-icon-mask" st
 const SUBJECT_META = {
   0: { key: 'math', code: 'TO', label: 'Toán', full: 'Toán 10', desc: 'Mệnh đề, tập hợp, bất phương trình, hệ thức lượng, vectơ và thống kê' },
   1: { key: 'physics', code: 'VL', label: 'Vật lý', full: 'Vật lý 10', desc: 'Đo lường, động học, các định luật Newton và cân bằng lực' },
-  2: { key: 'chemistry', code: 'HH', label: 'Hóa học', full: 'Hóa học 10', desc: 'Cấu tạo nguyên tử, bảng tuần hoàn và liên kết hóa học' }
+  2: { key: 'chemistry', code: 'HH', label: 'Hóa học', full: 'Hóa học 10', desc: 'Cấu tạo nguyên tử, bảng tuần hoàn và liên kết hóa học' },
+  3: { key: 'agriculture', code: 'CN', label: 'Công nghệ NN', full: 'Công nghệ nông nghiệp 10', desc: 'Phân bón, công nghệ giống cây trồng và nhân giống cây trồng' }
 };
 
-const ACTIVE_HOME_SUBJECTS = [0, 1, 2];
+const ACTIVE_HOME_SUBJECTS = [0, 1, 2, 3];
 
 function readActiveDraft() {
   try {
@@ -33,7 +34,8 @@ function card(e) {
   const labels = {
     math: 'Toán 10',
     physics: 'Vật lý 10',
-    chemistry: 'Hóa học 10'
+    chemistry: 'Hóa học 10',
+    agriculture: 'Công nghệ NN 10'
   };
   const totalAttempts = examAttemptCount(e.id);
   let status = '<span class="exam-status-badge pending">Chưa làm</span>';
@@ -114,7 +116,7 @@ function home() {
     ${draftBannerHtml}
     <section class="summary-strip" aria-label="Tổng quan kho học tập">
       <div><span>Đề thi trong kho</span><strong>${exams.length}</strong></div>
-      <div><span>Môn có đề luyện</span><strong>${new Set(exams.map(e => e.subject)).size}<small> / 3 môn</small></strong></div>
+      <div><span>Môn có đề luyện</span><strong>${new Set(exams.map(e => e.subject)).size}<small> / ${subjects.length} môn</small></strong></div>
       <div><span>Lượt thi đã hoàn thành</span><strong>${saved().length}</strong></div>
     </section>
     <div class="overview-grid">
@@ -126,7 +128,7 @@ function home() {
         <div class="course-list">${courseRowsHtml}</div>
         <div class="card-footer">
           <span>Kiểm tra cuối học kì I</span>
-          <button class="text-link" data-viewto="subjects">Tất cả 3 môn ${uiIcon('arrow-right')}</button>
+          <button class="text-link" data-viewto="subjects">Tất cả ${subjects.length} môn ${uiIcon('arrow-right')}</button>
         </div>
       </section>
       <section class="card handbook-feature-banner">

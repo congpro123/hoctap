@@ -2726,9 +2726,357 @@ const examsChemistry10 = [
       }
     ],
     "tfScoring": "per-item"
-  }
-];
-
-if (typeof window !== 'undefined') {
-  window.examsChemistry10 = examsChemistry10;
+  },
+{
+  "id": "hoahoc-10-de-11",
+  "title": "Đề 11 · Ôn tập Chương 2 & Chương 3 Hóa học 10",
+  "subject": "chemistry",
+  "school": "Phiếu bài tập Chương 2 & Chương 3",
+  "province": "GDPT 2018",
+  "year": "2025–2026",
+  "description": "Đề kiểm tra cuối kì I chuẩn GDPT 2018, độ khó trung bình (Chương 2: Bảng tuần hoàn ~45% & Chương 3: Liên kết hóa học ~55% · 18 TN + 4 Đ/S + 6 TLN · 45 phút).",
+  "source": {
+    "school": "Phiếu bài tập Chương 2 & Chương 3 Hóa học 10",
+    "province": "GDPT 2018",
+    "year": "2025–2026",
+    "note": "Phiếu bài tập Chương 2 (Bảng tuần hoàn) & Chương 3 (Liên kết hóa học) do người dùng cung cấp."
+  },
+  "minutes": 45,
+  "mcUnit": 0.25,
+  "shortUnit": 0.25,
+  "questions": [
+    [
+      "Số hiệu nguyên tử của các nguyên tố trong bảng tuần hoàn <b>không</b> cho biết",
+      [
+        "số thứ tự nguyên tố.",
+        "số electron trong nguyên tử.",
+        "số proton của hạt nhân.",
+        "số khối của nguyên tử."
+      ],
+      3,
+      "Số hiệu nguyên tử $Z = P = E = \\text{STT ô nguyên tố}$, không cho biết số khối $A = Z + N$."
+    ],
+    [
+      "Cấu hình electron nguyên tử của Iron: $1s^2 2s^2 2p^6 3s^2 3p^6 3d^6 4s^2$. Vị trí của iron trong BTH là",
+      [
+        "ô 26, chu kì 4, nhóm VIIIA.",
+        "ô 26, chu kì 4, nhóm VIIIB.",
+        "ô 26, chu kì 4, nhóm IIA.",
+        "ô 26, chu kì 4, nhóm IIB."
+      ],
+      1,
+      "Iron có $Z = 26$, 4 lớp electron (chu kì 4), nguyên tố $d$ với tổng electron $(3d^6 4s^2) = 8$ nên thuộc nhóm VIIIB."
+    ],
+    [
+      "Nguyên tố $X$ có $Z = 24$. Vị trí của $X$ trong BTH là",
+      [
+        "chu kì 4, nhóm IIB.",
+        "chu kì 4, nhóm VIB.",
+        "chu kì 4, nhóm IB.",
+        "chu kì 3, nhóm IVB."
+      ],
+      1,
+      "Cấu hình electron của Cr ($Z=24$): $[\\text{Ar}]3d^5 4s^1$, có 4 lớp electron và tổng electron hóa trị $5 + 1 = 6$ (nguyên tố $d$) → chu kì 4, nhóm VIB."
+    ],
+    [
+      "Trong chu kì, từ trái sang phải, theo chiều điện tích hạt nhân tăng dần:",
+      [
+        "Tính kim loại tăng, tính phi kim giảm.",
+        "Tính kim loại giảm, tính phi kim tăng.",
+        "Tính kim loại tăng, tính phi kim tăng.",
+        "Tính kim loại giảm, tính phi kim giảm."
+      ],
+      1,
+      "Trong một chu kì, từ trái sang phải bán kính nguyên tử giảm, lực hút hạt nhân với electron ngoài cùng tăng → tính kim loại giảm, tính phi kim tăng."
+    ],
+    [
+      "Nguyên tố $R$ thuộc chu kì 3, nhóm VIIA của bảng tuần hoàn các nguyên tố hóa học. Công thức Oxide cao nhất của $R$ là:",
+      [
+        "$R_2O$.",
+        "$R_2O_3$.",
+        "$R_2O_7$.",
+        "$RO_3$."
+      ],
+      2,
+      "Nguyên tố thuộc nhóm VIIA có hóa trị cao nhất với oxygen bằng VII, nên oxide cao nhất là $R_2O_7$."
+    ],
+    [
+      "Độ âm điện của các nguyên tố: $_{9}\\text{F}$, $_{17}\\text{Cl}$, $_{35}\\text{Br}$, $_{53}\\text{I}$ theo thứ tự giảm dần là:",
+      [
+        "$\\text{F} > \\text{Cl} > \\text{Br} > \\text{I}$.",
+        "$\\text{I} > \\text{Br} > \\text{Cl} > \\text{F}$.",
+        "$\\text{Cl} > \\text{F} > \\text{I} > \\text{Br}$.",
+        "$\\text{I} > \\text{Br} > \\text{F} > \\text{Cl}$."
+      ],
+      0,
+      "Trong cùng một nhóm A, từ trên xuống dưới độ âm điện giảm dần."
+    ],
+    [
+      "Cho các nguyên tố: $_{11}\\text{Na}$, $_{12}\\text{Mg}$, $_{13}\\text{Al}$, $_{19}\\text{K}$. Dãy các nguyên tố nào sau đây được xếp theo chiều tính kim loại tăng dần?",
+      [
+        "$\\text{Al}, \\text{Mg}, \\text{Na}, \\text{K}$.",
+        "$\\text{Mg}, \\text{Al}, \\text{Na}, \\text{K}$.",
+        "$\\text{K}, \\text{Na}, \\text{Mg}, \\text{Al}$.",
+        "$\\text{Na}, \\text{K}, \\text{Mg}, \\text{Al}$."
+      ],
+      0,
+      "Trong chu kì 3: $\\text{Al} < \\text{Mg} < \\text{Na}$; trong nhóm IA: $\\text{Na} < \\text{K}$. Vậy $\\text{Al} < \\text{Mg} < \\text{Na} < \\text{K}$."
+    ],
+    [
+      "Ion $R^{2+}$ có cấu hình electron lớp ngoài cùng là $2s^2 2p^6$. Vị trí của $R$ trong bảng tuần hoàn là:",
+      [
+        "Chu kì 2, nhóm VIIIA.",
+        "Chu kì 3, nhóm IIIA.",
+        "Chu kì 2, nhóm VIA.",
+        "Chu kì 3, nhóm IIA."
+      ],
+      3,
+      "$R^{2+}$ có $10$ electron → $R$ có $12$ electron ($1s^2 2s^2 2p^6 3s^2$), thuộc chu kì 3, nhóm IIA (Mg)."
+    ],
+    [
+      "Khi tham gia liên kết, nguyên tử $\\text{Al}$ có xu hướng tạo thành ion có điện tích là",
+      [
+        "$3-$.",
+        "$3+$.",
+        "$2+$.",
+        "$2-$."
+      ],
+      1,
+      "$\\text{Al}$ ($Z=13$) có 3 electron lớp ngoài cùng nên có xu hướng nhường 3 electron tạo ion $\\text{Al}^{3+}$."
+    ],
+    [
+      "Hợp chất nào sau đây có liên kết ion?",
+      [
+        "$\\text{KCl}$.",
+        "$\\text{HCl}$.",
+        "$\\text{NH}_3$.",
+        "$\\text{H}_2\\text{O}$."
+      ],
+      0,
+      "$\\text{KCl}$ được tạo thành từ kim loại điển hình ($\\text{K}$) và phi kim điển hình ($\\text{Cl}$) nên có liên kết ion."
+    ],
+    [
+      "Dựa vào hiệu độ âm điện giữa hai nguyên tố, cho biết liên kết trong phân tử nào sau đây là phân cực nhất?",
+      [
+        "$\\text{HF}$.",
+        "$\\text{HCl}$.",
+        "$\\text{HBr}$.",
+        "$\\text{HI}$."
+      ],
+      0,
+      "Độ âm điện giảm dần $\\text{F} > \\text{Cl} > \\text{Br} > \\text{I}$ nên hiệu độ âm điện lớn nhất là trong $\\text{HF}$."
+    ],
+    [
+      "Cho dãy các chất: $\\text{HCl}, \\text{H}_2\\text{O}, \\text{N}_2, \\text{H}_2, \\text{NH}_3, \\text{NaCl}$. Số chất trong dãy mà phân tử chỉ chứa liên kết cộng hóa trị không phân cực là",
+      [
+        "$2$.",
+        "$4$.",
+        "$3$.",
+        "$5$."
+      ],
+      0,
+      "Chỉ có 2 chất là $\\text{N}_2$ và $\\text{H}_2$ gồm hai nguyên tử giống nhau nên chỉ chứa liên kết cộng hóa trị không phân cực."
+    ],
+    [
+      "Trong phân tử nào sau đây chỉ tồn tại liên kết ba?",
+      [
+        "$\\text{N}_2$.",
+        "$\\text{H}_2$.",
+        "$\\text{Cl}_2$.",
+        "$\\text{CO}_2$."
+      ],
+      0,
+      "$\\text{N}_2$ có công thức cấu tạo $\\text{N}\\equiv\\text{N}$ (chỉ có 1 liên kết ba)."
+    ],
+    [
+      "Hợp chất nào dưới đây tạo được liên kết hydrogen liên phân tử?",
+      [
+        "$\\text{CH}_4$.",
+        "$\\text{H}_2\\text{O}$.",
+        "$\\text{PH}_3$.",
+        "$\\text{H}_2\\text{S}$."
+      ],
+      1,
+      "Trong $\\text{H}_2\\text{O}$, nguyên tử $\\text{H}$ liên kết trực tiếp với $\\text{O}$ (độ âm điện lớn, bán kính nhỏ) nên tạo được liên kết hydrogen liên phân tử."
+    ],
+    [
+      "Phân tử chất nào sau đây có liên kết cho – nhận?",
+      [
+        "$\\text{H}_2\\text{O}$.",
+        "$\\text{NH}_3$.",
+        "$\\text{H}_2\\text{O}_2$.",
+        "$\\text{HNO}_3$."
+      ],
+      3,
+      "Trong phân tử $\\text{HNO}_3$ có 1 liên kết cho – nhận từ nguyên tử $\\text{N}$ sang nguyên tử $\\text{O}$."
+    ],
+    [
+      "Liên kết trong phân tử nào sau đây được hình thành nhờ sự xen phủ orbital như hình dưới đây?<svg viewBox=\"0 0 260 110\" width=\"260\" height=\"110\" class=\"exam-diagram\" role=\"img\" aria-label=\"Sự xen phủ orbital s và p tạo liên kết sigma\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <circle cx=\"72\" cy=\"55\" r=\"28\" fill=\"#60A5FA\" fill-opacity=\"0.35\" stroke=\"#2563EB\" stroke-width=\"1.8\"/>\n  <ellipse cx=\"122\" cy=\"55\" rx=\"44\" ry=\"22\" fill=\"#F472B6\" fill-opacity=\"0.35\" stroke=\"#DB2777\" stroke-width=\"1.8\"/>\n  <ellipse cx=\"196\" cy=\"55\" rx=\"34\" ry=\"18\" fill=\"#F472B6\" fill-opacity=\"0.22\" stroke=\"#DB2777\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"62\" cy=\"55\" r=\"3\" fill=\"currentColor\"/>\n  <circle cx=\"164\" cy=\"55\" r=\"3\" fill=\"currentColor\"/>\n  <text x=\"62\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">orbital s</text>\n  <text x=\"164\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">orbital p</text>\n</svg>",
+      [
+        "$\\text{H}_2$.",
+        "$\\text{NH}_3$.",
+        "$\\text{Cl}_2$.",
+        "$\\text{HCl}$."
+      ],
+      3,
+      "Hình vẽ biểu diễn sự xen phủ trục giữa 1 orbital $s$ (của H) và 1 orbital $p$ (của Cl) tạo liên kết $\\sigma$ trong phân tử $\\text{HCl}$."
+    ],
+    [
+      "Dãy nào sau đây gồm các chất chỉ có liên kết $\\sigma$ trong phân tử?",
+      [
+        "$\\text{C}_2\\text{H}_4, \\text{O}_2, \\text{N}_2, \\text{H}_2\\text{S}$.",
+        "$\\text{CH}_4, \\text{H}_2\\text{O}, \\text{C}_2\\text{H}_6, \\text{C}_3\\text{H}_8$.",
+        "$\\text{C}_2\\text{H}_6, \\text{CH}_4, \\text{CO}_2, \\text{NH}_3$.",
+        "$\\text{C}_3\\text{H}_8, \\text{NO}_2, \\text{SO}_2, \\text{O}_2$."
+      ],
+      1,
+      "Các phân tử $\\text{CH}_4, \\text{H}_2\\text{O}, \\text{C}_2\\text{H}_6, \\text{C}_3\\text{H}_8$ chỉ chứa liên kết đơn, mà mỗi liên kết đơn là 1 liên kết $\\sigma$."
+    ],
+    [
+      "Ethanol tan vô hạn trong nước do",
+      [
+        "cả nước và ethanol đều là phân tử phân cực.",
+        "nước và ethanol có thể tạo liên kết hydrogen với nhau.",
+        "ethanol có thể tạo liên kết hydrogen với các phân tử ethanol khác.",
+        "ethanol và nước có tương tác van der Waals mạnh."
+      ],
+      1,
+      "Phân tử ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$) và nước ($\\text{H}_2\\text{O}$) đều có nhóm $-\\text{OH}$ nên tạo được liên kết hydrogen mạnh với nhau."
+    ]
+  ],
+  "tf": [
+    {
+      "stem": "Theo quy tắc octet, xét sự hình thành liên kết hóa học trong một số phân tử:",
+      "items": [
+        [
+          "Khi tham gia liên kết hoá học, nguyên tử sodium (natri) đã nhường đi 1 electron để trở thành ion dương $\\text{Na}^+$.",
+          true,
+          "Na ($Z=11$) có cấu hình $[\\text{Ne}]3s^1$, nhường 1 electron tạo $\\text{Na}^+$."
+        ],
+        [
+          "Khi tham gia liên kết với kim loại, nguyên tử fluorine (flo) đã nhận thêm 1 electron để trở thành ion âm $\\text{F}^-$.",
+          true,
+          "F ($Z=9$) có 7 electron lớp ngoài cùng, nhận 1 electron tạo $\\text{F}^-$."
+        ],
+        [
+          "Để hình thành phân tử hydrogen ($\\text{H}_2$), mỗi nguyên tử hydrogen (H) đã góp chung 1 electron hoá trị.",
+          true,
+          "Mỗi H góp 1 electron tạo 1 cặp electron dùng chung (liên kết đơn)."
+        ],
+        [
+          "Để hình thành phân tử nitrogen ($\\text{N}_2$), mỗi nguyên tử nitrogen (N) đã góp chung 2 electron hoá trị.",
+          false,
+          "Mỗi nguyên tử N có 5 electron hóa trị nên góp chung 3 electron tạo liên kết ba $\\text{N}\\equiv\\text{N}$."
+        ]
+      ]
+    },
+    {
+      "stem": "Cho mô hình tinh thể $\\text{NaCl}$ như hình dưới:<svg viewBox=\"0 0 240 190\" width=\"240\" height=\"190\" class=\"exam-diagram\" role=\"img\" aria-label=\"Mô hình mạng tinh thể lập phương NaCl\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <!-- Cube edges -->\n  <rect x=\"45\" y=\"55\" width=\"110\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.65\"/>\n  <rect x=\"85\" y=\"25\" width=\"110\" height=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.45\"/>\n  <line x1=\"45\" y1=\"55\" x2=\"85\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-opacity=\"0.5\"/>\n  <line x1=\"155\" y1=\"55\" x2=\"195\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-opacity=\"0.5\"/>\n  <line x1=\"45\" y1=\"165\" x2=\"85\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-opacity=\"0.5\"/>\n  <line x1=\"155\" y1=\"165\" x2=\"195\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-opacity=\"0.5\"/>\n  <!-- Mid grid lines front face -->\n  <line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.35\"/>\n  <line x1=\"45\" y1=\"110\" x2=\"155\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.35\"/>\n  <!-- Cl- (large green) and Na+ (small violet) front face -->\n  <circle cx=\"45\" cy=\"55\" r=\"7\" fill=\"#22C55E\" stroke=\"currentColor\" stroke-width=\"0.9\"/>\n  <circle cx=\"100\" cy=\"55\" r=\"4.5\" fill=\"#A855F7\" stroke=\"currentColor\" stroke-width=\"0.9\"/>\n  <circle cx=\"155\" cy=\"55\" r=\"7\" fill=\"#22C55E\" stroke=\"currentColor\" stroke-width=\"0.9\"/>\n  <circle cx=\"45\" cy=\"110\" r=\"4.5\" fill=\"#A855F7\" stroke=\"currentColor\" stroke-width=\"0.9\"/>\n  <circle cx=\"100\" cy=\"110\" r=\"7\" fill=\"#22C55E\" stroke=\"currentColor\" stroke-width=\"0.9\"/>\n  <circle cx=\"155\" cy=\"110\" r=\"4.5\" fill=\"#A855F7\" stroke=\"currentColor\" stroke-width=\"0.9\"/>\n  <circle cx=\"45\" cy=\"165\" r=\"7\" fill=\"#22C55E\" stroke=\"currentColor\" stroke-width=\"0.9\"/>\n  <circle cx=\"100\" cy=\"165\" r=\"4.5\" fill=\"#A855F7\" stroke=\"currentColor\" stroke-width=\"0.9\"/>\n  <circle cx=\"155\" cy=\"165\" r=\"7\" fill=\"#22C55E\" stroke=\"currentColor\" stroke-width=\"0.9\"/>\n  <!-- Back face corners -->\n  <circle cx=\"85\" cy=\"25\" r=\"6\" fill=\"#22C55E\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"0.8\"/>\n  <circle cx=\"195\" cy=\"25\" r=\"6\" fill=\"#22C55E\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"0.8\"/>\n  <circle cx=\"195\" cy=\"135\" r=\"6\" fill=\"#22C55E\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"0.8\"/>\n  <circle cx=\"140\" cy=\"25\" r=\"4\" fill=\"#A855F7\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"0.8\"/>\n  <circle cx=\"195\" cy=\"80\" r=\"4\" fill=\"#A855F7\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"0.8\"/>\n  <!-- Legend -->\n  <circle cx=\"28\" cy=\"180\" r=\"5\" fill=\"#22C55E\" stroke=\"currentColor\" stroke-width=\"0.8\"/>\n  <text x=\"38\" y=\"184\" font-size=\"11\" fill=\"currentColor\">Cl⁻</text>\n  <circle cx=\"82\" cy=\"180\" r=\"4\" fill=\"#A855F7\" stroke=\"currentColor\" stroke-width=\"0.8\"/>\n  <text x=\"92\" y=\"184\" font-size=\"11\" fill=\"currentColor\">Na⁺</text>\n</svg>",
+      "items": [
+        [
+          "$\\text{NaCl}$ tồn tại ở dạng rắn, có nhiệt độ nóng chảy cao và tan tốt trong nước.",
+          true,
+          "Đặc trưng của hợp chất ion tinh thể như $\\text{NaCl}$."
+        ],
+        [
+          "Ở trạng thái rắn, các ion $\\text{Na}^+$, $\\text{Cl}^-$ không di chuyển tự do được nên hợp chất $\\text{NaCl}$ không dẫn điện.",
+          true,
+          "Tinh thể ion rắn không dẫn điện; chỉ dẫn điện khi nóng chảy hoặc tan trong nước."
+        ],
+        [
+          "Số ion chloride ($\\text{Cl}^-$) bao quanh gần nhất với mỗi ion sodium ($\\text{Na}^+$) là 8.",
+          false,
+          "Trong mạng tinh thể lập phương tâm mặt của $\\text{NaCl}$, số phối trí là 6 (không phải 8)."
+        ],
+        [
+          "Tinh thể $\\text{NaCl}$ có cấu trúc của hình lập phương.",
+          true,
+          "Đúng theo mô hình mạng tinh thể lập phương $\\text{NaCl}$."
+        ]
+      ]
+    },
+    {
+      "stem": "Cho các nguyên tử với độ âm điện tương ứng như sau: $\\text{Na}\\;(0{,}93)$, $\\text{Ca}\\;(1{,}00)$, $\\text{H}\\;(2{,}20)$, $\\text{Cl}\\;(3{,}16)$, $\\text{O}\\;(3{,}44)$.",
+      "items": [
+        [
+          "Các phân tử $\\text{Na}_2\\text{O}, \\text{NaCl}, \\text{CaO}, \\text{CaCl}_2$ đều là hợp chất ion.",
+          true,
+          "Hiệu độ âm điện đều $\\ge 1{,}7$ (giữa kim loại điển hình và phi kim điển hình)."
+        ],
+        [
+          "Liên kết trong phân tử $\\text{HCl}$ và $\\text{H}_2\\text{O}$ là liên kết cộng hoá trị phân cực.",
+          true,
+          "$\\Delta\\chi(\\text{H-Cl}) = 0{,}96$ và $\\Delta\\chi(\\text{O-H}) = 1{,}24$, đều nằm trong khoảng $(0{,}4;\\; 1{,}7)$."
+        ],
+        [
+          "Liên kết trong phân tử $\\text{Cl}_2, \\text{O}_2$ và $\\text{H}_2$ là liên kết cộng hoá trị không phân cực.",
+          true,
+          "Các phân tử đơn chất gồm hai nguyên tử giống nhau có $\\Delta\\chi = 0$."
+        ],
+        [
+          "Độ phân cực liên kết: $\\text{HCl} > \\text{H}_2\\text{O} > \\text{NaCl} > \\text{Cl}_2$.",
+          false,
+          "Thứ tự đúng theo hiệu độ âm điện giảm dần là $\\text{NaCl}\\;(2{,}23) > \\text{H}_2\\text{O}\\;(1{,}24) > \\text{HCl}\\;(0{,}96) > \\text{Cl}_2\\;(0)$."
+        ]
+      ]
+    },
+    {
+      "stem": "Xét xu hướng biến đổi tính chất các nguyên tố trong bảng tuần hoàn hóa học:",
+      "items": [
+        [
+          "Trong cùng một chu kì, theo chiều điện tích hạt nhân tăng dần, bán kính nguyên tử giảm dần.",
+          true,
+          "Số lớp electron không đổi nhưng điện tích hạt nhân tăng hút lớp electron ngoài cùng mạnh hơn."
+        ],
+        [
+          "Trong cùng một nhóm A, theo chiều từ trên xuống dưới, tính kim loại tăng dần và tính phi kim giảm dần.",
+          true,
+          "Bán kính nguyên tử tăng dần làm lực hút hạt nhân với electron ngoài cùng giảm dần."
+        ],
+        [
+          "Tính acid của các oxide cao nhất tăng dần theo dãy: $\\text{SiO}_2 < \\text{P}_2\\text{O}_5 < \\text{SO}_3 < \\text{Cl}_2\\text{O}_7$.",
+          true,
+          "Trong chu kì 3 từ trái sang phải, tính phi kim tăng dần nên tính acid của oxide cao nhất tăng dần."
+        ],
+        [
+          "Tính base của các hydroxide giảm dần theo dãy: $\\text{Al(OH)}_3 > \\text{Mg(OH)}_2 > \\text{NaOH} > \\text{KOH}$.",
+          false,
+          "Thứ tự đúng giảm dần tính base là $\\text{KOH} > \\text{NaOH} > \\text{Mg(OH)}_2 > \\text{Al(OH)}_3$."
+        ]
+      ]
+    }
+  ],
+  "short": [
+    {
+      "question": "<i>(Chương 2)</i> Hai nguyên tố $X$ và $Y$ đứng kế tiếp nhau trong một chu kì có tổng số proton là $25$. Số hiệu nguyên tử của nguyên tố $Y$ (nguyên tố đứng sau) là bao nhiêu?",
+      "answer": "13",
+      "explanation": "$Z_X + Z_Y = 25$ và $Z_Y - Z_X = 1 \\Rightarrow Z_X = 12\\;(\\text{Mg})$, $Z_Y = 13\\;(\\text{Al})$."
+    },
+    {
+      "question": "<i>(Chương 2)</i> Hai nguyên tố $X, Y$ thuộc cùng một nhóm A và ở hai chu kì liên tiếp trong bảng tuần hoàn, có tổng số proton trong hạt nhân nguyên tử hai nguyên tố là $20$. Số hiệu nguyên tử của nguyên tố $X$ (chu kì nhỏ hơn) là bao nhiêu?",
+      "answer": "6",
+      "explanation": "$Z_X + Z_Y = 20$ và $Z_Y - Z_X = 8 \\Rightarrow Z_X = 6\\;(\\text{C})$, $Z_Y = 14\\;(\\text{Si})$."
+    },
+    {
+      "question": "<i>(Chương 2)</i> $X$ là nguyên tố thuộc nhóm VA. Oxide cao nhất của nó có phân tử khối là $142$. Nguyên tử khối của $X$ là bao nhiêu?",
+      "answer": "31",
+      "explanation": "Oxide cao nhất là $X_2O_5$. Ta có $2M_X + 5\\cdot 16 = 142 \\Rightarrow 2M_X = 62 \\Rightarrow M_X = 31\\;(\\text{P})$."
+    },
+    {
+      "question": "<i>(Chương 3)</i> Cho các ion sau: $\\text{Ca}^{2+}, \\text{F}^-, \\text{Al}^{3+}, \\text{N}^{3-}, \\text{O}^{2-}$. Số ion có cấu hình electron của khí hiếm neon ($Z=10$) là bao nhiêu?",
+      "answer": "4",
+      "explanation": "4 ion có $10$ electron giống neon là $\\text{F}^-, \\text{Al}^{3+}, \\text{N}^{3-}, \\text{O}^{2-}$ (còn $\\text{Ca}^{2+}$ có $18$ electron giống argon)."
+    },
+    {
+      "question": "<i>(Chương 3)</i> Để đạt quy tắc octet, hai nguyên tử $\\text{N}\\;(Z=7)$ đã góp chung tổng cộng bao nhiêu electron?",
+      "answer": "6",
+      "explanation": "Mỗi nguyên tử N có 5 electron hóa trị nên góp chung 3 electron; tổng cộng hai nguyên tử góp chung $3\\cdot 2 = 6$ electron."
+    },
+    {
+      "question": "<i>(Chương 3)</i> Cho các chất sau: $\\text{C}_2\\text{H}_6;\\; \\text{H}_2\\text{O};\\; \\text{NH}_3;\\; \\text{PF}_3;\\; \\text{C}_2\\text{H}_5\\text{OH}$. Số chất tạo được liên kết hydrogen liên phân tử là bao nhiêu?",
+      "answer": "3",
+      "explanation": "Có 3 chất tạo được liên kết hydrogen liên phân tử là $\\text{H}_2\\text{O}$, $\\text{NH}_3$ và $\\text{C}_2\\text{H}_5\\text{OH}$."
+    }
+  ]
 }
+];

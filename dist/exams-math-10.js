@@ -2501,9 +2501,266 @@ const examsMath10 = [
         "solution": "Chọn $A(0;0)$, $B(120;0)$. Tại thời điểm $t\\ge0$ ta có $M(5t/2;5\\sqrt3t/2)$ và $N(120;3\\sqrt3t)$. Khi đó $MN^2=(120-5t/2)^2+3t^2/4=7(t-300/7)^2+10800/7$. Dấu bằng khi $t=300/7$ giây. Giá trị nhỏ nhất của $MN$ là $60\\sqrt{21}/7\\approx39$ cm."
       }
     ]
-  }
-];
-
-if (typeof window !== 'undefined') {
-  window.examsMath10 = examsMath10;
+  },
+{
+  "id": "toan-10-de-11",
+  "title": "Đề 11 · Toán Thầy Kha (Đề ôn tập số 1)",
+  "subject": "math",
+  "school": "Toán Thầy Kha (Sưu tầm & biên soạn: Lê Thanh Kha)",
+  "province": "Sưu tầm",
+  "year": "2026–2027",
+  "description": "Đề ôn tập cuối kì 1 Toán 10 · Đề số 1 (12 câu nhiều lựa chọn, 2 câu Đúng/Sai, 4 câu trả lời ngắn, 4 bài tự luận · 90 phút).",
+  "source": {
+    "school": "Toán Thầy Kha (Lê Thanh Kha)",
+    "province": "Sưu tầm",
+    "year": "2026–2027",
+    "note": "Đề ôn tập cuối kì 1 Toán 10 năm học 2026–2027 · Đề số 1 (ảnh chụp đề do người dùng cung cấp)."
+  },
+  "minutes": 90,
+  "mcUnit": 0.25,
+  "shortUnit": 0.5,
+  "essayPoints": 3,
+  "questions": [
+    [
+      "Khẳng định nào sau đây đúng?",
+      [
+        "$\\cos 60^\\circ = \\cos 120^\\circ$.",
+        "$\\tan 60^\\circ = \\tan 120^\\circ$.",
+        "$\\cot 60^\\circ = \\cot 120^\\circ$.",
+        "$\\sin 60^\\circ = \\sin 120^\\circ$."
+      ],
+      3,
+      "Hai góc bù nhau có $\\sin(180^\\circ - \\alpha) = \\sin\\alpha$, do đó $\\sin 60^\\circ = \\sin 120^\\circ = \\frac{\\sqrt{3}}{2}$."
+    ],
+    [
+      "Cho hình thang $ABCD$ có $AD // BC$. Mệnh đề nào sau đây là đúng?",
+      [
+        "$\\overrightarrow{AD}$ và $\\overrightarrow{BC}$ ngược hướng.",
+        "$\\overrightarrow{AD}$ và $\\overrightarrow{BC}$ cùng hướng.",
+        "$\\overrightarrow{AD} = \\overrightarrow{CB}$.",
+        "$AD = AB$."
+      ],
+      1,
+      "Trong hình thang $ABCD$ với hai đáy $AD // BC$ (các đỉnh theo thứ tự $A, B, C, D$), hai vectơ $\\overrightarrow{AD}$ và $\\overrightarrow{BC}$ cùng hướng."
+    ],
+    [
+      "Cho tập hợp $A = [-6; -3)$ và $B = (-2; 0]$. Tìm $A \\cap B$.",
+      [
+        "$(-3; -2)$.",
+        "$\\varnothing$.",
+        "$[-6; -2)$.",
+        "$[-6; 0]$."
+      ],
+      1,
+      "Vì $-3 < -2$ nên hai tập $A = [-6; -3)$ và $B = (-2; 0]$ không có phần tử chung, suy ra $A \\cap B = \\varnothing$."
+    ],
+    [
+      "Cho $\\vec{a} = (x_1; y_1)$, $\\vec{b} = (x_2; y_2)$. Khẳng định nào sau đây là sai?",
+      [
+        "$|\\vec{a}| = \\sqrt{x_1^2 + y_1^2}$.",
+        "$\\vec{a} \\cdot \\vec{b} = x_1 x_2 + y_1 y_2$.",
+        "Hai vectơ $\\vec{a} \\perp \\vec{b} \\Leftrightarrow x_1 x_2 + y_1 y_2 = 0$.",
+        "$\\cos(\\vec{a}, \\vec{b}) = \\dfrac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|} = \\dfrac{x_1 x_2 - y_1 y_2}{\\sqrt{x_1^2 + y_1^2} \\cdot \\sqrt{x_2^2 + y_2^2}}$."
+      ],
+      3,
+      "Công thức đúng của tích vô hướng ở tử số phải là $x_1 x_2 + y_1 y_2$, không phải $x_1 x_2 - y_1 y_2$."
+    ],
+    [
+      "Cho hình vuông $ABCD$ có cạnh bằng $a$. Giá trị $\\cos(\\overrightarrow{AB}, \\overrightarrow{AC})$ bằng<svg viewBox=\"0 0 180 150\" width=\"180\" height=\"150\" class=\"exam-diagram\" role=\"img\" aria-label=\"Hình vuông ABCD\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <rect x=\"40\" y=\"25\" width=\"95\" height=\"95\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"25\" x2=\"135\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <text x=\"26\" y=\"24\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">A</text>\n  <text x=\"140\" y=\"24\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">B</text>\n  <text x=\"140\" y=\"132\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">C</text>\n  <text x=\"26\" y=\"132\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">D</text>\n</svg>",
+      [
+        "$\\dfrac{\\sqrt{3}}{2}$.",
+        "$-\\dfrac{\\sqrt{3}}{2}$.",
+        "$\\dfrac{1}{2}$.",
+        "$\\dfrac{\\sqrt{2}}{2}$."
+      ],
+      3,
+      "Đường chéo $AC$ của hình vuông $ABCD$ tạo với cạnh $AB$ góc $45^\\circ$, nên $\\cos(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$."
+    ],
+    [
+      "Cho hình bình hành $ABCD$. Mệnh đề nào sau đây là đúng?",
+      [
+        "$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+        "$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{CA}$.",
+        "$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{BD}$.",
+        "$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{DB}$."
+      ],
+      0,
+      "Theo quy tắc hình bình hành, $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$."
+    ],
+    [
+      "Cho $\\triangle ABC$ có $AB = 2$, $AC = 6$, $\\widehat{BAC} = 60^\\circ$. Độ dài cạnh $BC$ bằng",
+      [
+        "$2\\sqrt{13}$.",
+        "$2\\sqrt{7}$.",
+        "$2\\sqrt{10}$.",
+        "$\\sqrt{34}$."
+      ],
+      1,
+      "Áp dụng định lí côsin: $BC^2 = AB^2 + AC^2 - 2AB\\cdot AC\\cos 60^\\circ = 4 + 36 - 2\\cdot 2\\cdot 6\\cdot\\frac{1}{2} = 28 \\Rightarrow BC = 2\\sqrt{7}$."
+    ],
+    [
+      "Số áo bán được trong một quý ở cửa hàng bán áo sơ mi nam được thống kê như sau:<br><table class=\"data-table\"><tr><th>Cỡ áo</th><td>37</td><td>38</td><td>39</td><td>40</td><td>41</td><td>42</td></tr><tr><th>Tần số</th><td>45</td><td>126</td><td>125</td><td>110</td><td>40</td><td>12</td></tr></table>Giá trị mốt của bảng phân bố tần số trên bằng",
+      [
+        "$42$.",
+        "$126$.",
+        "$38$.",
+        "$12$."
+      ],
+      2,
+      "Cỡ áo $38$ có tần số lớn nhất là $126$, nên giá trị mốt $M_o = 38$."
+    ],
+    [
+      "Nhiệt độ cao nhất của Hà Nội trong 7 ngày liên tiếp trong tháng tám được ghi lại là: $34;\\; 34;\\; 36;\\; 35;\\; 33;\\; 31;\\; 30$ (Độ C). Độ lệch chuẩn của mẫu số liệu thuộc khoảng nào?",
+      [
+        "$(3; 4)$.",
+        "$(1; 2)$.",
+        "$\\left[2; \\dfrac{7}{2}\\right]$.",
+        "$\\left(0; \\dfrac{3}{4}\\right)$."
+      ],
+      1,
+      "Số trung bình $\\bar{x} = \\frac{233}{7} \\approx 33{,}29$; phương sai $s^2 = \\frac{192}{49} \\approx 3{,}918$; độ lệch chuẩn $s = \\sqrt{s^2} \\approx 1{,}98 \\in (1; 2)$."
+    ],
+    [
+      "Cho tam giác $ABC$ có $AB = 3$, $AC = 4$, $BC = 5$. Diện tích tam giác $ABC$ là:",
+      [
+        "$S_{ABC} = \\sqrt{6}$.",
+        "$S_{ABC} = 3$.",
+        "$S_{ABC} = 6$.",
+        "$S_{ABC} = 36$."
+      ],
+      2,
+      "Vì $3^2 + 4^2 = 5^2$ nên $\\triangle ABC$ vuông tại $A$, diện tích $S_{ABC} = \\frac{1}{2}\\cdot 3\\cdot 4 = 6$."
+    ],
+    [
+      "Cho $\\vec{a} = -3\\vec{b}$. Khẳng định nào sau đây sai?",
+      [
+        "$\\vec{a}$ và $\\vec{b}$ ngược hướng.",
+        "$|\\vec{a}| = 3\\cdot|\\vec{b}|$.",
+        "$|\\vec{a}| = -3\\cdot|\\vec{b}|$.",
+        "$|\\vec{a}| = |3\\vec{b}|$."
+      ],
+      2,
+      "Độ dài vectơ luôn không âm nên $|\\vec{a}| = |-3|\\cdot|\\vec{b}| = 3|\\vec{b}|$, không thể viết $-3|\\vec{b}|$."
+    ],
+    [
+      "Trong mặt phẳng $Oxy$, cho $\\vec{a} = (1; 2)$, $\\vec{b} = (3; 8)$. Tọa độ $\\vec{v} = 2\\vec{a} - 5\\vec{b}$ là",
+      [
+        "$\\vec{v} = (-13; -36)$.",
+        "$\\vec{v} = (17; 44)$.",
+        "$\\vec{v} = (4; 10)$.",
+        "$\\vec{v} = (-13; 25)$."
+      ],
+      0,
+      "Ta có $\\vec{v} = 2(1; 2) - 5(3; 8) = (2 - 15;\\; 4 - 40) = (-13; -36)$."
+    ]
+  ],
+  "tf": [
+    {
+      "stem": "Cho hình chữ nhật $ABCD$ tâm $O$ có $AB = 4$, $AD = 3$. Gọi $M$ là trung điểm của $AB$ (tham khảo hình vẽ).<svg viewBox=\"0 0 240 160\" width=\"240\" height=\"160\" class=\"exam-diagram\" role=\"img\" aria-label=\"Hình chữ nhật ABCD tâm O, M là trung điểm AB\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <rect x=\"40\" y=\"28\" width=\"160\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"28\" x2=\"200\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <line x1=\"200\" y1=\"28\" x2=\"40\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <line x1=\"120\" y1=\"28\" x2=\"200\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"120\" cy=\"28\" r=\"3\" fill=\"currentColor\"/>\n  <circle cx=\"120\" cy=\"78\" r=\"3\" fill=\"currentColor\"/>\n  <text x=\"28\" y=\"24\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">A</text>\n  <text x=\"114\" y=\"20\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">M</text>\n  <text x=\"204\" y=\"24\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">B</text>\n  <text x=\"204\" y=\"140\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">C</text>\n  <text x=\"28\" y=\"140\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">D</text>\n  <text x=\"115\" y=\"96\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">O</text>\n</svg>",
+      "items": [
+        [
+          "$\\overrightarrow{BC} \\cdot \\overrightarrow{BA} = 0$.",
+          true,
+          "Vì $BC \\perp BA$ nên tích vô hướng bằng $0$."
+        ],
+        [
+          "$\\overrightarrow{CM} = \\dfrac{1}{2}\\overrightarrow{BA} - \\overrightarrow{BC}$.",
+          true,
+          "Ta có $\\overrightarrow{CM} = \\overrightarrow{CB} + \\overrightarrow{BM} = -\\overrightarrow{BC} + \\frac{1}{2}\\overrightarrow{BA}$."
+        ],
+        [
+          "$\\overrightarrow{OA} = \\overrightarrow{OB} = \\overrightarrow{OC} = \\overrightarrow{OD}$.",
+          false,
+          "Bốn vectơ có cùng độ dài nhưng khác hướng nên không bằng nhau."
+        ],
+        [
+          "$|\\overrightarrow{AB} + \\overrightarrow{AD}| = 7$.",
+          false,
+          "$|\\overrightarrow{AB} + \\overrightarrow{AD}| = |\\overrightarrow{AC}| = \\sqrt{4^2 + 3^2} = 5 \\neq 7$."
+        ]
+      ]
+    },
+    {
+      "stem": "Một công ty may mặc có hai loại máy là máy cắt vải CNC và máy may công nghiệp để sản xuất hai loại sản phẩm áo sơ mi nam và quần tây nữ. Để sản xuất 1 cái áo sơ mi nam cần dùng máy cắt vải CNC trong 3 giờ và dùng máy may công nghiệp trong 2 giờ. Để sản xuất 1 cái quần tây nữ cần dùng máy cắt vải CNC trong 1 giờ và dùng máy may công nghiệp trong 1 giờ. Cho biết mỗi máy không thể sản xuất đồng thời hai loại sản phẩm. Máy cắt vải CNC làm việc không quá 9 giờ một ngày, máy may công nghiệp làm việc không quá 8 giờ một ngày. Một cái áo sơ mi nam lãi 97 ngàn đồng và một cái quần tây nữ lãi 107 ngàn đồng. Gọi $x, y$ lần lượt là số cái áo sơ mi nam và quần tây nữ cần sản xuất.",
+      "items": [
+        [
+          "$3x + y - 9 \\le 0$.",
+          true,
+          "Tổng thời gian máy cắt vải CNC là $3x + y \\le 9 \\Leftrightarrow 3x + y - 9 \\le 0$."
+        ],
+        [
+          "$2x + y - 8 \\le 0$.",
+          true,
+          "Tổng thời gian máy may công nghiệp là $2x + y \\le 8 \\Leftrightarrow 2x + y - 8 \\le 0$."
+        ],
+        [
+          "Với $x = 1$, $y = 10$ thì lợi nhuận thu được trong một ngày là lớn nhất.",
+          false,
+          "Điểm $(1; 10)$ vi phạm cả $3x + y \\le 9$ và $2x + y \\le 8$."
+        ],
+        [
+          "Lợi nhuận lớn nhất đạt được trong một ngày là $860$ ngàn đồng.",
+          false,
+          "Các đỉnh miền nghiệm là $(0; 0)$, $(3; 0)$, $(1; 6)$, $(0; 8)$; lợi nhuận lớn nhất tại $(0; 8)$ là $107 \\cdot 8 = 856$ ngàn đồng."
+        ]
+      ]
+    }
+  ],
+  "short": [
+    {
+      "question": "Trong mặt phẳng $Oxy$, cho hình bình hành $ADBC$ có $A(-3; 5)$, $B(1; 1)$, $C(2; 3)$, $D(m; n)$. Giá trị của $m + n$ bằng bao nhiêu?",
+      "answer": "-1",
+      "explanation": "Hình bình hành $ADBC$ có $\\overrightarrow{AD} = \\overrightarrow{CB} \\Rightarrow (m + 3; n - 5) = (-1; -2) \\Rightarrow m = -4, n = 3 \\Rightarrow m + n = -1$."
+    },
+    {
+      "question": "Hàm lượng Natri (đơn vị mg) trong 100 g một số loại ngũ cốc được cho như sau:<br><table class=\"data-table\"><tr><td>0</td><td>340</td><td>70</td><td>140</td><td>200</td><td>180</td><td>210</td><td>150</td><td>100</td><td>130</td></tr><tr><td>140</td><td>180</td><td>190</td><td>160</td><td>290</td><td>50</td><td>220</td><td>180</td><td>200</td><td>210</td></tr></table>Gọi $T$ là tổng các giá trị bất thường của mẫu số liệu. Giá trị $T$ là bao nhiêu?",
+      "answer": "340",
+      "explanation": "Sắp tăng 20 số liệu: $Q_1 = 135$, $Q_3 = 205$, $\\Delta_Q = 70$. Ngưỡng bất thường: $< 135 - 1{,}5\\cdot 70 = 30$ hoặc $> 205 + 1{,}5\\cdot 70 = 310$. Có hai giá trị bất thường là $0$ và $340$, nên $T = 0 + 340 = 340$."
+    },
+    {
+      "question": "Khi máy bay nghiêng cánh một góc $\\alpha$, lực của không khí tác động vuông góc với cánh và bằng tổng của lực nâng $\\vec{F}_1$ và lực cản $\\vec{F}_2$. Cho biết $\\alpha = 30^\\circ$ và $|\\vec{F}| = a$. Biết $|\\vec{F}_1| + |\\vec{F}_2| = ka$. Tìm $k$ (kết quả làm tròn đến hàng phần trăm).<svg viewBox=\"0 0 280 190\" width=\"280\" height=\"190\" class=\"exam-diagram\" role=\"img\" aria-label=\"Sơ đồ lực nâng và lực cản tác dụng lên cánh máy bay nghiêng góc alpha\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <defs>\n    <marker id=\"arrM11\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\"/>\n    </marker>\n  </defs>\n  <line x1=\"65\" y1=\"75\" x2=\"225\" y2=\"168\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"45\" y1=\"115\" x2=\"255\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"140\" cy=\"115\" rx=\"68\" ry=\"13\" transform=\"rotate(30 140 115)\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <line x1=\"140\" y1=\"115\" x2=\"140\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#arrM11)\"/>\n  <line x1=\"140\" y1=\"115\" x2=\"189\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#arrM11)\"/>\n  <line x1=\"140\" y1=\"115\" x2=\"189\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#arrM11)\"/>\n  <line x1=\"140\" y1=\"30\" x2=\"189\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"189\" y1=\"115\" x2=\"189\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n  <path d=\"M 105 115 A 35 35 0 0 1 110 98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <text x=\"92\" y=\"108\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">α</text>\n  <text x=\"122\" y=\"34\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">F₁</text>\n  <text x=\"193\" y=\"26\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">F</text>\n  <text x=\"192\" y=\"130\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">F₂</text>\n</svg>",
+      "answer": "1.37",
+      "accept": [
+        "1.37",
+        "1,37"
+      ],
+      "explanation": "Ta có $|\\vec{F}_1| = |\\vec{F}|\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}a$ và $|\\vec{F}_2| = |\\vec{F}|\\sin 30^\\circ = \\frac{1}{2}a$, suy ra $k = \\frac{\\sqrt{3}+1}{2} \\approx 1{,}37$."
+    },
+    {
+      "question": "Để đo chiều cao tòa tháp, người ta dùng dụng cụ đo góc có chiều cao $1{,}3\\text{ m}$ đặt tại hai vị trí trên mặt đất cách nhau một khoảng $AB = 20\\text{ m}$. Tại vị trí $A$ và $B$, góc đo thu được so với phương ngang lần lượt là $63^\\circ$ và $55^\\circ$. Tính chiều cao của tòa tháp (kết quả làm tròn đến hàng phần trăm).<svg viewBox=\"0 0 340 200\" width=\"340\" height=\"200\" class=\"exam-diagram\" role=\"img\" aria-label=\"Sơ đồ đo chiều cao tòa tháp với góc nâng 63 độ tại A và 55 độ tại B\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <line x1=\"20\" y1=\"175\" x2=\"325\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <polygon points=\"62,175 72,30 88,30 98,175\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <path d=\"M 74 175 L 74 155 A 6 6 0 0 1 86 155 L 86 175 Z\" fill=\"var(--surface, #fff)\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <line x1=\"115\" y1=\"175\" x2=\"115\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <line x1=\"115\" y1=\"145\" x2=\"295\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"225\" y1=\"145\" x2=\"225\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <line x1=\"295\" y1=\"145\" x2=\"295\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <line x1=\"115\" y1=\"25\" x2=\"225\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <line x1=\"115\" y1=\"25\" x2=\"295\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <text x=\"110\" y=\"18\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">M</text>\n  <text x=\"100\" y=\"149\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">H</text>\n  <text x=\"220\" y=\"160\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">A</text>\n  <text x=\"298\" y=\"155\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">B</text>\n  <text x=\"220\" y=\"191\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">C</text>\n  <text x=\"290\" y=\"191\" font-size=\"13\" fill=\"currentColor\" font-family=\"serif\" font-style=\"italic\">D</text>\n  <text x=\"195\" y=\"139\" font-size=\"11\" fill=\"currentColor\">63°</text>\n  <text x=\"263\" y=\"139\" font-size=\"11\" fill=\"currentColor\">55°</text>\n  <text x=\"301\" y=\"164\" font-size=\"11\" fill=\"currentColor\">1,3 m</text>\n</svg>",
+      "answer": "106.19",
+      "accept": [
+        "106.19",
+        "106,19"
+      ],
+      "explanation": "Ta có $AB = HB - HA = MH(\\cot 55^\\circ - \\cot 63^\\circ) = 20 \\Rightarrow MH = \\frac{20}{\\cot 55^\\circ - \\cot 63^\\circ} \\approx 104{,}89\\text{ m}$. Chiều cao tòa tháp là $104{,}89 + 1{,}3 = 106{,}19\\text{ m}$."
+    }
+  ],
+  "essay": [
+    {
+      "title": "Bài 1",
+      "points": 0.75,
+      "question": "Kết quả dự báo nhiệt độ cao nhất trong 11 ngày cuối tháng 12 năm 2023 ở một tỉnh miền núi phía Bắc thu được kết quả sau:<br><table class=\"data-table\"><tr><th>Nhiệt độ ($^\\circ\\text{C}$)</th><td>14</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td></tr><tr><th>Tần số</th><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>2</td><td>2</td><td>1</td></tr></table>a) Hãy tính khoảng biến thiên và độ lệch chuẩn của mẫu số liệu trên.<br>b) Hãy tìm các giá trị bất thường (nếu có) của mẫu số liệu trên.",
+      "solution": "a) Khoảng biến thiên $R = 22 - 14 = 8$. Số trung bình $\\bar{x} = \\frac{206}{11} \\approx 18{,}73$; phương sai $s^2 \\approx 5{,}29$; độ lệch chuẩn $s \\approx 2{,}30$.<br>b) Với 11 số liệu đã sắp tăng, $Q_1 = 17$, $Q_3 = 21$, $\\Delta_Q = 4$. Ngưỡng bất thường: $< 11$ hoặc $> 27$, nên mẫu số liệu không có giá trị bất thường."
+    },
+    {
+      "title": "Bài 2",
+      "points": 0.75,
+      "question": "Một bản tin dự báo thời tiết cho biết trong khoảng thời gian 12 giờ, tâm một cơn bão di chuyển gần như thẳng đều trên mặt phẳng tọa độ từ vị trí $A(9{,}8;\\; 112{,}6)$ đến vị trí $B(18{,}3;\\; 103{,}9)$. Một trạm quan trắc thời tiết cố định đặt tại vị trí $C(14{,}2;\\; 106{,}7)$. Gọi $M$ là vị trí của tâm bão tại thời điểm mà khoảng cách từ tâm bão đến trạm quan trắc $C$ là nhỏ nhất. Hãy xác định tọa độ của điểm $M$ (làm tròn đến hàng phần trăm) và trong khoảng thời gian bao lâu tính từ thời điểm dự báo.",
+      "solution": "Ta có $\\overrightarrow{AB} = (8{,}5;\\; -8{,}7)$ và $M$ thuộc đoạn $AB$ sao cho $\\overrightarrow{CM} \\perp \\overrightarrow{AB}$. Đặt $\\overrightarrow{AM} = t\\overrightarrow{AB}$, ta giải $\\overrightarrow{CM}\\cdot\\overrightarrow{AB} = 0 \\Rightarrow t = \\frac{\\overrightarrow{AC}\\cdot\\overrightarrow{AB}}{|\\overrightarrow{AB}|^2} \\approx 0{,}60$. Tọa độ $M(14{,}90;\\; 107{,}38)$ và thời gian là $12t \\approx 7{,}20$ giờ."
+    },
+    {
+      "title": "Bài 3",
+      "points": 0.75,
+      "question": "Cho tam giác $ABC$ có $A(1; 2)$, $B(4; 5)$, $C(7; 4)$.<br>a) Tìm tọa độ điểm $D$ để $ABCD$ là hình bình hành.<br>b) Tìm tọa độ điểm $H$ là trực tâm của tam giác $ABC$.",
+      "solution": "a) $ABCD$ là hình bình hành khi $\\overrightarrow{AD} = \\overrightarrow{BC} = (3; -1) \\Rightarrow D(4; 1)$.<br>b) Gọi $H(x; y)$. Từ $\\overrightarrow{AH}\\cdot\\overrightarrow{BC} = 0 \\Rightarrow 3(x-1)-(y-2)=0 \\Rightarrow 3x - y = 1$ và $\\overrightarrow{BH}\\cdot\\overrightarrow{AC} = 0 \\Rightarrow 6(x-4)+2(y-5)=0 \\Rightarrow 3x + y = 17$. Giải hệ được $x = 3, y = 8$, vậy $H(3; 8)$."
+    },
+    {
+      "title": "Bài 4",
+      "points": 0.75,
+      "question": "a) Cho $\\triangle ABC$ có $G$ là trọng tâm. Chứng minh $\\overrightarrow{AB} + \\overrightarrow{AC} = 3\\overrightarrow{AG}$.<br>b) Hai người cùng kéo một con thuyền bị mắc cạn bởi các lực $\\vec{F}_1$, $\\vec{F}_2$ có cùng điểm đặt, biết hai lực $\\vec{F}_1$, $\\vec{F}_2$ có cường độ lần lượt là $100\\text{ (N)}$, $120\\text{ (N)}$ và chúng hợp với nhau một góc $60^\\circ$. Hỏi con thuyền đó chịu một lực tổng hợp có cường độ bằng bao nhiêu? (làm tròn đến hàng phần trăm).",
+      "solution": "a) Ta có $\\overrightarrow{AB} + \\overrightarrow{AC} = (\\overrightarrow{AG} + \\overrightarrow{GB}) + (\\overrightarrow{AG} + \\overrightarrow{GC}) = 2\\overrightarrow{AG} + (\\overrightarrow{GB} + \\overrightarrow{GC})$. Vì $G$ là trọng tâm $\\triangle ABC$ nên $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0} \\Rightarrow \\overrightarrow{GB} + \\overrightarrow{GC} = \\overrightarrow{AG}$, suy ra $\\overrightarrow{AB} + \\overrightarrow{AC} = 3\\overrightarrow{AG}$.<br>b) Cường độ lực tổng hợp $|\\vec{F}| = \\sqrt{100^2 + 120^2 + 2\\cdot 100\\cdot 120\\cdot\\cos 60^\\circ} = \\sqrt{36400} \\approx 190{,}79\\text{ (N)}$."
+    }
+  ]
 }
+];
