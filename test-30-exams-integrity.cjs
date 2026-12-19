@@ -143,7 +143,7 @@ const normalizeTerm = value => String(value ?? '').normalize('NFD')
   .replace(/\p{M}/gu, '').toLowerCase().replace(/[-_.\s]+/g, ' ').trim();
 const midterm = /\b(?:giua\s*(?:hoc\s*k[iy]|k[iy]|hk)\s*(?:1|i)?|gk(?:1|i)?)\b/;
 const finalTerm = /\bcuoi\s*(?:(?:hoc\s*)?k[iy]|hk)\s*(?:1|i)\b/;
-const SUPPLIED_IDS = new Set(['toan-10-de-11', 'toan-10-de-12', 'toan-10-de-13', 'vatli-10-de-11', 'vatli-10-de-12', 'congnghe-10-de-01', 'hoahoc-10-de-11']);
+const SUPPLIED_IDS = new Set(['toan-10-de-11', 'toan-10-de-12', 'toan-10-de-13', 'toan-10-de-14', 'toan-10-de-15', 'toan-10-de-16', 'vatli-10-de-11', 'vatli-10-de-12', 'congnghe-10-de-01', 'hoahoc-10-de-11']);
 const invalid = exams.filter(e => {
   const fields = [e.title, e.description, e.source?.note].map(normalizeTerm);
   if (SUPPLIED_IDS.has(e.id)) {
@@ -341,14 +341,14 @@ for (const e of exams) {
 }
 
 console.log('Đã kiểm tra', exams.length, 'đề,', totalQuestions, 'câu khách quan và', totalSvgs, 'SVG');
-assert.strictEqual(exams.length, 37, `Tổng số đề phải đúng 37, hiện có ${exams.length}`);
+assert.strictEqual(exams.length, 40, `Tổng số đề phải đúng 40, hiện có ${exams.length}`);
 
 const bySubj = { math: [], physics: [], chemistry: [], agriculture: [] };
 for (const e of exams) {
   assert.ok(bySubj[e.subject], `Môn không hợp lệ: ${e.subject} (${e.id})`);
   bySubj[e.subject].push(e);
 }
-assert.strictEqual(bySubj.math.length, 13, `Toán phải có đúng 13 đề, hiện có ${bySubj.math.length}`);
+assert.strictEqual(bySubj.math.length, 16, `Toán phải có đúng 16 đề, hiện có ${bySubj.math.length}`);
 assert.strictEqual(bySubj.physics.length, 12, `Vật lý phải có đúng 12 đề, hiện có ${bySubj.physics.length}`);
 assert.strictEqual(bySubj.chemistry.length, 11, `Hóa học phải có đúng 11 đề, hiện có ${bySubj.chemistry.length}`);
 assert.strictEqual(bySubj.agriculture.length, 1, `Công nghệ NN phải có đúng 1 đề, hiện có ${bySubj.agriculture.length}`);

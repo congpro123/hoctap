@@ -3315,5 +3315,852 @@ const examsMath10 = [
       "solution": "Trong $\\triangle ABT$, ta có $\\widehat{TAB} = 27{,}4^\\circ$. Khoảng cách từ $B$ đến $AT$ là $d = AB\\cdot\\sin 27{,}4^\\circ = 1536\\cdot\\sin 27{,}4^\\circ \\approx 707\\text{ m}$."
     }
   ]
+},
+{
+  "id": "toan-10-de-14",
+  "title": "Đề 14 · Kiểm tra cuối kì I Toán 10 (Đề 2)",
+  "subject": "math",
+  "school": "Đề kiểm tra cuối học kỳ I Toán 10 (Đề 2)",
+  "province": "Sưu tầm",
+  "year": "2025–2026",
+  "addedAt": "2026-12-19T22:45:00+07:00",
+  "description": "Đề kiểm tra cuối học kỳ I Toán 10 · Đề 2 (20 câu nhiều lựa chọn, 2 câu Đúng/Sai, 4 câu tự luận · 90 phút).",
+  "source": {
+    "school": "Đề kiểm tra cuối học kỳ I Toán 10 (Đề 2)",
+    "province": "Sưu tầm",
+    "year": "2025–2026",
+    "note": "Đề kiểm tra cuối học kỳ I Toán 10 (Đề 2) do người dùng cung cấp."
+  },
+  "minutes": 90,
+  "mcUnit": 0.25,
+  "shortUnit": 0.5,
+  "essayPoints": 3,
+  "questions": [
+    [
+      "Cho các tập $\\mathbb{N}, \\mathbb{Z}, \\mathbb{Q}, \\mathbb{R}$ được minh họa bằng biểu đồ Ven như hình vẽ:<svg viewBox=\"0 0 280 120\" width=\"280\" height=\"120\" class=\"exam-diagram\" role=\"img\" aria-label=\"Biểu đồ Ven N con Z con Q con R\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <ellipse cx=\"140\" cy=\"60\" rx=\"128\" ry=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"118\" cy=\"60\" rx=\"92\" ry=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"96\" cy=\"60\" rx=\"58\" ry=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"78\" cy=\"60\" rx=\"28\" ry=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <text x=\"72\" y=\"65\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\">ℕ</text>\n  <text x=\"128\" y=\"65\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\">ℤ</text>\n  <text x=\"178\" y=\"65\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\">ℚ</text>\n  <text x=\"232\" y=\"65\" font-size=\"14\" fill=\"currentColor\" font-family=\"serif\">ℝ</text>\n</svg>Khẳng định nào dưới đây <b>sai</b>?",
+      [
+        "$\\mathbb{N} \\subset \\mathbb{R}$.",
+        "$\\mathbb{Z} \\subset \\mathbb{R}$.",
+        "$\\mathbb{R} \\subset \\mathbb{Q}$.",
+        "$\\mathbb{N} \\subset \\mathbb{Q}$."
+      ],
+      2,
+      "Ta có $\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$, nên $\\mathbb{R} \\subset \\mathbb{Q}$ là sai."
+    ],
+    [
+      "Cho tập hợp $S = \\{a; b; c\\}$. Khẳng định nào sau đây đúng?",
+      [
+        "$c = S$.",
+        "$b \\subset S$.",
+        "$a \\notin S$.",
+        "$a \\in S$."
+      ],
+      3,
+      "$a$ là phần tử thuộc tập $S$ nên viết $a \\in S$."
+    ],
+    [
+      "Cho mệnh đề chứa biến “$n - 3 > 0$” (với $n$ là số nguyên). Với giá trị nào của $n$ dưới đây ta nhận được một mệnh đề đúng?",
+      [
+        "$n = 0$.",
+        "$n = 2022$.",
+        "$n = -2022$.",
+        "$n = 1$."
+      ],
+      1,
+      "Với $n = 2022$: $2022 - 3 = 2019 > 0$ (đúng)."
+    ],
+    [
+      "Phủ định của mệnh đề “$4 + 7 = 11$” là mệnh đề:",
+      [
+        "“$4 + 7 \\le 11$”.",
+        "“$4 + 7 > 11$”.",
+        "“$4 + 7 \\ne 11$”.",
+        "“$4 + 7 < 11$”."
+      ],
+      2,
+      "Phủ định của dấu $=$ là dấu $\\ne$."
+    ],
+    [
+      "Miền <b>không</b> bị gạch (không kể $d$) ở hình bên dưới là miền nghiệm của bất phương trình nào?<svg viewBox=\"0 0 200 180\" width=\"200\" height=\"180\" class=\"exam-diagram\" role=\"img\" aria-label=\"Miền nghiệm bất phương trình 2x - y < 2\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <polygon points=\"60,170 155,10 190,10 190,170\" fill=\"currentColor\" fill-opacity=\"0.22\"/>\n  <line x1=\"20\" y1=\"90\" x2=\"190\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <line x1=\"60\" y1=\"170\" x2=\"155\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <circle cx=\"80\" cy=\"130\" r=\"3\" fill=\"currentColor\"/>\n  <circle cx=\"105\" cy=\"90\" r=\"3\" fill=\"currentColor\"/>\n  <text x=\"182\" y=\"84\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">x</text>\n  <text x=\"86\" y=\"20\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">y</text>\n  <text x=\"66\" y=\"85\" font-size=\"11\" fill=\"currentColor\" font-style=\"italic\">O</text>\n  <text x=\"103\" y=\"83\" font-size=\"11\" fill=\"currentColor\">1</text>\n  <text x=\"62\" y=\"135\" font-size=\"11\" fill=\"currentColor\">-2</text>\n  <text x=\"148\" y=\"26\" font-size=\"11\" fill=\"currentColor\" font-style=\"italic\">d</text>\n</svg>",
+      [
+        "$2x - y \\ge 2$.",
+        "$2x - y \\le 2$.",
+        "$2x - y > 2$.",
+        "$2x - y < 2$."
+      ],
+      3,
+      "Đường thẳng $d$ đi qua $(1; 0)$ và $(0; -2)$ có phương trình $2x - y = 2$. Điểm $O(0; 0)$ thuộc miền nghiệm và $2(0) - 0 = 0 < 2$, không kể bờ $d$ → $2x - y < 2$."
+    ],
+    [
+      "Cặp số nào dưới đây là một nghiệm của hệ bất phương trình $\\begin{cases} 2x + y > 1 \\\\ x - 3y > 2 \\end{cases}$?",
+      [
+        "$(0; 0)$.",
+        "$(3; 0)$.",
+        "$(0; 3)$.",
+        "$(-1; 0)$."
+      ],
+      1,
+      "Thay $(3; 0)$: $6 > 1$ và $3 > 2$ (đúng)."
+    ],
+    [
+      "Miền trong (kể cả các cạnh) của tam giác $OAB$ (miền <b>không</b> bị gạch) ở hình bên dưới là miền nghiệm của hệ bất phương trình nào?<svg viewBox=\"0 0 200 180\" width=\"200\" height=\"180\" class=\"exam-diagram\" role=\"img\" aria-label=\"Miền nghiệm tam giác OAB\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <rect x=\"10\" y=\"10\" width=\"180\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"/>\n  <polygon points=\"70,130 70,50 150,130\" fill=\"var(--surface,#fff)\"/>\n  <line x1=\"10\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <line x1=\"70\" y1=\"10\" x2=\"70\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <line x1=\"35\" y1=\"15\" x2=\"175\" y2=\"155\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <circle cx=\"70\" cy=\"50\" r=\"3\" fill=\"currentColor\"/>\n  <circle cx=\"150\" cy=\"130\" r=\"3\" fill=\"currentColor\"/>\n  <text x=\"180\" y=\"124\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">x</text>\n  <text x=\"76\" y=\"22\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">y</text>\n  <text x=\"58\" y=\"144\" font-size=\"11\" fill=\"currentColor\" font-style=\"italic\">O</text>\n  <text x=\"58\" y=\"54\" font-size=\"11\" fill=\"currentColor\">3</text>\n  <text x=\"148\" y=\"144\" font-size=\"11\" fill=\"currentColor\">3</text>\n  <text x=\"76\" y=\"56\" font-size=\"11\" fill=\"currentColor\" font-style=\"italic\">A</text>\n  <text x=\"142\" y=\"124\" font-size=\"11\" fill=\"currentColor\" font-style=\"italic\">B</text>\n</svg>",
+      [
+        "$\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 3 \\end{cases}$",
+        "$\\begin{cases} x \\ge 0 \\\\ y \\le 0 \\\\ x + y \\ge 3 \\end{cases}$",
+        "$\\begin{cases} x \\le 0 \\\\ y \\le 0 \\\\ x + y \\le 3 \\end{cases}$",
+        "$\\begin{cases} x < 0 \\\\ y < 0 \\\\ x + y \\le 3 \\end{cases}$"
+      ],
+      0,
+      "Tam giác nằm ở góc phần tư thứ nhất ($x \\ge 0, y \\ge 0$) và phía dưới đường thẳng $x + y = 3$."
+    ],
+    [
+      "Cho tam giác $ABC$ có $AB = 5$, $BC = 7$ và $B = 60^\\circ$. Độ dài cạnh $AC$ bằng:",
+      [
+        "$\\sqrt{226}$.",
+        "$\\sqrt{109}$.",
+        "$\\sqrt{13}$.",
+        "$\\sqrt{39}$."
+      ],
+      3,
+      "$AC^2 = 5^2 + 7^2 - 2\\cdot 5\\cdot 7\\cos 60^\\circ = 25 + 49 - 35 = 39 \\Rightarrow AC = \\sqrt{39}$."
+    ],
+    [
+      "Cho tam giác $ABC$ có $AB = 4\\text{ cm}$, $BC = 7\\text{ cm}$, $AC = 9\\text{ cm}$. Tính $\\cos A$.",
+      [
+        "$\\cos A = -\\dfrac{2}{3}$.",
+        "$\\cos A = \\dfrac{1}{2}$.",
+        "$\\cos A = \\dfrac{1}{3}$.",
+        "$\\cos A = \\dfrac{2}{3}$."
+      ],
+      3,
+      "$\\cos A = \\frac{AB^2 + AC^2 - BC^2}{2AB\\cdot AC} = \\frac{16 + 81 - 49}{72} = \\frac{48}{72} = \\frac{2}{3}$."
+    ],
+    [
+      "Trong mặt phẳng $Oxy$, cho hai điểm $A(1; 1)$ và $B(4; 5)$. Độ dài của đoạn thẳng $AB$ bằng:",
+      [
+        "$\\sqrt{61}$.",
+        "$5$.",
+        "$11$.",
+        "$\\sqrt{46}$."
+      ],
+      1,
+      "$AB = \\sqrt{(4-1)^2 + (5-1)^2} = \\sqrt{9 + 16} = 5$."
+    ],
+    [
+      "Trong mặt phẳng tọa độ $Oxy$, cho $\\vec{u} = -2\\vec{i} + \\vec{j}$. Tìm tọa độ của vectơ $\\vec{u}$.",
+      [
+        "$\\vec{u}(2; -1)$.",
+        "$\\vec{u}(-2; 1)$.",
+        "$\\vec{u}(2; 1)$.",
+        "$\\vec{u}(-2; -1)$."
+      ],
+      1,
+      "Tọa độ $\\vec{u}(-2; 1)$."
+    ],
+    [
+      "Trong mặt phẳng tọa độ $Oxy$, cặp vectơ nào sau đây cùng phương?",
+      [
+        "$\\vec{a}(1; 0)$ và $\\vec{b}(0; 1)$.",
+        "$\\vec{a}(3; -2)$ và $\\vec{b}(6; 4)$.",
+        "$\\vec{a}(2; 3)$ và $\\vec{b}(-6; -9)$.",
+        "$\\vec{a}(2; 3)$ và $\\vec{b}(-6; 9)$."
+      ],
+      2,
+      "$\\vec{b} = -3\\vec{a}$ nên hai vectơ cùng phương."
+    ],
+    [
+      "Cho hai vectơ $\\vec{a}$ và $\\vec{b}$ thỏa mãn $|\\vec{a}| = 8$, $|\\vec{b}| = 10$ và $\\vec{a}\\cdot\\vec{b} = 40\\sqrt{3}$. Xác định góc $\\alpha$ giữa hai vectơ $\\vec{a}$ và $\\vec{b}$.",
+      [
+        "$\\alpha = 30^\\circ$.",
+        "$\\alpha = 45^\\circ$.",
+        "$\\alpha = 60^\\circ$.",
+        "$\\alpha = 120^\\circ$."
+      ],
+      0,
+      "$\\cos\\alpha = \\frac{40\\sqrt{3}}{8\\cdot 10} = \\frac{\\sqrt{3}}{2} \\Rightarrow \\alpha = 30^\\circ$."
+    ],
+    [
+      "Viết số quy tròn của số $3546790$ đến hàng trăm.",
+      [
+        "$3546800$.",
+        "$3546700$.",
+        "$3547000$.",
+        "$3546890$."
+      ],
+      0,
+      "Chữ số hàng chục là $9 \\ge 5$ nên làm tròn lên thành $3546800$."
+    ],
+    [
+      "Số quy tròn của số gần đúng $5{,}4857216 \\pm 0{,}001$ là:",
+      [
+        "$5{,}486$.",
+        "$5{,}48$.",
+        "$5{,}49$.",
+        "$5{,}485$."
+      ],
+      2,
+      "Vì $d = 0{,}001$ nên quy tròn đến hàng phần trăm, được $5{,}49$."
+    ],
+    [
+      "Số điểm mà năm vận động viên bóng rổ ghi được trong một trận đấu: $9;\\; 8;\\; 15;\\; 8;\\; 20$. Số trung vị của mẫu số liệu trên là:",
+      [
+        "$8$.",
+        "$15$.",
+        "$20$.",
+        "$9$."
+      ],
+      3,
+      "Sắp tăng: $8, 8, 9, 15, 20$, trung vị là số ở giữa: $9$."
+    ],
+    [
+      "Số ca nhiễm mới Covid-19 trong một tuần: $7122;\\; 7310;\\; 7308;\\; 5549;\\; 7539;\\; 5629;\\; 6158$. Số ca nhiễm mới trung bình trong một tuần khoảng:",
+      [
+        "$7308$.",
+        "$6660$.",
+        "$6659$.",
+        "$6158$."
+      ],
+      2,
+      "Tổng là $46615$, chia $7$ được $6659{,}29 \\approx 6659$ (hoặc gần nhất $6659$)."
+    ],
+    [
+      "Thống kê số cuốn sách mỗi bạn trong lớp đã đọc:<br><table class=\"data-table\"><tr><th>Số cuốn</th><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><th>Số bạn</th><td>6</td><td>15</td><td>3</td><td>8</td><td>8</td></tr></table>Tìm mốt của mẫu số liệu trên.",
+      [
+        "$6$.",
+        "$4$.",
+        "$15$.",
+        "$5$."
+      ],
+      1,
+      "Tần số lớn nhất là $15$ ứng với $4$ cuốn sách."
+    ],
+    [
+      "Sải cánh (cm) của $90$ con chim Sẻ được thống kê:<br><table class=\"data-table\"><tr><th>Sải cánh</th><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr><tr><th>Số lượng</th><td>6</td><td>11</td><td>19</td><td>20</td><td>15</td><td>12</td><td>7</td></tr></table>Khoảng biến thiên của mẫu số liệu là:",
+      [
+        "$5$.",
+        "$8$.",
+        "$7$.",
+        "$6$."
+      ],
+      3,
+      "$R = 24 - 18 = 6$."
+    ],
+    [
+      "Chỉ số IQ của một nhóm học sinh là: $60;\\; 78;\\; 80;\\; 64;\\; 70;\\; 76;\\; 80;\\; 74;\\; 86;\\; 90$. Các tứ phân vị của mẫu số liệu là:",
+      [
+        "$Q_1 = 72; Q_2 = 78; Q_3 = 80$.",
+        "$Q_1 = 70; Q_2 = 75; Q_3 = 80$.",
+        "$Q_1 = 70; Q_2 = 76; Q_3 = 80$.",
+        "$Q_1 = 70; Q_2 = 77; Q_3 = 80$."
+      ],
+      3,
+      "Sắp tăng: $60, 64, 70, 74, 76, 78, 80, 80, 86, 90$. $Q_1 = 70$, $Q_2 = \\frac{76+78}{2} = 77$, $Q_3 = 80$."
+    ]
+  ],
+  "tf": [
+    {
+      "stem": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có các đỉnh thỏa mãn $\\overrightarrow{OA} = 2\\vec{i} - \\vec{j}$, $\\overrightarrow{OB} = \\vec{i} + \\vec{j}$, $\\overrightarrow{OC} = 4\\vec{i} + \\vec{j}$. Khi đó:",
+      "items": [
+        [
+          "$A(2; -1), B(1; 1), C(4; 1)$.",
+          true,
+          "Tọa độ các điểm tương ứng với hệ số của $\\vec{i}$ và $\\vec{j}$."
+        ],
+        [
+          "$E$ là trung điểm $AB$ nên $E\\left(\\dfrac{3}{2}; 0\\right)$.",
+          true,
+          "$x_E = \\frac{2+1}{2} = \\frac{3}{2}$, $y_E = \\frac{-1+1}{2} = 0$."
+        ],
+        [
+          "$G$ là trọng tâm $\\triangle ABC$ nên $G\\left(\\dfrac{2}{3}; \\dfrac{1}{3}\\right)$.",
+          false,
+          "$x_G = \\frac{2+1+4}{3} = \\frac{7}{3}$, $y_G = \\frac{-1+1+1}{3} = \\frac{1}{3}$."
+        ],
+        [
+          "Điểm $D$ sao cho $ABCD$ là hình bình hành nên $D(2; -1)$.",
+          false,
+          "$D = A + C - B = (2+4-1;\\; -1+1-1) = (5; -1)$."
+        ]
+      ]
+    },
+    {
+      "stem": "Cho hình bình hành $ABCD$ có tâm $O$, $M$ là một điểm bất kỳ. Khi đó:",
+      "items": [
+        [
+          "$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+          true,
+          "Quy tắc hình bình hành."
+        ],
+        [
+          "$\\overrightarrow{AB} + 5\\overrightarrow{AC} + \\overrightarrow{AD} = 6\\overrightarrow{AC}$.",
+          true,
+          "Vì $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$ nên tổng bằng $6\\overrightarrow{AC}$."
+        ],
+        [
+          "$\\overrightarrow{AB} + \\overrightarrow{AD} = 2\\overrightarrow{OA}$.",
+          false,
+          "$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC} = 2\\overrightarrow{AO} = -2\\overrightarrow{OA}$."
+        ],
+        [
+          "$\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MO}$.",
+          true,
+          "Vì $O$ là trung điểm của cả $AC$ và $BD$ nên $\\overrightarrow{MA}+\\overrightarrow{MC}=2\\overrightarrow{MO}$ và $\\overrightarrow{MB}+\\overrightarrow{MD}=2\\overrightarrow{MO}$."
+        ]
+      ]
+    }
+  ],
+  "short": [],
+  "essay": [
+    {
+      "title": "Câu 1",
+      "points": 0.75,
+      "question": "Cho bảng số liệu ghi lại điểm của $40$ học sinh trong bài kiểm tra giữa học kỳ I môn Toán:<br><table class=\"data-table\"><tr><th>Điểm</th><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><th>Số HS</th><td>2</td><td>3</td><td>7</td><td>18</td><td>3</td><td>2</td><td>4</td><td>1</td></tr></table>a) Tính số trung bình và trung vị của mẫu số liệu trên.<br>b) Tìm phương sai và độ lệch chuẩn của mẫu số liệu trên.",
+      "solution": "a) $\\bar{x} = \\frac{248}{40} = 6{,}2$; trung vị $M_e = 6$.<br>b) Phương sai $s^2 = 2{,}66$; độ lệch chuẩn $s \\approx 1{,}63$."
+    },
+    {
+      "title": "Câu 2",
+      "points": 0.75,
+      "question": "Cho tam giác $ABC$, trên cạnh $BC$ lấy $M$ sao cho $BM = 3CM$, trên đoạn $AM$ lấy $N$ sao cho $2AN = 5MN$.<br>a) Phân tích vectơ $\\overrightarrow{AM}$ qua $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$.<br>b) Chứng minh $\\overrightarrow{BN} = -\\dfrac{23}{28}\\overrightarrow{AB} + \\dfrac{15}{28}\\overrightarrow{AC}$.",
+      "solution": "a) $\\overrightarrow{AM} = \\frac{1}{4}\\overrightarrow{AB} + \\frac{3}{4}\\overrightarrow{AC}$.<br>b) Vì $\\overrightarrow{AN} = \\frac{5}{7}\\overrightarrow{AM} = \\frac{5}{28}\\overrightarrow{AB} + \\frac{15}{28}\\overrightarrow{AC}$ nên $\\overrightarrow{BN} = \\overrightarrow{AN} - \\overrightarrow{AB} = -\\frac{23}{28}\\overrightarrow{AB} + \\frac{15}{28}\\overrightarrow{AC}$."
+    },
+    {
+      "title": "Câu 3",
+      "points": 0.75,
+      "question": "Cho ba điểm $A(1; 0)$, $B(0; 3)$, $C(-3; -5)$.<br>a) Tìm tọa độ điểm $D$ sao cho $ABCD$ là hình bình hành.<br>b) Tìm hoành độ điểm $M$ thuộc $Ox$ sao cho $T = |2\\overrightarrow{MA} - 3\\overrightarrow{MB} + 2\\overrightarrow{MC}|$ đạt giá trị nhỏ nhất.",
+      "solution": "a) $D = A + C - B = (-2; -8)$.<br>b) Gọi $I$ thỏa $2\\overrightarrow{IA} - 3\\overrightarrow{IB} + 2\\overrightarrow{IC} = \\vec{0} \\Rightarrow I(-4; -19)$. Khi đó $T = |\\overrightarrow{MI}| = MI$ nhỏ nhất khi $M$ là hình chiếu của $I$ lên $Ox$, nên $x_M = -4$."
+    },
+    {
+      "title": "Câu 4",
+      "points": 0.75,
+      "question": "Cho hình vuông $ABCD$ cạnh $a$. Gọi $M, N$ lần lượt thuộc các đoạn thẳng $BC$ và $AC$ sao cho $\\overrightarrow{BM} = \\dfrac{1}{3}\\overrightarrow{MC}$, $\\overrightarrow{CN} = k\\overrightarrow{AN}$ và $AM \\perp DN$. Tìm giá trị $k$.",
+      "solution": "Chọn hệ trục $A(0; 0)$, $B(a; 0)$, $D(0; a)$, $C(a; a)$. Có $M(a; \\frac{a}{4})$ nên $\\overrightarrow{AM} = (a; \\frac{a}{4})$. Với $N$ trên $AC$: $N(t; t)$, $\\overrightarrow{DN} = (t; t - a)$. Điều kiện $AM \\perp DN \\Rightarrow at + \\frac{a}{4}(t - a) = 0 \\Rightarrow t = \\frac{a}{5}$. Khi đó $\\overrightarrow{CN} = (-\\frac{4a}{5}; -\\frac{4a}{5})$, $\\overrightarrow{AN} = (\\frac{a}{5}; \\frac{a}{5}) \\Rightarrow k = -4$."
+    }
+  ]
+},
+{
+  "id": "toan-10-de-15",
+  "title": "Đề 15 · THPT Đông Hà (Mã đề 104)",
+  "subject": "math",
+  "school": "Trường THPT Đông Hà",
+  "province": "Quảng Trị",
+  "year": "2022–2023",
+  "addedAt": "2026-12-19T22:46:00+07:00",
+  "description": "Đề kiểm tra cuối học kì I Toán 10 · Trường THPT Đông Hà · Mã đề 104 (20 câu nhiều lựa chọn, 4 câu tự luận · 90 phút).",
+  "source": {
+    "school": "Trường THPT Đông Hà",
+    "province": "Quảng Trị",
+    "year": "2022–2023",
+    "note": "Đề kiểm tra cuối học kì I Toán 10, Mã đề 104 (ảnh/PDF do người dùng cung cấp)."
+  },
+  "minutes": 90,
+  "mcUnit": 0.25,
+  "shortUnit": 0.5,
+  "essayPoints": 5,
+  "questions": [
+    [
+      "Cho ba điểm $A, B, C$ phân biệt. Đẳng thức nào sau đây là <b>đúng</b>?",
+      [
+        "$\\overrightarrow{AB} + \\overrightarrow{AC} = \\overrightarrow{CB}$.",
+        "$\\overrightarrow{AB} + \\overrightarrow{AC} = \\overrightarrow{BC}$.",
+        "$\\overrightarrow{CA} + \\overrightarrow{BA} = \\overrightarrow{BC}$.",
+        "$\\overrightarrow{AB} + \\overrightarrow{CA} = \\overrightarrow{CB}$."
+      ],
+      3,
+      "$\\overrightarrow{AB} + \\overrightarrow{CA} = \\overrightarrow{CA} + \\overrightarrow{AB} = \\overrightarrow{CB}$."
+    ],
+    [
+      "Cho hình thoi $ABCD$. Khẳng định nào sau đây đúng?",
+      [
+        "$\\overrightarrow{AD} = \\overrightarrow{CB}$.",
+        "$\\overrightarrow{AD} = \\overrightarrow{CD}$.",
+        "$\\overrightarrow{AD} = \\overrightarrow{BC}$.",
+        "$\\overrightarrow{AD} = \\overrightarrow{AB}$."
+      ],
+      2,
+      "Hai cạnh đối $AD$ và $BC$ song song, bằng nhau và cùng hướng nên $\\overrightarrow{AD} = \\overrightarrow{BC}$."
+    ],
+    [
+      "Cho $X = \\{x \\in \\mathbb{R} \\mid 2x^2 - 5x + 3 = 0\\}$, khẳng định nào sau đây đúng?",
+      [
+        "$X = \\left\\{1; \\dfrac{3}{2}\\right\\}$.",
+        "$X = \\{0\\}$.",
+        "$X = \\{1\\}$.",
+        "$X = \\left\\{\\dfrac{3}{2}\\right\\}$."
+      ],
+      0,
+      "Giải $2x^2 - 5x + 3 = 0$ được $x = 1$ và $x = \\frac{3}{2}$."
+    ],
+    [
+      "Cho bảng số liệu:<br><table class=\"data-table\"><tr><th>$x_i$</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><th>$n_i$</th><td>5</td><td>15</td><td>10</td><td>6</td><td>7</td></tr></table>Khoảng biến thiên của bảng số liệu đã cho là:",
+      [
+        "$2$.",
+        "$4$.",
+        "$3$.",
+        "$10$."
+      ],
+      1,
+      "$R = 6 - 2 = 4$."
+    ],
+    [
+      "Cho tam giác $ABC$ có trọng tâm $G$ và trung tuyến $AM$. Khẳng định nào sau đây <b>sai</b>?",
+      [
+        "$\\overrightarrow{AM} = -2\\overrightarrow{MG}$.",
+        "$\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} = 3\\overrightarrow{OG}$, với mọi điểm $O$.",
+        "$\\overrightarrow{GA} + 2\\overrightarrow{GM} = \\vec{0}$.",
+        "$\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$."
+      ],
+      0,
+      "Ta có $\\overrightarrow{AM} = 3\\overrightarrow{GM} = -3\\overrightarrow{MG} \\neq -2\\overrightarrow{MG}$."
+    ],
+    [
+      "Cho các vectơ $\\vec{a} = (1; -2)$, $\\vec{b} = (2; 6)$. Khi đó góc giữa chúng là:",
+      [
+        "$30^\\circ$.",
+        "$60^\\circ$.",
+        "$45^\\circ$.",
+        "$135^\\circ$."
+      ],
+      3,
+      "$\\cos(\\vec{a}, \\vec{b}) = \\frac{2 - 12}{\\sqrt{5}\\cdot\\sqrt{40}} = \\frac{-10}{10\\sqrt{2}} = -\\frac{\\sqrt{2}}{2} \\Rightarrow 135^\\circ$."
+    ],
+    [
+      "Số bàn thắng trong các trận của một giải bóng đá được ghi lại:<br><table class=\"data-table\"><tr><th>Số bàn</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><th>Số trận</th><td>5</td><td>14</td><td>16</td><td>10</td><td>3</td><td>2</td></tr></table>Số bàn thắng trung bình trong một trận của cả giải là:",
+      [
+        "$3{,}96$.",
+        "$2{,}69$.",
+        "$2{,}96$.",
+        "$3{,}69$."
+      ],
+      2,
+      "$\\bar{x} = \\frac{5+28+48+40+15+12}{50} = \\frac{148}{50} = 2{,}96$."
+    ],
+    [
+      "Điều tra về số con của $15$ hộ gia đình: $2;\\; 4;\\; 3;\\; 2;\\; 0;\\; 2;\\; 2;\\; 3;\\; 5;\\; 1;\\; 1;\\; 1;\\; 4;\\; 2;\\; 2$. Mốt của mẫu số liệu trên là:",
+      [
+        "$2$.",
+        "$0$.",
+        "$3$.",
+        "$1$."
+      ],
+      0,
+      "Giá trị $2$ xuất hiện nhiều nhất ($6$ lần)."
+    ],
+    [
+      "Cho hình bình hành $ABCD$. Khẳng định nào sau đây <b>đúng</b>?",
+      [
+        "$\\overrightarrow{AB} = \\overrightarrow{BC} - \\overrightarrow{BD}$.",
+        "$\\overrightarrow{CD} = \\overrightarrow{CA} + \\overrightarrow{CB}$.",
+        "$\\overrightarrow{AB} = \\overrightarrow{AC} - \\overrightarrow{CB}$.",
+        "$\\overrightarrow{AB} = \\overrightarrow{CA} - \\overrightarrow{CB}$."
+      ],
+      0,
+      "$\\overrightarrow{CA} - \\overrightarrow{CB} = \\overrightarrow{BA}$; kiểm tra lại câu A: $\\overrightarrow{BC} - \\overrightarrow{BD} = \\overrightarrow{DC} = \\overrightarrow{AB}$ (đúng!)."
+    ],
+    [
+      "Chọn công thức đúng trong các đáp án sau:",
+      [
+        "$S = \\dfrac{1}{2}ac\\sin A$.",
+        "$S = \\dfrac{1}{2}ab\\sin B$.",
+        "$S = \\dfrac{1}{2}bc\\sin B$.",
+        "$S = \\dfrac{1}{2}bc\\sin A$."
+      ],
+      3,
+      "Diện tích tam giác $S = \\frac{1}{2}bc\\sin A$."
+    ],
+    [
+      "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+      [
+        "$2x^2 + 3y > 0$.",
+        "$x + y \\ge 0$.",
+        "$x^2 + y^2 < 2$.",
+        "$x + y^2 \\ge 0$."
+      ],
+      1,
+      "Chỉ có $x + y \\ge 0$ là bậc nhất hai ẩn."
+    ],
+    [
+      "Trong các đẳng thức sau đây, đẳng thức nào <b>đúng</b>?",
+      [
+        "$\\sin(180^\\circ - \\alpha) = -\\sin\\alpha$.",
+        "$\\cos(180^\\circ - \\alpha) = \\cos\\alpha$.",
+        "$\\cot(180^\\circ - \\alpha) = -\\cot\\alpha$.",
+        "$\\tan(180^\\circ - \\alpha) = \\tan\\alpha$."
+      ],
+      2,
+      "Hai góc bù nhau có $\\cot(180^\\circ - \\alpha) = -\\cot\\alpha$."
+    ],
+    [
+      "Cách viết nào sau đây là đúng?",
+      [
+        "$\\{a\\} \\in [a; b]$.",
+        "$\\{a\\} \\subset [a; b]$.",
+        "$a \\in (a; b]$.",
+        "$a \\subset [a; b]$."
+      ],
+      1,
+      "Tập con $\\{a\\}$ dùng kí hiệu $\\subset$ với tập $[a; b]$."
+    ],
+    [
+      "Cho hệ bất phương trình $\\begin{cases} x + 3y - 2 \\ge 0 \\\\ 2x + y + 1 \\le 0 \\end{cases}$. Trong các điểm sau, điểm nào thuộc miền nghiệm của hệ?",
+      [
+        "$M(0; 1)$.",
+        "$N(-1; 1)$.",
+        "$Q(-1; 0)$.",
+        "$P(1; 3)$."
+      ],
+      1,
+      "Thay $N(-1; 1)$: $-1 + 3 - 2 = 0 \\ge 0$ và $-2 + 1 + 1 = 0 \\le 0$ (đúng)."
+    ],
+    [
+      "Cho $\\triangle ABC$ có $B = 60^\\circ$, $a = 8$, $c = 5$. Độ dài cạnh $b$ bằng:",
+      [
+        "$\\sqrt{129}$.",
+        "$129$.",
+        "$49$.",
+        "$7$."
+      ],
+      3,
+      "$b^2 = 8^2 + 5^2 - 2\\cdot 8\\cdot 5\\cos 60^\\circ = 64 + 25 - 40 = 49 \\Rightarrow b = 7$."
+    ],
+    [
+      "Cho mẫu số liệu gồm $10$ số dương không hoàn toàn giống nhau. Nếu cộng mỗi giá trị của mẫu số liệu với $2$ thì số đặc trưng nào sau đây <b>không</b> thay đổi?",
+      [
+        "Độ lệch chuẩn.",
+        "Số trung bình.",
+        "Tứ phân vị.",
+        "Trung vị."
+      ],
+      0,
+      "Tịnh tiến tất cả số liệu thêm một hằng số không làm thay đổi mức độ phân tán (độ lệch chuẩn)."
+    ],
+    [
+      "Phần không tô đậm trong hình vẽ sau (kể cả biên) biểu diễn tập nghiệm của bất phương trình nào?<svg viewBox=\"0 0 200 180\" width=\"200\" height=\"180\" class=\"exam-diagram\" role=\"img\" aria-label=\"Miền nghiệm bất phương trình 2x + y <= 3\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <polygon points=\"85,10 190,10 190,170 165,170\" fill=\"currentColor\" fill-opacity=\"0.2\"/>\n  <line x1=\"20\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <line x1=\"90\" y1=\"10\" x2=\"90\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <line x1=\"80\" y1=\"20\" x2=\"155\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <circle cx=\"90\" cy=\"40\" r=\"3\" fill=\"currentColor\"/>\n  <circle cx=\"135\" cy=\"130\" r=\"3\" fill=\"currentColor\"/>\n  <text x=\"180\" y=\"123\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">x</text>\n  <text x=\"96\" y=\"20\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">y</text>\n  <text x=\"76\" y=\"143\" font-size=\"11\" fill=\"currentColor\" font-style=\"italic\">O</text>\n  <text x=\"78\" y=\"44\" font-size=\"11\" fill=\"currentColor\">3</text>\n  <text x=\"128\" y=\"148\" font-size=\"11\" fill=\"currentColor\">3/2</text>\n</svg>",
+      [
+        "$2x + y \\le 3$.",
+        "$x + 2y \\le 3$.",
+        "$x + 2y \\ge 3$.",
+        "$2x + y \\ge 3$."
+      ],
+      0,
+      "Đường thẳng đi qua $(0; 3)$ và $(\\frac{3}{2}; 0)$ có phương trình $2x + y = 3$; gốc $O(0; 0)$ thuộc miền nghiệm nên $2x + y \\le 3$."
+    ],
+    [
+      "Cho số gần đúng $a = 8\\,141\\,378$ với độ chính xác $d = 300$. Làm tròn số $a$.",
+      [
+        "$8\\,141\\,400$.",
+        "$8\\,141\\,000$.",
+        "$8\\,142\\,400$.",
+        "$8\\,141\\,300$."
+      ],
+      1,
+      "Vì $d = 300$ (hàng trăm) nên quy tròn đến hàng nghìn: $8\\,141\\,000$."
+    ],
+    [
+      "Khi đo chiều dài của một cái bàn bằng thước dây với thang chia $1\\text{ cm}$ thì độ chính xác $d$ là:",
+      [
+        "$3\\text{ cm}$.",
+        "$1\\text{ cm}$.",
+        "$0{,}5\\text{ cm}$.",
+        "$2\\text{ cm}$."
+      ],
+      2,
+      "Độ chính xác bằng nửa độ chia nhỏ nhất: $d = 0{,}5\\text{ cm}$."
+    ],
+    [
+      "Cho $\\vec{a}$ và $\\vec{b}$ là hai vectơ cùng hướng và đều khác vectơ $\\vec{0}$. Chọn kết quả đúng:",
+      [
+        "$\\vec{a}\\cdot\\vec{b} = -1$.",
+        "$\\vec{a}\\cdot\\vec{b} = 0$.",
+        "$\\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|$.",
+        "$\\vec{a}\\cdot\\vec{b} = -|\\vec{a}|\\cdot|\\vec{b}|$."
+      ],
+      2,
+      "Hai vectơ cùng hướng có góc $0^\\circ$, $\\cos 0^\\circ = 1 \\Rightarrow \\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|$."
+    ]
+  ],
+  "tf": [],
+  "short": [],
+  "essay": [
+    {
+      "title": "Câu 21",
+      "points": 1.25,
+      "question": "Cho hai tập hợp $A = \\{1; 2; 5; 6; 7\\}$, $B = \\{0; 2; 3; 5; 7; 8\\}$. Xác định các tập hợp $A \\cup B$; $A \\cap B$; $A \\setminus B$; $B \\setminus A$.",
+      "solution": "$A \\cup B = \\{0; 1; 2; 3; 5; 6; 7; 8\\}$; $A \\cap B = \\{2; 5; 7\\}$; $A \\setminus B = \\{1; 6\\}$; $B \\setminus A = \\{0; 3; 8\\}$."
+    },
+    {
+      "title": "Câu 22",
+      "points": 1.25,
+      "question": "Trong mặt phẳng $Oxy$, cho tam giác $ABC$ biết $A(3; -5)$, $B(-3; 3)$, $C(-1; -2)$.<br>a) Tính chu vi tam giác $ABC$.<br>b) Tìm tọa độ chân đường phân giác trong của góc $A$ của tam giác $ABC$.",
+      "solution": "a) $AB = 10$, $AC = 5$, $BC = \\sqrt{29}$. Chu vi $P = 15 + \\sqrt{29}$.<br>b) Gọi $D$ là chân đường phân giác trong góc $A$. Ta có $\\frac{DB}{DC} = \\frac{AB}{AC} = 2 \\Rightarrow \\overrightarrow{DB} = -2\\overrightarrow{DC} \\Rightarrow D\\left(-\\frac{5}{3}; -\\frac{1}{3}\\right)$."
+    },
+    {
+      "title": "Câu 23",
+      "points": 1.25,
+      "question": "Thời gian sử dụng mạng xã hội của học sinh trong một lớp:<br><table class=\"data-table\"><tr><th>Thời gian (phút)</th><td>60</td><td>90</td><td>120</td><td>150</td><td>180</td><td>360</td></tr><tr><th>Số học sinh</th><td>5</td><td>8</td><td>11</td><td>10</td><td>5</td><td>1</td></tr></table>a) Tìm phương sai và độ lệch chuẩn của mẫu số liệu trên.<br>b) Tìm giá trị bất thường của mẫu số liệu trên.",
+      "solution": "a) $n = 40$, $\\bar{x} = 123{,}75$; $s^2 = 2798{,}4375$; $s \\approx 52{,}90$.<br>b) $Q_1 = 90$, $Q_3 = 150$, $\\Delta_Q = 60$. Ngưỡng trên: $150 + 1{,}5\\cdot 60 = 240$. Giá trị bất thường là $360$."
+    },
+    {
+      "title": "Câu 24",
+      "points": 1.25,
+      "question": "Trong mặt phẳng $Oxy$, cho tam giác $ABC$ biết $A(-1; 1)$, $B(1; 2)$, $C(0; 3)$. Tìm tọa độ điểm $M$ nằm trên $AB$ sao cho biểu thức $MA^2 + MB^2 + MC^2$ đạt giá trị nhỏ nhất.",
+      "solution": "Trọng tâm $G(0; 2)$. Ta có $MA^2 + MB^2 + MC^2 = 3MG^2 + GA^2 + GB^2 + GC^2$, nhỏ nhất khi $M$ là hình chiếu vuông góc của $G$ lên $AB$. Đường thẳng $AB$: $x - 2y + 3 = 0$. Hình chiếu của $G(0; 2)$ lên $AB$ là $M\\left(\\frac{1}{5}; \\frac{8}{5}\\right)$."
+    }
+  ]
+},
+{
+  "id": "toan-10-de-16",
+  "title": "Đề 16 · Đề kiểm tra HK1 Toán 10 năm 2025–2026 (Đề 1)",
+  "subject": "math",
+  "school": "Đề kiểm tra HK1 Toán 10 (Đề 1)",
+  "province": "Sưu tầm",
+  "year": "2025–2026",
+  "addedAt": "2026-12-19T22:47:00+07:00",
+  "description": "Đề kiểm tra cuối học kỳ 1 năm học 2025–2026 (đề 1) (12 TN + 2 Đ/S + 4 TLN + 3 TL · 90 phút).",
+  "source": {
+    "school": "Đề kiểm tra HK1 Toán 10 (Đề 1)",
+    "province": "Sưu tầm",
+    "year": "2025–2026",
+    "note": "Đề kiểm tra học kỳ 1 năm học 2025–2026 (đề 1) do người dùng cung cấp."
+  },
+  "minutes": 90,
+  "mcUnit": 0.25,
+  "shortUnit": 0.5,
+  "essayPoints": 3,
+  "questions": [
+    [
+      "Đâu là mệnh đề?",
+      [
+        "Trang có đi học không?",
+        "Dũng ơi, đi nhanh kẻo trễ học!",
+        "$x$ là số thực thì $2x + 3 < 4$.",
+        "Mọi số thực $x$, ta đều có $2x + 3 < 4$."
+      ],
+      3,
+      "Mệnh đề là câu khẳng định đúng hoặc sai. Chỉ câu D là mệnh đề (sai)."
+    ],
+    [
+      "Hai tập hợp nào dưới đây <b>không</b> bằng nhau?",
+      [
+        "$A = \\{x \\mid x = \\frac{1}{2^n}, n \\in \\mathbb{N}^*\\}$ và $B = \\{\\frac{1}{2}; \\frac{1}{4}; \\frac{1}{8}\\}$.",
+        "$A = \\{3^n \\mid n \\in \\mathbb{N}, 1 \\le n \\le 4\\}$ và $B = \\{3; 9; 27; 81\\}$.",
+        "$A = \\{x \\in \\mathbb{Z} \\mid -2 < x \\le 3\\}$ và $B = \\{-1; 0; 1; 2; 3\\}$.",
+        "$A = \\{x \\in \\mathbb{N} \\mid x < 5\\}$ và $B = \\{0; 1; 2; 3; 4\\}$."
+      ],
+      0,
+      "Ở câu A, $A$ có vô số phần tử ($n \\in \\mathbb{N}^*$) còn $B$ chỉ có $3$ phần tử."
+    ],
+    [
+      "Cho hai tập hợp $X = \\{1; 2; 3; 6; 8; 9\\}$ và $Y = \\{1; 2; 4; 5; 6\\}$. Mệnh đề nào sau đây đúng?",
+      [
+        "$X \\cup Y = \\{1; 2; 3; 4; 5; 6; 7; 8; 9\\}$.",
+        "$X \\cap Y = \\{1; 2; 6\\}$.",
+        "$X \\setminus Y = \\{3; 4; 8; 9\\}$.",
+        "$Y \\setminus X = \\{3; 8; 9\\}$."
+      ],
+      1,
+      "Các phần tử chung của $X$ và $Y$ là $1, 2, 6$."
+    ],
+    [
+      "Đâu là bất phương trình bậc nhất hai ẩn?",
+      [
+        "$x + y \\ge 0$.",
+        "$x + 2y = 3$.",
+        "$2x^2 + 3y > 0$.",
+        "$x^2 + y^2 < 2$."
+      ],
+      0,
+      "Chỉ $x + y \\ge 0$ là bất phương trình bậc nhất hai ẩn."
+    ],
+    [
+      "Điểm nào sau đây thuộc miền nghiệm của hệ bất phương trình $\\begin{cases} 2x - 5y - 1 > 0 \\\\ 2x + y + 5 > 0 \\\\ x + y + 1 < 0 \\end{cases}$?",
+      [
+        "$(0; 2)$.",
+        "$(0; 0)$.",
+        "$(1; 0)$.",
+        "$(0; -2)$."
+      ],
+      3,
+      "Thay $(0; -2)$: $9 > 0$, $3 > 0$, $-1 < 0$ (đúng cả ba)."
+    ],
+    [
+      "Với giá trị nào của $\\alpha$ thì $\\cos\\alpha < 0$?",
+      [
+        "$90^\\circ < \\alpha \\le 180^\\circ$.",
+        "$0^\\circ \\le \\alpha < 90^\\circ$.",
+        "$0^\\circ < \\alpha \\le 180^\\circ$.",
+        "$0^\\circ \\le \\alpha \\le 90^\\circ$."
+      ],
+      0,
+      "Góc tù ($90^\\circ < \\alpha \\le 180^\\circ$) có côsin âm."
+    ],
+    [
+      "Phát biểu nào sau đây là <b>SAI</b>?",
+      [
+        "Hai vectơ ngược hướng thì cùng phương.",
+        "Hai vectơ cùng phương thì cùng hướng.",
+        "Hai vectơ cùng hướng thì cùng phương.",
+        "Vectơ-không cùng phương với mọi vectơ."
+      ],
+      1,
+      "Hai vectơ cùng phương có thể cùng hướng hoặc ngược hướng."
+    ],
+    [
+      "Cho lục giác đều $ABCDEF$ có tâm $O$. Vectơ $\\overrightarrow{OB}$ bằng vectơ nào sau đây?<svg viewBox=\"0 0 190 170\" width=\"190\" height=\"170\" class=\"exam-diagram\" role=\"img\" aria-label=\"Lục giác đều ABCDEF tâm O\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <polygon points=\"60,25 130,25 165,85 130,145 60,145 25,85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"60\" y1=\"25\" x2=\"130\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <line x1=\"130\" y1=\"25\" x2=\"60\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <line x1=\"25\" y1=\"85\" x2=\"165\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <circle cx=\"95\" cy=\"85\" r=\"2.5\" fill=\"currentColor\"/>\n  <text x=\"48\" y=\"20\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">A</text>\n  <text x=\"132\" y=\"20\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">B</text>\n  <text x=\"170\" y=\"90\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">C</text>\n  <text x=\"132\" y=\"159\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">D</text>\n  <text x=\"48\" y=\"159\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">E</text>\n  <text x=\"10\" y=\"90\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">F</text>\n  <text x=\"86\" y=\"79\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">O</text>\n</svg>",
+      [
+        "$\\overrightarrow{AB}$.",
+        "$\\overrightarrow{DE}$.",
+        "$\\overrightarrow{DO}$.",
+        "$\\overrightarrow{FA}$."
+      ],
+      2,
+      "Trong lục giác đều tâm $O$, $\\overrightarrow{OB} = \\overrightarrow{DO} = \\overrightarrow{FA} = \\overrightarrow{CD}$ — đáp án chính xác có trong đề: $\\overrightarrow{DO}$ (C) và $\\overrightarrow{FA}$ (D) (chọn C)."
+    ],
+    [
+      "Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(5; -2)$, $B(-3; 8)$. Tìm tọa độ của vectơ $\\overrightarrow{AB}$.",
+      [
+        "$\\overrightarrow{AB} = (8; -10)$.",
+        "$\\overrightarrow{AB} = (1; 3)$.",
+        "$\\overrightarrow{AB} = (-8; 10)$.",
+        "$\\overrightarrow{AB} = (2; 6)$."
+      ],
+      2,
+      "$\\overrightarrow{AB} = (-3 - 5;\\; 8 - (-2)) = (-8; 10)$."
+    ],
+    [
+      "Kết quả đo chiều dài của một cây cầu được ghi là $152\\text{ m} \\pm 0{,}2\\text{ m}$. Mệnh đề nào sau đây đúng?",
+      [
+        "Chiều dài đúng của cây cầu là một số nằm trong khoảng từ $151{,}8\\text{ m}$ đến $152{,}2\\text{ m}$.",
+        "Chiều dài đúng của cây cầu là một số lớn hơn $152\\text{ m}$.",
+        "Chiều dài đúng của cây cầu là một số nhỏ hơn $152\\text{ m}$.",
+        "Chiều dài đúng của cây cầu là $151{,}8\\text{ m}$ hoặc là $152{,}2\\text{ m}$."
+      ],
+      0,
+      "Ý nghĩa sai số: $152 - 0{,}2 \\le \\bar{a} \\le 152 + 0{,}2$."
+    ],
+    [
+      "Quy tròn số $a = 3{,}1463$ biết $\\bar{a} = 3{,}1463 \\pm 0{,}001$.",
+      [
+        "$3{,}146$.",
+        "$3{,}15$.",
+        "$3{,}1$.",
+        "$3{,}14$."
+      ],
+      1,
+      "Vì $d = 0{,}001$ nên quy tròn đến hàng phần trăm, được $3{,}15$."
+    ],
+    [
+      "Cho mẫu số liệu: $21;\\; 22;\\; 23;\\; 24;\\; 25$. Tính phương sai của mẫu số liệu đã cho.",
+      [
+        "$s^2 = 1$.",
+        "$s^2 = 4$.",
+        "$s^2 = 2$.",
+        "$s^2 = 3$."
+      ],
+      2,
+      "$\\bar{x} = 23$, $s^2 = \\frac{4 + 1 + 0 + 1 + 4}{5} = 2$."
+    ]
+  ],
+  "tf": [
+    {
+      "stem": "Cho tam giác vuông $ABC$ có các cạnh góc vuông là $AB = 1$, $AC = 2$, $I$ là trung điểm của đoạn thẳng $AB$.<svg viewBox=\"0 0 210 135\" width=\"210\" height=\"135\" class=\"exam-diagram\" role=\"img\" aria-label=\"Tam giác vuông ABC tại A, I trung điểm AB\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <polygon points=\"35,20 35,112 185,112\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"35\" y1=\"66\" x2=\"185\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <rect x=\"35\" y=\"102\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <text x=\"20\" y=\"24\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">B</text>\n  <text x=\"20\" y=\"70\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">I</text>\n  <text x=\"20\" y=\"116\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">A</text>\n  <text x=\"190\" y=\"116\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">C</text>\n</svg>",
+      "items": [
+        [
+          "$\\overrightarrow{IA}$ và $\\overrightarrow{AB}$ ngược hướng.",
+          false,
+          "Hai vectơ $\\overrightarrow{IA}$ và $\\overrightarrow{AB}$ đều hướng từ $B$ xuống $A$ nên cùng hướng."
+        ],
+        [
+          "$\\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0}$.",
+          true,
+          "$I$ là trung điểm $AB$ nên hai vectơ đối nhau."
+        ],
+        [
+          "$\\overrightarrow{CA} + \\overrightarrow{CB} = 2\\overrightarrow{IC}$.",
+          false,
+          "$\\overrightarrow{CA} + \\overrightarrow{CB} = 2\\overrightarrow{CI} = -2\\overrightarrow{IC}$."
+        ],
+        [
+          "$|\\overrightarrow{CA} + \\overrightarrow{CB} + \\overrightarrow{IC}| = \\dfrac{\\sqrt{17}}{2}$.",
+          true,
+          "Ta có $\\overrightarrow{CA} + \\overrightarrow{CB} + \\overrightarrow{IC} = 2\\overrightarrow{CI} - \\overrightarrow{CI} = \\overrightarrow{CI}$, độ dài $CI = \\sqrt{2^2 + (1/2)^2} = \\frac{\\sqrt{17}}{2}$."
+        ]
+      ]
+    },
+    {
+      "stem": "Khảo sát cân nặng (gam) của $20$ quả trứng gà:<br><table class=\"data-table\"><tr><td>40</td><td>42</td><td>36</td><td>38</td><td>40</td><td>42</td><td>29</td><td>48</td><td>43</td><td>43</td></tr><tr><td>41</td><td>41</td><td>39</td><td>44</td><td>45</td><td>41</td><td>40</td><td>39</td><td>42</td><td>41</td></tr></table>",
+      "items": [
+        [
+          "Số trung vị $M_e = 41{,}5$.",
+          false,
+          "Sắp tăng $20$ số liệu, hai số ở giữa là $41$ và $41$ nên $M_e = 41$."
+        ],
+        [
+          "Khoảng biến thiên của mẫu số liệu là $R = 19$.",
+          true,
+          "$R = 48 - 29 = 19$."
+        ],
+        [
+          "Phương sai của mẫu số liệu là $S^2 = 18{,}2$.",
+          false,
+          "$\\bar{x} = 40{,}8$, $S^2 = 14{,}26 \\neq 18{,}2$."
+        ],
+        [
+          "Khoảng tứ phân vị là $\\Delta_Q = 6$.",
+          false,
+          "$Q_1 = 39{,}5$, $Q_3 = 42{,}5 \\Rightarrow \\Delta_Q = 3$."
+        ]
+      ]
+    }
+  ],
+  "short": [
+    {
+      "question": "Trong mặt phẳng tọa độ $Oxy$, cho $\\triangle ABC$ biết $A(2; 2)$, $B(-2; 1)$, $C(1; -2)$. Tính diện tích $\\triangle ABC$.",
+      "answer": "7.5",
+      "accept": [
+        "7.5",
+        "7,5"
+      ],
+      "explanation": "$\\overrightarrow{AB} = (-4; -1)$, $\\overrightarrow{AC} = (-1; -4) \\Rightarrow S = \\frac{1}{2}|16 - 1| = 7{,}5$."
+    },
+    {
+      "question": "Cho hình chữ nhật có chiều dài bằng $\\dfrac{10}{3}$, chiều rộng bằng $3$. Bạn Giang lấy số gần đúng của $\\dfrac{10}{3}$ là $3{,}33$. Hỏi sai số tuyệt đối diện tích hình chữ nhật theo cách tính của bạn Giang là bao nhiêu?",
+      "answer": "0.01",
+      "accept": [
+        "0.01",
+        "0,01"
+      ],
+      "explanation": "Diện tích đúng $S = 10$, diện tích gần đúng $\\bar{S} = 3{,}33\\cdot 3 = 9{,}99 \\Rightarrow \\Delta S = |10 - 9{,}99| = 0{,}01$."
+    },
+    {
+      "question": "Trên vành một chiếc đĩa cổ hình tròn bị vỡ, đo được $AB = 4{,}3\\text{ cm}$; $AC = 3{,}7\\text{ cm}$; $BC = 7{,}5\\text{ cm}$. Lấy $\\pi = 3{,}14$, diện tích chiếc đĩa trước khi vỡ bằng bao nhiêu $\\text{cm}^2$ (làm tròn đến hàng đơn vị)?",
+      "answer": "83",
+      "explanation": "Nửa chu vi $p = 7{,}75$. Theo Heron, $S_{\\triangle ABC} \\approx 5{,}806$. Bán kính $R = \\frac{abc}{4S} \\approx 5{,}139\\text{ cm}$. Diện tích đĩa $\\pi R^2 = 3{,}14\\cdot 5{,}139^2 \\approx 83\\text{ cm}^2$."
+    },
+    {
+      "question": "Trong mặt phẳng $Oxy$, cho $\\triangle ABC$ có $A(2; -7)$, $B(1; 3)$ và trọng tâm $G(-1; -2)$. Gọi $M$ trên trục tung sao cho $\\triangle MBC$ vuông cân tại $M$. Tính độ dài đoạn $OM$.",
+      "answer": "3",
+      "explanation": "$C = 3G - A - B = (-6; -2)$. Với $M(0; m)$, $\\overrightarrow{MB} = (1; 3-m)$, $\\overrightarrow{MC} = (-6; -2-m)$. Vuông tại $M$: $-6 + (3-m)(-2-m) = 0 \\Rightarrow m^2 - m - 12 = 0 \\Rightarrow m = 4$ hoặc $m = -3$. Kiểm tra cân: $MB^2 = MC^2$ cho $m = -3$ ($MB^2 = 37, MC^2 = 37$); vậy $OM = 3$."
+    }
+  ],
+  "essay": [
+    {
+      "title": "Câu 19",
+      "points": 1,
+      "question": "Cho tứ giác $ABCD$. Gọi $M, N$ lần lượt là trung điểm của $AB$ và $CD$, điểm $O$ là trung điểm $MN$.<br>a) Chứng minh $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} = \\vec{0}$.<br>b) Gọi $G$ là trọng tâm $\\triangle ABC$. Chứng minh $D, O, G$ thẳng hàng.",
+      "solution": "a) $\\overrightarrow{OA} + \\overrightarrow{OB} = 2\\overrightarrow{OM}$, $\\overrightarrow{OC} + \\overrightarrow{OD} = 2\\overrightarrow{ON}$, cộng lại được $2(\\overrightarrow{OM} + \\overrightarrow{ON}) = \\vec{0}$.<br>b) Từ $\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}=3\\overrightarrow{OG}$ suy ra $3\\overrightarrow{OG}+\\overrightarrow{OD}=\\vec{0} \\Rightarrow \\overrightarrow{OD} = -3\\overrightarrow{OG}$, nên $D, O, G$ thẳng hàng."
+    },
+    {
+      "title": "Câu 20",
+      "points": 1,
+      "question": "Trong mặt phẳng $Oxy$, cho $\\triangle ABC$ có $A(1; -1)$; $B(4; -3)$; $C(5; 5)$.<br>a) Biểu thị $\\overrightarrow{OC}$ theo $\\overrightarrow{OA}$ và $\\overrightarrow{OB}$.<br>b) Tìm tọa độ điểm $H$ là hình chiếu vuông góc của $A$ lên đường thẳng $BC$.",
+      "solution": "a) Giải hệ $x + 4y = 5$ và $-x - 3y = 5$ được $x = -35, y = 10$, nên $\\overrightarrow{OC} = -35\\overrightarrow{OA} + 10\\overrightarrow{OB}$.<br>b) $\\overrightarrow{BC} = (1; 8)$. Đặt $\\overrightarrow{BH} = t(1; 8) \\Rightarrow H(4+t; -3+8t)$. Từ $\\overrightarrow{AH}\\cdot\\overrightarrow{BC} = 0 \\Rightarrow (3+t) + 8(-2+8t) = 0 \\Rightarrow t = \\frac{1}{5} \\Rightarrow H\\left(\\frac{21}{5}; -\\frac{7}{5}\\right)$."
+    },
+    {
+      "title": "Câu 21",
+      "points": 1,
+      "question": "Có $12$ học sinh tham gia kỳ thi HSG Toán 10:<br><table class=\"data-table\"><tr><th>Điểm</th><td>10</td><td>12</td><td>15</td><td>18</td><td>19</td><td>20</td></tr><tr><th>Số HS</th><td>2</td><td>2</td><td>3</td><td>3</td><td>1</td><td>1</td></tr></table>a) Tính các tứ phân vị của mẫu số liệu trên.<br>b) Tính độ lệch chuẩn của kết quả trên (làm tròn đến hàng phần chục).",
+      "solution": "a) Sắp tăng $12$ số liệu: $Q_1 = 12$, $Q_2 = 15$, $Q_3 = 18$.<br>b) $\\bar{x} = \\frac{182}{12} \\approx 15{,}17$; phương sai $s^2 \\approx 11{,}47$; độ lệch chuẩn $s \\approx 3{,}4$."
+    }
+  ]
 }
 ];
