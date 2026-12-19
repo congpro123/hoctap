@@ -1,6 +1,7 @@
 window.examsAgriculture10 = [
   {
     id: 'congnghe-10-de-01',
+    addedAt: '2026-12-19T22:39:00+07:00',
     title: 'Đề 01 · Ôn tập cuối kì I Công nghệ trồng trọt 10',
     subject: 'agriculture',
     school: 'Bộ câu hỏi ôn tập cuối kì I Công nghệ trồng trọt 10',

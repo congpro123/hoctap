@@ -2642,6 +2642,7 @@ const examsPhysics10 = [
   },
 {
   "id": "vatli-10-de-11",
+    addedAt: '2026-12-19T22:36:00+07:00',
   "title": "Đề 11 · THPT chuyên Lê Quý Đôn",
   "subject": "physics",
   "school": "Trường THPT chuyên Lê Quý Đôn",
@@ -3014,6 +3015,7 @@ const examsPhysics10 = [
 },
 {
   "id": "vatli-10-de-12",
+    addedAt: '2026-12-19T22:37:00+07:00',
   "title": "Đề 12 · Đề kiểm tra cuối kì I Vật lý 10",
   "subject": "physics",
   "school": "Đề kiểm tra cuối kì I (không ghi tên trường)",

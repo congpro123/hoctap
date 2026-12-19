@@ -2504,6 +2504,7 @@ const examsMath10 = [
   },
 {
   "id": "toan-10-de-11",
+    addedAt: '2026-12-19T22:35:00+07:00',
   "title": "Đề 11 · Toán Thầy Kha (Đề ôn tập số 1)",
   "subject": "math",
   "school": "Toán Thầy Kha (Sưu tầm & biên soạn: Lê Thanh Kha)",
@@ -2760,6 +2761,558 @@ const examsMath10 = [
       "points": 0.75,
       "question": "a) Cho $\\triangle ABC$ có $G$ là trọng tâm. Chứng minh $\\overrightarrow{AB} + \\overrightarrow{AC} = 3\\overrightarrow{AG}$.<br>b) Hai người cùng kéo một con thuyền bị mắc cạn bởi các lực $\\vec{F}_1$, $\\vec{F}_2$ có cùng điểm đặt, biết hai lực $\\vec{F}_1$, $\\vec{F}_2$ có cường độ lần lượt là $100\\text{ (N)}$, $120\\text{ (N)}$ và chúng hợp với nhau một góc $60^\\circ$. Hỏi con thuyền đó chịu một lực tổng hợp có cường độ bằng bao nhiêu? (làm tròn đến hàng phần trăm).",
       "solution": "a) Ta có $\\overrightarrow{AB} + \\overrightarrow{AC} = (\\overrightarrow{AG} + \\overrightarrow{GB}) + (\\overrightarrow{AG} + \\overrightarrow{GC}) = 2\\overrightarrow{AG} + (\\overrightarrow{GB} + \\overrightarrow{GC})$. Vì $G$ là trọng tâm $\\triangle ABC$ nên $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0} \\Rightarrow \\overrightarrow{GB} + \\overrightarrow{GC} = \\overrightarrow{AG}$, suy ra $\\overrightarrow{AB} + \\overrightarrow{AC} = 3\\overrightarrow{AG}$.<br>b) Cường độ lực tổng hợp $|\\vec{F}| = \\sqrt{100^2 + 120^2 + 2\\cdot 100\\cdot 120\\cdot\\cos 60^\\circ} = \\sqrt{36400} \\approx 190{,}79\\text{ (N)}$."
+    }
+  ]
+},
+{
+  "id": "toan-10-de-12",
+  "title": "Đề 12 · Tự tạo theo ma trận THPT Lê Lợi (Đề 1)",
+  "subject": "math",
+  "school": "Tự biên soạn theo ma trận THPT Lê Lợi",
+  "province": "Quảng Trị",
+  "year": "2026–2027",
+  "addedAt": "2026-12-19T22:41:00+07:00",
+  "description": "Đề kiểm tra cuối kì I Toán 10 mức độ phổ thông, bám sát ma trận Trường THPT Lê Lợi 2026–2027 (12 TN + 2 Đ/S + 4 TLN + 6 TL · 90 phút).",
+  "source": {
+    "school": "Trường THPT Lê Lợi (Ma trận 2026–2027)",
+    "province": "Quảng Trị",
+    "year": "2026–2027",
+    "note": "Đề cuối kì I Toán 10 tự biên soạn ở mức độ phổ thông dựa theo ma trận chính thức do người dùng cung cấp."
+  },
+  "minutes": 90,
+  "mcUnit": 0.25,
+  "shortUnit": 0.5,
+  "essayPoints": 3,
+  "questions": [
+    [
+      "Tìm mệnh đề phủ định của mệnh đề: “Số $2$ là số nguyên tố chẵn duy nhất”.",
+      [
+        "Số $2$ không phải là số nguyên tố chẵn duy nhất.",
+        "Số $2$ là hợp số.",
+        "Mọi số nguyên tố đều là số lẻ.",
+        "Số $2$ là số chẵn."
+      ],
+      0,
+      "Phủ định của mệnh đề $P$: “Số 2 là số nguyên tố chẵn duy nhất” là $\\overline{P}$: “Số 2 không phải là số nguyên tố chẵn duy nhất”."
+    ],
+    [
+      "Viết mệnh đề sau bằng cách sử dụng kí hiệu $\\forall$ hoặc $\\exists$: “Với mọi số thực thì bình phương của nó luôn lớn hơn hoặc bằng $0$”.",
+      [
+        "$\\forall x \\in \\mathbb{R},\\; x^2 \\ge 0$.",
+        "$\\forall x \\in \\mathbb{Z},\\; x^2 \\ge 0$.",
+        "$\\exists x \\in \\mathbb{R},\\; x^2 \\ge 0$.",
+        "$\\exists x \\in \\mathbb{R},\\; x^2 \\le 0$."
+      ],
+      0,
+      "Cụm từ “với mọi số thực” kí hiệu là $\\forall x \\in \\mathbb{R}$, bình phương không âm là $x^2 \\ge 0$."
+    ],
+    [
+      "Trong các bất phương trình sau, bất phương trình nào là bất phương trình bậc nhất hai ẩn?",
+      [
+        "$2x - 5y + 3z \\le 2022$.",
+        "$3x^2 + 2x - 4 > 0$.",
+        "$2x^2 + 5y > 3$.",
+        "$2x + 3y < 2025$."
+      ],
+      3,
+      "Bất phương trình bậc nhất hai ẩn có dạng $ax + by < c$ (hoặc $\\le, >, \\ge$) với $a, b$ không đồng thời bằng $0$. Chỉ có $2x + 3y < 2025$ thỏa mãn."
+    ],
+    [
+      "Hệ bất phương trình nào dưới đây là hệ bất phương trình bậc nhất hai ẩn?",
+      [
+        "$\\begin{cases} x - y < 2 \\\\ x + y^2 > 1 \\end{cases}$",
+        "$\\begin{cases} x - y > 0 \\\\ 2xy < 1 \\end{cases}$",
+        "$\\begin{cases} x - 2y \\le 3 \\\\ x + y > -1 \\end{cases}$",
+        "$\\begin{cases} 2x - y + z < 3 \\\\ x + y > 1 \\end{cases}$"
+      ],
+      2,
+      "Chỉ có hệ C gồm toàn bất phương trình bậc nhất hai ẩn $x, y$."
+    ],
+    [
+      "Cho tam giác $ABC$ có $BC = a$, $CA = b$, $AB = c$. Mệnh đề nào sau đây đúng?",
+      [
+        "$a^2 = b^2 + c^2 - 2bc\\cos A$.",
+        "$a^2 = b^2 + c^2 + 2bc\\cos A$.",
+        "$a^2 = b^2 + c^2 - 2bc\\sin A$.",
+        "$a^2 = b^2 + c^2 - bc\\cos A$."
+      ],
+      0,
+      "Theo định lí côsin trong tam giác $ABC$: $a^2 = b^2 + c^2 - 2bc\\cos A$."
+    ],
+    [
+      "Trong hệ trục tọa độ $(O; \\vec{i}, \\vec{j})$, tọa độ của vectơ $2\\vec{i} + 3\\vec{j}$ là:",
+      [
+        "$(2; 3)$.",
+        "$(0; 1)$.",
+        "$(1; 0)$.",
+        "$(3; 2)$."
+      ],
+      0,
+      "Vectơ $\\vec{u} = x\\vec{i} + y\\vec{j}$ có tọa độ $(x; y)$, nên $2\\vec{i} + 3\\vec{j} = (2; 3)$."
+    ],
+    [
+      "Trên mặt phẳng với hệ tọa độ $Oxy$, cho vectơ $\\vec{u} = 3\\vec{i} - 4\\vec{j}$. Tọa độ của vectơ $\\vec{u}$ là:",
+      [
+        "$\\vec{u} = (3; -4)$.",
+        "$\\vec{u} = (3; 4)$.",
+        "$\\vec{u} = (-3; -4)$.",
+        "$\\vec{u} = (-3; 4)$."
+      ],
+      0,
+      "Hệ số của $\\vec{i}$ là $3$, hệ số của $\\vec{j}$ là $-4$, nên $\\vec{u} = (3; -4)$."
+    ],
+    [
+      "Bảng dưới đây thống kê số cây trồng được của mỗi lớp khối 10 trong đợt “Trồng cây xanh”:<br><table class=\"data-table\"><tr><th>Lớp</th><td>10A1</td><td>10A2</td><td>10A3</td><td>10A4</td></tr><tr><th>Số cây</th><td>224</td><td>210</td><td>240</td><td>228</td></tr></table>Cho biết mỗi học sinh đều trồng đúng $6$ cây. Trong bảng trên có một lớp bị thống kê sai, lớp đó là:",
+      [
+        "10A1.",
+        "10A2.",
+        "10A3.",
+        "10A4."
+      ],
+      0,
+      "Số cây phải chia hết cho $6$. Ta có $210, 240, 228$ đều chia hết cho $6$, còn $224$ không chia hết cho $6$ ($224 = 6\\cdot 37 + 2$)."
+    ],
+    [
+      "Số đặc trưng nào sau đây dùng để đo mức độ phân tán của mẫu số liệu?",
+      [
+        "Số trung bình.",
+        "Mốt.",
+        "Trung vị.",
+        "Độ lệch chuẩn."
+      ],
+      3,
+      "Độ lệch chuẩn đo mức độ phân tán của mẫu số liệu; ba đại lượng còn lại đo xu thế trung tâm."
+    ],
+    [
+      "Cho mẫu số liệu: $156;\\; 158;\\; 160;\\; 162;\\; 164$. Khoảng biến thiên của mẫu số liệu trên là:",
+      [
+        "$2$.",
+        "$4$.",
+        "$6$.",
+        "$8$."
+      ],
+      3,
+      "Khoảng biến thiên $R = x_{\\max} - x_{\\min} = 164 - 156 = 8$."
+    ],
+    [
+      "Thời gian (phút) giải một bài toán thực tế của $25$ học sinh được ghi lại:<br><table class=\"data-table\"><tr><th>Thời gian</th><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><th>Số học sinh</th><td>3</td><td>7</td><td>8</td><td>5</td><td>2</td></tr></table>Trung vị $M_e$ của mẫu số liệu trên là:",
+      [
+        "$M_e = 7$.",
+        "$M_e = 8{,}5$.",
+        "$M_e = 8$.",
+        "$M_e = 9$."
+      ],
+      2,
+      "Với $n = 25$, trung vị là giá trị thứ $13$. Tần số tích lũy đến giá trị $7$ là $10$, đến giá trị $8$ là $18$, nên $M_e = 8$."
+    ],
+    [
+      "Cho mẫu số liệu điểm kiểm tra đã xếp không giảm: $3;\\; 4;\\; 5;\\; x;\\; 7;\\; 8;\\; 9;\\; y$ ($x, y \\in \\mathbb{N}^*$ và $5 \\le x \\le 7 \\le y$). Biết mẫu có trung vị $M_e = 6$ và trung bình cộng $\\bar{x} = 6{,}5$. Giá trị của $T = 2x + y$ bằng:",
+      [
+        "$21$.",
+        "$23$.",
+        "$19$.",
+        "$25$."
+      ],
+      0,
+      "Trung vị $M_e = \\frac{x + 7}{2} = 6 \\Rightarrow x = 5$. Tổng $3 + 4 + 5 + 5 + 7 + 8 + 9 + y = 8\\cdot 6{,}5 = 52 \\Rightarrow 41 + y = 52 \\Rightarrow y = 11$. Vậy $T = 2\\cdot 5 + 11 = 21$ (tính lại: $x=5, y=11 \\Rightarrow 2(5)+11 = 21$)."
+    ]
+  ],
+  "tf": [
+    {
+      "stem": "Cho hình bình hành $MNPQ$, $I$ là giao điểm của hai đường chéo.<svg viewBox=\"0 0 220 130\" width=\"220\" height=\"130\" class=\"exam-diagram\" role=\"img\" aria-label=\"Hình bình hành MNPQ tâm I\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <polygon points=\"55,22 195,22 165,108 25,108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <line x1=\"55\" y1=\"22\" x2=\"165\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1.4\"/>\n  <line x1=\"195\" y1=\"22\" x2=\"25\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1.4\"/>\n  <circle cx=\"110\" cy=\"65\" r=\"2.8\" fill=\"currentColor\"/>\n  <text x=\"45\" y=\"16\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">M</text>\n  <text x=\"198\" y=\"20\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">N</text>\n  <text x=\"169\" y=\"120\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">P</text>\n  <text x=\"10\" y=\"120\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">Q</text>\n  <text x=\"108\" y=\"54\" font-size=\"12\" fill=\"currentColor\" font-style=\"italic\">I</text>\n</svg>",
+      "items": [
+        [
+          "$\\overrightarrow{MN} = \\overrightarrow{QP}$.",
+          true,
+          "Trong hình bình hành $MNPQ$, hai cạnh đối $MN$ và $QP$ song song, bằng nhau và cùng hướng."
+        ],
+        [
+          "$\\overrightarrow{IM} + \\overrightarrow{IP} = \\vec{0}$.",
+          true,
+          "$I$ là trung điểm đường chéo $MP$ nên hai vectơ $\\overrightarrow{IM}$ và $\\overrightarrow{IP}$ đối nhau."
+        ],
+        [
+          "$\\overrightarrow{MN} + \\overrightarrow{MQ} = \\overrightarrow{PN}$.",
+          false,
+          "Theo quy tắc hình bình hành, $\\overrightarrow{MN} + \\overrightarrow{MQ} = \\overrightarrow{MP} \\neq \\overrightarrow{PN}$."
+        ],
+        [
+          "Nếu $MN = 5$, $MQ = 4$ và $\\widehat{NMQ} = 60^\\circ$ thì $\\overrightarrow{MN}\\cdot\\overrightarrow{MQ} = 10$.",
+          true,
+          "$\\overrightarrow{MN}\\cdot\\overrightarrow{MQ} = 5\\cdot 4\\cdot\\cos 60^\\circ = 20\\cdot 0{,}5 = 10$."
+        ]
+      ]
+    },
+    {
+      "stem": "Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $M(1; 4)$ và $N(3; 5)$.",
+      "items": [
+        [
+          "$\\overrightarrow{OM} = \\vec{i} + 4\\vec{j}$.",
+          true,
+          "Điểm $M(1; 4)$ có vectơ vị trí $\\overrightarrow{OM} = (1; 4) = \\vec{i} + 4\\vec{j}$."
+        ],
+        [
+          "$\\overrightarrow{ON} = (3; 5)$.",
+          true,
+          "Tọa độ vectơ $\\overrightarrow{ON}$ chính bằng tọa độ điểm $N(3; 5)$."
+        ],
+        [
+          "$\\overrightarrow{MN} = (-2; -1)$.",
+          false,
+          "$\\overrightarrow{MN} = (3 - 1;\\; 5 - 4) = (2; 1) \\neq (-2; -1)$."
+        ],
+        [
+          "$MN = \\sqrt{5}$.",
+          true,
+          "$MN = |\\overrightarrow{MN}| = \\sqrt{2^2 + 1^2} = \\sqrt{5}$."
+        ]
+      ]
+    }
+  ],
+  "short": [
+    {
+      "question": "Cho tam giác $ABC$ vuông tại $A$ có $AB = 6$, $AC = 8$. Tính độ dài vectơ $\\overrightarrow{AB} - \\overrightarrow{AC}$.",
+      "answer": "10",
+      "explanation": "Ta có $\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{CB}$, nên $|\\overrightarrow{AB} - \\overrightarrow{AC}| = BC = \\sqrt{6^2 + 8^2} = 10$."
+    },
+    {
+      "question": "Tìm số gần đúng của $a = 8{,}3572$ với độ chính xác $d = 0{,}001$ (quy tròn đến hàng phần trăm).",
+      "answer": "8.36",
+      "accept": [
+        "8.36",
+        "8,36"
+      ],
+      "explanation": "Vì $d = 0{,}001$ nên ta quy tròn số $8{,}3572$ đến hàng phần trăm, được $8{,}36$."
+    },
+    {
+      "question": "Chiều cao (đơn vị cm) của $9$ học sinh Tổ 2 lớp 10A được cho bởi mẫu số liệu: $185;\\; 140;\\; 155;\\; 142;\\; 156;\\; 158;\\; 143;\\; 157;\\; 150$. Tìm tổng các giá trị bất thường của mẫu số liệu trên.",
+      "answer": "185",
+      "explanation": "Sắp tăng: $140, 142, 143, 150, 155, 156, 157, 158, 185$. Có $Q_1 = 142{,}5$, $Q_3 = 157{,}5$, $\\Delta_Q = 15$. Ngưỡng trên: $157{,}5 + 1{,}5\\cdot 15 = 180$. Giá trị bất thường duy nhất là $185$."
+    },
+    {
+      "question": "Trong mặt phẳng tọa độ $Oxy$, cho $\\triangle ABC$ có $A(2; 2)$, $B(-2; 1)$, $C(1; -2)$. Tính diện tích $\\triangle ABC$.",
+      "answer": "7.5",
+      "accept": [
+        "7.5",
+        "7,5"
+      ],
+      "explanation": "$\\overrightarrow{AB} = (-4; -1)$, $\\overrightarrow{AC} = (-1; -4)$. Diện tích $S = \\frac{1}{2}|(-4)(-4) - (-1)(-1)| = \\frac{1}{2}|16 - 1| = 7{,}5$."
+    }
+  ],
+  "essay": [
+    {
+      "title": "Câu 1",
+      "points": 0.5,
+      "question": "Cho hai tập hợp $A = \\{x \\in \\mathbb{Z} \\mid 2x^2 - 3x + 1 = 0\\}$ và $B = \\{x \\in \\mathbb{N} \\mid 3x + 2 < 9\\}$. Tìm $A \\cap B$.",
+      "solution": "Giải $2x^2 - 3x + 1 = 0$ được $x = 1$ hoặc $x = \\frac{1}{2}$; vì $x \\in \\mathbb{Z}$ nên $A = \\{1\\}$.<br>Giải $3x + 2 < 9 \\Leftrightarrow x < \\frac{7}{3}$; vì $x \\in \\mathbb{N}$ nên $B = \\{0; 1; 2\\}$.<br>Vậy $A \\cap B = \\{1\\}$."
+    },
+    {
+      "title": "Câu 2",
+      "points": 0.5,
+      "question": "Cho hai lực $\\vec{F}_1, \\vec{F}_2$ đều có cường độ bằng $100\\text{ N}$ và có cùng điểm đặt tại một điểm. Góc hợp bởi $\\vec{F}_1$ và $\\vec{F}_2$ bằng $60^\\circ$. Tính cường độ lực tổng hợp của $\\vec{F}_1$ và $\\vec{F}_2$.",
+      "solution": "Cường độ lực tổng hợp: $F = \\sqrt{F_1^2 + F_2^2 + 2F_1 F_2\\cos 60^\\circ} = \\sqrt{100^2 + 100^2 + 2\\cdot 100\\cdot 100\\cdot 0{,}5} = 100\\sqrt{3} \\approx 173{,}2\\text{ N}$."
+    },
+    {
+      "title": "Câu 3",
+      "points": 0.5,
+      "question": "Cho ba điểm $A(-4; 0)$, $B(0; 3)$ và $C(2; 1)$. Xác định tọa độ vectơ $\\vec{u} = 2\\overrightarrow{AB} - \\overrightarrow{AC}$.",
+      "solution": "$\\overrightarrow{AB} = (4; 3)$, $\\overrightarrow{AC} = (6; 1)$. Vậy $\\vec{u} = 2(4; 3) - (6; 1) = (8 - 6;\\; 6 - 1) = (2; 5)$."
+    },
+    {
+      "title": "Câu 4",
+      "points": 0.5,
+      "question": "Trong mặt phẳng $Oxy$, cho các điểm $A(1; 0)$, $B(0; 3)$, $C(-3; -5)$. Tìm tọa độ điểm $D$ sao cho $ABCD$ là hình bình hành.",
+      "solution": "$ABCD$ là hình bình hành khi $\\overrightarrow{AD} = \\overrightarrow{BC} = (-3; -8) \\Rightarrow D = (1 - 3;\\; 0 - 8) = (-2; -8)$."
+    },
+    {
+      "title": "Câu 5",
+      "points": 0.5,
+      "question": "Một trường đại học xét tuyển dựa trên điểm thi Toán ($x$ điểm) và Tiếng Anh ($y$ điểm) theo thang $10$. Để trúng tuyển cần: không môn nào dưới $4{,}0$ và điểm xét tuyển (Toán hệ số 2) đạt tối thiểu $21$.<br>a) Lập hệ bất phương trình mô tả điều kiện trúng tuyển.<br>b) Bạn An đạt $5{,}5$ Toán, $9{,}0$ Anh; bạn Bình đạt $8{,}5$ Toán, $4{,}5$ Anh. Ai trúng tuyển?",
+      "solution": "a) $\\begin{cases} 4 \\le x \\le 10 \\\\ 4 \\le y \\le 10 \\\\ 2x + y \\ge 21 \\end{cases}$.<br>b) An: $2(5{,}5) + 9{,}0 = 20 < 21$ (không trúng tuyển). Bình: $2(8{,}5) + 4{,}5 = 21{,}5 \\ge 21$ và hai môn đều $\\ge 4$ (trúng tuyển)."
+    },
+    {
+      "title": "Câu 6",
+      "points": 0.5,
+      "question": "Một đường hầm dự kiến xây xuyên qua ngọn núi từ $A$ đến $B$. Từ điểm quan sát $C$, kĩ sư đo được $CA = 388\\text{ m}$, $CB = 212\\text{ m}$ và $\\widehat{ACB} = 82{,}4^\\circ$. Tính chiều dài $AB$ của đường hầm (làm tròn đến hàng đơn vị).",
+      "solution": "Áp dụng định lí côsin: $AB = \\sqrt{388^2 + 212^2 - 2\\cdot 388\\cdot 212\\cdot\\cos 82{,}4^\\circ} \\approx \\sqrt{150544 + 44944 - 21758{,}5} \\approx 417\\text{ m}$."
+    }
+  ]
+},
+{
+  "id": "toan-10-de-13",
+  "title": "Đề 13 · Tự tạo theo ma trận THPT Lê Lợi (Đề 2)",
+  "subject": "math",
+  "school": "Tự biên soạn theo ma trận THPT Lê Lợi",
+  "province": "Quảng Trị",
+  "year": "2026–2027",
+  "addedAt": "2026-12-19T22:42:00+07:00",
+  "description": "Đề kiểm tra cuối kì I Toán 10 mức độ phổ thông, bám sát ma trận Trường THPT Lê Lợi 2026–2027 (12 TN + 2 Đ/S + 4 TLN + 6 TL · 90 phút).",
+  "source": {
+    "school": "Trường THPT Lê Lợi (Ma trận 2026–2027)",
+    "province": "Quảng Trị",
+    "year": "2026–2027",
+    "note": "Đề cuối kì I Toán 10 tự biên soạn ở mức độ phổ thông dựa theo ma trận chính thức do người dùng cung cấp."
+  },
+  "minutes": 90,
+  "mcUnit": 0.25,
+  "shortUnit": 0.5,
+  "essayPoints": 3,
+  "questions": [
+    [
+      "Phủ định của mệnh đề “$4 + 7 = 11$” là mệnh đề:",
+      [
+        "“$4 + 7 \\le 11$”.",
+        "“$4 + 7 > 11$”.",
+        "“$4 + 7 \\ne 11$”.",
+        "“$4 + 7 < 11$”."
+      ],
+      2,
+      "Phủ định của dấu bằng ($=$) là dấu khác ($\\ne$)."
+    ],
+    [
+      "Cho mệnh đề chứa biến “$n - 3 > 0$” (với $n$ là số nguyên). Với giá trị nào của $n$ dưới đây ta nhận được một mệnh đề đúng?",
+      [
+        "$n = 0$.",
+        "$n = 2022$.",
+        "$n = -2022$.",
+        "$n = 1$."
+      ],
+      1,
+      "Thay $n = 2022$: $2022 - 3 = 2019 > 0$ (mệnh đề đúng)."
+    ],
+    [
+      "Cặp số $(1; -1)$ là nghiệm của bất phương trình nào sau đây?",
+      [
+        "$x + y - 3 > 0$.",
+        "$-x - y < 0$.",
+        "$x + 3y + 1 < 0$.",
+        "$-x - 3y - 1 < 0$."
+      ],
+      2,
+      "Thay $x = 1, y = -1$ vào $x + 3y + 1 < 0$: $1 - 3 + 1 = -1 < 0$ (đúng)."
+    ],
+    [
+      "Cặp số nào dưới đây là một nghiệm của hệ bất phương trình $\\begin{cases} 2x + y > 1 \\\\ x - 3y > 2 \\end{cases}$?",
+      [
+        "$(0; 0)$.",
+        "$(3; 0)$.",
+        "$(0; 3)$.",
+        "$(-1; 0)$."
+      ],
+      1,
+      "Thay $(3; 0)$: $2(3) + 0 = 6 > 1$ và $3 - 0 = 3 > 2$ (đúng cả hai)."
+    ],
+    [
+      "Cho tam giác $ABC$ có $BC = a$, $CA = b$, $AB = c$ và $R$ là bán kính đường tròn ngoại tiếp tam giác. Hệ thức nào sau đây đúng?",
+      [
+        "$\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C} = R$.",
+        "$\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C} = 2R$.",
+        "$\\dfrac{a}{\\cos A} = \\dfrac{b}{\\cos B} = \\dfrac{c}{\\cos C} = 2R$.",
+        "$\\dfrac{\\sin A}{a} = \\dfrac{\\sin B}{b} = \\dfrac{\\sin C}{c} = 2R$."
+      ],
+      1,
+      "Định lí sin trong tam giác: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$."
+    ],
+    [
+      "Trong mặt phẳng tọa độ $Oxy$, cho $\\vec{u} = -2\\vec{i} + \\vec{j}$. Tọa độ của vectơ $\\vec{u}$ là:",
+      [
+        "$\\vec{u}(2; -1)$.",
+        "$\\vec{u}(-2; 1)$.",
+        "$\\vec{u}(2; 1)$.",
+        "$\\vec{u}(-2; -1)$."
+      ],
+      1,
+      "Hệ số của $\\vec{i}$ là $-2$, hệ số của $\\vec{j}$ là $1$, nên $\\vec{u}(-2; 1)$."
+    ],
+    [
+      "Trong mặt phẳng tọa độ $Oxy$, cặp vectơ nào sau đây cùng phương?",
+      [
+        "$\\vec{a}(1; 0)$ và $\\vec{b}(0; 1)$.",
+        "$\\vec{a}(3; -2)$ và $\\vec{b}(6; 4)$.",
+        "$\\vec{a}(2; 3)$ và $\\vec{b}(-6; -9)$.",
+        "$\\vec{a}(2; 3)$ và $\\vec{b}(-6; 9)$."
+      ],
+      2,
+      "Ta có $\\vec{b} = (-6; -9) = -3(2; 3) = -3\\vec{a}$ nên hai vectơ cùng phương."
+    ],
+    [
+      "Kết quả thống kê số từ dùng sai trong mỗi bài văn của học sinh lớp 10:<br><table class=\"data-table\"><tr><th>Số từ sai</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr><tr><th>Số bài</th><td>6</td><td>12</td><td>5</td><td>6</td><td>5</td><td>6</td><td>3</td><td>2</td><td>5</td></tr></table>Có bao nhiêu bài có số từ dùng sai lớn hơn $5$?",
+      [
+        "$16$.",
+        "$10$.",
+        "$21$.",
+        "$7$."
+      ],
+      1,
+      "Số bài có số từ dùng sai lớn hơn $5$ (tức $6, 7, 8$ từ) là $3 + 2 + 5 = 10$ bài."
+    ],
+    [
+      "Chọn khẳng định đúng. Số liệu càng phân tán thì:",
+      [
+        "Phương sai và độ lệch chuẩn càng lớn.",
+        "Phương sai và độ lệch chuẩn càng nhỏ.",
+        "Phương sai và độ lệch chuẩn bằng nhau.",
+        "Phương sai bằng số trung bình cộng."
+      ],
+      0,
+      "Phương sai và độ lệch chuẩn đo mức độ phân tán: số liệu càng phân tán thì hai giá trị này càng lớn."
+    ],
+    [
+      "Số tiền điện phải nộp (nghìn đồng) của một hộ gia đình trong $6$ tháng liên tiếp là: $270;\\; 300;\\; 350;\\; 320;\\; 310;\\; 280$. Khoảng biến thiên của mẫu số liệu này là:",
+      [
+        "$70$.",
+        "$90$.",
+        "$40$.",
+        "$80$."
+      ],
+      3,
+      "Khoảng biến thiên $R = 350 - 270 = 80$."
+    ],
+    [
+      "Thống kê số cuốn sách mỗi bạn trong lớp đã đọc trong năm:<br><table class=\"data-table\"><tr><th>Số cuốn</th><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><th>Số bạn</th><td>6</td><td>15</td><td>3</td><td>8</td><td>8</td></tr></table>Mốt của mẫu số liệu trên là:",
+      [
+        "$6$.",
+        "$4$.",
+        "$15$.",
+        "$5$."
+      ],
+      1,
+      "Tần số lớn nhất là $15$ ứng với giá trị $4$ cuốn sách, nên mốt $M_o = 4$."
+    ],
+    [
+      "Cho mẫu số liệu thống kê cỡ áo bán ra gồm các số liệu: $38;\\; 39;\\; 39;\\; 40;\\; 40;\\; 40;\\; 41;\\; 42;\\; m$ ($m \\in \\mathbb{N}^*$). Tìm tất cả giá trị của tham số $m$ để mẫu số liệu trên có duy nhất một mốt.",
+      [
+        "$m = 40$.",
+        "$m \\ne 39$.",
+        "Mọi số nguyên dương $m$.",
+        "$m \\ne 40$."
+      ],
+      1,
+      "Giá trị $40$ hiện xuất hiện $3$ lần, $39$ xuất hiện $2$ lần. Nếu $m = 39$ thì có hai mốt ($39$ và $40$); với mọi $m \\ne 39$, mốt duy nhất là $40$."
+    ]
+  ],
+  "tf": [
+    {
+      "stem": "Cho tam giác $DEF$ đều có cạnh bằng $a$ và $H$ là trung điểm của cạnh $EF$.<svg viewBox=\"0 0 200 155\" width=\"200\" height=\"155\" class=\"exam-diagram\" role=\"img\" aria-label=\"Tam giác đều DEF có H là trung điểm EF\" style=\"display:block;margin:8px auto;max-width:100%;height:auto;color:var(--text-primary,currentColor)\">\n  <polygon points=\"100,18 30,132 170,132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <line x1=\"100\" y1=\"18\" x2=\"100\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"100\" cy=\"132\" r=\"2.5\" fill=\"currentColor\"/>\n  <text x=\"95\" y=\"12\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">D</text>\n  <text x=\"16\" y=\"142\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">E</text>\n  <text x=\"96\" y=\"148\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">H</text>\n  <text x=\"174\" y=\"142\" font-size=\"13\" fill=\"currentColor\" font-style=\"italic\">F</text>\n</svg>",
+      "items": [
+        [
+          "$\\overrightarrow{EH} = \\overrightarrow{HF}$.",
+          true,
+          "$H$ là trung điểm $EF$ nên hai vectơ $\\overrightarrow{EH}$ và $\\overrightarrow{HF}$ cùng hướng và cùng độ dài."
+        ],
+        [
+          "$|\\overrightarrow{DE}| = |\\overrightarrow{EF}|$.",
+          true,
+          "Tam giác $DEF$ đều cạnh $a$ nên hai vectơ có cùng độ dài $a$."
+        ],
+        [
+          "$\\overrightarrow{EF} = -2\\overrightarrow{HE}$.",
+          true,
+          "Ta có $\\overrightarrow{EF} = 2\\overrightarrow{EH} = -2\\overrightarrow{HE}$."
+        ],
+        [
+          "$\\overrightarrow{DE}\\cdot\\overrightarrow{DF} = -\\dfrac{a^2}{2}$.",
+          false,
+          "Góc $\\widehat{EDF} = 60^\\circ$ nên $\\overrightarrow{DE}\\cdot\\overrightarrow{DF} = a\\cdot a\\cdot\\cos 60^\\circ = \\frac{a^2}{2} > 0$."
+        ]
+      ]
+    },
+    {
+      "stem": "Trong mặt phẳng tọa độ $Oxy$, cho $\\vec{a} = -\\vec{i} + 3\\vec{j}$, $\\vec{b} = \\vec{i} + 2\\vec{j}$.",
+      "items": [
+        [
+          "$\\vec{j} = (1; 0)$.",
+          false,
+          "Vectơ đơn vị trục tung là $\\vec{j} = (0; 1)$."
+        ],
+        [
+          "$\\vec{b} = (1; 2)$.",
+          true,
+          "Từ $\\vec{b} = \\vec{i} + 2\\vec{j}$ suy ra $\\vec{b} = (1; 2)$."
+        ],
+        [
+          "$\\vec{a} + \\vec{b} = (0; 5)$.",
+          true,
+          "$(-1; 3) + (1; 2) = (0; 5)$."
+        ],
+        [
+          "$|5\\vec{a} - 4\\vec{b}| = 5$.",
+          false,
+          "$5\\vec{a} - 4\\vec{b} = (-9; 7)$, độ dài $\\sqrt{81 + 49} = \\sqrt{130} \\neq 5$."
+        ]
+      ]
+    }
+  ],
+  "short": [
+    {
+      "question": "Cho tam giác $ABC$ đều cạnh bằng $5\\text{ cm}$. Tính độ dài vectơ $\\overrightarrow{AB} + \\overrightarrow{AC}$ (làm tròn kết quả đến hàng phần mười).",
+      "answer": "8.7",
+      "accept": [
+        "8.7",
+        "8,7"
+      ],
+      "explanation": "Gọi $M$ là trung điểm $BC$. Ta có $|\\overrightarrow{AB} + \\overrightarrow{AC}| = 2AM = 2\\cdot\\frac{5\\sqrt{3}}{2} = 5\\sqrt{3} \\approx 8{,}7\\text{ cm}$."
+    },
+    {
+      "question": "Bạn An đo được độ dài gần đúng quãng đường từ nhà đến trường là $a = 568\\text{ m}$ với độ chính xác $d = 0{,}3\\text{ m}$. Sai số tương đối trong phép đo là bao nhiêu phần trăm? (làm tròn đến hàng phần trăm)",
+      "answer": "0.05",
+      "accept": [
+        "0.05",
+        "0,05"
+      ],
+      "explanation": "Sai số tương đối $\\delta \\le \\frac{d}{|a|} = \\frac{0{,}3}{568} \\approx 0{,}000528 = 0{,}05\\%$."
+    },
+    {
+      "question": "Có bao nhiêu giá trị bất thường trong mẫu số liệu sau: $5;\\; 6;\\; 19;\\; 21;\\; 22;\\; 23;\\; 24;\\; 25;\\; 26;\\; 27;\\; 28;\\; 29;\\; 30;\\; 31;\\; 32;\\; 33;\\; 34;\\; 48;\\; 49$?",
+      "answer": "4",
+      "explanation": "Mẫu có $19$ số liệu đã sắp tăng: $Q_1 = 22$, $Q_3 = 32$, $\\Delta_Q = 10$. Ngưỡng bất thường: $< 7$ hoặc $> 47$. Có $4$ giá trị bất thường là $5, 6, 48, 49$."
+    },
+    {
+      "question": "Trong mặt phẳng tọa độ $Oxy$, cho $A(3; -5)$, $B(-3; 3)$, $C(-1; -2)$. Gọi $M$ là điểm thuộc trục hoành sao cho $M, A, B$ thẳng hàng. Tính hoành độ của $M$ (làm tròn đến hàng phần trăm).",
+      "answer": "-0.75",
+      "accept": [
+        "-0.75",
+        "-0,75"
+      ],
+      "explanation": "$M(x; 0)$, $\\overrightarrow{AM} = (x - 3; 5)$, $\\overrightarrow{AB} = (-6; 8)$. Thẳng hàng khi $\\frac{x-3}{-6} = \\frac{5}{8} \\Rightarrow x = 3 - \\frac{30}{8} = -0{,}75$."
+    }
+  ],
+  "essay": [
+    {
+      "title": "Câu 1",
+      "points": 0.5,
+      "question": "Cho hai tập hợp $A = \\{x \\in \\mathbb{R} \\mid x^2 - 4x + 3 = 0\\}$ và $B = \\{x \\in \\mathbb{Z} \\mid -3 < 2x < 4\\}$. Tìm $A \\cup B$.",
+      "solution": "$A = \\{1; 3\\}$. Từ $-\\frac{3}{2} < x < 2$ và $x \\in \\mathbb{Z}$ suy ra $B = \\{-1; 0; 1\\}$. Vậy $A \\cup B = \\{-1; 0; 1; 3\\}$."
+    },
+    {
+      "title": "Câu 2",
+      "points": 0.5,
+      "question": "Một dòng sông chảy từ Bắc xuống Nam với vận tốc $10\\text{ km/h}$, một ca nô chuyển động từ Đông sang Tây với vận tốc $35\\text{ km/h}$ so với dòng nước. Tìm tốc độ của ca nô so với bờ (làm tròn đến hàng phần mười).",
+      "solution": "Hai vận tốc vuông góc nên tốc độ ca nô so với bờ là $v = \\sqrt{10^2 + 35^2} = \\sqrt{1325} \\approx 36{,}4\\text{ km/h}$."
+    },
+    {
+      "title": "Câu 3",
+      "points": 0.5,
+      "question": "Cho ba điểm $A(3; -1)$, $B(2; 10)$, $C(4; -2)$. Xác định tọa độ vectơ $\\vec{u} = \\overrightarrow{AC} + 3\\overrightarrow{BC}$.",
+      "solution": "$\\overrightarrow{AC} = (1; -1)$, $\\overrightarrow{BC} = (2; -12)$. Vậy $\\vec{u} = (1; -1) + 3(2; -12) = (7; -37)$."
+    },
+    {
+      "title": "Câu 4",
+      "points": 0.5,
+      "question": "Trong mặt phẳng tọa độ $Oxy$, cho $A(1; 3)$, $B(-1; -2)$, $C(1; 5)$. Tìm tọa độ điểm $D$ trên trục hoành sao cho $ABCD$ là hình thang có hai đáy là $AB$ và $CD$.",
+      "solution": "$D(x; 0)$. $\\overrightarrow{AB} = (-2; -5)$, $\\overrightarrow{CD} = (x - 1; -5)$. Để $\\overrightarrow{CD}$ cùng phương $\\overrightarrow{AB}$: $\\frac{x-1}{-2} = \\frac{-5}{-5} = 1 \\Rightarrow x = -1$. Vậy $D(-1; 0)$."
+    },
+    {
+      "title": "Câu 5",
+      "points": 0.5,
+      "question": "Tại cuộc thi lập trình Robot dọn dẹp, vùng an toàn là hình tứ giác $OABC$ với $O(0; 0)$, $A(0; 4)$, $B(3; 4)$, $C(5; 0)$.<br>a) Viết hệ bất phương trình mô tả vùng an toàn (kể cả biên).<br>b) Kiểm tra xem lộ trình thẳng từ $M(1; 1)$ đến $N(5; 3)$ có nằm hoàn toàn trong vùng an toàn không?",
+      "solution": "a) Cạnh $BC$ đi qua $(3; 4)$ và $(5; 0)$ có phương trình $2x + y = 10$. Hệ BPT là $\\begin{cases} x \\ge 0 \\\\ 0 \\le y \\le 4 \\\\ 2x + y \\le 10 \\end{cases}$.<br>b) Tại $N(5; 3)$: $2(5) + 3 = 13 > 10$ nên $N$ nằm ngoài vùng an toàn, lộ trình không hợp lệ."
+    },
+    {
+      "title": "Câu 6",
+      "points": 0.5,
+      "question": "Các góc nhìn đến đỉnh núi $T$ so với mực nước biển từ hai đèn tín hiệu $A, B$ cách nhau $1536\\text{ m}$ lần lượt là $27{,}4^\\circ$ và $39{,}6^\\circ$ ($B$ nằm giữa $A$ và chân đường cao $N$). Tính khoảng cách từ điểm $B$ đến cạnh $AT$ (làm tròn đến hàng đơn vị).",
+      "solution": "Trong $\\triangle ABT$, ta có $\\widehat{TAB} = 27{,}4^\\circ$. Khoảng cách từ $B$ đến $AT$ là $d = AB\\cdot\\sin 27{,}4^\\circ = 1536\\cdot\\sin 27{,}4^\\circ \\approx 707\\text{ m}$."
     }
   ]
 }

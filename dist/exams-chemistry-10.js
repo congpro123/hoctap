@@ -2729,6 +2729,7 @@ const examsChemistry10 = [
   },
 {
   "id": "hoahoc-10-de-11",
+    addedAt: '2026-12-19T22:38:00+07:00',
   "title": "Đề 11 · Ôn tập Chương 2 & Chương 3 Hóa học 10",
   "subject": "chemistry",
   "school": "Phiếu bài tập Chương 2 & Chương 3",

@@ -119,7 +119,7 @@ function examAddedAt(exam) {
 }
 
 if (rawData.length > 0) {
-  exams = rawData.map(normalizeExam);
+  exams = rawData.map(normalizeExam).sort((a, b) => examAddedAt(b) - examAddedAt(a));
 } else {
   exams = [];
 }
