@@ -117,7 +117,7 @@ assert.strictEqual(subjects.length, 4, `subjects phải có đúng 4 môn, hiệ
 assert.deepStrictEqual(Array.from(subjects, s => s[4]), ['math', 'physics', 'chemistry', 'agriculture'], 'Thứ tự 4 môn phải là math, physics, chemistry, agriculture');
 
 const handbookKeys = Object.keys(vm.runInContext('handbookData', ctx));
-assert.deepStrictEqual(handbookKeys.sort(), ['chemistry', 'math', 'physics'], 'handbookData gồm 3 môn có sổ tay');
+assert.deepStrictEqual(handbookKeys.sort(), ['agriculture', 'chemistry', 'math', 'physics'], 'handbookData gồm đủ 4 môn');
 console.log('✓ Cấu hình 4 môn (Toán, Vật lý, Hóa học, Công nghệ NN) hợp lệ');
 
 // 3. Kiểm tra 30 đề thi

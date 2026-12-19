@@ -1,11 +1,3 @@
-/**
- * Sổ tay Công thức & Lý thuyết Trọng tâm Giữa kì I (Lớp 10)
- * Bám sát ma trận 30 bộ đề thi chính thức:
- * - Toán 10 (10 bộ đề): Mệnh đề, Tập hợp, BPT bậc nhất 2 ẩn, Hệ thức lượng tam giác
- * - Vật lý 10 (10 bộ đề): An toàn, Sai số, Độ dịch chuyển, Vận tốc, Chuyển động biến đổi đều, Đồ thị, Rơi tự do (Bài 1 - 11)
- * - Hóa học 10 (10 bộ đề): Hạt nguyên tử, Đồng vị, Orbital AO, Cấu hình electron, Bảng tuần hoàn & Quy luật tuần hoàn
- */
-
 const handbookData = {
   "math": {
     "id": "math",
@@ -130,6 +122,78 @@ const handbookData = {
             "traps": "Đọc kĩ yêu cầu làm tròn của đề bài (ví dụ làm tròn đến hàng phần mười hay hàng đơn vị)."
           }
         ]
+      },
+      {
+        "title": "Chương IV: Vectơ & Phương pháp tọa độ trong mặt phẳng",
+        "badge": "Cuối kì I · Trọng tâm",
+        "items": [
+          {
+            "name": "Vectơ, tổng – hiệu và tích của một số với vectơ",
+            "freq": "Rất hay gặp",
+            "forms": "Quy tắc 3 điểm, hình bình hành, trung điểm, trọng tâm",
+            "formula": "• Quy tắc 3 điểm: $$\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC} \\qquad \\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{CB}$$<br>• Quy tắc hình bình hành $ABCD$: $$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$$<br>• Trung điểm $I$ của $AB$ (mọi điểm $M$): $\\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0}$, $\\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI}$.<br>• Trọng tâm $G$ của $\\triangle ABC$: $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$, $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG}$.<br>• Độ dài: $|k\\vec{a}| = |k|\\cdot|\\vec{a}|$ (luôn không âm).",
+            "desc": "Vectơ cùng phương khi $\\vec{b} = k\\vec{a}$ ($\\vec{a} \\ne \\vec{0}$); cùng hướng nếu $k > 0$, ngược hướng nếu $k < 0$.",
+            "example": "Hình chữ nhật $ABCD$ có $AB = 4, AD = 3$: $|\\overrightarrow{AB} + \\overrightarrow{AD}| = |\\overrightarrow{AC}| = \\sqrt{4^2 + 3^2} = 5$.",
+            "traps": "Bẫy phổ biến: $|\\overrightarrow{AB} + \\overrightarrow{AD}| \\ne AB + AD$ ($5 \\ne 7$). Bẫy thứ hai: $|-3\\vec{b}| = 3|\\vec{b}|$, tuyệt đối không viết $-3|\\vec{b}|$.",
+            "keywords": "vecto vector tong hieu quy tac ba diem hinh binh hanh trung diem trong tam tich mot so cung phuong cung huong"
+          },
+          {
+            "name": "Tích vô hướng của hai vectơ & Ứng dụng Vật lí",
+            "freq": "Rất hay gặp",
+            "forms": "Tính góc, chứng minh vuông góc, tổng hợp lực",
+            "formula": "$$\\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|\\cdot\\cos(\\vec{a},\\vec{b}) = x_1 x_2 + y_1 y_2$$<br>• Điều kiện vuông góc: $$\\vec{a} \\perp \\vec{b} \\iff \\vec{a}\\cdot\\vec{b} = 0 \\iff x_1 x_2 + y_1 y_2 = 0$$<br>• Hợp lực hai lực $\\vec{F}_1, \\vec{F}_2$ hợp góc $\\alpha$: $$F = \\sqrt{F_1^2 + F_2^2 + 2F_1 F_2\\cos\\alpha}$$",
+            "desc": "Nếu $\\vec{a}, \\vec{b}$ cùng hướng thì $\\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|$; ngược hướng thì $-|\\vec{a}|\\cdot|\\vec{b}|$.",
+            "example": "Hai lực $F_1 = 100\\text{ N}, F_2 = 120\\text{ N}$ hợp góc $60^\\circ$: $F = \\sqrt{100^2 + 120^2 + 2\\cdot 100\\cdot 120\\cdot 0{,}5} \\approx 190{,}79\\text{ N}$.",
+            "traps": "Trong công thức $\\cos(\\vec{a},\\vec{b})$, tử số là $x_1 x_2 + y_1 y_2$ (dấu cộng). Với góc $\\widehat{ABC}$, phải xét vectơ cùng gốc $B$: $(\\overrightarrow{BA}, \\overrightarrow{BC})$.",
+            "keywords": "tich vo huong vuong goc goc hai vecto hop luc ung dung vat li cosin"
+          },
+          {
+            "name": "Tọa độ của điểm & Biểu thức tọa độ các phép toán vectơ",
+            "freq": "Chắc chắn có",
+            "forms": "Tìm tọa độ vectơ, hình bình hành, trực tâm, diện tích",
+            "formula": "Cho $A(x_A; y_A)$, $B(x_B; y_B)$, $\\vec{a} = (x_1; y_1)$, $\\vec{b} = (x_2; y_2)$:<br>• $\\overrightarrow{AB} = (x_B - x_A;\\; y_B - y_A)$, $|\\overrightarrow{AB}| = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$.<br>• $k\\vec{a} + m\\vec{b} = (kx_1 + mx_2;\\; ky_1 + my_2)$.<br>• $\\vec{a}$ cùng phương $\\vec{b} \\iff x_1 y_2 - x_2 y_1 = 0$.<br>• Trung điểm $I\\left(\\frac{x_A+x_B}{2}; \\frac{y_A+y_B}{2}\\right)$; trọng tâm $G\\left(\\frac{x_A+x_B+x_C}{3}; \\frac{y_A+y_B+y_C}{3}\\right)$.<br>• Diện tích $\\triangle ABC$: $$S = \\frac{1}{2}|x_{\\overrightarrow{AB}} y_{\\overrightarrow{AC}} - x_{\\overrightarrow{AC}} y_{\\overrightarrow{AB}}|$$",
+            "desc": "Tứ giác $ABCD$ là hình bình hành $\\iff \\overrightarrow{AB} = \\overrightarrow{DC} \\iff D = A + C - B$. Trực tâm $H$: giải hệ $\\overrightarrow{AH}\\cdot\\overrightarrow{BC}=0$ và $\\overrightarrow{BH}\\cdot\\overrightarrow{AC}=0$.",
+            "example": "$A(1; 2), B(4; 5), C(7; 4)$: $D = (1+7-4;\\; 2+4-5) = (4; 1)$.",
+            "traps": "Chú ý thứ tự đỉnh hình bình hành! Ví dụ đề ghi $ADBC$ thì $\\overrightarrow{AD} = \\overrightarrow{CB} \\Rightarrow D = A + B - C$ (không phải $A + C - B$).",
+            "keywords": "toa do vecto do dai trung diem trong tam hinh binh hanh truc tam dien tich tam giac cung phuong oxy"
+          }
+        ]
+      },
+      {
+        "title": "Chương V: Số gần đúng, Sai số & Các số đặc trưng thống kê",
+        "badge": "Cuối kì I · Trọng tâm",
+        "items": [
+          {
+            "name": "Số gần đúng, Sai số tuyệt đối, Sai số tương đối & Quy tròn",
+            "freq": "Hay gặp",
+            "forms": "Quy tròn theo độ chính xác d, tính sai số",
+            "formula": "• Sai số tuyệt đối: $\\Delta_a = |\\bar{a} - a| \\le d$ (với $\\bar{a} = a \\pm d$).<br>• Sai số tương đối: $$\\delta_a = \\frac{\\Delta_a}{|a|} \\le \\frac{d}{|a|}$$<br>• Quy tắc quy tròn khi biết $d$: làm tròn đến **hàng lớn hơn một bậc** so với hàng của chữ số khác $0$ đầu tiên bên trái của $d$.",
+            "desc": "Ví dụ $d = 0{,}001$ (hàng phần nghìn) → quy tròn đến hàng phần trăm. $d = 300$ (hàng trăm) → quy tròn đến hàng nghìn.",
+            "example": "$a = 3{,}1463 \\pm 0{,}001$ → quy tròn đến hàng phần trăm được $3{,}15$. $a = 8\\,141\\,378 \\pm 300$ → quy tròn đến hàng nghìn được $8\\,141\\,000$.",
+            "traps": "Đừng nhầm “quy tròn đến hàng $0{,}001$” với “biết $d = 0{,}001$”. Khi đề cho $\\pm d$ thì phải làm tròn **trước** hàng của $d$ một bậc.",
+            "keywords": "so gan dung sai so tuyet doi tuong doi quy tron do chinh xac lam tron"
+          },
+          {
+            "name": "Các số đặc trưng đo xu thế trung tâm",
+            "freq": "Chắc chắn có",
+            "forms": "Trung bình, trung vị, tứ phân vị, mốt",
+            "formula": "• Số trung bình: $$\\bar{x} = \\frac{n_1 x_1 + n_2 x_2 + \\dots + n_k x_k}{n}$$<br>• Trung vị $M_e = Q_2$: sắp tăng mẫu số liệu. $n$ lẻ → số chính giữa; $n$ chẵn → trung bình cộng 2 số chính giữa.<br>• Tứ phân vị: $Q_1$ là trung vị nửa dưới; $Q_3$ là trung vị nửa trên (nếu $n$ lẻ, không tính $M_e$ vào hai nửa).<br>• Mốt $M_o$: giá trị có **tần số lớn nhất**.",
+            "desc": "Dùng để mô tả giá trị đại diện của mẫu số liệu không ghép nhóm. Trung vị ít bị ảnh hưởng bởi giá trị bất thường hơn số trung bình.",
+            "example": "Mẫu $8, 8, 9, 15, 20$: $M_e = 9$, $M_o = 8$, $\\bar{x} = 12$.",
+            "traps": "Lỗi cực hay gặp: **lấy tần số lớn nhất làm mốt** thay vì giá trị $x_i$ tương ứng! Và quên **sắp xếp tăng dần** trước khi tìm $M_e, Q_1, Q_3$.",
+            "keywords": "so trung binh trung vi tu phan vi mot xu the trung tam q1 q2 q3 median mode"
+          },
+          {
+            "name": "Độ phân tán & Giá trị bất thường (Ngoại lệ)",
+            "freq": "Chắc chắn có",
+            "forms": "Khoảng biến thiên, IQR, phương sai, độ lệch chuẩn, ngoại lệ",
+            "formula": "• Khoảng biến thiên: $$R = x_{\\max} - x_{\\min}$$<br>• Khoảng tứ phân vị: $$\\Delta_Q = Q_3 - Q_1$$<br>• Phương sai & Độ lệch chuẩn: $$s^2 = \\frac{1}{n}\\sum n_i(x_i - \\bar{x})^2, \\qquad s = \\sqrt{s^2}$$<br>• Giá trị bất thường (ngoại lệ): nằm ngoài $[Q_1 - 1{,}5\\Delta_Q;\\; Q_3 + 1{,}5\\Delta_Q]$.",
+            "desc": "Số liệu càng phân tán thì $s^2$ và $s$ càng lớn. Nếu cộng mọi giá trị của mẫu với cùng một hằng số $c$ thì $R, \\Delta_Q, s^2, s$ **không đổi**.",
+            "example": "$Q_1 = 135, Q_3 = 205 \\Rightarrow \\Delta_Q = 70$. Ngưỡng bất thường: $< 30$ hoặc $> 310$.",
+            "traps": "Luôn kiểm tra dấu hiệu: **độ lệch chuẩn $s$** là căn bậc hai của phương sai $s^2$. Đừng quên lấy căn khi đề hỏi độ lệch chuẩn!",
+            "keywords": "khoang bien thien khoang tu phan vi iqr phuong sai do lech chuan gia tri bat thuong ngoai le phan tan"
+          }
+        ]
       }
     ]
   },
@@ -223,6 +287,78 @@ const handbookData = {
             "traps": "Phân biệt \"quãng đường đi được trong $n$ giây\" ($h = \\frac{1}{2}gt^2$) với \"quãng đường đi trong giây thứ $n$\" ($\\Delta h_n = h_n - h_{n-1}$). Nhiều bạn tính quãng đường giây thứ 3 bằng cách lấy $t = 3$ là sai!"
           }
         ]
+      },
+      {
+        "title": "Chương II (Bổ sung): Đồ thị chuyển động & Chuyển động ném ngang",
+        "badge": "Cuối kì I · Trọng tâm",
+        "items": [
+          {
+            "name": "Đọc đồ thị $d\\text{–}t$ và $v\\text{–}t$",
+            "freq": "Rất hay gặp",
+            "forms": "Tìm vận tốc, gia tốc, quãng đường từ đồ thị",
+            "formula": "• Đồ thị $d\\text{–}t$: độ dốc (hệ số góc) là vận tốc $v = \\frac{\\Delta d}{\\Delta t}$. Đoạn nằm ngang → vật đứng yên.<br>• Đồ thị $v\\text{–}t$: độ dốc là gia tốc $a = \\frac{\\Delta v}{\\Delta t}$; **diện tích phần giới hạn với trục $t$** là độ dịch chuyển/quãng đường.",
+            "desc": "Diện tích tam giác = $\\frac{1}{2}\\cdot\\text{đáy}\\cdot\\text{cao}$; diện tích hình thang = $\\frac{1}{2}(v_0 + v)t$.",
+            "example": "Đoàn tàu giảm tốc đều từ $v_0 = 100\\text{ m/s}$ về $0$ trong $500\\text{ s}$: $a = -0{,}2\\text{ m/s}^2$. Trong $100\\text{ s}$ đầu: $s = 100\\cdot 100 + \\frac{1}{2}(-0{,}2)100^2 = 9000\\text{ m}$.",
+            "traps": "Chú ý đơn vị trên trục ($\\text{m}$ hay $\\text{km}$, $\\text{s}$ hay $\\text{h}$). Với đồ thị $v\\text{–}t$, phần diện tích dưới trục $t$ là độ dịch chuyển âm, nhưng quãng đường luôn lấy dương.",
+            "keywords": "do thi d-t v-t van toc gia toc quang duong do doc dien tich"
+          },
+          {
+            "name": "Chuyển động ném ngang",
+            "freq": "Rất hay gặp",
+            "forms": "Thời gian rơi, tầm ném xa, tốc độ chạm đất",
+            "formula": "Từ độ cao $h$, ném ngang với tốc độ $v_0$:<br>• Phương ngang (thẳng đều): $x = v_0 t$, $v_x = v_0$.<br>• Phương thẳng đứng (rơi tự do): $y = \\frac{1}{2}gt^2$, $v_y = gt$.<br>• Thời gian chạm đất: $$t = \\sqrt{\\frac{2h}{g}}$$<br>• Tầm ném xa: $$L = v_0\\sqrt{\\frac{2h}{g}}$$<br>• Tốc độ lúc chạm đất: $$v = \\sqrt{v_0^2 + (gt)^2}$$",
+            "desc": "Hai thành phần chuyển động theo phương ngang và thẳng đứng độc lập nhau. Quỹ đạo là nhánh parabol.",
+            "example": "Ném ngang từ $h = 20\\text{ m}$ ($g = 10\\text{ m/s}^2$), $v_0 = 15\\text{ m/s}$: $t = \\sqrt{4} = 2\\text{ s}$, tầm xa $L = 15\\cdot 2 = 30\\text{ m}$.",
+            "traps": "Thời gian rơi $t = \\sqrt{\\frac{2h}{g}}$ **chỉ phụ thuộc độ cao $h$**, không phụ thuộc tốc độ ném $v_0$ hay khối lượng $m$!",
+            "keywords": "nem ngang tam bay tam nem xa thoi gian roi quy dao parabol"
+          }
+        ]
+      },
+      {
+        "title": "Chương III: Động lực học & Cân bằng lực",
+        "badge": "Cuối kì I · Trọng tâm",
+        "items": [
+          {
+            "name": "Tổng hợp – Phân tích lực & Ba định luật Newton",
+            "freq": "Chắc chắn có",
+            "forms": "Hợp lực đồng quy, quán tính, cặp lực – phản lực",
+            "formula": "• Hợp lực hai lực góc $\\alpha$: $$F = \\sqrt{F_1^2 + F_2^2 + 2F_1 F_2\\cos\\alpha}, \\quad |F_1 - F_2| \\le F \\le F_1 + F_2$$<br>• Định luật I: $\\vec{F}_{hl} = \\vec{0} \\Rightarrow$ đứng yên hoặc chuyển động thẳng đều (quán tính).<br>• Định luật II: $$\\vec{a} = \\frac{\\vec{F}_{hl}}{m}$$<br>• Định luật III: $$\\vec{F}_{AB} = -\\vec{F}_{BA}$$",
+            "desc": "Khối lượng $m$ đặc trưng cho **mức quán tính** của vật. Cặp lực – phản lực xuất hiện và mất đi đồng thời, cùng phương, ngược chiều, cùng độ lớn, **đặt vào hai vật khác nhau**.",
+            "example": "Hai lực $5\\text{ N}$ và $4\\text{ N}$ có hợp lực thỏa $1\\text{ N} \\le F \\le 9\\text{ N}$ (không thể bằng $12\\text{ N}$).",
+            "traps": "Cặp lực – phản lực **không cân bằng nhau** vì đặt vào hai vật khác nhau. Và lực **không phải** nguyên nhân duy trì chuyển động.",
+            "keywords": "newton dinh luat 1 2 3 quan tinh tong hop luc phan tich luc hop luc phan luc"
+          },
+          {
+            "name": "Lực ma sát, Trọng lực, Lực căng dây & Lực đẩy Archimedes",
+            "freq": "Chắc chắn có",
+            "forms": "Lực ma sát trượt/nghỉ, lực đẩy Archimedes, lực kế",
+            "formula": "• Trọng lực: $P = mg$.<br>• Lực ma sát trượt: $$F_{mst} = \\mu_t N$$ (không phụ thuộc diện tích tiếp xúc hay tốc độ).<br>• Lực đẩy Archimedes: $$F_A = \\rho\\cdot g\\cdot V$$ (trong đó $V$ là thể tích phần chất lỏng bị chiếm chỗ).<br>• Khi treo vật bằng lực kế trong chất lỏng: $F_A = P - F_{kế}$.",
+            "desc": "Lực ma sát nghỉ giữ vật đứng yên trên mặt nghiêng có độ lớn $F_{msn} = mg\\sin\\alpha$ (nếu chưa trượt).",
+            "example": "Lực kế chỉ $20\\text{ N}$ ngoài không khí và $10\\text{ N}$ khi chìm hẳn trong nước ($\\rho = 1000\\text{ kg/m}^3, g = 10$): $F_A = 10\\text{ N} \\Rightarrow V = 10^{-3}\\text{ m}^3 = 1000\\text{ cm}^3$.",
+            "traps": "Nhớ đổi đơn vị: $1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3$, $1\\text{ cm}^3 = 10^{-6}\\text{ m}^3$. Lực ma sát trượt tỉ lệ với áp lực $N$, **không** phải lúc nào $N$ cũng bằng $mg$.",
+            "keywords": "ma sat truot ma sat nghi trong luc luc cang day archimedes luc day luc ke phan luc"
+          },
+          {
+            "name": "Hệ vật nối dây, Ròng rọc & Mặt phẳng nghiêng",
+            "freq": "Rất hay gặp",
+            "forms": "Tính gia tốc, lực căng dây, lực nén lên trục ròng rọc",
+            "formula": "• Vật trượt xuống mặt phẳng nghiêng góc $\\alpha$ (có ma sát $\\mu$):<br>$$a = g(\\sin\\alpha - \\mu\\cos\\alpha)$$<br>• Hệ hai vật $m_1$ treo, $m_2$ trên bàn ngang qua ròng rọc:<br>$$a = \\frac{m_1 g - \\mu m_2 g}{m_1 + m_2}, \\qquad T = m_1(g - a)$$<br>• Lực nén lên trục ròng rọc (hai nhánh dây hợp góc $\\beta$): $F_r = 2T\\cos\\frac{\\beta}{2}$ (vuông góc $\\beta = 90^\\circ \\Rightarrow F_r = T\\sqrt{2}$).",
+            "desc": "Hệ hai vật $m_1, m_2$ trên mặt ngang chịu lực kéo $F$: $a = \\frac{F - \\mu(m_1+m_2)g}{m_1+m_2}$; lực căng dây nối giữa hai vật $T = m_{sau}(a + \\mu g)$.",
+            "example": "$m_1 = 1\\text{ kg}$ treo, $m_2 = 3\\text{ kg}$ trên bàn ($\\mu = 0{,}2, g = 10$): $a = \\frac{10-6}{4} = 1\\text{ m/s}^2$, $T = 9\\text{ N}$, $F_r = 9\\sqrt{2} \\approx 12{,}73\\text{ N}$.",
+            "traps": "Khi tính lực nén lên trục ròng rọc, phải cộng **vectơ** hai lực căng dây hai nhánh (không phải lấy $T$ hay $2T$ tùy tiện).",
+            "keywords": "rong roc mat phang nghieng he vat noi day luc cang day luc nen truc rong roc"
+          },
+          {
+            "name": "Momen lực & Điều kiện cân bằng của vật rắn",
+            "freq": "Cần nắm",
+            "forms": "Cánh tay đòn, quy tắc momen lực",
+            "formula": "• Momen lực: $$M = F\\cdot d$$ (đơn vị: $\\text{N}\\cdot\\text{m}$; $d$ là **cánh tay đòn** — khoảng cách từ trục quay đến giá của lực).<br>• Quy tắc momen lực: tổng momen làm vật quay theo chiều kim đồng hồ bằng tổng momen làm vật quay ngược chiều kim đồng hồ.<br>• Cân bằng vật rắn: $\\sum \\vec{F} = \\vec{0}$ và $\\sum M = 0$.",
+            "desc": "Ngẫu lực là hệ hai lực song song, ngược chiều, cùng độ lớn tác dụng vào một vật: momen ngẫu lực $M = F\\cdot d$.",
+            "example": "Đòn bẩy cân bằng khi $F_1 d_1 = F_2 d_2$.",
+            "traps": "Cánh tay đòn $d$ phải vuông góc với **giá của lực**, không phải khoảng cách từ trục quay đến điểm đặt lực (trừ khi lực đã vuông góc với thanh).",
+            "keywords": "momen luc canh tay don ngau luc can bang vat ran"
+          }
+        ]
       }
     ]
   },
@@ -313,6 +449,143 @@ const handbookData = {
             "traps": "Kim loại nhóm IA, IIA, IIIA KHÔNG tạo hợp chất khí với hydrogen (chỉ có phi kim từ nhóm IVA đến VIIA mới có hợp chất khí với H)."
           }
         ]
+      },
+      {
+        "title": "Chương 4: Liên kết hóa học (Quy tắc octet, Ion, Cộng hóa trị, Hydrogen)",
+        "badge": "Cuối kì I · Trọng tâm",
+        "items": [
+          {
+            "name": "Quy tắc octet & Sự hình thành ion, Liên kết ion",
+            "freq": "Chắc chắn có",
+            "forms": "Dự đoán điện tích ion, viết công thức hợp chất ion, tinh thể NaCl",
+            "formula": "• Nguyên tử có xu hướng nhường/nhận/góp chung electron để đạt $8\\text{ e}$ lớp ngoài cùng bền vững (khí hiếm; riêng H, Li đạt $2\\text{ e}$).<br>• Kim loại điển hình (IA, IIA, IIIA) nhường $e \\to$ **cation** ($\\text{Na}^+, \\text{Mg}^{2+}, \\text{Al}^{3+}$).<br>• Phi kim điển hình (VIA, VIIA) nhận $e \\to$ **anion** ($\\text{O}^{2-}, \\text{S}^{2-}, \\text{F}^-, \\text{Cl}^-$).<br>• Liên kết ion = lực hút tĩnh điện giữa các ion mang điện tích trái dấu.",
+            "desc": "Hợp chất ion (vd $\\text{NaCl}$) tồn tại dạng tinh thể rắn lập phương, nhiệt độ nóng chảy/sôi cao, tan tốt trong nước; **không dẫn điện ở trạng thái rắn**, dẫn điện khi nóng chảy hoặc tan trong nước.",
+            "example": "Các ion có $10\\text{ e}$ giống Ne: $\\text{F}^-, \\text{O}^{2-}, \\text{N}^{3-}, \\text{Na}^+, \\text{Mg}^{2+}, \\text{Al}^{3+}$.",
+            "traps": "Bẫy đề hay gặp: trong tinh thể $\\text{NaCl}$, số phối trí (số ion trái dấu bao quanh gần nhất) là **$6$**, không phải $8$! Ion dương là cation, ion âm là anion.",
+            "keywords": "octet ion cation anion lien ket ion tinh the nacl dan dien nhiet do nong chay"
+          },
+          {
+            "name": "Liên kết cộng hóa trị, Hiệu độ âm điện & Công thức Lewis",
+            "freq": "Chắc chắn có",
+            "forms": "Phân loại liên kết theo hiệu độ âm điện, liên kết cho–nhận",
+            "formula": "Hiệu độ âm điện $\\Delta\\chi = |\\chi_A - \\chi_B|$:<br>• $0 \\le \\Delta\\chi < 0{,}4$: cộng hóa trị **không phân cực** (vd $\\text{H}_2, \\text{Cl}_2, \\text{O}_2, \\text{N}_2$).<br>• $0{,}4 \\le \\Delta\\chi < 1{,}7$: cộng hóa trị **có cực** (vd $\\text{HCl}, \\text{H}_2\\text{O}, \\text{NH}_3$).<br>• $\\Delta\\chi \\ge 1{,}7$: **liên kết ion** (vd $\\text{NaCl}, \\text{KCl}, \\text{CaO}$).",
+            "desc": "Liên kết đơn ($1$ cặp e chung): $\\text{H}_2, \\text{Cl}_2, \\text{F}_2$. Liên kết đôi ($2$ cặp e chung): $\\text{O}_2, \\text{CO}_2$. Liên kết ba ($3$ cặp e chung): $\\text{N}_2$. Liên kết **cho – nhận** có trong $\\text{HNO}_3, \\text{H}_2\\text{SO}_4, \\text{NH}_4^+$.",
+            "example": "Độ âm điện: $\\text{Na}(0{,}93), \\text{H}(2{,}20), \\text{Cl}(3{,}16), \\text{O}(3{,}44) \\Rightarrow \\Delta\\chi(\\text{NaCl}) = 2{,}23 > \\Delta\\chi(\\text{H}_2\\text{O}) = 1{,}24 > \\Delta\\chi(\\text{HCl}) = 0{,}96$.",
+            "traps": "Phân tử $\\text{CO}_2$ có liên kết $\\text{C}=\\text{O}$ phân cực, nhưng do cấu tạo **thẳng** đối xứng nên cả phân tử $\\text{CO}_2$ **không phân cực**!",
+            "keywords": "cong hoa tri phan cuc khong phan cuc hieu do am dien lewis cho nhan lien ket don doi ba"
+          },
+          {
+            "name": "Sự xen phủ orbital nguyên tử & Liên kết $\\sigma$, $\\pi$",
+            "freq": "Rất hay gặp",
+            "forms": "Nhận diện xen phủ s-s, s-p, p-p; đếm liên kết sigma, pi",
+            "formula": "• Xen phủ **trục** tạo liên kết $\\sigma$ (bền hơn):<br>&nbsp;&nbsp;+ $s\\text{–}s$: trong $\\text{H}_2$.<br>&nbsp;&nbsp;+ $s\\text{–}p$: trong $\\text{HCl}, \\text{HF}$.<br>&nbsp;&nbsp;+ $p\\text{–}p$: trong $\\text{Cl}_2, \\text{F}_2$.<br>• Xen phủ **bên** tạo liên kết $\\pi$ (kém bền hơn $\\sigma$).<br>• Đếm nhanh: liên kết đơn = $1\\sigma$; đôi = $1\\sigma + 1\\pi$; ba = $1\\sigma + 2\\pi$.",
+            "desc": "Các chất chỉ có liên kết đơn ($\\text{CH}_4, \\text{H}_2\\text{O}, \\text{C}_2\\text{H}_6, \\text{NH}_3$) chỉ chứa liên kết $\\sigma$.",
+            "example": "Phân tử $\\text{N}_2$ ($\\text{N}\\equiv\\text{N}$) có $1$ liên kết $\\sigma$ và $2$ liên kết $\\pi$.",
+            "traps": "Liên kết đôi luôn gồm $1\\sigma + 1\\pi$ (không phải $2\\pi$). Chỉ có xen phủ trục mới tạo liên kết $\\sigma$.",
+            "keywords": "xen phu orbital s-s s-p p-p sigma pi xen phu truc xen phu ben"
+          },
+          {
+            "name": "Liên kết hydrogen & Tương tác van der Waals",
+            "freq": "Rất hay gặp",
+            "forms": "Chất tạo được liên kết hydrogen, giải thích nhiệt độ sôi / độ tan",
+            "formula": "• **Liên kết hydrogen** ($\\text{X}-\\text{H}\\cdots\\text{Y}$): xuất hiện giữa nguyên tử $\\text{H}$ (đang liên kết với $\\text{N}, \\text{O}$ hoặc $\\text{F}$) với nguyên tử $\\text{N}, \\text{O}, \\text{F}$ khác có cặp e tự do.<br>• Làm **tăng mạnh nhiệt độ sôi** và **tăng độ tan trong nước** (vd $\\text{H}_2\\text{O}, \\text{HF}, \\text{NH}_3, \\text{C}_2\\text{H}_5\\text{OH}$).<br>• **Tương tác van der Waals**: lực hút tĩnh điện yếu giữa các phân tử, tăng theo khối lượng phân tử và diện tích tiếp xúc.",
+            "desc": "Giải thích vì sao ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$) tan vô hạn trong nước: do tạo được liên kết hydrogen với nước.",
+            "example": "Trong dãy $\\text{C}_2\\text{H}_6, \\text{H}_2\\text{O}, \\text{NH}_3, \\text{PF}_3, \\text{C}_2\\text{H}_5\\text{OH}$, có $3$ chất tạo liên kết hydrogen là $\\text{H}_2\\text{O}, \\text{NH}_3, \\text{C}_2\\text{H}_5\\text{OH}$.",
+            "traps": "$\\text{CH}_4, \\text{PH}_3, \\text{H}_2\\text{S}, \\text{HCl}, \\text{HBr}, \\text{HI}$ **không** tạo liên kết hydrogen liên phân tử (S, P, Cl, C không đủ độ âm điện lớn/bán kính nhỏ như N, O, F).",
+            "keywords": "lien ket hydrogen van der waals nhiet do soi do tan ethanol nuoc"
+          },
+          {
+            "name": "Khái niệm phản ứng oxi hóa – khử (mở rộng cuối kì)",
+            "freq": "Cần nắm",
+            "forms": "Xác định số oxi hóa, chất khử, chất oxi hóa",
+            "formula": "• Quy tắc nhớ nhanh: **“Khử cho – O nhận”**<br>&nbsp;&nbsp;+ **Chất khử**: nhường electron, số oxi hóa **tăng** (bị oxi hóa).<br>&nbsp;&nbsp;+ **Chất oxi hóa**: nhận electron, số oxi hóa **giảm** (bị khử).<br>• Bảo toàn electron: $$\\sum n_{e\\text{ nhường}} = \\sum n_{e\\text{ nhận}}$$",
+            "desc": "Tổng số oxi hóa trong phân tử trung hòa bằng $0$; trong ion đa nguyên tử bằng điện tích ion.",
+            "example": "Trong $\\text{H}_2\\text{SO}_4$, số oxi hóa của S là $+6$.",
+            "traps": "Chất khử bị oxi hóa (số oxi hóa tăng), chất oxi hóa bị khử (số oxi hóa giảm) — không được đảo ngược tên gọi.",
+            "keywords": "oxi hoa khu so oxi hoa chat khu chat oxi hoa bao toan electron"
+          }
+        ]
+      }
+    ]
+  },
+  "agriculture": {
+    "id": "agriculture",
+    "name": "Công nghệ NN 10",
+    "icon": "CN",
+    "color": "var(--subject-agriculture-ink)",
+    "bg": "var(--subject-agriculture-tint)",
+    "sections": [
+      {
+        "title": "Chủ đề 3: Phân bón (Bài 7 – Bài 8)",
+        "badge": "Cuối kì I · Trọng tâm",
+        "items": [
+          {
+            "name": "Phân biệt phân hóa học, phân hữu cơ và phân vi sinh vật",
+            "freq": "Chắc chắn có",
+            "forms": "Đặc điểm, công dụng bón lót / bón thúc, bảo quản",
+            "formula": "• **Phân hóa học**: dễ tan (trừ phân lân), hàm lượng dinh dưỡng cao, hiệu quả nhanh → chủ yếu **bón thúc**. Bón liên tục nhiều năm làm **đất chua và chai cứng**.<br>• **Phân hữu cơ**: thành phần dinh dưỡng đa dạng nhưng hàm lượng thấp, khó tan, phân giải chậm → chủ yếu **bón lót**, cần **ủ hoai** trước khi bón; giúp cải tạo đất.<br>• **Phân vi sinh vật**: chứa chủng vi sinh vật đặc hiệu giúp chuyển hóa dinh dưỡng khó tiêu; bón tùy từng loại cây, loại đất (không trộn chung phân hóa học).",
+            "desc": "Ý nghĩa chỉ số **NPK 20-20-15**: đạm (N) chiếm 20%, lân (P₂O₅) chiếm 20%, kali (K₂O) chiếm 15%. Phân **đạm** hợp rau ăn lá (hơ lửa có mùi khai NH₃); phân **kali** giúp cây chống rét đậm.",
+            "example": "Sản xuất rau sạch: kết hợp phân hóa học với phân hữu cơ, bón đúng liều lượng và **đảm bảo thời gian cách li**.",
+            "traps": "Bảo quản phân hóa học: nơi khô ráo, **tránh ánh nắng trực tiếp và xa nguồn lửa**; không để trực tiếp nền đất/xi măng và không trộn chung tùy tiện.",
+            "keywords": "phan bon hoa hoc huu co vi sinh npk dam lan kali bon lot bon thuc bao quan cai tao dat"
+          },
+          {
+            "name": "Ứng dụng công nghệ cao trong sản xuất phân bón (Bài 8)",
+            "freq": "Rất hay gặp",
+            "forms": "Phân nano, phân tan chậm có kiểm soát, phân hữu cơ vi sinh",
+            "formula": "• **Phân bón nano**: kích thước hạt siêu nhỏ (cỡ nguyên tử, phân tử, siêu phân tử), dễ xuyên qua vách tế bào → tỉ lệ hấp thụ có thể đạt tới **90%**. Cách dùng phổ biến nhất: **phun qua lá**.<br>• **Phân tan chậm có kiểm soát**: có **vỏ bọc polymer** giúp kiểm soát mức độ tan, hạn chế rửa trôi.<br>• **Phân hữu cơ vi sinh**: phối trộn vi sinh vật đặc hiệu với chất nền hữu cơ, hiệu quả nhanh hơn phân hữu cơ thường.",
+            "desc": "Công nghệ cao dùng trong sản xuất phân bón gồm: công nghệ vi sinh, công nghệ nano, công nghệ lí – hóa.",
+            "example": "Phân nano đạt hiệu quả cao nhất nhờ kích thước siêu nhỏ dễ hấp thụ qua tế bào lá.",
+            "traps": "**Công nghệ gene** KHÔNG được sử dụng để sản xuất phân bón.",
+            "keywords": "phan nano tan cham co kiem soat vo boc polymer phun qua la cong nghe cao huu co vi sinh"
+          },
+          {
+            "name": "Nguyên tắc sử dụng phân bón hiệu quả (“nhìn trời, nhìn đất, nhìn cây”)",
+            "freq": "Hay gặp tự luận",
+            "forms": "Phân tích nguyên nhân thoái hóa đất, đề xuất giải pháp bền vững",
+            "formula": "• **Nhìn trời (thời tiết)**: tránh bón khi nắng nóng, mưa lớn hoặc giá rét.<br>• **Nhìn đất**: căn cứ đặc tính đất (chua phèn, kiềm, mặn) và độ phì nhiêu (nghèo/giàu dinh dưỡng).<br>• **Nhìn cây**: căn cứ loại cây, giai đoạn sinh trưởng và tình trạng cây.",
+            "desc": "Bón phân đạm liên tục nhiều năm làm mất cân bằng dinh dưỡng, đất chua – chai cứng, hại hệ vi sinh vật đất. Khắc phục: bón cân đối, tăng phân hữu cơ & vi sinh, luân canh, cải tạo đất.",
+            "example": "Cây trồng mùa rét đậm cần tăng cường kali thay vì chỉ bón đạm.",
+            "traps": "Không bón phân vi sinh vật phân giải chất hữu cơ bằng cách phun lên lá — phải bón trực tiếp vào đất.",
+            "keywords": "nhin troi nhin dat nhin cay thoai hoa dat chua chai cung bon phan ben vung"
+          }
+        ]
+      },
+      {
+        "title": "Chủ đề 4: Công nghệ giống cây trồng (Bài 9 – Bài 11)",
+        "badge": "Cuối kì I · Trọng tâm",
+        "items": [
+          {
+            "name": "Giống cây trồng & Yếu tố ảnh hưởng đến tính trạng (Bài 9)",
+            "freq": "Chắc chắn có",
+            "forms": "Vai trò giống, vật liệu nhân giống, ảnh hưởng môi trường (Hình 9.5)",
+            "formula": "$$\\text{Tính trạng giống} = \\text{Kiểu gene} + \\text{Môi trường}$$<br>• **Kiểu gene**: yếu tố quyết định chủ yếu và **di truyền** cho đời sau.<br>• **Môi trường**: góp phần tạo sự khác biệt nhưng **không di truyền**.",
+            "desc": "Tăng số vụ trong năm → cần giống **ngắn ngày, thích ứng rộng, chống chịu tốt**. Thu hoạch bằng máy → cần **chín tập trung, đồng đều, thân thấp gọn**. Vật liệu nhân giống có hiệu suất cao nhất là **mô tế bào**.",
+            "example": "Hai quả bí đỏ trên cùng một cây (Hình 9.5) có màu vàng đậm và vàng nhạt khác nhau do **giống + ánh sáng**.",
+            "traps": "Giống cây trồng KHÔNG có vai trò “tăng sức mua sản phẩm”.",
+            "keywords": "giong cay trong tinh trang gene moi truong bi do anh sang ngan ngay thu hoach may mo te bao"
+          },
+          {
+            "name": "Phương pháp chọn, tạo giống cây trồng (Bài 10)",
+            "freq": "Chắc chắn có",
+            "forms": "So sánh ưu/nhược điểm, quy trình tạo giống đột biến, đa bội thể, chuyển gene",
+            "formula": "• **Chọn giống**: chọn lọc hỗn hợp / chọn lọc cá thể (tuyển lựa từ giống sẵn có).<br>• **Tạo giống**:<br>&nbsp;&nbsp;+ **Đột biến gene**: dùng tia X/gamma, hóa chất; quy trình: xử lí mẫu → xử lí tác nhân đột biến → chọn lọc → tạo giống mới. Hạn chế: tỉ lệ biến dị có lợi thấp.<br>&nbsp;&nbsp;+ **Đa bội thể**: tác nhân **colchicine** (vd dưa hấu không hạt tam bội $3n$). Hạn chế: tỉ lệ giống bất dục cao.<br>&nbsp;&nbsp;+ **Chuyển gene**: chuyển DNA tái tổ hợp (vd giống kháng sâu bệnh). Hạn chế: kĩ thuật cao, thiết bị phức tạp.<br>&nbsp;&nbsp;+ **Lai xa**: lai khác loài, con lai thường **bất thụ**.",
+            "desc": "**Ưu thế lai**: con lai F1 có tính trạng vượt trội so với bố mẹ. **Nuôi cấy mô tế bào**: tạo giống sạch bệnh, giữ nguyên đặc tính di truyền của cây mẹ.",
+            "example": "Dưa hấu tam bội ($3n$) tạo bằng phương pháp **đa bội thể** (dùng colchicine).",
+            "traps": "Phân biệt rõ **hạn chế lớn nhất**: đa bội thể → *bất dục cao*; đột biến gene → *biến dị có lợi thấp*; chuyển gene → *kĩ thuật cao, thiết bị phức tạp*.",
+            "keywords": "chon giong tao giong dot bien gene da boi the colchicine chuyen gene lai xa uu the lai nuoi cay mo"
+          },
+          {
+            "name": "Phương pháp nhân giống cây trồng (Bài 11)",
+            "freq": "Rất hay gặp",
+            "forms": "Giâm, chiết, ghép, hạt — quy trình và đối tượng cây trồng",
+            "formula": "• **Giâm cành** (hoa hồng, hoa giấy): chọn cành mẹ → cắt $10\\text{–}15\\text{ cm}$, tỉa bớt lá (giảm thoát hơi nước) → nhúng chất kích thích ra rễ → cắm nền giâm sâu $2\\text{–}5\\text{ cm}$ → tưới giữ ẩm.<br>• **Chiết cành** (cam, chanh, bưởi): tạo cây mới từ cành vẫn còn trên cây mẹ.<br>• **Ghép cành**: gắn cành/mắt/chồi lên gốc ghép (thường chọn **giống địa phương** chống chịu tốt).<br>• **Nhân giống bằng hạt** (lúa, ngô, rau cải): giữ tính đa dạng, tuổi thọ cao nhưng phân li tính trạng.",
+            "desc": "Nhân giống vô tính (giâm, chiết, ghép, nuôi cấy mô) giữ nguyên đặc tính di truyền của cây mẹ và **rút ngắn thời gian sinh trưởng, cho thu hoạch sớm hơn** nhân giống hữu tính (bằng hạt).",
+            "example": "Cắt cành giâm vát một góc $30^\\circ$ và cắt bớt lá giúp tăng tỉ lệ sống, hạn chế mất nước.",
+            "traps": "Bẫy phổ biến: nhân giống vô tính cho thu hoạch **sớm hơn** (không phải muộn hơn) so với trồng bằng hạt.",
+            "keywords": "nhan giong giam canh chiet canh ghep canh hat vo tinh huu tinh goc ghep dia phuong"
+          }
+        ]
       }
     ]
   }
@@ -322,7 +595,8 @@ const HANDBOOK_SUBJECT_KEY = 'hoctap-handbook-subject';
 const HANDBOOK_MONOGRAMS = {
   math: 'TO',
   physics: 'VL',
-  chemistry: 'HH'
+  chemistry: 'HH',
+  agriculture: 'CN'
 };
 
 function escapeHandbookHtml(value) {
@@ -351,6 +625,7 @@ function buildHandbookContentHtml(activeSubject, filterQuery) {
              (item.traps && item.traps.toLowerCase().includes(query)) ||
              (item.freq && item.freq.toLowerCase().includes(query)) ||
              (item.forms && item.forms.toLowerCase().includes(query)) ||
+             (item.keywords && item.keywords.toLowerCase().includes(query)) ||
              sec.title.toLowerCase().includes(query);
     });
 
@@ -516,7 +791,7 @@ function renderHandbook(selectedSubject, filterQuery) {
       <div class="handbook-container">
         <div class="handbook-hero">
           <div>
-            <h1>Sổ tay Công thức & Lý thuyết Trọng tâm (Lớp 10)</h1>
+            <h1>Sổ tay Công thức & Lý thuyết Trọng tâm Cuối kì I (Lớp 10)</h1>
             <p>Mỗi môn là một trang riêng. Chọn môn cần học, tra cứu nhanh theo từ khóa và ghi nhớ những lỗi dễ gặp trong đề.</p>
           </div>
           <div>
@@ -536,7 +811,7 @@ function renderHandbook(selectedSubject, filterQuery) {
               type="text"
               class="handbook-search-input"
               id="handbookSearchInput"
-              placeholder="Tìm kiến thức: Heron, sai số, chuyển động, đồng vị, orbital, bảng tuần hoàn..."
+              placeholder="Tìm kiến thức: vectơ, trung vị, định luật Newton, Archimedes, liên kết ion, phân nano..."
               aria-label="Tìm kiến thức trong sổ tay"
               value="${safeQuery}"
             />

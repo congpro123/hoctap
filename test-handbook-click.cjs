@@ -118,22 +118,23 @@ const clickEvent = {
 (env2.listeners.click || []).forEach(fn => fn(clickEvent));
 
 let appHtmlAfterClick = env2.elements.get('app').innerHTML;
-assert.ok(appHtmlAfterClick.includes('Sổ tay Công thức & Lý thuyết Trọng tâm (Lớp 10)'), 'Sau khi bấm, Sổ tay hiển thị đầy đủ');
+assert.ok(appHtmlAfterClick.includes('Sổ tay Công thức & Lý thuyết Trọng tâm Cuối kì I (Lớp 10)'), 'Sau khi bấm, Sổ tay hiển thị đầy đủ');
 assert.ok(appHtmlAfterClick.includes('Toán 10'), 'Có môn Toán 10');
 assert.ok(appHtmlAfterClick.includes('Vật lý 10'), 'Có môn Vật lý 10');
 assert.ok(appHtmlAfterClick.includes('Hóa học 10'), 'Có môn Hóa học 10');
+assert.ok(appHtmlAfterClick.includes('Công nghệ NN 10'), 'Có môn Công nghệ NN 10');
 
 // 4. Bấm lại một lần nữa khi hash đã là #handbook (trước đây bị lỗi no-op):
 console.log('Case 4: Bấm lại vào nút Sổ tay khi hash đã là #handbook');
 (env2.listeners.click || []).forEach(fn => fn(clickEvent));
 let appHtmlAfterSecondClick = env2.elements.get('app').innerHTML;
-assert.ok(appHtmlAfterSecondClick.includes('Sổ tay Công thức & Lý thuyết Trọng tâm (Lớp 10)'), 'Vẫn mở thành công khi bấm lại');
+assert.ok(appHtmlAfterSecondClick.includes('Sổ tay Công thức & Lý thuyết Trọng tâm Cuối kì I (Lớp 10)'), 'Vẫn mở thành công khi bấm lại');
 
 // 5. Bấm vào nút mở trên banner trang chủ:
 console.log('Case 5: Bấm vào nút Mở sổ tay kiến thức trên banner trang chủ');
 const bannerBtn = env2.mockElement('banner-btn', 'a', { href: '#handbook' });
 (env2.listeners.click || []).forEach(fn => fn({ target: bannerBtn, preventDefault: () => {} }));
 let appHtmlBanner = env2.elements.get('app').innerHTML;
-assert.ok(appHtmlBanner.includes('Sổ tay Công thức & Lý thuyết Trọng tâm (Lớp 10)'), 'Banner mở sổ tay chuẩn xác');
+assert.ok(appHtmlBanner.includes('Sổ tay Công thức & Lý thuyết Trọng tâm Cuối kì I (Lớp 10)'), 'Banner mở sổ tay chuẩn xác');
 
 console.log('✅ TẤT CẢ CÁC TRƯỜNG HỢP CLICK MỞ SỔ TAY ĐỀU HOẠT ĐỘNG HOÀN HẢO!');

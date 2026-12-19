@@ -91,20 +91,21 @@ assert.ok(hb, 'handbookData phải tồn tại');
 assert.ok(hb.math, 'Có phần Toán 10');
 assert.ok(hb.physics, 'Có phần Vật lý 10');
 assert.ok(hb.chemistry, 'Có phần Hóa học 10');
-assert.deepEqual(Object.keys(hb).sort(), ['chemistry','math','physics']);
+assert.deepEqual(Object.keys(hb).sort(), ['agriculture','chemistry','math','physics']);
 
 // Kiểm tra số lượng chương và công thức
-assert.ok(hb.math.sections.length === 3, 'Toán 10 có đúng 3 chương chuẩn tiến độ (Mệnh đề, BPT, Hệ thức lượng)');
-assert.ok(hb.physics.sections.length === 2, 'Vật lý 10 có đúng 2 chương trong sổ tay (Mở đầu, Động học)');
+assert.ok(hb.math.sections.length === 5, 'Toán 10 có đúng 5 chương Cuối kì I');
+assert.ok(hb.physics.sections.length === 4, 'Vật lý 10 có đúng 4 chương Cuối kì I');
 const totalPhysItems = hb.physics.sections.reduce((acc, s) => acc + s.items.length, 0);
-assert.ok(totalPhysItems >= 8, 'Vật lý 10 có đầy đủ ít nhất 8 chủ đề chi tiết');
-assert.ok(hb.chemistry.sections.length === 3, 'Hóa học 10 có đúng 3 chương chuẩn tiến độ (Nguyên tử, Cấu hình, Bảng tuần hoàn)');
+assert.ok(totalPhysItems >= 14, 'Vật lý 10 có đầy đủ ít nhất 14 chủ đề chi tiết');
+assert.ok(hb.chemistry.sections.length === 4, 'Hóa học 10 có đúng 4 chương Cuối kì I');
+assert.ok(hb.agriculture.sections.length === 2, 'Công nghệ NN 10 có đúng 2 chủ đề Cuối kì I');
 
 console.log('--- 3. Kiểm tra renderHandbook(all) ---');
 vm.runInContext("renderHandbook('all')", context);
 const content = () => document.querySelector('.handbook-content-area').innerHTML;
 let appHtml = elements.get('app').innerHTML + content();
-assert.ok(appHtml.includes('Sổ tay Công thức & Lý thuyết Trọng tâm (Lớp 10)'), 'Có tiêu đề sổ tay');
+assert.ok(appHtml.includes('Sổ tay Công thức & Lý thuyết Trọng tâm Cuối kì I (Lớp 10)'), 'Có tiêu đề sổ tay');
 assert.ok(appHtml.includes('Toán 10'), 'Hiển thị môn Toán 10');
 assert.ok(appHtml.includes('Vật lý 10'), 'Hiển thị môn Vật lý 10');
 assert.ok(appHtml.includes('Hóa học 10'), 'Hiển thị môn Hóa học 10');
