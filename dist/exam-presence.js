@@ -1,207 +1,174 @@
-// Lightweight exam presence: no answers or scores are sent to this endpoint.
+// Lightweight exam presence backed by server.js /api/presence/* (no Firebase, no answers/scores).
 (function () {
   'use strict';
-  const DEFAULT_DB = 'https://khkt-e54b4-default-rtdb.asia-southeast1.firebasedatabase.app';
-  const HEARTBEAT_MS = 15000;
-  const ACTIVE_FOR_MS = 120000;
-  const newId = () => {
-    try { return crypto.randomUUID(); }
-    catch (_) { return 'session-' + Date.now() + '-' + Math.random().toString(36).slice(2); }
+
+  const DEFAULT_API = 'https://hoctap-ai-grading.onrender.com';
+  const HEARTBEAT_MS = 25000;
+  const POLL_MS = 12000;
+  const SUBJECT_LABELS = {
+    math: 'Toán',
+    physics: 'Vật lý',
+    chemistry: 'Hóa học',
+    agriculture: 'Công nghệ NN'
   };
+
   let currentExam = null;
-  let currentAttemptId = null;
+  let currentSessionId = null;
   let startedAt = null;
   let paused = false;
   let heartbeatTimer = null;
-  let adminTimer = null;
   let publicTimer = null;
-  let lastPublicCount = null;
-  let emptySince = 0;
-  let lastAdminRecords = null;
-  let adminEmptySince = 0;
+  let adminTimer = null;
   let publicRefreshing = false;
-  let lastPublicPeople = [];
   let adminRefreshing = false;
-  let presenceWrite = Promise.resolve();
+  let lastPayload = { count: 0, byExam: {}, activeUsers: [] };
 
-  function endpoint() {
-    let base = DEFAULT_DB;
-    try { base = localStorage.getItem('hoctap-firebase-url-khkt-e54b4') || base; } catch (_) {}
-    return base.replace(/\/+$/, '') + '/exam-presence';
+  function apiBase() {
+    if (typeof window !== 'undefined' && window.API_BASE) {
+      return String(window.API_BASE).replace(/\/+$/, '');
+    }
+    try {
+      const host = window.location && window.location.hostname;
+      if (host === 'localhost' || host === '127.0.0.1') {
+        return window.location.origin.replace(/\/+$/, '');
+      }
+    } catch (_) {}
+    return DEFAULT_API;
   }
 
-  function historyEndpoint() {
-    return endpoint().replace(/\/exam-presence$/, '/exam-attempt-history');
+  function newId() {
+    try { return crypto.randomUUID(); }
+    catch (_) { return 's-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10); }
   }
 
-  function user() {
-    return window.auth && typeof window.auth.getCurrentUser === 'function'
-      ? window.auth.getCurrentUser() : null;
+  function authHeaders(extra = {}) {
+    const headers = { ...extra };
+    try {
+      const token = window.auth && typeof window.auth.getToken === 'function' ? window.auth.getToken() : '';
+      if (token) headers.Authorization = `Bearer ${token}`;
+    } catch (_) {}
+    return headers;
   }
 
-  function send() {
-    const account = user();
-    if (!currentExam || !account) return;
-    const now = Date.now();
+  function isLoggedIn() {
+    return Boolean(window.auth && typeof window.auth.isLoggedIn === 'function' && window.auth.isLoggedIn());
+  }
+
+  function elapsedMinutes(iso) {
+    const t = Date.parse(iso);
+    if (!Number.isFinite(t)) return 0;
+    return Math.max(0, Math.floor((Date.now() - t) / 60000));
+  }
+
+  function sendHeartbeat() {
+    if (!currentExam || !isLoggedIn()) return;
+    if (!currentSessionId) currentSessionId = newId();
     const payload = {
-      historyEpoch: window.auth.HISTORY_EPOCH,
-      userId: account.id,
-      username: account.username,
-      name: account.name,
+      sessionId: currentSessionId,
       examId: currentExam.id,
       examTitle: currentExam.title,
+      subject: currentExam.subject || 'math',
       status: paused ? 'paused' : 'active',
-      startedAt,
-      updatedAt: now
+      startedAt
     };
-    const attemptId = currentAttemptId;
-    presenceWrite = presenceWrite.catch(() => {}).then(() => fetch(`${endpoint()}/${encodeURIComponent(attemptId)}.json`, {
-      method: 'PUT', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload), keepalive: true
-    })).catch(() => {});
-    fetch(`${historyEndpoint()}/${encodeURIComponent(currentAttemptId)}.json`, {
-      method: 'PATCH', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload), keepalive: true
+    fetch(`${apiBase()}/api/presence/heartbeat`, {
+      method: 'POST',
+      headers: authHeaders({ 'Content-Type': 'application/json' }),
+      body: JSON.stringify(payload),
+      keepalive: true
     }).catch(() => {});
   }
 
-  function stop(reason = 'left') {
+  function stop() {
     clearInterval(heartbeatTimer);
     heartbeatTimer = null;
-    const attemptId = currentAttemptId;
-    const account = user();
-    const exam = currentExam;
-    if (attemptId && account && exam) {
-      const now = Date.now();
-      const finalStatus = reason === 'submitted' || reason === 'time' ? 'submitted'
-        : reason === 'cancelled' ? 'cancelled' : 'left';
-      fetch(`${historyEndpoint()}/${encodeURIComponent(attemptId)}.json`, {
-        method: 'PATCH', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ status: finalStatus, updatedAt: now, endedAt: now }), keepalive: true
+    const sid = currentSessionId;
+    if (sid && isLoggedIn()) {
+      fetch(`${apiBase()}/api/presence/${encodeURIComponent(sid)}`, {
+        method: 'DELETE',
+        headers: authHeaders(),
+        keepalive: true
       }).catch(() => {});
-      presenceWrite = presenceWrite.catch(() => {}).then(() => fetch(`${endpoint()}/${encodeURIComponent(attemptId)}.json`, {
-        method: 'DELETE', keepalive: true
-      })).catch(() => {});
     }
     currentExam = null;
-    currentAttemptId = null;
+    currentSessionId = null;
     startedAt = null;
   }
 
   function start(exam, isPaused) {
     if (!exam) return;
-    if (currentExam && currentExam.id !== exam.id) stop('left');
-    if (!currentAttemptId) {
-      currentAttemptId = newId();
-      startedAt = Date.now();
+    if (currentExam && currentExam.id !== exam.id) stop();
+    if (!currentSessionId) {
+      currentSessionId = newId();
+      startedAt = new Date().toISOString();
     }
-    currentExam = { id: exam.id, title: exam.title };
-    paused = !!isPaused;
+    currentExam = {
+      id: exam.id,
+      title: exam.title || exam.id,
+      subject: exam.subject || 'math'
+    };
+    paused = Boolean(isPaused);
     clearInterval(heartbeatTimer);
-    send();
-    heartbeatTimer = setInterval(send, HEARTBEAT_MS);
+    sendHeartbeat();
+    heartbeatTimer = setInterval(sendHeartbeat, HEARTBEAT_MS);
   }
 
   function setPaused(value) {
     if (!currentExam) return;
-    paused = !!value;
-    send();
+    paused = Boolean(value);
+    sendHeartbeat();
   }
 
-  function formatTime(value) {
-    const time = Number(value);
-    if (!Number.isFinite(time)) return 'Không rõ thời gian';
-    return new Intl.DateTimeFormat('vi-VN', {
-      hour: '2-digit', minute: '2-digit', second: '2-digit',
-      day: '2-digit', month: '2-digit', year: 'numeric'
-    }).format(new Date(time));
-  }
-
-  function statusText(record) {
-    if ((record.status === 'active' || record.status === 'paused') && Date.now() - Number(record.updatedAt || 0) >= ACTIVE_FOR_MS) {
-      return 'Mất kết nối';
-    }
-    return ({ active: 'Đang làm', paused: 'Tạm dừng', submitted: 'Đã nộp', cancelled: 'Đã hủy', left: 'Đã rời trang' })[record.status] || 'Không rõ';
-  }
-
-  function activePeople(records) {
-    const now = Date.now();
-    const byUser = new Map();
-    Object.values(records || {}).forEach(record => {
-      if (!record || !['active', 'paused'].includes(record.status)) return;
-      const updatedAt = Number(record.updatedAt);
-      if (!Number.isFinite(updatedAt) || updatedAt > now + 30000 || now - updatedAt >= ACTIVE_FOR_MS) return;
-      const key = record.userId || record.username;
-      if (key && (!byUser.has(key) || Number(byUser.get(key).updatedAt) < updatedAt)) byUser.set(key, record);
+  async function fetchPresence() {
+    const res = await fetch(`${apiBase()}/api/presence`, {
+      headers: authHeaders(),
+      cache: 'no-store'
     });
-    return [...byUser.values()].sort((a, b) => Number(b.updatedAt) - Number(a.updatedAt));
+    if (!res.ok) throw new Error('Presence unavailable');
+    const data = await res.json();
+    lastPayload = {
+      count: Number(data.count || 0),
+      byExam: data.byExam && typeof data.byExam === 'object' ? data.byExam : {},
+      activeUsers: Array.isArray(data.activeUsers) ? data.activeUsers : []
+    };
+    return lastPayload;
   }
 
-  function renderAdmin(root, records, historyRecords) {
-    const people = activePeople(records);
+  function renderAdmin(root, data) {
     root.replaceChildren();
-    const heading = document.createElement('h3');
-    heading.textContent = `🔴 Đang làm bài: ${people.length} người`;
-    root.appendChild(heading);
-    if (!people.length) {
+    const users = Array.isArray(data?.activeUsers) ? data.activeUsers : [];
+    const header = document.createElement('div');
+    header.style.cssText = 'display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap;';
+    const title = document.createElement('strong');
+    title.textContent = `Đang làm bài trực tiếp (${data?.count || 0})`;
+    header.appendChild(title);
+    root.appendChild(header);
+    if (!users.length) {
       const empty = document.createElement('p');
-      empty.textContent = 'Hiện không có ai đang làm bài thi.';
-      root.appendChild(empty);
-    } else {
-      const list = document.createElement('ul');
-      list.className = 'exam-presence-list';
-      people.forEach(record => {
-        const item = document.createElement('li');
-        const name = document.createElement('strong');
-        name.textContent = `${record.name || record.username || 'Học sinh'} (@${record.username || '?'})`;
-        const exam = document.createElement('span');
-        exam.textContent = record.examTitle || record.examId || 'Đề thi';
-        item.append(name, exam);
-        list.appendChild(item);
-      });
-      root.appendChild(list);
-    }
-
-    const historyHeading = document.createElement('h3');
-    historyHeading.className = 'exam-history-heading';
-    historyHeading.textContent = '🕘 Lịch sử làm bài gần nhất';
-    root.appendChild(historyHeading);
-    const history = Object.values(historyRecords || {})
-      .filter(record => record && (record.userId || record.username) && record.examId && record.historyEpoch === window.auth.HISTORY_EPOCH)
-      .sort((a, b) => Number(b.updatedAt || b.startedAt || 0) - Number(a.updatedAt || a.startedAt || 0))
-      .slice(0, 50);
-    if (!history.length) {
-      const empty = document.createElement('p');
-      empty.textContent = 'Chưa có lịch sử làm bài được ghi nhận.';
+      empty.style.cssText = 'opacity:.75;margin:0;';
+      empty.textContent = 'Hiện chưa có học sinh nào đang làm bài.';
       root.appendChild(empty);
       return;
     }
-    const tableWrap = document.createElement('div');
-    tableWrap.className = 'exam-history-table-wrap';
-    const table = document.createElement('table');
-    table.className = 'exam-history-table';
-    table.innerHTML = '<thead><tr><th>Học sinh</th><th>Đề thi</th><th>Bắt đầu</th><th>Cập nhật</th><th>Trạng thái</th></tr></thead>';
-    const body = document.createElement('tbody');
-    history.forEach(record => {
-      const row = document.createElement('tr');
-      const values = [
-        `${record.name || record.username || 'Học sinh'} (@${record.username || '?'})`,
-        record.examTitle || record.examId || 'Đề thi',
-        formatTime(record.startedAt),
-        formatTime(record.endedAt || record.updatedAt),
-        statusText(record)
-      ];
-      values.forEach((value, index) => {
-        const cell = document.createElement('td');
-        cell.textContent = value;
-        if (index === 4) cell.className = `exam-history-status status-${record.status || 'unknown'}`;
-        row.appendChild(cell);
-      });
-      body.appendChild(row);
+    const ul = document.createElement('ul');
+    ul.style.cssText = 'list-style:none;margin:0;padding:0;display:grid;gap:6px;';
+    users.forEach(u => {
+      const li = document.createElement('li');
+      li.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--border,rgba(127,127,127,.22));border-radius:8px;flex-wrap:wrap;';
+      const left = document.createElement('span');
+      const nameEl = document.createElement('b');
+      nameEl.textContent = u.displayName || 'Học sinh';
+      const subEl = document.createElement('small');
+      subEl.style.marginLeft = '6px';
+      subEl.style.opacity = '0.8';
+      subEl.textContent = `${SUBJECT_LABELS[u.subject] || u.subject || ''} · ${u.status === 'paused' ? 'Tạm dừng' : 'Đang làm'} · ${elapsedMinutes(u.startedAt)} phút`;
+      left.append(nameEl, subEl);
+      const right = document.createElement('small');
+      right.textContent = u.examTitle || u.examId || '';
+      li.append(left, right);
+      ul.appendChild(li);
     });
-    table.appendChild(body);
-    tableWrap.appendChild(table);
-    root.appendChild(tableWrap);
+    root.appendChild(ul);
   }
 
   function mountAdmin() {
@@ -217,30 +184,16 @@
       }
       adminRefreshing = true;
       try {
-        const [presenceResponse, historyResponse] = await Promise.all([
-          fetch(`${endpoint()}.json`, { cache: 'no-store' }),
-          fetch(`${historyEndpoint()}.json`, { cache: 'no-store' })
-        ]);
-        if (!presenceResponse.ok || !historyResponse.ok) throw new Error('Không kết nối được dữ liệu trực tuyến.');
-        const records = await presenceResponse.json();
-        const historyRecords = await historyResponse.json();
-        if (!activePeople(records).length && lastAdminRecords && activePeople(lastAdminRecords).length) {
-          if (!adminEmptySince) adminEmptySince = Date.now();
-          if (Date.now() - adminEmptySince < 20000) {
-            renderAdmin(root, lastAdminRecords, historyRecords);
-            return;
-          }
-        } else adminEmptySince = 0;
-        lastAdminRecords = records;
-        renderAdmin(root, records, historyRecords);
+        const data = await fetchPresence();
+        renderAdmin(root, data);
       } catch (_) {
-        if (!lastAdminRecords) root.textContent = 'Chưa tải được danh sách người đang làm bài. Sẽ tự thử lại.';
+        root.textContent = 'Chưa tải được danh sách người đang làm bài.';
       } finally {
         adminRefreshing = false;
       }
     };
     refresh();
-    adminTimer = setInterval(refresh, 10000);
+    adminTimer = setInterval(refresh, POLL_MS);
   }
 
   function mountPublic() {
@@ -258,75 +211,109 @@
       panel.hidden = true;
       document.body.appendChild(panel);
     }
-    const renderPanel = people => {
+
+    const renderPanel = data => {
       panel.replaceChildren();
-      const title = document.createElement('h3');
-      title.textContent = `Đang làm bài: ${people.length} người`;
-      panel.appendChild(title);
-      if (!people.length) {
+      const h = document.createElement('h3');
+      h.textContent = `Đang làm bài: ${data.count}`;
+      panel.appendChild(h);
+      if (!isLoggedIn()) {
+        const p = document.createElement('p');
+        p.textContent = 'Đăng nhập để xem chi tiết bạn nào đang làm đề nào.';
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'primary';
+        btn.textContent = 'Đăng nhập';
+        btn.onclick = () => {
+          panel.hidden = true;
+          badge.setAttribute('aria-expanded', 'false');
+          window.auth?.openModal?.('login', true);
+        };
+        panel.append(p, btn);
+        return;
+      }
+      const list = data.activeUsers || [];
+      if (!list.length) {
         const empty = document.createElement('p');
         empty.textContent = 'Hiện chưa có ai đang làm bài.';
         panel.appendChild(empty);
         return;
       }
-      const list = document.createElement('ul');
-      people.forEach(record => {
-        const item = document.createElement('li');
+      const ul = document.createElement('ul');
+      list.forEach(u => {
+        const li = document.createElement('li');
         const dot = document.createElement('span');
         dot.className = 'live-dot';
         const info = document.createElement('div');
         const name = document.createElement('strong');
-        name.textContent = record.name || record.username || 'Tài khoản';
-        const detail = document.createElement('small');
-        detail.textContent = `@${record.username || '?'} · ${record.status === 'paused' ? 'Tạm dừng' : 'Đang làm'}`;
-        const exam = document.createElement('span');
-        exam.textContent = record.examTitle || record.examId || 'Đề thi';
-        info.append(name, detail);
-        item.append(dot, info, exam);
-        list.appendChild(item);
+        name.textContent = u.displayName || 'Học sinh';
+        const meta = document.createElement('small');
+        meta.textContent = `${SUBJECT_LABELS[u.subject] || ''} · ${u.status === 'paused' ? 'Tạm dừng' : 'Đang làm'} · ${elapsedMinutes(u.startedAt)} phút`;
+        const ex = document.createElement('span');
+        ex.textContent = u.examTitle || u.examId || '';
+        info.append(name, meta);
+        li.append(dot, info, ex);
+        ul.appendChild(li);
       });
-      panel.appendChild(list);
+      panel.appendChild(ul);
     };
-    const togglePanel = () => {
+
+    const toggle = () => {
       panel.hidden = !panel.hidden;
       badge.setAttribute('aria-expanded', String(!panel.hidden));
-      if (!panel.hidden) renderPanel(lastPublicPeople);
+      if (!panel.hidden) renderPanel(lastPayload);
     };
-    badge.onclick = togglePanel;
-    badge.onkeydown = event => {
-      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); togglePanel(); }
-    };
+    badge.onclick = toggle;
+    badge.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } };
+
     const refresh = async () => {
       if (publicRefreshing) return;
       publicRefreshing = true;
       try {
-        const response = await fetch(`${endpoint()}.json`, { cache: 'no-store' });
-        if (!response.ok) throw new Error('Presence unavailable');
-        const people = activePeople(await response.json());
-        const count = people.length;
-        // Wait for a second empty sample before showing zero after a live count.
-        if (count === 0 && lastPublicCount > 0) {
-          if (!emptySince) emptySince = Date.now();
-          if (Date.now() - emptySince < 20000) return;
-        } else emptySince = 0;
-        lastPublicCount = count;
-        lastPublicPeople = people;
-        badge.textContent = `${count} người đang làm bài`;
-        badge.title = 'Bấm để xem ai đang làm bài và đề đang làm';
-        if (!panel.hidden) renderPanel(people);
+        const data = await fetchPresence();
+        badge.textContent = `${data.count} đang làm bài`;
+        badge.title = 'Bấm để xem chi tiết';
+        if (!panel.hidden) renderPanel(data);
+        // Update optional live badges on exam cards
+        document.querySelectorAll('[data-start]').forEach(btn => {
+          const examId = btn.getAttribute('data-start');
+          const c = data.byExam[examId] || 0;
+          const card = btn.closest('.card, .exam-card, article');
+          if (!card) return;
+          let pill = card.querySelector('.live-exam-pill');
+          if (c > 0) {
+            if (!pill) {
+              pill = document.createElement('span');
+              pill.className = 'live-exam-pill';
+              pill.style.cssText = 'font-size:0.75rem;color:var(--accent-primary,#1B7A56);font-weight:600;margin-left:6px;';
+              btn.parentNode?.insertBefore(pill, btn);
+            }
+            pill.textContent = `${c} bạn đang làm`;
+          } else if (pill) {
+            pill.remove();
+          }
+        });
       } catch (_) {
-        if (lastPublicCount === null) badge.textContent = 'Đang cập nhật số người làm bài';
+        badge.textContent = 'Đang cập nhật...';
       } finally {
         publicRefreshing = false;
       }
     };
     refresh();
-    publicTimer = setInterval(refresh, 10000);
+    publicTimer = setInterval(refresh, POLL_MS);
   }
 
   window.addEventListener('pagehide', stop);
-  window.addEventListener('pageshow', () => { if (currentExam) send(); });
-  window.addEventListener('focus', () => { if (currentExam) send(); });
-  window.addEventListener('visibilitychange', () => { if (!document.hidden && currentExam) send(); });
-  window.examPresence = { start, setPaused, stop, mountAdmin, mountPublic };
+  window.addEventListener('pageshow', () => { if (currentExam) sendHeartbeat(); });
+  window.addEventListener('focus', () => { if (currentExam) sendHeartbeat(); });
+  window.addEventListener('visibilitychange', () => { if (!document.hidden && currentExam) sendHeartbeat(); });
+
+  window.examPresence = {
+    start,
+    setPaused,
+    stop,
+    mountAdmin,
+    mountPublic,
+    getExamCount: examId => (lastPayload.byExam && lastPayload.byExam[examId]) || 0
+  };
 })();

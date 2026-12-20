@@ -42,12 +42,68 @@
     return false;
   }
 
-  // Cấu hình Google Firebase Realtime Database (Đồng bộ thời gian thực đa trình duyệt, đa thiết bị)
-  const FIREBASE_CONFIG = {
-    databaseURL: 'https://khkt-e54b4-default-rtdb.asia-southeast1.firebasedatabase.app'
-  };
+  // Backend API riêng (server.js: SQLite / JSON fallback) — thay thế hoàn toàn Firebase RTDB cũ
+  const DEFAULT_API_BASE = 'https://hoctap-ai-grading.onrender.com';
+  const STORAGE_TOKEN = 'hoctap-auth-token';
+  const STORAGE_PENDING_SYNC = 'hoctap-pending-sync';
 
-  // Tài khoản cốt lõi khởi tạo mặc định (Admin và học sinh congpro123 / thaithanhcong)
+  function getApiBase() {
+    if (typeof window !== 'undefined' && window.API_BASE) {
+      return String(window.API_BASE).replace(/\/+$/, '');
+    }
+    try {
+      const host = typeof location !== 'undefined' && location.hostname;
+      if (host === 'localhost' || host === '127.0.0.1') {
+        return location.origin.replace(/\/+$/, '');
+      }
+    } catch (_) {}
+    return DEFAULT_API_BASE;
+  }
+
+  function getStoredToken() {
+    try { return localStorage.getItem(STORAGE_TOKEN) || ''; } catch (_) { return ''; }
+  }
+
+  function setStoredToken(token) {
+    try {
+      if (token) localStorage.setItem(STORAGE_TOKEN, String(token));
+      else localStorage.removeItem(STORAGE_TOKEN);
+    } catch (_) {}
+  }
+
+  async function apiFetch(path, options = {}) {
+    const token = getStoredToken();
+    const headers = { ...(options.headers || {}) };
+    if (options.body && !headers['Content-Type']) headers['Content-Type'] = 'application/json';
+    if (token) headers.Authorization = `Bearer ${token}`;
+    return fetch(`${getApiBase()}${path}`, {
+      cache: 'no-store',
+      ...options,
+      headers
+    });
+  }
+
+  function readPendingSync() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(STORAGE_PENDING_SYNC) || '[]');
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (_) { return []; }
+  }
+
+  function writePendingSync(list) {
+    try { localStorage.setItem(STORAGE_PENDING_SYNC, JSON.stringify(list.slice(0, 100))); } catch (_) {}
+  }
+
+  function enqueuePendingResult(r) {
+    const q = readPendingSync();
+    const key = `${r.id || ''}:${r.userId || ''}:${r.date || ''}`;
+    if (!q.some(x => `${x.id || ''}:${x.userId || ''}:${x.date || ''}` === key)) {
+      q.push(r);
+      writePendingSync(q);
+    }
+  }
+
+  // Tài khoản mặc định cục bộ chỉ dùng cho chế độ offline/test (không tự phong admin từ client)
   const DEFAULT_ADMIN = {
     id: 'u-admin',
     username: 'admin',
@@ -77,195 +133,179 @@
 
   const DEFAULT_USERS = [DEFAULT_ADMIN, DEFAULT_STUDENT_CONGPRO, DEFAULT_STUDENT_CONG];
 
-  // 1. Adapter Đồng bộ Cơ sở Dữ liệu Đám mây (Google Firebase Realtime Database)
+  // 1. Adapter Đồng bộ Cơ sở Dữ liệu Server riêng (SQLite / JSON fallback trên server.js)
   function publicProfile({ id, username, name, role, createdAt }) {
     return { id, username, name, role, createdAt };
   }
 
   const CloudDB = {
     isSyncing: false,
-    status: 'unknown', // 'online' | 'limited' | 'offline' | 'unknown'
+    status: 'unknown', // 'online' | 'pending' | 'offline' | 'unknown'
     statusMessage: '',
-    engine: 'firebase',
+    engine: 'server-db',
 
-    getFirebaseUrl() {
-      try {
-        const custom = localStorage.getItem('hoctap-firebase-url-khkt-e54b4');
-        if (custom && custom.trim()) {
-          return custom.trim().replace(/\/+$/, '');
-        }
-      } catch (_) {}
-      return (FIREBASE_CONFIG.databaseURL || '').trim().replace(/\/+$/, '');
-    },
-
-    setFirebaseUrl(url) {
-      try {
-        if (url && url.trim()) {
-          localStorage.setItem('hoctap-firebase-url-khkt-e54b4', url.trim().replace(/\/+$/, ''));
-        } else {
-          localStorage.removeItem('hoctap-firebase-url-khkt-e54b4');
-        }
-      } catch (_) {}
-    },
+    getApiBase,
+    getToken: getStoredToken,
+    setToken: setStoredToken,
+    getFirebaseUrl() { return getApiBase(); },
+    setFirebaseUrl() {},
 
     async fetchUsers() {
-      const fbUrl = this.getFirebaseUrl();
-      if (fbUrl) {
-        try {
-          const res = await fetch(`${fbUrl}/users.json`, { cache: 'no-store' });
-          if (res.ok) {
-            const data = await res.json();
-            if (data === null) return [];
-            if (data) {
-              this.status = 'online';
-              this.engine = 'firebase';
-              this.statusMessage = 'Đã kết nối và đồng bộ Google Firebase Realtime Database.';
-              if (typeof data === 'object') return Object.values(data).filter(u => u && typeof u.username === 'string').map(publicProfile);
-            }
-          }
-        } catch (err) {
-          console.warn('Firebase fetchUsers err:', err);
+      const token = getStoredToken();
+      if (!token) return null;
+      try {
+        const res = await apiFetch('/api/admin/stats');
+        if (res.ok) {
+          const data = await res.json();
+          this.status = 'online';
+          this.engine = 'server-db';
+          this.statusMessage = 'Đã kết nối cơ sở dữ liệu máy chủ.';
+          if (Array.isArray(data.students)) return data.students.map(publicProfile);
         }
-      }
+      } catch (_) {}
       this.status = 'offline';
-      this.statusMessage = 'Chưa kết nối được Firebase. Dữ liệu được lưu trên thiết bị.';
+      this.statusMessage = 'Chưa kết nối được máy chủ. Dữ liệu được lưu trên thiết bị.';
       return null;
     },
 
     async pushUser(newUser) {
-      const fbUrl = this.getFirebaseUrl();
-      if (fbUrl) {
-        try {
-          const remote = await this.fetchUsers();
-          if (!remote) return false;
-          const local = auth.getLocalUsers();
-          const merged = [...local];
-          remote.forEach(ru => {
-            if (!merged.some(u => u.username.toLowerCase() === ru.username.toLowerCase())) {
-              merged.push(ru);
-            }
-          });
-          if (newUser) {
-            const idx = merged.findIndex(u => u.username.toLowerCase() === newUser.username.toLowerCase());
-            if (idx >= 0) merged[idx] = { ...merged[idx], ...newUser };
-            else merged.push(newUser);
-          }
-          const res = await fetch(`${fbUrl}/users.json`, {
-            method: 'PUT',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(merged.map(publicProfile))
-          });
-          if (res.ok) {
-            this.status = 'online';
-            this.engine = 'firebase';
-            auth.saveLocalUsers(merged);
-            return;
-          }
-        } catch (err) {
-          console.warn('Firebase pushUser err:', err);
+      if (!newUser) return false;
+      try {
+        const res = await apiFetch('/api/auth/register', {
+          method: 'POST',
+          body: JSON.stringify({
+            username: newUser.username,
+            name: newUser.name,
+            password: newUser.password
+          })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.token) setStoredToken(data.token);
+          this.status = 'online';
+          this.engine = 'server-db';
+          return data.user || true;
         }
-      }
+      } catch (_) {}
       return false;
     },
 
-    async fetchResults() {
-      const fbUrl = this.getFirebaseUrl();
-      if (fbUrl) {
+    async flushPendingSync() {
+      const token = getStoredToken();
+      if (!token) return 0;
+      const queue = readPendingSync();
+      if (!queue.length) return 0;
+      const remaining = [];
+      let sent = 0;
+      for (const r of queue) {
         try {
-          const res = await fetch(`${fbUrl}/results.json`, { cache: 'no-store' });
-          if (res.ok) {
-            const data = await res.json();
-            if (data === null) return [];
-            if (data) {
-              this.status = 'online';
-              this.engine = 'firebase';
-              if (Array.isArray(data)) return keepResults(data);
-              if (typeof data === 'object') return keepResults(Object.values(data));
-            }
-          }
-        } catch (err) {
-          console.warn('Firebase fetchResults err:', err);
+          const res = await apiFetch('/api/results', {
+            method: 'POST',
+            body: JSON.stringify({
+              attemptId: r.id,
+              examId: r.examId || r.id,
+              examTitle: r.examTitle || r.title,
+              subject: r.subject,
+              date: r.date,
+              points: r.points,
+              maxPoints: r.maxPoints ?? 10,
+              correct: r.correct ?? 0,
+              total: r.total ?? 0,
+              reason: r.reason || 'manual',
+              timeSpent: r.timeSpent || 0,
+              timeSpentText: r.timeSpentText || '',
+              answers: r.answers || {}
+            })
+          });
+          if (res.ok) sent++;
+          else remaining.push(r);
+        } catch (_) {
+          remaining.push(r);
         }
+      }
+      writePendingSync(remaining);
+      if (remaining.length) this.status = 'pending';
+      else if (sent > 0) this.status = 'online';
+      return sent;
+    },
+
+    async fetchResults() {
+      const token = getStoredToken();
+      if (!token) {
+        this.status = 'offline';
+        return null;
+      }
+      try {
+        await this.flushPendingSync();
+        const res = await apiFetch('/api/results/me');
+        if (res.ok) {
+          const data = await res.json();
+          this.status = 'online';
+          this.engine = 'server-db';
+          const list = Array.isArray(data.results) ? data.results : [];
+          return keepResults(list.map(r => ({ ...r, id: r.examId || r.id, title: r.examTitle || r.title, historyEpoch: HISTORY_EPOCH })));
+        }
+      } catch (err) {
+        console.warn('Server fetchResults err:', err);
       }
       this.status = 'offline';
       return null;
     },
 
     async pushResult(newResult) {
-      const fbUrl = this.getFirebaseUrl();
-      if (fbUrl) {
-        try {
-          const remote = await this.fetchResults();
-          if (!remote) return false;
-          const local = auth.getLocalResults();
-          const merged = [...local];
-          remote.forEach(rr => {
-            if (!merged.some(lr => lr.id === rr.id && lr.userId === rr.userId && lr.date === rr.date)) {
-              merged.push(rr);
-            }
-          });
-          if (newResult && !merged.some(lr => lr.id === newResult.id && lr.userId === newResult.userId && lr.date === newResult.date)) {
-            merged.unshift(newResult);
-          }
-          const trimmed = keepResults(merged).slice(0, 500);
-          const res = await fetch(`${fbUrl}/results.json`, {
-            method: 'PUT',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(trimmed)
-          });
-          if (res.ok) {
-            this.status = 'online';
-            this.engine = 'firebase';
-            auth.saveLocalResults(trimmed);
-            return true;
-          }
-        } catch (err) {
-          console.warn('Firebase pushResult err:', err);
-        }
+      if (!newResult) return false;
+      const token = getStoredToken();
+      if (!token) {
+        enqueuePendingResult(newResult);
+        this.status = 'pending';
+        return false;
       }
+      try {
+        const res = await apiFetch('/api/results', {
+          method: 'POST',
+          body: JSON.stringify({
+            attemptId: newResult.attemptId || (newResult.id + '-' + Date.parse(newResult.date || Date.now())),
+            examId: newResult.examId || newResult.id,
+            examTitle: newResult.examTitle || newResult.title,
+            subject: newResult.subject,
+            date: newResult.date,
+            points: newResult.points,
+            maxPoints: newResult.maxPoints ?? 10,
+            correct: newResult.correct ?? 0,
+            total: newResult.total ?? 0,
+            reason: newResult.reason || 'manual',
+            timeSpent: newResult.timeSpent || 0,
+            timeSpentText: newResult.timeSpentText || '',
+            answers: newResult.answers || {}
+          })
+        });
+        if (res.ok) {
+          this.status = 'online';
+          this.engine = 'server-db';
+          return true;
+        }
+      } catch (err) {
+        console.warn('Server pushResult err:', err);
+      }
+      enqueuePendingResult(newResult);
+      this.status = 'pending';
       return false;
     },
 
     async updateResult(updatedResult) {
-      const fbUrl = this.getFirebaseUrl();
-      if (!fbUrl) throw new Error('Không có kết nối lưu kết quả trực tuyến.');
-      const response = await fetch(`${fbUrl}/results.json`, { cache: 'no-store' });
-      if (!response.ok) throw new Error('Không đọc được bài nộp đã lưu.');
-      const data = await response.json();
-      const entries = data && typeof data === 'object' ? Object.entries(data) : [];
-      const matches = entries.filter(([, result]) => result && result.id === updatedResult.id && result.userId === updatedResult.userId && result.date === updatedResult.date);
-      if (matches.length !== 1) throw new Error('Không xác định được duy nhất bài nộp cần chấm lại.');
-      const key = encodeURIComponent(matches[0][0]);
-      const saved = await fetch(`${fbUrl}/results/${key}.json`, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(updatedResult)
-      });
-      if (!saved.ok) throw new Error('Chấm xong nhưng chưa lưu được điểm mới; vui lòng thử lại.');
+      const ok = await this.pushResult(updatedResult);
+      if (!ok) throw new Error('Chấm xong nhưng chưa lưu được điểm mới lên máy chủ; đã đưa vào hàng đợi đồng bộ.');
       return true;
     },
 
     async replaceResults(results) {
-      const trimmed = keepResults(Array.isArray(results) ? results : []).slice(0, 500);
-      const fbUrl = this.getFirebaseUrl();
-      if (fbUrl) {
-        try {
-          const res = await fetch(`${fbUrl}/results.json`, {
-            method: 'PUT',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(trimmed)
-          });
-          if (res.ok) {
-            this.status = 'online';
-            this.engine = 'firebase';
-            auth.saveLocalResults(trimmed);
-            return true;
-          }
-        } catch (err) {
-          console.warn('Firebase replaceResults err:', err);
-        }
+      const list = Array.isArray(results) ? results : [];
+      let allOk = true;
+      for (const r of list.slice(0, 50)) {
+        const ok = await this.pushResult(r);
+        if (!ok) allOk = false;
       }
-      return false;
+      return allOk;
     }
   };
 
@@ -273,6 +313,8 @@
     HISTORY_EPOCH,
     applyHistoryEpochMigration,
     CloudDB,
+    getToken: getStoredToken,
+    apiBase: getApiBase,
 
     // Lấy danh sách tài khoản từ localStorage
     getLocalUsers() {
@@ -1287,16 +1329,14 @@
         studentResults = studentResults.filter(r => r.subject === filterSubject);
       }
 
-      // Xác định badge trạng thái Cloud DB trung thực
+      // Xác định badge trạng thái Server DB trung thực
       let cloudBadgeHtml = '';
-      if (CloudDB.engine === 'firebase' && CloudDB.status === 'online') {
-        cloudBadgeHtml = `<span class="cloud-sync-badge" title="Đã kết nối và đồng bộ thời gian thực với Google Firebase Realtime Database">${svgIcon('check')} Firebase: Trực tuyến</span>`;
-      } else if (CloudDB.status === 'online') {
-        cloudBadgeHtml = `<span class="cloud-sync-badge" title="Đã kết nối và đồng bộ Cloud Database thành công">${svgIcon('check')} Cloud DB: Đã kết nối</span>`;
-      } else if (CloudDB.status === 'limited') {
-        cloudBadgeHtml = `<span class="cloud-sync-badge warning" title="API công cộng đạt hạn ngạch 50 lượt/ngày. Dữ liệu đang được lưu trữ an toàn trong trình duyệt.">${svgIcon('alert-circle')} Cloud DB: Lưu trữ cục bộ</span>`;
+      if (CloudDB.status === 'online') {
+        cloudBadgeHtml = `<span class="cloud-sync-badge" title="Đã kết nối và đồng bộ cơ sở dữ liệu máy chủ (SQLite / JSON)">${svgIcon('check')} Server DB: Đã lưu</span>`;
+      } else if (CloudDB.status === 'pending') {
+        cloudBadgeHtml = `<span class="cloud-sync-badge warning" title="Đang có bài nộp chờ đồng bộ lại khi mạng ổn định">${svgIcon('alert-circle')} Server DB: Chờ đồng bộ</span>`;
       } else {
-        cloudBadgeHtml = `<span class="cloud-sync-badge warning" title="Không thể kết nối máy chủ Cloud. Hệ thống tự động lưu trữ an toàn trong máy.">${svgIcon('alert-circle')} Cloud DB: Chế độ cục bộ</span>`;
+        cloudBadgeHtml = `<span class="cloud-sync-badge warning" title="Chưa kết nối được máy chủ. Dữ liệu đang lưu tạm trên thiết bị.">${svgIcon('alert-circle')} Server DB: Cục bộ</span>`;
       }
 
       const initialQuery = String(searchQuery || '').trim().toLowerCase();
@@ -1494,21 +1534,13 @@
         btnAddUser.onclick = () => this.openAddStudentModal();
       }
 
-      // Nút cấu hình Google Firebase Realtime Database
+      // Nút đồng bộ lại hàng đợi Server DB
       const btnCfgFb = document.getElementById('btn-stats-config-firebase');
       if (btnCfgFb) {
-        btnCfgFb.onclick = () => {
-          const curFb = CloudDB.getFirebaseUrl();
-          const inp = prompt(
-            'CẤU HÌNH GOOGLE FIREBASE REALTIME DATABASE\n\n' +
-            'Nhập URL Firebase Realtime Database của bạn để đồng bộ thời gian thực:\n' +
-            'Ví dụ: https://du-an-cua-ban-default-rtdb.asia-southeast1.firebasedatabase.app',
-            curFb
-          );
-          if (inp !== null) {
-            CloudDB.setFirebaseUrl(inp.trim());
-            this.renderStatsView();
-          }
+        btnCfgFb.textContent = 'Đồng bộ lại DB';
+        btnCfgFb.onclick = async () => {
+          await CloudDB.flushPendingSync();
+          this.renderStatsView();
         };
       }
 
@@ -1858,7 +1890,8 @@
             studentAnswer: String(a['tl' + i] || '').trim()
           })).filter(item => item.studentAnswer && a['tlMode' + item.id] !== 'draft' && a['tlGradeError' + item.id]);
           if (!items.length) throw new Error('Không còn câu tự luận bị lỗi để chấm lại.');
-          const response = await window.AIGrading.gradeEssays({ subject: 'Toán', examTitle: e.title, items });
+          const subjLabelMap = { math: 'Toán', physics: 'Vật lý', chemistry: 'Hóa học', agriculture: 'Công nghệ NN' };
+          const response = await window.AIGrading.gradeEssays({ subject: subjLabelMap[e.subject] || e.subject || 'Toán', examTitle: e.title, items });
           const grades = new Map((response.grades || []).map(grade => [String(grade.id), grade]));
           if (items.some(item => !grades.has(item.id))) throw new Error('Dịch vụ chấm chưa trả đủ kết quả cho các câu.');
           const updated = { ...r, answers: { ...a } };

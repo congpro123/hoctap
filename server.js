@@ -1,15 +1,104 @@
 const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
 const crypto = require('node:crypto');
+const { createDatabase } = require('./db');
 
 const PORT = Number(process.env.PORT || 10000);
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.1-flash-lite';
 const ALLOWED_ORIGINS = new Set(
-  (process.env.ALLOWED_ORIGINS || 'https://hoctap-24x6.onrender.com,https://congpro123.github.io')
+  (process.env.ALLOWED_ORIGINS || 'https://hoctap-24x6.onrender.com,https://congpro123.github.io,https://hoctap-ai-grading.onrender.com')
     .split(',')
     .map(value => value.trim().replace(/\/$/, ''))
     .filter(Boolean)
 );
+const LOCAL_ORIGIN_RE = /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i;
+const EXAM_ID_RE = /^(toan|vatli|hoahoc|congnghe)-10-de-(0[1-9]|[1-9][0-9])$/;
+const VALID_SUBJECTS = new Set(['math', 'physics', 'chemistry', 'agriculture']);
+const SUBJECT_LABELS = {
+  math: 'Toán',
+  physics: 'Vật lý',
+  chemistry: 'Hóa học',
+  agriculture: 'Công nghệ NN'
+};
+const db = createDatabase();
+const authRateBuckets = new Map();
+const AUTH_RATE_LIMIT = Number(process.env.AUTH_RATE_LIMIT || 40);
+const AUTH_RATE_WINDOW_MS = 10 * 60 * 1000;
+const DIST_DIR = path.join(__dirname, 'dist');
+const MIME_TYPES = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.woff2': 'font/woff2',
+  '.woff': 'font/woff',
+  '.ttf': 'font/ttf'
+};
+
+function isOriginAllowed(origin) {
+  if (!origin) return true;
+  return ALLOWED_ORIGINS.has(origin) || LOCAL_ORIGIN_RE.test(origin);
+}
+
+function authRateAllowed(ip) {
+  const now = Date.now();
+  const bucket = (authRateBuckets.get(ip) || []).filter(t => now - t < AUTH_RATE_WINDOW_MS);
+  if (bucket.length >= AUTH_RATE_LIMIT) return false;
+  bucket.push(now);
+  authRateBuckets.set(ip, bucket);
+  return true;
+}
+
+function extractBearerToken(req) {
+  const auth = String(req.headers.authorization || '');
+  const m = auth.match(/^Bearer\s+([A-Za-z0-9._-]+)$/i);
+  return m ? m[1] : '';
+}
+
+function getAuthenticatedUser(req) {
+  const token = extractBearerToken(req);
+  if (!token) return null;
+  const session = db.findSession(db.hashToken(token));
+  if (!session) return null;
+  const user = db.findUserById(session.userId);
+  if (!user) return null;
+  return { user: db.sanitizeUser(user), tokenHash: session.tokenHash };
+}
+
+function csvCell(val) {
+  const s = String(val ?? '');
+  if (/[",\r\n]/.test(s)) return `"${s.replace(/"/g, '""')}"`;
+  return s;
+}
+
+function buildPresencePayload(isAuthenticated) {
+  const cutoff = Date.now() - db.PRESENCE_STALE_MS;
+  const rows = db.listPresence(cutoff);
+  const byExam = {};
+  for (const r of rows) {
+    byExam[r.examId] = (byExam[r.examId] || 0) + 1;
+  }
+  const base = { count: rows.length, byExam };
+  if (isAuthenticated) {
+    base.activeUsers = rows.map(r => ({
+      sessionId: r.sessionId,
+      displayName: r.displayName,
+      examId: r.examId,
+      examTitle: r.examTitle,
+      subject: r.subject,
+      status: r.status,
+      startedAt: r.startedAt,
+      updatedAt: r.updatedAt
+    }));
+  }
+  return base;
+}
 
 const MAX_BODY_BYTES = 128 * 1024;
 const RATE_WINDOW_MS = 10 * 60 * 1000;
@@ -21,7 +110,7 @@ const requestBuckets = new Map();
 const gradeCache = new Map();
 
 function sendJson(res, status, payload, origin = '') {
-  if (origin && ALLOWED_ORIGINS.has(origin)) {
+  if (origin && isOriginAllowed(origin)) {
     res.setHeader('Access-Control-Allow-Origin', origin);
     res.setHeader('Vary', 'Origin');
   }
@@ -483,33 +572,364 @@ async function gradeBatchWithGemini(data) {
 const server = http.createServer(async (req, res) => {
   const origin = String(req.headers.origin || '').replace(/\/$/, '');
   const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+  const pathname = url.pathname;
 
   if (req.method === 'OPTIONS') {
-    if (origin && !ALLOWED_ORIGINS.has(origin)) return sendJson(res, 403, { error: 'Origin không được phép.' });
-    res.setHeader('Access-Control-Allow-Origin', origin);
-    res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+    if (origin && !isOriginAllowed(origin)) return sendJson(res, 403, { error: 'Origin không được phép.' });
+    if (origin) {
+      res.setHeader('Access-Control-Allow-Origin', origin);
+      res.setHeader('Vary', 'Origin');
+    }
+    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
     res.setHeader('Access-Control-Max-Age', '86400');
     res.writeHead(204);
     return res.end();
   }
 
-  if (req.method === 'GET' && url.pathname === '/health') {
+  if (req.method === 'GET' && pathname === '/health') {
     return sendJson(res, 200, {
       ok: true,
       service: 'hoctap-ai-grading',
       model: GEMINI_MODEL,
       gradingVersion: GRADING_PROMPT_VERSION,
-      geminiConfigured: Boolean(GEMINI_API_KEY)
+      geminiConfigured: Boolean(GEMINI_API_KEY),
+      dbEngine: db.engine
     }, origin);
   }
 
-  const isSingleGrade = req.method === 'POST' && url.pathname === '/api/grade';
-  const isBatchGrade = req.method === 'POST' && url.pathname === '/api/grade-batch';
+  // ===== AUTH / RESULTS / ADMIN / PRESENCE API =====
+  if (pathname.startsWith('/api/auth/') || pathname.startsWith('/api/results') || pathname.startsWith('/api/admin/') || pathname.startsWith('/api/presence')) {
+    if (origin && !isOriginAllowed(origin)) return sendJson(res, 403, { error: 'Origin không được phép.' });
+
+    try {
+      // --- Auth ---
+      if (pathname === '/api/auth/register' && req.method === 'POST') {
+        if (!authRateAllowed(clientIp(req))) {
+          return sendJson(res, 429, { error: 'Quá nhiều yêu cầu. Vui lòng thử lại sau ít phút.' }, origin);
+        }
+        const body = await readJson(req);
+        const username = String(body.username || '').trim().toLowerCase();
+        const name = cleanText(body.name || username, 80);
+        const password = String(body.password || '');
+        if (!/^[a-z0-9._-]{3,32}$/.test(username)) {
+          return sendJson(res, 400, { error: 'Tên đăng nhập gồm 3–32 ký tự (chữ thường, số, ., _, -).' }, origin);
+        }
+        if (password.length < 4 || password.length > 128) {
+          return sendJson(res, 400, { error: 'Mật khẩu phải từ 4 đến 128 ký tự.' }, origin);
+        }
+        if (db.findUserByUsername(username)) {
+          return sendJson(res, 409, { error: 'Tên đăng nhập đã tồn tại.' }, origin);
+        }
+        const nowIso = new Date().toISOString();
+        // Always force role = 'student' (forbid self-escalation to admin)
+        const user = db.createUser({
+          id: 'u-' + crypto.randomBytes(6).toString('hex'),
+          username,
+          name: name || username,
+          role: 'student',
+          passwordHash: db.hashPassword(password),
+          createdAt: nowIso
+        });
+        const token = db.createToken();
+        db.createSession({
+          tokenHash: db.hashToken(token),
+          userId: user.id,
+          createdAt: nowIso,
+          expiresAt: new Date(Date.now() + db.SESSION_TTL_MS).toISOString()
+        });
+        return sendJson(res, 201, { token, user }, origin);
+      }
+
+      if (pathname === '/api/auth/login' && req.method === 'POST') {
+        if (!authRateAllowed(clientIp(req))) {
+          return sendJson(res, 429, { error: 'Quá nhiều lần thử đăng nhập. Vui lòng đợi ít phút.' }, origin);
+        }
+        const body = await readJson(req);
+        const username = String(body.username || '').trim().toLowerCase();
+        const password = String(body.password || '');
+        const found = db.findUserByUsername(username);
+        if (!found || !db.verifyPassword(password, found.passwordHash)) {
+          return sendJson(res, 401, { error: 'Sai tên đăng nhập hoặc mật khẩu.' }, origin);
+        }
+        const nowIso = new Date().toISOString();
+        db.touchUser(found.id, nowIso);
+        const token = db.createToken();
+        db.createSession({
+          tokenHash: db.hashToken(token),
+          userId: found.id,
+          createdAt: nowIso,
+          expiresAt: new Date(Date.now() + db.SESSION_TTL_MS).toISOString()
+        });
+        return sendJson(res, 200, { token, user: db.sanitizeUser({ ...found, lastSeenAt: nowIso }) }, origin);
+      }
+
+      if (pathname === '/api/auth/logout' && req.method === 'POST') {
+        const token = extractBearerToken(req);
+        if (token) db.deleteSession(db.hashToken(token));
+        return sendJson(res, 200, { ok: true }, origin);
+      }
+
+      if (pathname === '/api/auth/me' && req.method === 'GET') {
+        const auth = getAuthenticatedUser(req);
+        if (!auth) return sendJson(res, 401, { error: 'Chưa đăng nhập hoặc phiên đã hết hạn.' }, origin);
+        db.touchUser(auth.user.id, new Date().toISOString());
+        return sendJson(res, 200, { user: auth.user }, origin);
+      }
+
+      // --- Results (owner only) ---
+      if (pathname === '/api/results/me' && req.method === 'GET') {
+        const auth = getAuthenticatedUser(req);
+        if (!auth) return sendJson(res, 401, { error: 'Vui lòng đăng nhập để xem lịch sử làm bài.' }, origin);
+        const results = db.listResultsByUser(auth.user.id);
+        return sendJson(res, 200, { results }, origin);
+      }
+
+      if (pathname === '/api/results' && req.method === 'POST') {
+        const auth = getAuthenticatedUser(req);
+        if (!auth) return sendJson(res, 401, { error: 'Vui lòng đăng nhập để lưu kết quả.' }, origin);
+        const body = await readJson(req);
+        const examId = String(body.examId || body.id || '').trim();
+        if (!EXAM_ID_RE.test(examId)) {
+          return sendJson(res, 400, { error: 'Mã đề thi không hợp lệ.' }, origin);
+        }
+        const subject = String(body.subject || '').trim();
+        if (!VALID_SUBJECTS.has(subject)) {
+          return sendJson(res, 400, { error: 'Môn học không hợp lệ.' }, origin);
+        }
+        const points = Number(body.points);
+        const maxPoints = Number(body.maxPoints ?? 10);
+        const timeSpent = Math.max(0, Math.round(Number(body.timeSpent || 0)));
+        if (!Number.isFinite(points) || !Number.isFinite(maxPoints) || maxPoints <= 0 || maxPoints > 10 || points < 0 || points > maxPoints) {
+          return sendJson(res, 400, { error: 'Điểm số không hợp lệ (cần 0 <= points <= maxPoints <= 10).' }, origin);
+        }
+        const attemptId = cleanText(body.attemptId || body.resultId || ('r-' + crypto.randomBytes(8).toString('hex')), 80);
+        const existing = db.findResultById(attemptId);
+        if (existing && existing.userId !== auth.user.id) {
+          return sendJson(res, 403, { error: 'Không có quyền ghi đè bài làm của người khác.' }, origin);
+        }
+        const nowIso = new Date().toISOString();
+        const saved = db.upsertResult({
+          id: attemptId,
+          userId: auth.user.id, // Always force server-side userId!
+          examId,
+          examTitle: cleanText(body.examTitle || body.title || examId, 200),
+          subject,
+          date: body.date && Number.isFinite(Date.parse(body.date)) ? new Date(body.date).toISOString() : nowIso,
+          points: Math.round(points * 100) / 100,
+          maxPoints: Math.round(maxPoints * 100) / 100,
+          correct: Math.max(0, Math.round(Number(body.correct || 0))),
+          total: Math.max(0, Math.round(Number(body.total || 0))),
+          reason: cleanText(body.reason || 'manual', 40),
+          timeSpent,
+          timeSpentText: cleanText(body.timeSpentText || '', 80),
+          answers: body.answers && typeof body.answers === 'object' ? body.answers : {}
+        });
+        db.touchUser(auth.user.id, nowIso);
+        return sendJson(res, 201, { result: saved }, origin);
+      }
+
+      // --- Presence ---
+      if (pathname === '/api/presence' && req.method === 'GET') {
+        const auth = getAuthenticatedUser(req);
+        return sendJson(res, 200, buildPresencePayload(Boolean(auth)), origin);
+      }
+
+      if (pathname === '/api/presence/heartbeat' && req.method === 'POST') {
+        const auth = getAuthenticatedUser(req);
+        if (!auth) return sendJson(res, 401, { error: 'Cần đăng nhập để gửi trạng thái làm bài.' }, origin);
+        const body = await readJson(req);
+        if ('answers' in body || 'points' in body || 'score' in body) {
+          return sendJson(res, 400, { error: 'Không được gửi answers/points/score vào heartbeat.' }, origin);
+        }
+        const examId = String(body.examId || '').trim();
+        if (!EXAM_ID_RE.test(examId)) {
+          return sendJson(res, 400, { error: 'Mã đề thi không hợp lệ.' }, origin);
+        }
+        const sessionId = cleanText(body.sessionId || ('s-' + crypto.randomBytes(8).toString('hex')), 80);
+        const existing = db.findPresenceBySession(sessionId);
+        if (existing && existing.userId !== auth.user.id) {
+          return sendJson(res, 403, { error: 'Không thể cập nhật phiên của người khác.' }, origin);
+        }
+        const nowMs = Date.now();
+        const subject = VALID_SUBJECTS.has(body.subject) ? body.subject : 'math';
+        db.upsertPresence({
+          sessionId,
+          userId: auth.user.id,
+          displayName: auth.user.name,
+          examId,
+          examTitle: cleanText(body.examTitle || examId, 200),
+          subject,
+          status: body.status === 'paused' ? 'paused' : 'active',
+          startedAt: body.startedAt && Number.isFinite(Date.parse(body.startedAt)) ? new Date(body.startedAt).toISOString() : new Date(nowMs).toISOString(),
+          updatedAt: nowMs
+        });
+        db.touchUser(auth.user.id, new Date(nowMs).toISOString());
+        return sendJson(res, 200, { ok: true, sessionId }, origin);
+      }
+
+      const presenceDeleteMatch = pathname.match(/^\/api\/presence\/([^/]+)$/);
+      if (presenceDeleteMatch && req.method === 'DELETE') {
+        const auth = getAuthenticatedUser(req);
+        if (!auth) return sendJson(res, 401, { error: 'Chưa đăng nhập.' }, origin);
+        const sessionId = decodeURIComponent(presenceDeleteMatch[1]);
+        const existing = db.findPresenceBySession(sessionId);
+        if (!existing) return sendJson(res, 200, { ok: true, deleted: false }, origin);
+        if (existing.userId !== auth.user.id && auth.user.role !== 'admin') {
+          return sendJson(res, 403, { error: 'Chỉ chủ phiên mới có quyền xóa.' }, origin);
+        }
+        db.deletePresence(sessionId);
+        return sendJson(res, 200, { ok: true, deleted: true }, origin);
+      }
+
+      // --- Admin only ---
+      if (pathname.startsWith('/api/admin/')) {
+        const auth = getAuthenticatedUser(req);
+        if (!auth) return sendJson(res, 401, { error: 'Vui lòng đăng nhập bằng tài khoản Quản trị viên.' }, origin);
+        if (auth.user.role !== 'admin') return sendJson(res, 403, { error: 'Chỉ Quản trị viên (Admin) mới có quyền truy cập.' }, origin);
+
+        if (pathname === '/api/admin/stats' && req.method === 'GET') {
+          const users = db.listUsers();
+          const students = users.filter(u => u.role !== 'admin');
+          const allResults = db.listAllResults();
+          const bySubject = {
+            math: { label: SUBJECT_LABELS.math, attempts: 0, totalScore: 0, avg: 0 },
+            physics: { label: SUBJECT_LABELS.physics, attempts: 0, totalScore: 0, avg: 0 },
+            chemistry: { label: SUBJECT_LABELS.chemistry, attempts: 0, totalScore: 0, avg: 0 },
+            agriculture: { label: SUBJECT_LABELS.agriculture, attempts: 0, totalScore: 0, avg: 0 }
+          };
+          const distribution = { below5: 0, from5to7: 0, from7to85: 0, above85: 0 };
+          const userMap = new Map();
+          for (const u of users) {
+            userMap.set(u.id, { ...u, attempts: 0, totalScore: 0, avgScore: 0, bestScore: 0, lastExamAt: null, subjectsDone: new Set() });
+          }
+          let totalScore = 0;
+          for (const r of allResults) {
+            const norm = r.maxPoints > 0 ? (r.points / r.maxPoints) * 10 : 0;
+            totalScore += norm;
+            if (bySubject[r.subject]) {
+              bySubject[r.subject].attempts++;
+              bySubject[r.subject].totalScore += norm;
+            }
+            if (norm < 5) distribution.below5++;
+            else if (norm < 7) distribution.from5to7++;
+            else if (norm < 8.5) distribution.from7to85++;
+            else distribution.above85++;
+            const st = userMap.get(r.userId);
+            if (st) {
+              st.attempts++;
+              st.totalScore += norm;
+              st.bestScore = Math.max(st.bestScore, norm);
+              st.subjectsDone.add(r.subject);
+              if (!st.lastExamAt || r.date > st.lastExamAt) st.lastExamAt = r.date;
+            }
+          }
+          Object.values(bySubject).forEach(s => {
+            s.avg = s.attempts ? Math.round((s.totalScore / s.attempts) * 100) / 100 : 0;
+            delete s.totalScore;
+          });
+          const studentRows = Array.from(userMap.values()).map(st => ({
+            id: st.id,
+            username: st.username,
+            name: st.name,
+            role: st.role,
+            attempts: st.attempts,
+            avgScore: st.attempts ? Math.round((st.totalScore / st.attempts) * 100) / 100 : 0,
+            bestScore: Math.round(st.bestScore * 100) / 100,
+            subjectsDone: Array.from(st.subjectsDone),
+            lastExamAt: st.lastExamAt,
+            lastSeenAt: st.lastSeenAt
+          }));
+          const activeStudents = students.filter(u => (userMap.get(u.id)?.attempts || 0) > 0).length;
+          return sendJson(res, 200, {
+            totalStudents: students.length,
+            activeStudents,
+            totalAttempts: allResults.length,
+            classAverage: allResults.length ? Math.round((totalScore / allResults.length) * 100) / 100 : 0,
+            distribution,
+            bySubject,
+            students: studentRows,
+            livePresence: buildPresencePayload(true)
+          }, origin);
+        }
+
+        const userResultsMatch = pathname.match(/^\/api\/admin\/users\/([^/]+)\/results$/);
+        if (userResultsMatch && req.method === 'GET') {
+          const userId = decodeURIComponent(userResultsMatch[1]);
+          const target = db.findUserById(userId);
+          if (!target) return sendJson(res, 404, { error: 'Không tìm thấy học sinh.' }, origin);
+          return sendJson(res, 200, {
+            user: db.sanitizeUser(target),
+            results: db.listResultsByUser(userId)
+          }, origin);
+        }
+
+        const resetPwMatch = pathname.match(/^\/api\/admin\/users\/([^/]+)\/reset-password$/);
+        if (resetPwMatch && req.method === 'POST') {
+          const userId = decodeURIComponent(resetPwMatch[1]);
+          const body = await readJson(req);
+          const newPassword = String(body.newPassword || body.password || '');
+          if (newPassword.length < 4 || newPassword.length > 128) {
+            return sendJson(res, 400, { error: 'Mật khẩu mới phải từ 4 đến 128 ký tự.' }, origin);
+          }
+          const ok = db.updateUserPassword(userId, db.hashPassword(newPassword));
+          if (!ok) return sendJson(res, 404, { error: 'Không tìm thấy tài khoản.' }, origin);
+          db.deleteUserSessions(userId);
+          return sendJson(res, 200, { ok: true }, origin);
+        }
+
+        if (pathname === '/api/admin/export' && req.method === 'GET') {
+          const users = new Map(db.listUsers().map(u => [u.id, u]));
+          const allResults = db.listAllResults();
+          const header = ['Mã lượt', 'Tài khoản', 'Họ tên', 'Mã đề', 'Tên đề', 'Môn', 'Điểm', 'Tối đa', 'Số ý đúng', 'Tổng số ý', 'Thời gian (s)', 'Ngày nộp'];
+          const lines = [header.map(csvCell).join(',')];
+          for (const r of allResults) {
+            const u = users.get(r.userId);
+            lines.push([
+              r.id, u?.username || '', u?.name || '', r.examId, r.examTitle,
+              SUBJECT_LABELS[r.subject] || r.subject, r.points, r.maxPoints,
+              r.correct, r.total, r.timeSpent, r.date
+            ].map(csvCell).join(','));
+          }
+          const csv = '\uFEFF' + lines.join('\r\n');
+          if (origin && isOriginAllowed(origin)) {
+            res.setHeader('Access-Control-Allow-Origin', origin);
+            res.setHeader('Vary', 'Origin');
+          }
+          res.writeHead(200, {
+            'Content-Type': 'text/csv; charset=utf-8',
+            'Content-Disposition': 'attachment; filename="thong-ke-lop-10.csv"',
+            'Cache-Control': 'no-store'
+          });
+          return res.end(csv);
+        }
+
+        return sendJson(res, 404, { error: 'Không tìm thấy API quản trị.' }, origin);
+      }
+    } catch (error) {
+      const status = Number(error.status) || 500;
+      const message = cleanText(error.message, 400) || 'Lỗi máy chủ.';
+      return sendJson(res, status, { error: message }, origin);
+    }
+  }
+
+  // Optional static file serving for local dev (when not hitting /api/*)
+  if (req.method === 'GET' && !pathname.startsWith('/api/')) {
+    const safeRel = pathname === '/' ? 'index.html' : pathname.replace(/^\/+/, '');
+    const fullPath = path.resolve(DIST_DIR, safeRel);
+    if (fullPath.startsWith(DIST_DIR) && fs.existsSync(fullPath) && fs.statSync(fullPath).isFile()) {
+      const ext = path.extname(fullPath).toLowerCase();
+      res.writeHead(200, { 'Content-Type': MIME_TYPES[ext] || 'application/octet-stream' });
+      return fs.createReadStream(fullPath).pipe(res);
+    }
+  }
+
+  const isSingleGrade = req.method === 'POST' && pathname === '/api/grade';
+  const isBatchGrade = req.method === 'POST' && pathname === '/api/grade-batch';
   if (!isSingleGrade && !isBatchGrade) {
     return sendJson(res, 404, { error: 'Không tìm thấy API.' }, origin);
   }
-  if (origin && !ALLOWED_ORIGINS.has(origin)) return sendJson(res, 403, { error: 'Origin không được phép.' });
+  if (origin && !isOriginAllowed(origin)) return sendJson(res, 403, { error: 'Origin không được phép.' });
   if (!GEMINI_API_KEY) return sendJson(res, 503, { error: 'Dịch vụ chưa được cấu hình GEMINI_API_KEY.' }, origin);
 
   try {
@@ -599,6 +1019,10 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, '0.0.0.0', () => {
-  console.log(`AI grading API listening on port ${PORT} with ${GEMINI_MODEL}`);
-});
+if (require.main === module) {
+  server.listen(PORT, '0.0.0.0', () => {
+    console.log(`Hoctap API listening on port ${PORT} (db=${db.engine}, ai=${GEMINI_MODEL})`);
+  });
+}
+
+module.exports = { server, db };
