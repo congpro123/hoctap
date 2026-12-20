@@ -393,12 +393,277 @@ function createJsonAdapter(jsonPath) {
   };
 }
 
+function createPostgresAdapter(databaseUrl) {
+  const { Pool } = require('pg');
+  const isLocal = /^postgres(ql)?:\/\/([^@]+@)?(localhost|127\.0\.0\.1)(:\d+)?\//i.test(databaseUrl);
+  const pool = new Pool({
+    connectionString: databaseUrl,
+    ssl: isLocal ? false : { rejectUnauthorized: false },
+    max: 10
+  });
+
+  function rowToResult(row) {
+    if (!row) return null;
+    let answers = {};
+    try { answers = JSON.parse(row.answersjson || row.answersJson || '{}'); } catch (_) {}
+    return {
+      id: row.id,
+      userId: row.userid ?? row.userId,
+      examId: row.examid ?? row.examId,
+      examTitle: row.examtitle ?? row.examTitle,
+      subject: row.subject,
+      date: row.date,
+      points: Number(row.points),
+      maxPoints: Number(row.maxpoints ?? row.maxPoints),
+      correct: Number(row.correct),
+      total: Number(row.total),
+      reason: row.reason || 'manual',
+      timeSpent: Number(row.timespent ?? row.timeSpent ?? 0),
+      timeSpentText: row.timespenttext ?? row.timeSpentText ?? '',
+      answers
+    };
+  }
+
+  function normUser(row) {
+    if (!row) return null;
+    return {
+      id: row.id,
+      username: row.username,
+      name: row.name,
+      role: row.role,
+      passwordHash: row.passwordhash ?? row.passwordHash,
+      createdAt: row.createdat ?? row.createdAt,
+      lastSeenAt: row.lastseenat ?? row.lastSeenAt ?? row.createdat ?? row.createdAt
+    };
+  }
+
+  function normPresence(row) {
+    if (!row) return null;
+    return {
+      sessionId: row.sessionid ?? row.sessionId,
+      userId: row.userid ?? row.userId,
+      displayName: row.displayname ?? row.displayName,
+      examId: row.examid ?? row.examId,
+      examTitle: row.examtitle ?? row.examTitle,
+      subject: row.subject,
+      status: row.status,
+      startedAt: row.startedat ?? row.startedAt,
+      updatedAt: Number(row.updatedat ?? row.updatedAt)
+    };
+  }
+
+  const readyPromise = pool.query(`
+    CREATE TABLE IF NOT EXISTS users (
+      id TEXT PRIMARY KEY,
+      username TEXT UNIQUE NOT NULL,
+      name TEXT NOT NULL,
+      role TEXT NOT NULL DEFAULT 'student',
+      passwordHash TEXT NOT NULL,
+      createdAt TEXT NOT NULL,
+      lastSeenAt TEXT
+    );
+    CREATE TABLE IF NOT EXISTS sessions (
+      tokenHash TEXT PRIMARY KEY,
+      userId TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      expiresAt TEXT NOT NULL,
+      createdAt TEXT NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS results (
+      id TEXT PRIMARY KEY,
+      userId TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      examId TEXT NOT NULL,
+      examTitle TEXT NOT NULL,
+      subject TEXT NOT NULL,
+      date TEXT NOT NULL,
+      points DOUBLE PRECISION NOT NULL,
+      maxPoints DOUBLE PRECISION NOT NULL,
+      correct INTEGER NOT NULL DEFAULT 0,
+      total INTEGER NOT NULL DEFAULT 0,
+      reason TEXT,
+      timeSpent INTEGER NOT NULL DEFAULT 0,
+      timeSpentText TEXT,
+      answersJson TEXT NOT NULL DEFAULT '{}'
+    );
+    CREATE INDEX IF NOT EXISTS idx_results_user ON results(userId, date DESC);
+    CREATE INDEX IF NOT EXISTS idx_results_subject ON results(subject);
+    CREATE TABLE IF NOT EXISTS presence (
+      sessionId TEXT PRIMARY KEY,
+      userId TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      displayName TEXT NOT NULL,
+      examId TEXT NOT NULL,
+      examTitle TEXT NOT NULL,
+      subject TEXT NOT NULL,
+      status TEXT NOT NULL DEFAULT 'active',
+      startedAt TEXT NOT NULL,
+      updatedAt BIGINT NOT NULL
+    );
+  `).catch(err => {
+    console.error('[db] Postgres schema init error:', err.message);
+    throw err;
+  });
+
+  return {
+    engine: 'postgres',
+    dbPath: databaseUrl.replace(/:[^:@]+@/, ':***@'),
+    ready: readyPromise,
+    async close() { await pool.end(); },
+
+    async findUserByUsername(username) {
+      await readyPromise;
+      const { rows } = await pool.query('SELECT * FROM users WHERE username = $1', [String(username).trim().toLowerCase()]);
+      return normUser(rows[0]);
+    },
+    async findUserById(id) {
+      await readyPromise;
+      const { rows } = await pool.query('SELECT * FROM users WHERE id = $1', [String(id)]);
+      return normUser(rows[0]);
+    },
+    async listUsers() {
+      await readyPromise;
+      const { rows } = await pool.query('SELECT id, username, name, role, createdAt, lastSeenAt FROM users ORDER BY createdAt ASC');
+      return rows.map(r => sanitizeUser(normUser(r)));
+    },
+    async createUser({ id, username, name, role = 'student', passwordHash, createdAt }) {
+      await readyPromise;
+      const u = String(username).trim().toLowerCase();
+      await pool.query(
+        'INSERT INTO users (id, username, name, role, passwordHash, createdAt, lastSeenAt) VALUES ($1,$2,$3,$4,$5,$6,$7)',
+        [id, u, name, role === 'admin' ? 'admin' : 'student', passwordHash, createdAt, createdAt]
+      );
+      return sanitizeUser(await this.findUserById(id));
+    },
+    async touchUser(id, isoTime) {
+      await readyPromise;
+      await pool.query('UPDATE users SET lastSeenAt = $1 WHERE id = $2', [isoTime, String(id)]);
+    },
+    async updateUserPassword(id, passwordHash) {
+      await readyPromise;
+      const { rowCount } = await pool.query('UPDATE users SET passwordHash = $1 WHERE id = $2', [passwordHash, String(id)]);
+      return rowCount > 0;
+    },
+
+    async createSession({ tokenHash, userId, expiresAt, createdAt }) {
+      await readyPromise;
+      await pool.query(
+        'INSERT INTO sessions (tokenHash, userId, expiresAt, createdAt) VALUES ($1,$2,$3,$4)',
+        [tokenHash, userId, expiresAt, createdAt]
+      );
+    },
+    async findSession(tokenHash) {
+      await readyPromise;
+      const { rows } = await pool.query('SELECT * FROM sessions WHERE tokenHash = $1', [tokenHash]);
+      if (!rows[0]) return null;
+      const s = {
+        tokenHash: rows[0].tokenhash ?? rows[0].tokenHash,
+        userId: rows[0].userid ?? rows[0].userId,
+        expiresAt: rows[0].expiresat ?? rows[0].expiresAt,
+        createdAt: rows[0].createdat ?? rows[0].createdAt
+      };
+      if (Date.parse(s.expiresAt) <= Date.now()) {
+        await pool.query('DELETE FROM sessions WHERE tokenHash = $1', [tokenHash]);
+        return null;
+      }
+      return s;
+    },
+    async deleteSession(tokenHash) {
+      await readyPromise;
+      await pool.query('DELETE FROM sessions WHERE tokenHash = $1', [tokenHash]);
+    },
+    async deleteUserSessions(userId) {
+      await readyPromise;
+      await pool.query('DELETE FROM sessions WHERE userId = $1', [String(userId)]);
+    },
+
+    async findResultById(id) {
+      await readyPromise;
+      const { rows } = await pool.query('SELECT * FROM results WHERE id = $1', [String(id)]);
+      return rowToResult(rows[0]);
+    },
+    async upsertResult(record) {
+      await readyPromise;
+      await pool.query(`
+        INSERT INTO results (id, userId, examId, examTitle, subject, date, points, maxPoints, correct, total, reason, timeSpent, timeSpentText, answersJson)
+        VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14)
+        ON CONFLICT(id) DO UPDATE SET
+          examTitle = EXCLUDED.examTitle,
+          subject = EXCLUDED.subject,
+          date = EXCLUDED.date,
+          points = EXCLUDED.points,
+          maxPoints = EXCLUDED.maxPoints,
+          correct = EXCLUDED.correct,
+          total = EXCLUDED.total,
+          reason = EXCLUDED.reason,
+          timeSpent = EXCLUDED.timeSpent,
+          timeSpentText = EXCLUDED.timeSpentText,
+          answersJson = EXCLUDED.answersJson
+        WHERE results.userId = EXCLUDED.userId
+      `, [
+        record.id, record.userId, record.examId, record.examTitle, record.subject,
+        record.date, record.points, record.maxPoints, record.correct, record.total,
+        record.reason, record.timeSpent, record.timeSpentText, JSON.stringify(record.answers || {})
+      ]);
+      return this.findResultById(record.id);
+    },
+    async listResultsByUser(userId) {
+      await readyPromise;
+      const { rows } = await pool.query('SELECT * FROM results WHERE userId = $1 ORDER BY date DESC', [String(userId)]);
+      return rows.map(rowToResult);
+    },
+    async listAllResults() {
+      await readyPromise;
+      const { rows } = await pool.query('SELECT * FROM results ORDER BY date DESC');
+      return rows.map(rowToResult);
+    },
+
+    async prunePresence(cutoffMs) {
+      await readyPromise;
+      await pool.query('DELETE FROM presence WHERE updatedAt < $1', [cutoffMs]);
+    },
+    async upsertPresence(entry) {
+      await readyPromise;
+      await pool.query(`
+        INSERT INTO presence (sessionId, userId, displayName, examId, examTitle, subject, status, startedAt, updatedAt)
+        VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9)
+        ON CONFLICT(sessionId) DO UPDATE SET
+          displayName = EXCLUDED.displayName,
+          examId = EXCLUDED.examId,
+          examTitle = EXCLUDED.examTitle,
+          subject = EXCLUDED.subject,
+          status = EXCLUDED.status,
+          updatedAt = EXCLUDED.updatedAt
+        WHERE presence.userId = EXCLUDED.userId
+      `, [
+        entry.sessionId, entry.userId, entry.displayName, entry.examId,
+        entry.examTitle, entry.subject, entry.status, entry.startedAt, entry.updatedAt
+      ]);
+    },
+    async findPresenceBySession(sessionId) {
+      await readyPromise;
+      const { rows } = await pool.query('SELECT * FROM presence WHERE sessionId = $1', [String(sessionId)]);
+      return normPresence(rows[0]);
+    },
+    async deletePresence(sessionId) {
+      await readyPromise;
+      const { rowCount } = await pool.query('DELETE FROM presence WHERE sessionId = $1', [String(sessionId)]);
+      return rowCount > 0;
+    },
+    async listPresence(cutoffMs) {
+      await this.prunePresence(cutoffMs);
+      const { rows } = await pool.query('SELECT * FROM presence ORDER BY updatedAt DESC');
+      return rows.map(normPresence);
+    }
+  };
+}
+
 function createDatabase(options = {}) {
+  const databaseUrl = String(options.databaseUrl ?? process.env.DATABASE_URL ?? '').trim();
   const dbPath = options.dbPath || process.env.DB_PATH || path.join(__dirname, 'data', 'hoctap.db');
   const jsonFallbackPath = options.jsonPath || dbPath.replace(/\.db$/i, '') + '.json';
 
   let adapter;
-  if (options.forceJson) {
+  if (databaseUrl && /^postgres(ql)?:\/\//i.test(databaseUrl)) {
+    adapter = createPostgresAdapter(databaseUrl);
+  } else if (options.forceJson) {
     adapter = createJsonAdapter(jsonFallbackPath);
   } else {
     try {
@@ -412,10 +677,11 @@ function createDatabase(options = {}) {
   // Safe admin bootstrap purely from environment variables (never hardcoded!)
   const adminUsername = String(options.adminUsername ?? process.env.ADMIN_USERNAME ?? '').trim().toLowerCase();
   const adminPassword = String(options.adminPassword ?? process.env.ADMIN_PASSWORD ?? '');
-  if (adminUsername && adminPassword) {
-    const existing = adapter.findUserByUsername(adminUsername);
+  const bootstrapAdmin = async () => {
+    if (!adminUsername || !adminPassword) return;
+    const existing = await adapter.findUserByUsername(adminUsername);
     if (!existing) {
-      adapter.createUser({
+      await adapter.createUser({
         id: 'u-admin-' + crypto.randomBytes(4).toString('hex'),
         username: adminUsername,
         name: process.env.ADMIN_NAME || 'Quản trị viên (Admin)',
@@ -425,10 +691,14 @@ function createDatabase(options = {}) {
       });
       console.log(`[db] Bootstrapped admin account '${adminUsername}' (${adapter.engine}).`);
     }
-  }
+  };
+  const ready = adapter.ready
+    ? adapter.ready.then(bootstrapAdmin).catch(err => { console.error('[db] init/bootstrap failed:', err.message); })
+    : bootstrapAdmin();
 
   return {
     ...adapter,
+    ready,
     SESSION_TTL_MS,
     PRESENCE_STALE_MS,
     hashPassword,

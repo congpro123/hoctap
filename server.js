@@ -61,12 +61,12 @@ function extractBearerToken(req) {
   return m ? m[1] : '';
 }
 
-function getAuthenticatedUser(req) {
+async function getAuthenticatedUser(req) {
   const token = extractBearerToken(req);
   if (!token) return null;
-  const session = db.findSession(db.hashToken(token));
+  const session = await db.findSession(db.hashToken(token));
   if (!session) return null;
-  const user = db.findUserById(session.userId);
+  const user = await db.findUserById(session.userId);
   if (!user) return null;
   return { user: db.sanitizeUser(user), tokenHash: session.tokenHash };
 }
@@ -77,9 +77,9 @@ function csvCell(val) {
   return s;
 }
 
-function buildPresencePayload(isAuthenticated) {
+async function buildPresencePayload(isAuthenticated) {
   const cutoff = Date.now() - db.PRESENCE_STALE_MS;
-  const rows = db.listPresence(cutoff);
+  const rows = await db.listPresence(cutoff);
   const byExam = {};
   for (const r of rows) {
     byExam[r.examId] = (byExam[r.examId] || 0) + 1;
@@ -618,12 +618,12 @@ const server = http.createServer(async (req, res) => {
         if (password.length < 4 || password.length > 128) {
           return sendJson(res, 400, { error: 'Mật khẩu phải từ 4 đến 128 ký tự.' }, origin);
         }
-        if (db.findUserByUsername(username)) {
+        if (await db.findUserByUsername(username)) {
           return sendJson(res, 409, { error: 'Tên đăng nhập đã tồn tại.' }, origin);
         }
         const nowIso = new Date().toISOString();
         // Always force role = 'student' (forbid self-escalation to admin)
-        const user = db.createUser({
+        const user = await db.createUser({
           id: 'u-' + crypto.randomBytes(6).toString('hex'),
           username,
           name: name || username,
@@ -632,7 +632,7 @@ const server = http.createServer(async (req, res) => {
           createdAt: nowIso
         });
         const token = db.createToken();
-        db.createSession({
+        await db.createSession({
           tokenHash: db.hashToken(token),
           userId: user.id,
           createdAt: nowIso,
@@ -648,14 +648,14 @@ const server = http.createServer(async (req, res) => {
         const body = await readJson(req);
         const username = String(body.username || '').trim().toLowerCase();
         const password = String(body.password || '');
-        const found = db.findUserByUsername(username);
+        const found = await db.findUserByUsername(username);
         if (!found || !db.verifyPassword(password, found.passwordHash)) {
           return sendJson(res, 401, { error: 'Sai tên đăng nhập hoặc mật khẩu.' }, origin);
         }
         const nowIso = new Date().toISOString();
-        db.touchUser(found.id, nowIso);
+        await db.touchUser(found.id, nowIso);
         const token = db.createToken();
-        db.createSession({
+        await db.createSession({
           tokenHash: db.hashToken(token),
           userId: found.id,
           createdAt: nowIso,
@@ -666,27 +666,27 @@ const server = http.createServer(async (req, res) => {
 
       if (pathname === '/api/auth/logout' && req.method === 'POST') {
         const token = extractBearerToken(req);
-        if (token) db.deleteSession(db.hashToken(token));
+        if (token) await db.deleteSession(db.hashToken(token));
         return sendJson(res, 200, { ok: true }, origin);
       }
 
       if (pathname === '/api/auth/me' && req.method === 'GET') {
-        const auth = getAuthenticatedUser(req);
+        const auth = await getAuthenticatedUser(req);
         if (!auth) return sendJson(res, 401, { error: 'Chưa đăng nhập hoặc phiên đã hết hạn.' }, origin);
-        db.touchUser(auth.user.id, new Date().toISOString());
+        await db.touchUser(auth.user.id, new Date().toISOString());
         return sendJson(res, 200, { user: auth.user }, origin);
       }
 
       // --- Results (owner only) ---
       if (pathname === '/api/results/me' && req.method === 'GET') {
-        const auth = getAuthenticatedUser(req);
+        const auth = await getAuthenticatedUser(req);
         if (!auth) return sendJson(res, 401, { error: 'Vui lòng đăng nhập để xem lịch sử làm bài.' }, origin);
-        const results = db.listResultsByUser(auth.user.id);
+        const results = await db.listResultsByUser(auth.user.id);
         return sendJson(res, 200, { results }, origin);
       }
 
       if (pathname === '/api/results' && req.method === 'POST') {
-        const auth = getAuthenticatedUser(req);
+        const auth = await getAuthenticatedUser(req);
         if (!auth) return sendJson(res, 401, { error: 'Vui lòng đăng nhập để lưu kết quả.' }, origin);
         const body = await readJson(req);
         const examId = String(body.examId || body.id || '').trim();
@@ -704,12 +704,12 @@ const server = http.createServer(async (req, res) => {
           return sendJson(res, 400, { error: 'Điểm số không hợp lệ (cần 0 <= points <= maxPoints <= 10).' }, origin);
         }
         const attemptId = cleanText(body.attemptId || body.resultId || ('r-' + crypto.randomBytes(8).toString('hex')), 80);
-        const existing = db.findResultById(attemptId);
+        const existing = await db.findResultById(attemptId);
         if (existing && existing.userId !== auth.user.id) {
           return sendJson(res, 403, { error: 'Không có quyền ghi đè bài làm của người khác.' }, origin);
         }
         const nowIso = new Date().toISOString();
-        const saved = db.upsertResult({
+        const saved = await db.upsertResult({
           id: attemptId,
           userId: auth.user.id, // Always force server-side userId!
           examId,
@@ -725,18 +725,18 @@ const server = http.createServer(async (req, res) => {
           timeSpentText: cleanText(body.timeSpentText || '', 80),
           answers: body.answers && typeof body.answers === 'object' ? body.answers : {}
         });
-        db.touchUser(auth.user.id, nowIso);
+        await db.touchUser(auth.user.id, nowIso);
         return sendJson(res, 201, { result: saved }, origin);
       }
 
       // --- Presence ---
       if (pathname === '/api/presence' && req.method === 'GET') {
-        const auth = getAuthenticatedUser(req);
-        return sendJson(res, 200, buildPresencePayload(Boolean(auth)), origin);
+        const auth = await getAuthenticatedUser(req);
+        return sendJson(res, 200, await buildPresencePayload(Boolean(auth)), origin);
       }
 
       if (pathname === '/api/presence/heartbeat' && req.method === 'POST') {
-        const auth = getAuthenticatedUser(req);
+        const auth = await getAuthenticatedUser(req);
         if (!auth) return sendJson(res, 401, { error: 'Cần đăng nhập để gửi trạng thái làm bài.' }, origin);
         const body = await readJson(req);
         if ('answers' in body || 'points' in body || 'score' in body) {
@@ -747,13 +747,13 @@ const server = http.createServer(async (req, res) => {
           return sendJson(res, 400, { error: 'Mã đề thi không hợp lệ.' }, origin);
         }
         const sessionId = cleanText(body.sessionId || ('s-' + crypto.randomBytes(8).toString('hex')), 80);
-        const existing = db.findPresenceBySession(sessionId);
+        const existing = await db.findPresenceBySession(sessionId);
         if (existing && existing.userId !== auth.user.id) {
           return sendJson(res, 403, { error: 'Không thể cập nhật phiên của người khác.' }, origin);
         }
         const nowMs = Date.now();
         const subject = VALID_SUBJECTS.has(body.subject) ? body.subject : 'math';
-        db.upsertPresence({
+        await db.upsertPresence({
           sessionId,
           userId: auth.user.id,
           displayName: auth.user.name,
@@ -764,34 +764,34 @@ const server = http.createServer(async (req, res) => {
           startedAt: body.startedAt && Number.isFinite(Date.parse(body.startedAt)) ? new Date(body.startedAt).toISOString() : new Date(nowMs).toISOString(),
           updatedAt: nowMs
         });
-        db.touchUser(auth.user.id, new Date(nowMs).toISOString());
+        await db.touchUser(auth.user.id, new Date(nowMs).toISOString());
         return sendJson(res, 200, { ok: true, sessionId }, origin);
       }
 
       const presenceDeleteMatch = pathname.match(/^\/api\/presence\/([^/]+)$/);
       if (presenceDeleteMatch && req.method === 'DELETE') {
-        const auth = getAuthenticatedUser(req);
+        const auth = await getAuthenticatedUser(req);
         if (!auth) return sendJson(res, 401, { error: 'Chưa đăng nhập.' }, origin);
         const sessionId = decodeURIComponent(presenceDeleteMatch[1]);
-        const existing = db.findPresenceBySession(sessionId);
+        const existing = await db.findPresenceBySession(sessionId);
         if (!existing) return sendJson(res, 200, { ok: true, deleted: false }, origin);
         if (existing.userId !== auth.user.id && auth.user.role !== 'admin') {
           return sendJson(res, 403, { error: 'Chỉ chủ phiên mới có quyền xóa.' }, origin);
         }
-        db.deletePresence(sessionId);
+        await db.deletePresence(sessionId);
         return sendJson(res, 200, { ok: true, deleted: true }, origin);
       }
 
       // --- Admin only ---
       if (pathname.startsWith('/api/admin/')) {
-        const auth = getAuthenticatedUser(req);
+        const auth = await getAuthenticatedUser(req);
         if (!auth) return sendJson(res, 401, { error: 'Vui lòng đăng nhập bằng tài khoản Quản trị viên.' }, origin);
         if (auth.user.role !== 'admin') return sendJson(res, 403, { error: 'Chỉ Quản trị viên (Admin) mới có quyền truy cập.' }, origin);
 
         if (pathname === '/api/admin/stats' && req.method === 'GET') {
-          const users = db.listUsers();
+          const users = await db.listUsers();
           const students = users.filter(u => u.role !== 'admin');
-          const allResults = db.listAllResults();
+          const allResults = await db.listAllResults();
           const bySubject = {
             math: { label: SUBJECT_LABELS.math, attempts: 0, totalScore: 0, avg: 0 },
             physics: { label: SUBJECT_LABELS.physics, attempts: 0, totalScore: 0, avg: 0 },
@@ -849,18 +849,18 @@ const server = http.createServer(async (req, res) => {
             distribution,
             bySubject,
             students: studentRows,
-            livePresence: buildPresencePayload(true)
+            livePresence: await buildPresencePayload(true)
           }, origin);
         }
 
         const userResultsMatch = pathname.match(/^\/api\/admin\/users\/([^/]+)\/results$/);
         if (userResultsMatch && req.method === 'GET') {
           const userId = decodeURIComponent(userResultsMatch[1]);
-          const target = db.findUserById(userId);
+          const target = await db.findUserById(userId);
           if (!target) return sendJson(res, 404, { error: 'Không tìm thấy học sinh.' }, origin);
           return sendJson(res, 200, {
             user: db.sanitizeUser(target),
-            results: db.listResultsByUser(userId)
+            results: await db.listResultsByUser(userId)
           }, origin);
         }
 
@@ -872,15 +872,15 @@ const server = http.createServer(async (req, res) => {
           if (newPassword.length < 4 || newPassword.length > 128) {
             return sendJson(res, 400, { error: 'Mật khẩu mới phải từ 4 đến 128 ký tự.' }, origin);
           }
-          const ok = db.updateUserPassword(userId, db.hashPassword(newPassword));
+          const ok = await db.updateUserPassword(userId, db.hashPassword(newPassword));
           if (!ok) return sendJson(res, 404, { error: 'Không tìm thấy tài khoản.' }, origin);
-          db.deleteUserSessions(userId);
+          await db.deleteUserSessions(userId);
           return sendJson(res, 200, { ok: true }, origin);
         }
 
         if (pathname === '/api/admin/export' && req.method === 'GET') {
-          const users = new Map(db.listUsers().map(u => [u.id, u]));
-          const allResults = db.listAllResults();
+          const users = new Map((await db.listUsers()).map(u => [u.id, u]));
+          const allResults = await db.listAllResults();
           const header = ['Mã lượt', 'Tài khoản', 'Họ tên', 'Mã đề', 'Tên đề', 'Môn', 'Điểm', 'Tối đa', 'Số ý đúng', 'Tổng số ý', 'Thời gian (s)', 'Ngày nộp'];
           const lines = [header.map(csvCell).join(',')];
           for (const r of allResults) {
