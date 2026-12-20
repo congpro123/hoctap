@@ -462,7 +462,83 @@
       return { success: true, user: newUser };
     },
 
+    async loginRemote(username, password) {
+      const u = String(username || '').trim().toLowerCase();
+      const p = String(password || '').trim();
+      if (!u || !p) {
+        return { success: false, message: 'Vui lòng nhập đầy đủ tên đăng nhập và mật khẩu.' };
+      }
+      try {
+        const res = await apiFetch('/api/auth/login', {
+          method: 'POST',
+          body: JSON.stringify({ username: u, password: p })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.token && data.user) {
+          setStoredToken(data.token);
+          this.setCurrentUser(data.user);
+          CloudDB.status = 'online';
+          await CloudDB.flushPendingSync();
+          this.closeModal();
+          this.refreshCurrentView();
+          return { success: true, user: data.user };
+        }
+        if (res.status === 401 || res.status === 400 || res.status === 429) {
+          return { success: false, message: data.error || 'Tên đăng nhập hoặc mật khẩu không chính xác.' };
+        }
+      } catch (_) {}
+      // Offline fallback (only if server unreachable)
+      return this.login(u, p);
+    },
+
+    async registerRemote(name, username, password, confirmPassword) {
+      const n = String(name || '').trim();
+      const u = String(username || '').trim().toLowerCase();
+      const p = String(password || '').trim();
+      const cp = String(confirmPassword || '').trim();
+      if (!n || !u || !p) {
+        return { success: false, message: 'Vui lòng điền đầy đủ họ và tên, tên đăng nhập và mật khẩu.' };
+      }
+      if (u.length < 3) {
+        return { success: false, message: 'Tên đăng nhập phải có ít nhất 3 ký tự (viết liền không dấu).' };
+      }
+      if (p.length < 4) {
+        return { success: false, message: 'Mật khẩu phải có ít nhất 4 ký tự để bảo đảm an toàn.' };
+      }
+      if (cp && p !== cp) {
+        return { success: false, message: 'Mật khẩu xác nhận không trùng khớp.' };
+      }
+      try {
+        const res = await apiFetch('/api/auth/register', {
+          method: 'POST',
+          body: JSON.stringify({ name: n, username: u, password: p })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.token && data.user) {
+          setStoredToken(data.token);
+          this.setCurrentUser(data.user);
+          CloudDB.status = 'online';
+          this.closeModal();
+          this.refreshCurrentView();
+          return { success: true, user: data.user };
+        }
+        if (res.status >= 400 && res.status < 500) {
+          return { success: false, message: data.error || 'Không thể đăng ký tài khoản.' };
+        }
+      } catch (_) {}
+      return { success: false, message: 'Không kết nối được máy chủ. Vui lòng thử lại.' };
+    },
+
     logout() {
+      const token = getStoredToken();
+      if (token) {
+        fetch(`${getApiBase()}/api/auth/logout`, {
+          method: 'POST',
+          headers: { Authorization: `Bearer ${token}` },
+          keepalive: true
+        }).catch(() => {});
+      }
+      setStoredToken('');
       this.setCurrentUser(null);
       this.requireAuth('home');
     },
@@ -1009,35 +1085,33 @@
         };
       });
 
-      // Submit đăng nhập
+      // Submit đăng nhập (gọi API server.js lấy Bearer token)
       const loginForm = document.getElementById('form-auth-login');
       if (loginForm) {
-        loginForm.onsubmit = (e) => {
+        loginForm.onsubmit = async (e) => {
           e.preventDefault();
           const u = document.getElementById('login-username').value;
           const p = document.getElementById('login-password').value;
-          const res = this.login(u, p);
-          if (!res.success) {
-            const err = document.getElementById('login-error-msg');
-            if (err) err.textContent = res.message;
-          }
+          const err = document.getElementById('login-error-msg');
+          if (err) err.textContent = '';
+          const res = await this.loginRemote(u, p);
+          if (!res.success && err) err.textContent = res.message;
         };
       }
 
-      // Submit đăng ký
+      // Submit đăng ký (gọi API server.js tạo tài khoản trên Supabase/SQLite)
       const regForm = document.getElementById('form-auth-register');
       if (regForm) {
-        regForm.onsubmit = (e) => {
+        regForm.onsubmit = async (e) => {
           e.preventDefault();
           const name = document.getElementById('reg-name').value;
           const u = document.getElementById('reg-username').value;
           const p = document.getElementById('reg-password').value;
           const cp = document.getElementById('reg-confirm-password').value;
-          const res = this.register(name, u, p, cp);
-          if (!res.success) {
-            const err = document.getElementById('reg-error-msg');
-            if (err) err.textContent = res.message;
-          }
+          const err = document.getElementById('reg-error-msg');
+          if (err) err.textContent = '';
+          const res = await this.registerRemote(name, u, p, cp);
+          if (!res.success && err) err.textContent = res.message;
         };
       }
     },
