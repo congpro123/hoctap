@@ -598,11 +598,48 @@ const server = http.createServer(async (req, res) => {
     }, origin);
   }
 
-  // ===== AUTH / RESULTS / ADMIN / PRESENCE API =====
-  if (pathname.startsWith('/api/auth/') || pathname.startsWith('/api/results') || pathname.startsWith('/api/admin/') || pathname.startsWith('/api/presence')) {
+  // ===== AUTH / RESULTS / LEADERBOARD / ADMIN / PRESENCE API =====
+  if (pathname === '/api/leaderboard' || pathname.startsWith('/api/auth/') || pathname.startsWith('/api/results') || pathname.startsWith('/api/admin/') || pathname.startsWith('/api/presence')) {
     if (origin && !isOriginAllowed(origin)) return sendJson(res, 403, { error: 'Origin không được phép.' });
 
     try {
+      // --- Leaderboard (public summary: no passwords, no answers) ---
+      if (pathname === '/api/leaderboard' && req.method === 'GET') {
+        const auth = await getAuthenticatedUser(req);
+        const users = await db.listUsers();
+        const usersById = new Map(users.map(u => [u.id, u]));
+        const allResults = await db.listAllResults();
+        const groups = new Map();
+        for (const r of allResults) {
+          if (!Number.isFinite(r.points) || !Number.isFinite(r.maxPoints) || r.maxPoints <= 0) continue;
+          const score10 = Math.max(0, Math.min(10, (r.points / r.maxPoints) * 10));
+          const u = usersById.get(r.userId);
+          const key = r.userId;
+          if (!groups.has(key)) {
+            groups.set(key, {
+              id: key,
+              name: u?.name || 'Học sinh',
+              username: auth ? (u?.username || '') : '',
+              role: u?.role || 'student',
+              attempts: 0,
+              total: 0,
+              best: 0,
+              latest: 0
+            });
+          }
+          const g = groups.get(key);
+          g.attempts++;
+          g.total += score10;
+          g.best = Math.max(g.best, score10);
+          g.latest = Math.max(g.latest, Date.parse(r.date || '') || 0);
+        }
+        const rows = [...groups.values()]
+          .map(g => ({ ...g, average: Math.round((g.total / g.attempts) * 100) / 100, best: Math.round(g.best * 100) / 100 }))
+          .sort((a, b) => b.attempts - a.attempts || b.average - a.average || b.best - a.best || b.latest - a.latest)
+          .map((row, idx) => ({ ...row, rank: idx + 1 }));
+        const live = await buildPresencePayload(Boolean(auth));
+        return sendJson(res, 200, { rows, live }, origin);
+      }
       // --- Auth ---
       if (pathname === '/api/auth/register' && req.method === 'POST') {
         if (!authRateAllowed(clientIp(req))) {
